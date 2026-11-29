@@ -85,7 +85,7 @@ async function prepareSyncFixture(t, { identity = DAILY, alterArchive } = {}) {
     output: feedPath,
     radarOutput: radarPath,
     artifactRoot,
-    announcementDate: "2026-09-07",
+    announcementDate: "2026-09-08",
     minRequestIntervalMs: 0,
     manualSnapshot: {
       entries: [
@@ -95,8 +95,8 @@ async function prepareSyncFixture(t, { identity = DAILY, alterArchive } = {}) {
           title: "Source binding fixture",
           abstract: "Fixture only.",
           authors: ["Test"],
-          published: "2026-09-07T12:00:00Z",
-          updated: "2026-09-07T12:00:00Z",
+          published: "2026-09-08T12:00:00Z",
+          updated: "2026-09-08T12:00:00Z",
           url: "https://arxiv.org/abs/2609.00001v1",
         },
       ],

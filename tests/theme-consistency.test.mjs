@@ -120,6 +120,27 @@ test("theme consistency contract: ThemeToggle and global.css guards", async () =
     /Click the button above to view full quantitative analysis/,
     "DailyRadarCard.astro must not contain repetitive modal guide text"
   );
+
+  // 7. Own-direction pill light and dark theme rules
+  assert.match(radarCard, /\.own-direction-pill\s*\{/u);
+  assert.match(
+    radarCard,
+    /:global\(:is\(\[data-theme="dark"\],\s*body:has\(#site-theme-toggle:checked\)\)\)\s*\.own-direction-pill/u
+  );
+  const weeklyTopPicks = await readFile(
+    join(projectRoot, "src/components/weekly/WeeklyTopPicks.astro"),
+    "utf-8"
+  );
+  assert.match(weeklyTopPicks, /\.own-direction-pill\s*\{/u);
+  assert.match(
+    weeklyTopPicks,
+    /:global\(:is\(\[data-theme="dark"\],\s*body:has\(#site-theme-toggle:checked\)\)\)\s*\.own-direction-pill/u
+  );
+  assert.match(globalCss, /\.own-direction-pill\s*\{/u);
+  assert.match(
+    globalCss,
+    /:is\(\[data-theme="dark"\],\s*body:has\(#site-theme-toggle:checked\)\)\s*\.own-direction-pill/u
+  );
 });
 
 function hasPlaywright() {

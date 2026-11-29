@@ -397,6 +397,9 @@ export async function runWeeklySummary({
         edition.papers.set(paperKey, {
           ...item,
           priority,
+          ...(typeof item.analysis?.own_direction === "boolean"
+            ? { own_direction: item.analysis.own_direction }
+            : {}),
           announcement_date: date,
           historical_edition: batchId,
           source_fingerprint: fingerprint,
@@ -541,6 +544,7 @@ export async function runWeeklySummary({
         revision: paper.revision,
         historical_edition: paper.historical_edition,
         source_fingerprint: paper.source_fingerprint,
+        ...(typeof paper.own_direction === "boolean" ? { own_direction: paper.own_direction } : {}),
       },
     ];
   });
@@ -591,6 +595,7 @@ export async function runWeeklySummary({
         title: p.title || `Paper ${p.arxiv_id}`,
         authors: Array.isArray(p.authors) ? p.authors : [],
         priority: p.priority,
+        ...(typeof p.own_direction === "boolean" ? { own_direction: p.own_direction } : {}),
         result: guide.result || p.result || "",
         problem: guide.problem || p.problem || "",
         method: guide.method || p.method || "",

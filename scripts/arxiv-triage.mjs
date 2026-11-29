@@ -11,14 +11,16 @@
 import { deterministicTriageFilter } from "./arxiv-triage-filter.mjs";
 import { safeParseJson } from "./pipeline-evidence-gate.mjs";
 import { cleanTitleZh } from "../src/domain/paper-translation.mjs";
+import {
+  formatCausalContextGuidance,
+  formatDomainCriteriaBlock,
+  resolveOwnDirection,
+} from "../src/domain/academic-domain.mjs";
 
 export function buildTriagePrompt(entry, { causalContext = "" } = {}) {
-  const causalBlock = causalContext
-    ? `\n参考相关经典因果链条（Top 相关文献阶段，用于辅助价值判别；仅当论文对其中节点作出实质性 supports/constrains/challenges/extends/tests 时优先评为 must_read，仅作背景引用不升格）：\n${causalContext}\n`
-    : "";
+  const causalBlock = formatCausalContextGuidance(causalContext);
   return `阶段：摘要初筛（Triage）。
-目标：评估论文是否属于高能瞬变天体物理核心研究方向（FRB/PRS 及其环境、超新星中心引擎、激波破越与周星介质相互作用、平台期、光电离与色散测量、相对论喷流、中微子及致密天体高能观测）。
-根据研究效用判定 priority 为 must_read, worth_knowing, 或 skip。与上述方向无实质联系的工作应为 skip。
+目标：评估论文是否属于${formatDomainCriteriaBlock()}
 这里不是最终正文推荐，非 skip 候选之后还必须通过正文阅读门槛。
 ${causalBlock}
 arXiv ID: ${entry.arxiv_id} (v${entry.revision})
@@ -30,10 +32,11 @@ arXiv ID: ${entry.arxiv_id} (v${entry.revision})
 ${entry.abstract}
 
 【严格非对称返回规范（严格返回 JSON，不得附加 Markdown 代码块外文本）】：
-1. 若论文与高能瞬变核心方向无实质联系（skip）：
+1. 若论文与高能瞬变及本方向核心方向无实质联系（skip）：
 严格返回如下精简格式：
 {
   "priority": "skip",
+  "own_direction": false,
   "reason": "1-2 concise sentences in English explaining why it is off-domain",
   "result": "unknown",
   "problem": "unknown",
@@ -56,6 +59,7 @@ ${entry.abstract}
 严格返回如下结构化格式：
 {
   "priority": "must_read" 或 "worth_knowing",
+  "own_direction": true 或 false,
   "reason": "1-2 concise sentences in English explaining scientific value and relevance",
   "result": "Main physical findings in English (unknown if unconfirmed)",
   "problem": "Core scientific problem investigated (unknown if unconfirmed)",
@@ -83,7 +87,7 @@ function isUnknown(value) {
   );
 }
 
-export function normalizeTriageOutput(parsed, _entry = null) {
+export function normalizeTriageOutput(parsed, entry = null) {
   if (!parsed || typeof parsed !== "object") return parsed;
   const title_zh =
     typeof parsed.title_zh === "string" && parsed.title_zh.trim()
@@ -95,6 +99,7 @@ export function normalizeTriageOutput(parsed, _entry = null) {
 
     return {
       priority: "skip",
+      own_direction: false,
       ...(title_zh ? { title_zh } : {}),
       reason:
         typeof parsed.reason === "string" && parsed.reason.trim()
@@ -128,9 +133,16 @@ export function normalizeTriageOutput(parsed, _entry = null) {
     };
   }
 
-  // For must_read / worth_knowing, ensure defaults and evidence normalization
+  // For must_read / worth_knowing, ensure defaults, own_direction fallback, and evidence normalization
+  const ownDirection = resolveOwnDirection(parsed, {
+    ...(entry || {}),
+    priority: parsed.priority,
+    analysis: parsed,
+  });
+
   return {
     ...parsed,
+    own_direction: ownDirection,
     ...(title_zh ? { title_zh } : {}),
     result: typeof parsed.result === "string" ? parsed.result : "unknown",
     problem: typeof parsed.problem === "string" ? parsed.problem : "unknown",
@@ -204,12 +216,12 @@ ${causalBlock}`;
     .join("\n");
 
   const causalRule = hasCausalContext
-    ? "若附带了参考相关经典因果链条，仅当论文对其中节点作出实质性 supports/constrains/challenges/extends/tests 时优先评为 must_read，仅作背景引用不升格。"
+    ? formatCausalContextGuidance("（见各篇参考相关经典因果链条）").trim()
     : "";
 
   return `阶段：批量摘要初筛（Batch Triage）。
-目标：逐篇评估下列 ${entries.length} 篇论文是否属于高能瞬变天体物理核心研究方向（FRB/PRS 及其环境、超新星中心引擎、激波破越与周星介质相互作用、平台期、光电离与色散测量、相对论喷流、中微子及致密天体高能观测）。
-根据研究效用判定每篇论文的 priority 为 must_read, worth_knowing, 或 skip。与上述方向无实质联系的工作必须判定为 skip。${causalRule}
+目标：逐篇评估下列 ${entries.length} 篇论文是否属于${formatDomainCriteriaBlock()}
+${causalRule}
 
 待评估论文列表：
 ${paperBlocks}
@@ -220,6 +232,7 @@ ${paperBlocks}
   {
     "arxiv_id": "论文的精确 arXiv 编号，如 2609.12345",
     "priority": "must_read" | "worth_knowing" | "skip",
+    "own_direction": true | false,
     "reason": "1-2 concise sentences in English explaining assessment rationale (or why off-domain if skip)",
     "quote": "Short exact verbatim quote from abstract (12–200 characters)",
     "result": "Main scientific finding in English (unknown if skip)",
@@ -323,6 +336,9 @@ export async function triageBatch(
 
             const structured = {
               priority: item.priority,
+              ...(typeof item.own_direction === "boolean"
+                ? { own_direction: item.own_direction }
+                : {}),
               reason: item.reason,
               result: item.result || "unknown",
               problem: item.problem || "unknown",

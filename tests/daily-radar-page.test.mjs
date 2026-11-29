@@ -161,11 +161,16 @@ function radarFixture() {
 }
 
 async function writeFixtureProject(root, fixture) {
+  const skipSrcData = (srcPath) =>
+    !srcPath.includes(`${join("src", "data", "arxiv-archives", "daily")}`) &&
+    !srcPath.includes(`${join("src", "data", "arxiv-archives", "weekly")}`) &&
+    !srcPath.includes(`${join("src", "data", "gcn-events")}`);
+
   await Promise.all([
-    cp(join(projectRoot, "src"), join(root, "src"), { recursive: true }),
+    cp(join(projectRoot, "src"), join(root, "src"), { recursive: true, filter: skipSrcData }),
     cp(join(projectRoot, "scripts"), join(root, "scripts"), { recursive: true }),
     cp(join(projectRoot, "content"), join(root, "content"), { recursive: true }),
-    cp(join(projectRoot, "public"), join(root, "public"), { recursive: true }),
+    mkdir(join(root, "public"), { recursive: true }),
     cp(join(projectRoot, "astro.config.mjs"), join(root, "astro.config.mjs")),
     cp(join(projectRoot, "tsconfig.json"), join(root, "tsconfig.json")),
     cp(join(projectRoot, "package.json"), join(root, "package.json")),
@@ -230,23 +235,121 @@ const groups = { must_read: [], worth_knowing: [], skip: [{ title: "skim" }] };
 `,
     "utf8"
   );
+
+  const ownMustEntry = feedEntry(
+    "2611.33324",
+    "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches"
+  );
+  const ownFollowEntry = feedEntry(
+    "2611.33319",
+    "A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers"
+  );
+  const plainFollowEntry = feedEntry("2611.99930", "Generic FRB Dispersion Measure Study");
+  const skipEntry = feedEntry("2611.33326", "Radial binning in star formation histories");
+
+  const ownMustAnalysis = {
+    ...analysisFor(ownMustEntry, "must_read", "full_body"),
+    own_direction: true,
+  };
+  const ownFollowAnalysis = {
+    ...analysisFor(ownFollowEntry, "worth_knowing", "body_partial"),
+    own_direction: true,
+  };
+  const plainFollowAnalysis = analysisFor(plainFollowEntry, "worth_knowing", "body_partial");
+  const skipAnalysis = { ...analysisFor(skipEntry, "skip", "abstract_only"), own_direction: false };
+
+  await writeFile(
+    join(root, "src/pages/own-direction-fixture.astro"),
+    `---
+import DailyRadarPrioritySection from "../components/DailyRadarPrioritySection.astro";
+
+const visibleWorkLinks = {};
+const groups = {
+  must_read: [${JSON.stringify({ ...ownMustEntry, analysis: ownMustAnalysis })}],
+  worth_knowing: [
+    ${JSON.stringify({ ...ownFollowEntry, analysis: ownFollowAnalysis })},
+    ${JSON.stringify({ ...plainFollowEntry, analysis: plainFollowAnalysis })}
+  ],
+  skip: [${JSON.stringify({ ...skipEntry, analysis: skipAnalysis })}],
+};
+---
+
+<html lang="en"><body>
+  <main class="radar-page">
+    <DailyRadarPrioritySection id="must-read" items={groups.must_read} primaryLabel="Must Read" englishLabel="Must Read" visibleWorkLinks={visibleWorkLinks} />
+    <DailyRadarPrioritySection id="worth-knowing" items={groups.worth_knowing} primaryLabel="Follow" englishLabel="Followed" visibleWorkLinks={visibleWorkLinks} />
+    <details class="radar-priority-section skip-section">
+      <summary>Skim</summary>
+      <DailyRadarPrioritySection id="skim" items={groups.skip} primaryLabel="Skim" englishLabel="Skim" visibleWorkLinks={visibleWorkLinks} />
+    </details>
+  </main>
+</body></html>
+`,
+    "utf8"
+  );
+
+  await writeFile(
+    join(root, "src/pages/weekly-own-direction-fixture.astro"),
+    `---
+import WeeklyTopPicks from "../components/weekly/WeeklyTopPicks.astro";
+
+const topPicks = [
+  {
+    arxiv_id: "2611.33324",
+    revision: 1,
+    title: "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches",
+    priority: "must_read",
+    own_direction: true,
+    recommendation_reason: "High-energy neutrino source search agent.",
+    core_insight: "Matches IceCube public results.",
+    reading_guide: "Methods and Validation.",
+  },
+  {
+    arxiv_id: "2611.33319",
+    revision: 1,
+    title: "A Tale of Two Type IIb Supernovae",
+    priority: "worth_knowing",
+    own_direction: true,
+    recommendation_reason: "Radio constraint on GW SN counterpart.",
+    core_insight: "Excludes jet models viable for SN 2025ulz.",
+    reading_guide: "Radio observations section.",
+  },
+  {
+    arxiv_id: "2611.99930",
+    revision: 1,
+    title: "Generic FRB Dispersion Measure Study",
+    priority: "worth_knowing",
+    recommendation_reason: "Incremental FRB DM catalog.",
+    core_insight: "DM distribution.",
+    reading_guide: "Results.",
+  },
+];
+---
+<html lang="en"><body>
+  <WeeklyTopPicks topPicks={topPicks} weekId="2026-W48" />
+</body></html>
+`,
+    "utf8"
+  );
 }
 
 test(
   "the built reader page renders mixed priority groups and keeps Skim collapsed",
-  { timeout: 120_000 },
+  { timeout: 270_000 },
   async () => {
     const root = await mkdtemp(join(tmpdir(), "daily-radar-page-fixture-"));
     try {
       const fixture = radarFixture();
       await writeFixtureProject(root, fixture);
+      await rm(join(projectRoot, "node_modules", ".vite"), { recursive: true, force: true });
       const build = spawnSync(
         "node",
         [join(projectRoot, "node_modules/astro/bin/astro.mjs"), "build"],
         {
           cwd: root,
           encoding: "utf8",
-          timeout: 100_000,
+          timeout: 240_000,
+          env: { ...process.env, ASTRO_TELEMETRY_DISABLED: "1" },
           stdio: ["ignore", "pipe", "pipe"],
         }
       );
@@ -289,7 +392,72 @@ test(
       const emptyBrief = await readFile(join(root, "dist/empty-radar-brief/index.html"), "utf8");
       assert.match(emptyBrief, /EMPTY_SKIM_SUMMARY/u);
       assert.doesNotMatch(emptyBrief, /EMPTY_WORTH_SUMMARY/u);
+
+      // Own-direction badge stacking on Daily Radar (Must Read + Follow)
+      const ownHtml = await readFile(join(root, "dist/own-direction-fixture/index.html"), "utf8");
+      const mustIdx = ownHtml.indexOf('id="must-read"');
+      const followIdx = ownHtml.indexOf('id="worth-knowing"');
+      const skimIdx = ownHtml.indexOf('<details class="radar-priority-section skip-section"');
+      assert.ok(mustIdx >= 0 && followIdx > mustIdx && skimIdx > followIdx);
+      const mustSection = ownHtml.slice(mustIdx, followIdx);
+      const followSection = ownHtml.slice(followIdx, skimIdx);
+      const skimSection = ownHtml.slice(skimIdx);
+
+      const mustCard = mustSection.match(/id="paper-2611\.33324"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.match(
+        mustCard,
+        /⭐ Must Read[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u,
+        "Must Read card with own_direction: true must stack ⭐ Must Read and 本方向"
+      );
+      assert.match(
+        mustCard,
+        /modal-badges[\s\S]*?⭐ Must Read[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u,
+        "Must Read modal with own_direction: true must also stack ⭐ Must Read and 本方向"
+      );
+
+      const ownFollowCard =
+        followSection.match(/id="paper-2611\.33319"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.match(
+        ownFollowCard,
+        /📌 Follow[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u,
+        "Follow card with own_direction: true must stay in Follow section and stack 📌 Follow + 本方向"
+      );
+      assert.match(
+        ownFollowCard,
+        /modal-badges[\s\S]*?📌 Follow[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u,
+        "Follow modal with own_direction: true must also stack 📌 Follow and 本方向"
+      );
+
+      const plainFollowCard =
+        followSection.match(/id="paper-2611\.99930"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.match(plainFollowCard, /📌 Follow/u);
+      assert.doesNotMatch(
+        plainFollowCard,
+        /own-direction-pill/u,
+        "Follow card without own_direction must not render 本方向 pill"
+      );
+      assert.doesNotMatch(
+        skimSection,
+        /own-direction-pill/u,
+        "Skim section must not render 本方向 pill"
+      );
+
+      // Own-direction badge stacking on Weekly Top Picks
+      const weeklyHtml = await readFile(
+        join(root, "dist/weekly-own-direction-fixture/index.html"),
+        "utf8"
+      );
+      const weeklyMustCard =
+        weeklyHtml.match(/<article[^>]*id="paper-2611\.33324"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.match(weeklyMustCard, /Must Read[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u);
+      const weeklyFollowCard =
+        weeklyHtml.match(/<article[^>]*id="paper-2611\.33319"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.match(weeklyFollowCard, /Followed[\s\S]*?own-direction-pill[^>]*>本方向<\/span>/u);
+      const weeklyPlainFollowCard =
+        weeklyHtml.match(/<article[^>]*id="paper-2611\.99930"[\s\S]*?<\/article>/u)?.[0] || "";
+      assert.doesNotMatch(weeklyPlainFollowCard, /own-direction-pill/u);
     } finally {
+      await rm(join(projectRoot, "node_modules", ".vite"), { recursive: true, force: true });
       await rm(root, { recursive: true, force: true });
     }
   }

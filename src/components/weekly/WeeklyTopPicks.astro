@@ -183,6 +183,14 @@ const enrichedPicks = (topPicks ?? []).map((pick: any) => {
     primaryFigureBadge,
     modalId: `modal-pick-${pick.arxiv_id.replace(/\./g, "-")}`,
     badge: priorityLabels[pick.priority] ?? priorityLabels.worth_knowing,
+    isOwnDirection:
+      pick.priority !== "skip" &&
+      Boolean(
+        pick.own_direction ??
+          dailyRec?.own_direction ??
+          dailyItem?.analysis?.own_direction ??
+          paperObj?.own_direction
+      ),
     tags,
     transientIds,
   };
@@ -258,7 +266,7 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
         <span class="web-triage-toggle-hint">Click to collapse / expand ▾</span>
       </summary>
       <div class="web-triage-grid">
-        {enrichedWithOrder.map(({ pick, primaryFigure, primaryFigureBadge, badge, tags }) => {
+        {enrichedWithOrder.map(({ pick, primaryFigure, primaryFigureBadge, badge, isOwnDirection, tags }) => {
           const cleanFigPath = typeof primaryFigure?.url === "string" ? primaryFigure.url.replace(/^\/arxiv-figures\//u, "") : "";
           const arxivFigFallback = cleanFigPath ? `https://arxiv.org/html/${cleanFigPath}` : (primaryFigure?.url || "");
           return (
@@ -266,6 +274,9 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
               <div class="web-triage-main">
                 <div class="web-triage-meta">
                   <span class={`pick-badge ${badge.class}`}>{badge.en}</span>
+                  {isOwnDirection && (
+                    <span class="pick-badge own-direction-pill">本方向</span>
+                  )}
                   <a href={`#paper-${pick.arxiv_id}`} class="web-triage-id-jump" title="Jump to detailed review below">
                     arXiv:{pick.arxiv_id} ↓
                   </a>
@@ -365,7 +376,7 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
       </div>
     ))}
     {enrichedWithOrder && enrichedWithOrder.length > 0 ? (
-      enrichedWithOrder.map(({ pick, paperObj, dailyDate, dailyItem, figures, primaryFigure, primaryFigureCore, primaryFigureBadge, modalId, badge, tags, transientIds, defaultOrder, themeOrder, themeName }) => {
+      enrichedWithOrder.map(({ pick, paperObj, dailyDate, dailyItem, figures, primaryFigure, primaryFigureCore, primaryFigureBadge, modalId, badge, isOwnDirection, tags, transientIds, defaultOrder, themeOrder, themeName }) => {
         const cleanFigPath = typeof primaryFigure?.url === "string" ? primaryFigure.url.replace(/^\/arxiv-figures\//u, "") : "";
         const arxivFigFallback = cleanFigPath ? `https://arxiv.org/html/${cleanFigPath}` : (primaryFigure?.url || "");
         return (
@@ -379,6 +390,9 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
             <div class="pick-header">
               <div class="pick-header-badges">
                 <span class={`pick-badge ${badge.class}`}>{badge.en}</span>
+                {isOwnDirection && (
+                  <span class="pick-badge own-direction-pill">本方向</span>
+                )}
                 {themeName && (
                   <span class="pick-theme-pill" title="Thematic Group">🧭 {themeName}</span>
                 )}
@@ -537,6 +551,9 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
                         <span class={`tier-pill priority-pill-${pick.priority === "must_read" ? "must-read" : "worth-knowing"}`}>
                           {badge.en}
                         </span>
+                        {isOwnDirection && (
+                          <span class="tier-pill own-direction-pill">本方向</span>
+                        )}
                         <span class="radar-arxiv-badge">arXiv:{pick.arxiv_id}</span>
                         {dailyDate && <span class="radar-date-badge">📅 {formatAnnouncementInBeijing(dailyDate).beijingDate} Batch</span>}
                       </div>
@@ -1175,6 +1192,16 @@ const enrichedWithOrder = enrichedPicks.map((ep, idx) => {
     background: rgba(245, 158, 11, 0.18);
     color: #fde68a;
     border: 1px solid rgba(245, 158, 11, 0.3);
+  }
+  .own-direction-pill {
+    background: #ccfbf1;
+    color: #0f766e;
+    border: 1px solid #14b8a6;
+  }
+  :global(:is([data-theme="dark"], body:has(#site-theme-toggle:checked))) .own-direction-pill {
+    background: rgba(20, 184, 166, 0.18);
+    color: #5eead4;
+    border: 1px solid rgba(45, 212, 191, 0.4);
   }
   .pick-action-links {
     display: flex;

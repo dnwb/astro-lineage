@@ -3056,6 +3056,18 @@ article p {
   font-size: 0.72rem;
 }
 
+.own-direction-pill {
+  background: #ccfbf1;
+  color: #0f766e;
+  border-color: #14b8a6;
+}
+
+:is([data-theme="dark"], body:has(#site-theme-toggle:checked)) .own-direction-pill {
+  background: rgba(20, 184, 166, 0.18);
+  color: #5eead4;
+  border-color: rgba(45, 212, 191, 0.4);
+}
+
 .quick-arxiv-id {
   font-family: ui-monospace, monospace;
   font-weight: 600;

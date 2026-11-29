@@ -86,6 +86,7 @@ export const RadarAnalysisSchema = z
         errorMap: () => ({ message: "priority must be one of must_read, worth_knowing, skip" }),
       })
       .optional(),
+    own_direction: z.boolean().optional(),
     historical_edition: z.string().optional(),
     historical_edition_fingerprint: z.string().optional(),
     coverage: CoverageSchema.default({ level: "abstract_only" }),

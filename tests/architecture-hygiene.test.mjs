@@ -334,7 +334,6 @@ test("architecture-hygiene: new test files must be registered in test:fast or an
     "theme-consistency.test.mjs",
     "validator-architecture.test.mjs",
     "validator-fixtures.test.mjs",
-    "verification-contract.test.mjs",
     "versions.test.mjs",
     "visibility.test.mjs",
     "weekly-pdf.test.mjs",

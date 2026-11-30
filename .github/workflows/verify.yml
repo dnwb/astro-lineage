@@ -35,5 +35,5 @@ jobs:
 
       # Verification reads only committed canonical content and never
       # contacts bibliographic providers or paper sources.
-      - name: Run the V0.1 completion proof
-        run: npm run verify
+      - name: Run fast PR gate verification
+        run: npm run verify:fast

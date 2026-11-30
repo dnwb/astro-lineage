@@ -45,26 +45,29 @@ This is a single-context repository. See `docs/agents/domain.md`.
 
 Pi 的项目级配置在 `.pi/`（以 `.pi/APPEND_SYSTEM.md` 追加项目说明）。
 
-<!-- TRELLIS:START -->
+## Trellis 停用说明
 
-# Trellis Instructions
+- Trellis 已停用，不再是本项目的现行流程。
+- 开发者与 Agent 严禁运行 `trellis update`（该命令会写回旧的 Trellis 受管块）。
+- `.trellis/` 仅作历史留存，Agent 严禁将其当作当前工作流入口。
+- Agent 严禁优先调用遗留的 `.agent/skills/trellis-*`、`.agent/workflows/{start,continue,finish-work}.md` 或 `/trellis:*` 命令。
+- 本项目现行科学流程必须使用 `lasaflow`。
 
-These instructions are for AI assistants working in this project.
+<!-- LASAFLOW:START -->
+## Lasaflow Runtime Pointers
 
-This project is managed by Trellis. The working knowledge you need lives under `.trellis/`:
+Edits outside `LASAFLOW:START` and `LASAFLOW:END` are preserved. Edits inside this block can be overwritten by `agents_block.py`.
 
-- `.trellis/workflow.md` — development phases, when to create tasks, skill routing
-- `.trellis/spec/` — package- and layer-scoped coding guidelines (read before writing code in a given layer)
-- `.trellis/workspace/` — per-developer journals and session traces
-- `.trellis/tasks/` — active and archived tasks (PRDs, research, jsonl context)
+- **Lasaflow skill:** `/home/long/.agents/skills/lasaflow`
+- **Session start:** Follow `.agent/workflows/lasaflow-start.md` when present; otherwise run `python3 "/home/long/.agents/skills/lasaflow/scripts/inject_session_context.py"`.
 
-If a Trellis command is available on your platform (e.g. `/trellis:finish-work`, `/trellis:continue`), prefer it over manual steps. Not every platform exposes every command.
+### Live project records
+- `CONTEXT.md`: shared observation vocabulary (not a status file or task ledger)
+- `.planning/STATE.md`: coding and planning state (separate from scientific evidence state)
 
-If you're using Codex or another agent-capable tool, additional project-scoped helpers may live in:
-
-- `.agents/skills/` — reusable Trellis skills
-- `.codex/agents/` — optional custom subagents
-
-Managed by Trellis. Edits outside this block are preserved; edits inside may be overwritten by a future `trellis update`.
-
-<!-- TRELLIS:END -->
+### Runtime guardrails
+- When `WORKFLOW.md` or `SESSION-STATE.md` is present, continue from them instead of inventing a parallel process.
+- `SESSION-STATE.md` is non-authoritative resume scratch, not scientific evidence.
+- Keep a single task tracker; do not create a second task ledger or mix coding-task status with scientific evidence states (`complete -> validated -> promoted -> released`).
+- Do not commit, tag, or promote scientific evidence unless the user explicitly asks.
+<!-- LASAFLOW:END -->

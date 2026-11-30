@@ -1,11 +1,44 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-11-27T18:03:18.774Z",
-  "total_weeks": 12,
-  "total_daily_editions": 57,
-  "latest_week_id": "2026-W48",
-  "latest_daily_date": "2026-11-25",
+  "updated_at": "2026-11-30T18:40:48.869Z",
+  "total_weeks": 13,
+  "total_daily_editions": 58,
+  "latest_week_id": "2026-W49",
+  "latest_daily_date": "2026-11-29",
   "weeks": [
+    {
+      "week_id": "2026-W49",
+      "title": "Weekly Scientific Lineage · 2026-W49",
+      "date_range": "2026-11-30 ~ 2026-12-06",
+      "has_weekly_summary": true,
+      "executive_summary": "This week's high-energy astrophysics literature centers on the causal chain linking compact-object equation-of-state microphysics and central-engine stability to relativistic outflow collimation, shock-driven multi-wavelength radiation, and observable timing/polarimetric signatures.\n- **Central Engines & Compact-Object Microphysics (R1/R7)**: The authors of arXiv:2611.35154 demonstrate that delayed collapse of massive proto-neutron stars along constant-$M_b$ paths occurs in 14 of 16 finite-temperature non-nucleonic equations of state (with $M_{b,\\max}$ dropping by $0.03\\text{--}0.21\\ M_\\odot$ as deleptonization from $Y_L = 0.4 \\to 0.1$ increases hyperonic fractions $\\langle Y_{\\mathrm{hyp}+\\Delta}\\rangle$ by $1.5\\text{--}2\\times$), whereas 0 of 62 purely nucleonic models collapse; the authors of arXiv:2611.35701 show that differential rotation ($\\Omega_{\\mathrm{c}} = \\Omega_k$, $a = 0.2$) raises the BNS post-merger prompt-collapse ($< 5\\ \\mathrm{ms}$) threshold from $\\mathcal{M}_{\\mathrm{c}} \\gtrsim 1.07$ ($\\tilde{\\Lambda} \\lesssim 1376$) to $\\mathcal{M}_{\\mathrm{c}} \\gtrsim 1.08$ ($\\tilde{\\Lambda} \\lesssim 1275$) for the BHB$\\Lambda\\phi$ EoS; the authors of arXiv:2611.35703 derive a macroscopic rotational moment of inertia $\\Theta = \\tilde{\\Theta}/(1 - \\mathcal{T}_{t\\varphi})$ that bounds neutron-star radii between $r_g$ and $R_{\\mathrm{S}}$, showing adiabaticity holds for GW170817 low-spin priors ($P = 27\\ \\mathrm{ms}$) but breaks down for $P \\approx 2.2\\ \\mathrm{ms}$ rotators; and the authors of arXiv:2611.35903 test neutron $^3\\mathrm{P}_2$ superfluidity against late-time ($t > 10^3\\ \\mathrm{d}$) cooling in four transient X-ray binaries, finding $\\chi^2$ reductions of at most $\\sim 0.10\\text{--}0.20$ and divergence between paired and unpaired models at $t \\ge 10^4\\ \\mathrm{d}$ for Ter5 X-2 and XTE J1701-462.\n- **Relativistic Jets & Polarimetric Diagnostics (R2)**: The authors of arXiv:2611.35091 jointly model broadband SEDs and IXPE X-ray polarimetry of six HSP blazars, finding that compact-zone radius $R$ negatively correlates with X-ray polarization degree ($\\rho = -0.639$, $p = 0.002$) while the effective number of emitting cells $N_\\nu^{\\mathrm{eff}}$ increases from $\\mu = 64.7$ (X-ray) to $336.0$ (optical) and $1032.3$ ($225\\ \\mathrm{GHz}$), consistent with energy-stratified turbulent jets; meanwhile, the authors of arXiv:2611.35550 benchmark hierarchical Bayesian full-Stokes VLBA imaging (Comrade) at $14.976\\ \\mathrm{GHz}$ across 25 AGNs, achieving Stokes $I$ $\\mathrm{NXCORR} > 0.999$ against CLEAN while recovering sub-beam polarized structures and demonstrating that single-source $|G_L/G_R|$ scatter still limits sub-percent Stokes $V$ recovery.\n- **Shock Interaction & Dense Environments (R3/R6)**: The authors of arXiv:2611.35369 explain the $10^{10}\\ \\mathrm{Hz}$ radio flare ($93 \\pm 7\\ \\mu\\mathrm{Jy}$ at MJD 59842) in the QPE system Swift J0230+28 via forward-shock synchrotron emission from star-disk collision ejecta ($m_{\\mathrm{ej}} = 4\\times 10^{-4}\\ M_\\odot$, $v_{\\mathrm{ej}} = 0.06c$) sweeping into an accretion-disk wind, and show that shock breakout ($T_{\\mathrm{break}} \\sim 10^6\\ \\mathrm{K}$) rather than shock cooling ($T_{\\mathrm{cool}} \\sim 2\\times 10^4\\ \\mathrm{K}$) matches the observed $\\sim 1.4\\times 10^6\\ \\mathrm{K}$ X-ray flare temperature.\n- **Super-Eddington & Low-Luminosity Accretion Flows (R7)**: The authors of arXiv:2611.35953 perform 16 2D radiative GRMHD simulations at $M_* = 2.2\\ M_\\odot$, finding that compact magnetized stars ($10^{10}\\text{--}10^{11}\\ \\mathrm{G}$) reach $L_{\\mathrm{bol}} \\approx 4\\text{--}7\\ L_{\\mathrm{Edd}}$ (vs. $\\le 3\\ L_{\\mathrm{Edd}}$ for black holes) and launch $v_\\infty \\approx 0.35\\text{--}0.40\\,c$ winds, while larger magnetospheres ($R_{\\mathrm{m}} \\simeq 20\\,r_{\\mathrm{g}}$) widen the funnel ($1/b \\simeq 10$ vs. $18$) to yield comparable $L_{\\mathrm{iso}}$; additionally, the authors of arXiv:2611.35343 identify 13 gold high-proper-motion ($\\mathrm{PM} > 200\\ \\mathrm{mas/yr}$) candidates for nearby ISM-accreting black holes, with ADAF modeling of J121921.12$-$311501.3 yielding an Eddington-scaled accretion rate of $6.9\\times 10^{-9}$.\n- **Multi-Messenger Methodology (R6)**: The authors of arXiv:2611.35173 formalize algebraic conversions between per-chirality/per-flavour ($\\Phi_0$), per-flavour ($\\Phi_{\\nu+\\bar{\\nu}}^{\\mathrm{per\\text{-}flavour}}$), and all-flavour ($\\Phi_{\\mathrm{total}}$) neutrino fluxes, isolating spurious factors of $2$, $3$, and $6$ in upper limits and distinguishing time-integrated $\\int E^2\\Phi\\,\\mathrm{d}t$ from true fluence $\\mathcal{F}$.",
+      "statistics": {
+        "total_analyzed": 136,
+        "must_read_count": 0,
+        "worth_knowing_count": 21,
+        "skip_count": 115
+      },
+      "top_picks_count": 6,
+      "days": [
+        {
+          "date": "2026-11-29",
+          "weekday": "Sun",
+          "week_id": "2026-W49",
+          "batch_id": "announcement-2026-11-29",
+          "total_papers": 136,
+          "analyzed_count": 136,
+          "must_read_count": 0,
+          "worth_knowing_count": 21,
+          "skip_count": 115,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Spectral modelling of IXPE HSP blazars: exploring one-zone and two-zone leptonic scenarios\" and 20 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-11-29.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W49.json"
+    },
     {
       "week_id": "2026-W48",
       "title": "Weekly Scientific Lineage · 2026-W48",

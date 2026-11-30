@@ -54,6 +54,7 @@ The core domain entity representing a screened, analyzed, or classified academic
 - `url`: Primary landing URL (arXiv abstract page or Journal publication page).
 - `pdf_url`: PDF download link where accessible.
 - `priority`: Classification level (`must_read`, `worth_knowing`, `skim`, `skip`).
+- `own_direction`: Optional boolean (`false` when omitted or on `skip` papers) indicating whether the paper belongs to the group's primary research focus («本方向»: cosmic-ray acceleration/propagation/composition, high-energy neutrino sources and search methods/tools, astrophysical radiation mechanisms including jets/shocks/CSM, and closely related multi-messenger counterparts). Stacks independently with `Must Read` and `Follow`.
 - `summary` / `bluf`: Structured reading analysis (core question, findings, methodology).
 
 ---

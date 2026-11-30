@@ -6,6 +6,14 @@ import {
   extractTransientIdentifiers,
   matchScientificTags,
   DETERMINISTIC_SKIP_RULES,
+  OWN_DIRECTION_TOPICS,
+  OWN_DIRECTION_SCOPE_TEXT,
+  CORE_DOMAIN_SCOPE_TEXT,
+  MUST_READ_CRITERIA,
+  MUST_READ_CRITERIA_TEXT,
+  PRIORITY_DEFINITIONS_TEXT,
+  formatCausalContextGuidance,
+  classifyOwnDirection,
   ASTROPHYSICS_SYSTEM_PROMPT,
   formatAnnouncementInBeijing,
   parseTransientEpoch,
@@ -514,5 +522,187 @@ test("academic-domain: formatAuthorList handles strings, author objects, max lim
   assert.equal(
     formatAuthorList(objAuthors, { max: 5 }),
     "Wei-Cheng Long, Yun-Wei Yu, Zheng-Xiang Li, Zhi-Qiang Shen"
+  );
+});
+
+test("academic-domain: SSOT scope, Must Read OR criteria, Follow/Skip definitions, and causal-chain rule", () => {
+  assert.equal(OWN_DIRECTION_TOPICS.length, 4);
+  assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("宇宙线的加速、传播与成分"));
+  assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("高能中微子源"));
+  assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("天体物理辐射机制"));
+  assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("多信使对应体"));
+
+  // Core domain preserves HE transients and explicitly adds 本方向
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("FRB/PRS"));
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("超新星中心引擎"));
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("宇宙线的加速、传播与成分"));
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("高能中微子源"));
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("天体物理辐射机制"));
+  assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("多信使对应体"));
+
+  // Five OR criteria for Must Read
+  assert.equal(MUST_READ_CRITERIA.length, 5);
+  assert.ok(MUST_READ_CRITERIA_TEXT.includes("新观测或新样本会改变或显著收紧现有图景"));
+  assert.ok(MUST_READ_CRITERIA_TEXT.includes("提出可被采用或检验的新机制、模型或标度律"));
+  assert.ok(
+    MUST_READ_CRITERIA_TEXT.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装")
+  );
+  assert.ok(MUST_READ_CRITERIA_TEXT.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
+  assert.ok(MUST_READ_CRITERIA_TEXT.includes("对已有因果链条节点有实质性推进"));
+
+  // Causal chain is OR (not a prerequisite gate), method & strong constraints in 本方向 have explicit path
+  assert.match(MUST_READ_CRITERIA_TEXT, /满足其一即可|OR/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /不是前置门槛|并非前置条件/u);
+  assert.doesNotMatch(MUST_READ_CRITERIA_TEXT, /先过因果链/u);
+  assert.doesNotMatch(MUST_READ_CRITERIA_TEXT, /优先评为\s*must_read/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /背景引用.*不/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /本方向.*方法|方法.*本方向/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /强约束|未探测/u);
+
+  // Follow and Skip canonical definitions
+  assert.ok(PRIORITY_DEFINITIONS_TEXT.includes("领域内值得了解、但还不够决定性的增量工作"));
+  assert.ok(PRIORITY_DEFINITIONS_TEXT.includes("与高能瞬变及本方向无实质联系"));
+
+  // ASTROPHYSICS_SYSTEM_PROMPT integrates the SSOT
+  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes(OWN_DIRECTION_SCOPE_TEXT));
+  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes("领域内值得了解、但还不够决定性的增量工作"));
+  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes("与高能瞬变及本方向无实质联系"));
+  assert.doesNotMatch(ASTROPHYSICS_SYSTEM_PROMPT, /优先评为\s*must_read/u);
+
+  // Causal context guidance removes privileged causal gate
+  const guidance = formatCausalContextGuidance("- stage:demo", { includeAnchorContract: true });
+  assert.ok(guidance.includes("- stage:demo"));
+  assert.doesNotMatch(guidance, /优先评为\s*must_read/u);
+  assert.match(guidance, /并非前置门槛|并列/u);
+  assert.ok(guidance.includes("causal_anchor"));
+});
+
+test("academic-domain: classifyOwnDirection identifies 2611.33319 and 2611.33324 fixtures and rejects non-own-direction / skip papers", () => {
+  const snCounterpart261133319 = {
+    arxiv_id: "2611.33319",
+    title:
+      "A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers",
+    categories: ["astro-ph.HE"],
+    abstract:
+      "On 2025 November 12, the LIGO-Virgo-KAGRA collaboration reported S251112cm, a gravitational-wave (GW) candidate from a compact binary merger with at least one sub-solar-mass component. Optical follow-up identified SN 2025adtq, a Type IIb supernova (SN) within the localization volume. We present deep VLA radio observations at 6-10 GHz: SN 2025adtq remains undetected to 3sigma limits of ~7.8 uJy, excluding jet models that remained viable for SN 2025ulz and constraining relativistic jet afterglows and CSM interaction.",
+    priority: "worth_knowing",
+  };
+  assert.equal(classifyOwnDirection(snCounterpart261133319), true);
+
+  // Also test title+abstract without explicit CSM/afterglow keywords (closer to raw abstract)
+  const snCounterpartAbstractOnly = {
+    arxiv_id: "2611.33319",
+    title:
+      "A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers",
+    categories: ["astro-ph.HE"],
+    abstract:
+      "We present deep Karl G. Jansky Very Large Array observations of SN 2025adtq at 6-10 GHz. Whereas SN 2025ulz has a significant 6-10 GHz counterpart, SN 2025adtq remains undetected to 3sigma limits of ~7.8 uJy, implying a radio luminosity density one order of magnitude below SN 2025ulz, excluding jet models that remained viable for SN 2025ulz. This calls for multi-wavelength follow up observations of candidate sub-solar GW events.",
+  };
+  assert.equal(classifyOwnDirection(snCounterpartAbstractOnly), true);
+
+  const nuSrcAgent261133324 = {
+    arxiv_id: "2611.33324",
+    title: "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches",
+    categories: ["astro-ph.HE", "hep-ex", "hep-ph"],
+    abstract:
+      "Identifying the sources of high-energy cosmic neutrinos is crucial for understanding cosmic particle accelerators. We present NuSrcAgent, an AI agent for high-energy neutrino source searches on public IceCube data, supporting single-source and catalog stacking analyses.",
+    priority: "worth_knowing",
+  };
+  assert.equal(classifyOwnDirection(nuSrcAgent261133324), true);
+
+  // Cosmic ray acceleration & propagation
+  assert.equal(
+    classifyOwnDirection({
+      title: "Diffusive shock acceleration and propagation of ultra-high-energy cosmic rays",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We model cosmic-ray acceleration at supernova remnant shocks and cosmic ray composition near the knee.",
+    }),
+    true
+  );
+
+  // Radiation mechanism (jet/shock/CSM)
+  assert.equal(
+    classifyOwnDirection({
+      title: "Pitch-angle anisotropy in synchrotron cooling of magnetized relativistic jets",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We derive non-thermal synchrotron and inverse Compton radiation spectra in relativistic shocks.",
+    }),
+    true
+  );
+
+  // Negative 1: generic FRB-only paper without jet/shock/CSM radiation mechanism, CR, HE neutrino, or MM counterpart
+  assert.equal(
+    classifyOwnDirection({
+      title: "Dispersion measure and Faraday rotation of repeating FRB 20240114A",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We report 200 bursts from repeating FRB 20240114A with FAST, measuring its dispersion measure variations, rotation measure, and host galaxy stellar mass.",
+      priority: "worth_knowing",
+    }),
+    false
+  );
+
+  // Negative 2: unrelated HE topic (PTA timing / NS EOS)
+  assert.equal(
+    classifyOwnDirection({
+      title: "Pulsar timing array observing strategy for nanohertz gravitational wave background",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We optimize pulsar observing cadence to improve sensitivity to the stochastic gravitational-wave background.",
+    }),
+    false
+  );
+
+  // Negative 3: off-domain paper (2611.33326 / exoplanet)
+  assert.equal(
+    classifyOwnDirection({
+      arxiv_id: "2611.33326",
+      title:
+        "Beyond the blur: Radial binning trumps stellar migration in resolved star formation histories",
+      categories: ["astro-ph.GA"],
+      abstract: "We assess specific star formation rates in Milky-Way-mass galaxy simulations.",
+    }),
+    false
+  );
+  assert.equal(
+    classifyOwnDirection({
+      title: "Transmission spectroscopy of hot Jupiter WASP-121b",
+      categories: ["astro-ph.EP"],
+      abstract: "We detect water vapor in a planetary atmosphere.",
+    }),
+    false
+  );
+
+  // Negative 4: skip papers must never be tagged 本方向
+  assert.equal(
+    classifyOwnDirection({
+      title: "Jet models and neutrino sources in an off-domain context",
+      categories: ["astro-ph.HE"],
+      abstract: "High-energy neutrino sources and relativistic jet afterglows.",
+      priority: "skip",
+    }),
+    false
+  );
+
+  // Negative 5: stellar/dust radiative transfer & MeV thermal core-collapse neutrino flux must NOT be tagged 本方向
+  assert.equal(
+    classifyOwnDirection({
+      title: "Three-dimensional radiative transfer of dust emission in star-forming galaxies",
+      categories: ["astro-ph.GA"],
+      abstract:
+        "We solve dust radiative transfer to model the infrared emission spectrum of galaxies.",
+    }),
+    false
+  );
+  assert.equal(
+    classifyOwnDirection({
+      title: "MeV neutrino flux and proto-neutron star cooling in core-collapse supernovae",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We compute thermal MeV neutrino emission and flavor oscillations during proto-neutron star cooling.",
+    }),
+    false
   );
 });

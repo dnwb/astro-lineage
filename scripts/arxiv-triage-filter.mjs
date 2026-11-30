@@ -1,18 +1,18 @@
 /**
  * scripts/arxiv-triage-filter.mjs
- * 
+ *
  * Deterministic pre-filter seam for paper triage.
  * Eliminates remote LLM calls for definitively off-domain papers (e.g. pure exoplanets,
  * helioseismology, solar corona, or large-scale dark matter cosmological surveys)
  * that have no high-energy transient relevance.
  */
 
-import { DETERMINISTIC_SKIP_RULES } from "../src/domain/academic-domain.mjs";
+import { DETERMINISTIC_SKIP_RULES, classifyOwnDirection } from "../src/domain/academic-domain.mjs";
 
 export function deterministicTriageFilter(entry) {
   const cats = Array.isArray(entry?.categories) ? entry.categories : [];
-  // Never deterministically filter out papers with high-energy astrophysics category
-  if (cats.includes("astro-ph.HE")) return null;
+  // Never deterministically filter out papers with high-energy astrophysics category or 本方向 relevance
+  if (cats.includes("astro-ph.HE") || classifyOwnDirection(entry)) return null;
 
   const title = String(entry?.title || "");
 
@@ -42,6 +42,7 @@ function createDeterministicSkip(entry, reason) {
 
   return {
     priority: "skip",
+    own_direction: false,
     reason,
     result: "unknown",
     problem: "unknown",

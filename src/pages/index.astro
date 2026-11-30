@@ -44,6 +44,7 @@ const FIGURE_BADGE_MAP: Record<string, string> = {
 const dailyArchiveModules = import.meta.glob<{ default: any }>("../data/arxiv-archives/daily/*.json", { eager: true });
 const paperDailyDateMap = new Map<string, string>();
 const paperFiguresMap = new Map<string, any[]>();
+const paperOwnDirectionMap = new Map<string, boolean>();
 for (const mod of Object.values(dailyArchiveModules)) {
   const data = (mod as any).default || mod;
   const date = data.date;
@@ -54,6 +55,9 @@ for (const mod of Object.values(dailyArchiveModules)) {
     if (a.arxiv_id && date && !paperDailyDateMap.has(a.arxiv_id)) {
       paperDailyDateMap.set(a.arxiv_id, date);
     }
+    if (a.arxiv_id && typeof a.own_direction === "boolean" && !paperOwnDirectionMap.has(a.arxiv_id)) {
+      paperOwnDirectionMap.set(a.arxiv_id, a.own_direction);
+    }
     const rawFigs = a.analysis?.analysis?.figures ?? a.analysis?.figures ?? a.figures ?? [];
     const figs = Array.isArray(rawFigs) ? rawFigs.filter(hasVerifiedFigureAsset) : [];
     if (a.arxiv_id && figs.length > 0 && !paperFiguresMap.has(a.arxiv_id)) {
@@ -62,10 +66,18 @@ for (const mod of Object.values(dailyArchiveModules)) {
   }
 }
 for (const a of (dailyRadar as any).analyses ?? []) {
+  if (a.arxiv_id && typeof a.own_direction === "boolean") {
+    paperOwnDirectionMap.set(a.arxiv_id, a.own_direction);
+  }
   const rawFigs = a.analysis?.analysis?.figures ?? a.analysis?.figures ?? a.figures ?? [];
   const figs = Array.isArray(rawFigs) ? rawFigs.filter(hasVerifiedFigureAsset) : [];
   if (a.arxiv_id && figs.length > 0 && !paperFiguresMap.has(a.arxiv_id)) {
     paperFiguresMap.set(a.arxiv_id, figs);
+  }
+}
+for (const p of (weeklyData as any).papers ?? []) {
+  if (p.arxiv_id && typeof p.own_direction === "boolean" && !paperOwnDirectionMap.has(p.arxiv_id)) {
+    paperOwnDirectionMap.set(p.arxiv_id, p.own_direction);
   }
 }
 
@@ -244,6 +256,9 @@ const bjtDailyInfo = formatAnnouncementInBeijing(latestDate, radarWeekday);
                           <div class="intel-item-main">
                             <div class="quick-item-top">
                               <span class="quick-tier-pill">⭐ Must Read</span>
+                              {Boolean(paper.own_direction) && (
+                                <span class="quick-tier-pill own-direction-pill">本方向</span>
+                              )}
                               <span class="quick-arxiv-id">arXiv:{paper.arxiv_id}</span>
                               {authorStr && <span class="quick-authors">Authors: {authorStr}</span>}
                             </div>
@@ -398,6 +413,9 @@ const bjtDailyInfo = formatAnnouncementInBeijing(latestDate, radarWeekday);
                               <span class={`intel-pick-badge ${pick.priority === "must_read" ? "badge-must-read" : "badge-worth-knowing"}`}>
                                 {pick.priority === "must_read" ? "⭐ Must Read" : "📌 Follow"}
                               </span>
+                              {pick.priority !== "skip" && Boolean(pick.own_direction ?? paperOwnDirectionMap.get(pick.arxiv_id)) && (
+                                <span class="intel-pick-badge own-direction-pill">本方向</span>
+                              )}
                               <div class="intel-pick-links">
                                 <a class="intel-pick-daily-link" href={pickTargetUrl} title="View daily brief and scientific evidence">
                                   📖 Deep Read ({dailyDate}) →

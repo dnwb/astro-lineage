@@ -37,6 +37,7 @@ const resultLabel = coverageLevel === "abstract_only" ? "Abstract Lead" : priori
 const isMustRead = item.analysis.priority === "must_read";
 const isSkim = item.analysis.priority === "skip";
 const isWorthKnowing = !isMustRead && !isSkim;
+const isOwnDirection = !isSkim && Boolean(record.own_direction);
 const cardVariant = isSkim
   ? "skim"
   : isMustRead
@@ -102,6 +103,7 @@ function priorityLabel(priority: string) {
   id={`paper-${item.arxiv_id}`}
   data-arxiv-id={item.arxiv_id}
   data-priority={item.analysis.priority}
+  data-own-direction={isOwnDirection ? "true" : "false"}
   data-tags={scientificTags.join(",")}
   data-topics={scientificTags.join(" ")}
   data-transients={transientIds.join(",")}
@@ -118,6 +120,9 @@ function priorityLabel(priority: string) {
         <div class="radar-card-header-row">
           <div class="header-left-badges">
             <span class="tier-pill priority-pill-must-read">⭐ Must Read</span>
+            {isOwnDirection && (
+              <span class="tier-pill own-direction-pill">本方向</span>
+            )}
             {isArxiv ? (
               <a class="radar-arxiv-badge" href={item.url} target="_blank" rel="noopener">arXiv:{item.arxiv_id}</a>
             ) : (
@@ -269,6 +274,9 @@ function priorityLabel(priority: string) {
         <div class="radar-card-header-row worth-knowing-header-row">
           <div class="header-left-badges">
             <span class="tier-pill priority-pill-worth-knowing">📌 Follow</span>
+            {isOwnDirection && (
+              <span class="tier-pill own-direction-pill">本方向</span>
+            )}
             {isArxiv ? (
               <a class="radar-arxiv-badge" href={item.url} target="_blank" rel="noopener">arXiv:{item.arxiv_id}</a>
             ) : (
@@ -409,6 +417,9 @@ function priorityLabel(priority: string) {
               <span class={`tier-pill priority-pill-${cardVariant}`}>
                 {item.analysis.priority === "must_read" ? "⭐ Must Read" : isSkim ? "⚡ Skim" : "📌 Follow"}
               </span>
+              {isOwnDirection && (
+                <span class="tier-pill own-direction-pill">本方向</span>
+              )}
               {isArxiv ? (
                 <span class="radar-arxiv-badge">arXiv:{item.arxiv_id}v{item.revision || 1}</span>
               ) : (
@@ -534,6 +545,11 @@ function priorityLabel(priority: string) {
     color: #475569;
     border: 1px solid #cbd5e1;
   }
+  .own-direction-pill {
+    background: #ccfbf1;
+    color: #0f766e;
+    border: 1px solid #14b8a6;
+  }
   .radar-transient-tag {
     display: inline-flex;
     align-items: center;
@@ -570,6 +586,11 @@ function priorityLabel(priority: string) {
     background: rgba(51, 65, 85, 0.3);
     color: #94a3b8;
     border-color: rgba(71, 85, 105, 0.4);
+  }
+  :global(:is([data-theme="dark"], body:has(#site-theme-toggle:checked))) .own-direction-pill {
+    background: rgba(20, 184, 166, 0.18);
+    color: #5eead4;
+    border-color: rgba(45, 212, 191, 0.4);
   }
   :global(:is([data-theme="dark"], body:has(#site-theme-toggle:checked))) .radar-transient-tag {
     background: rgba(245, 158, 11, 0.16);

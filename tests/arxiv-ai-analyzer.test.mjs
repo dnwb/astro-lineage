@@ -1525,7 +1525,7 @@ test("malformed parsed archive entries fail closed before queue or Radar publica
   assert.equal(await readFile(paths.radar, "utf8"), rawRadar);
 });
 
-test("Worth Knowing records supporting body sections, while incomplete Must Read inspection stays pending", async (t) => {
+test("Worth Knowing records supporting body sections, while incomplete Must Read inspection is demoted to Follow", async (t) => {
   const paths = await setup(t);
   const worth = entry("2609.90004", "2026-09-03");
   const incomplete = entry("2609.90005", "2026-09-04");
@@ -1568,24 +1568,24 @@ The result is robust to a 10\% threshold.`,
 
   const radar = JSON.parse(await readFile(paths.radar, "utf8"));
   const model = buildDailyRadarModel(feed([worth, incomplete]), radar);
-  assert.equal(model.groups.worth_knowing.length, 1);
-  assert.equal(model.groups.worth_knowing[0].analysis.coverage.level, "body_partial");
-  assert.deepEqual(model.groups.worth_knowing[0].analysis.coverage.inspected_sections, ["Results"]);
+  const kept = model.groups.worth_knowing.find(({ arxiv_id }) => arxiv_id === worth.arxiv_id);
+  assert.equal(kept.analysis.coverage.level, "body_partial");
+  assert.deepEqual(kept.analysis.coverage.inspected_sections, ["Results"]);
+  // A Must Read output that skipped sections never becomes Must Read: it is demoted to Follow
+  assert.equal(model.groups.worth_knowing.length, 2);
+  const demoted = model.groups.worth_knowing.find(
+    ({ arxiv_id }) => arxiv_id === incomplete.arxiv_id
+  );
+  assert.ok(demoted);
+  assert.equal(demoted.analysis.priority, "worth_knowing");
+  assert.equal(demoted.analysis.coverage.level, "body_partial");
+  assert.equal(model.groups.must_read.length, 0);
   assert.equal(
     model.pending.some(({ arxiv_id }) => arxiv_id === incomplete.arxiv_id),
-    true
-  );
-  assert.equal(
-    model.groups.must_read.some(({ arxiv_id }) => arxiv_id === incomplete.arxiv_id),
     false
   );
   assert.equal(model.opening_brief.status, "ready");
   assert.equal(model.opening_brief.must_read.length, 0);
-  assert.deepEqual(
-    model.opening_brief.worth_knowing.map(({ arxiv_id }) => arxiv_id),
-    [worth.arxiv_id]
-  );
-  assert.doesNotMatch(JSON.stringify(model.opening_brief), new RegExp(incomplete.arxiv_id, "u"));
 });
 
 test("wrong-revision and truncated source packages remain retryable and never become body recommendations", async (t) => {
@@ -2071,7 +2071,7 @@ test("checkedBodyChunk accepts verbatim quotes with LaTeX math and Unicode trans
   assert.ok(verified.quote.includes("177"));
 });
 
-test("buildBodyPrompt and buildChunkSynthesisPrompt enforce SSOT Must Read OR criteria, 本方向 scope, and own_direction field", () => {
+test("buildBodyPrompt and buildChunkSynthesisPrompt enforce SSOT utility grading, 本方向 scope, and own_direction field", () => {
   const sampleEntry = entry(
     "2611.33324",
     "2026-11-25",
@@ -2105,16 +2105,15 @@ test("buildBodyPrompt and buildChunkSynthesisPrompt enforce SSOT Must Read OR cr
     assert.ok(prompt.includes("高能中微子源"));
     assert.ok(prompt.includes("天体物理辐射机制"));
     assert.ok(prompt.includes("多信使对应体"));
-    assert.ok(prompt.includes("新观测或新样本会改变或显著收紧现有图景"));
-    assert.ok(prompt.includes("提出可被采用或检验的新机制、模型或标度律"));
-    assert.ok(prompt.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装"));
-    assert.ok(prompt.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
-    assert.ok(prompt.includes("对已有因果链条节点有实质性推进"));
-    assert.ok(prompt.includes("领域内值得了解、但还不够决定性的增量工作"));
+    assert.ok(prompt.includes("研究效用"));
+    assert.ok(prompt.includes("不以“是否突破”作为唯一标准"));
+    assert.ok(prompt.includes("正文文本证据门槛"));
     assert.ok(prompt.includes("与高能瞬变及本方向无实质联系"));
     assert.ok(prompt.includes('"own_direction"'));
     assert.doesNotMatch(prompt, /优先评为\s*must_read/u);
-    assert.match(prompt, /并非前置门槛|不是前置门槛/u);
+    assert.doesNotMatch(prompt, /不够决定性的增量工作/u);
+    assert.doesNotMatch(prompt, /满足(?:以下)?(?:五条)?.{0,6}其一|OR 关系|五条并列/u);
+    assert.match(prompt, /不是前置门槛/u);
   }
 });
 
@@ -2144,17 +2143,34 @@ test("buildAnalysisRecord persists own_direction from model output or determinis
     method: "Deep VLA 6-10 GHz radio follow-up and afterglow/CSM modeling.",
     assumptions: ["On-axis/off-axis jet geometry."],
     limits: ["Distance uncertainty."],
-    evidence: [{ section: "Results", quote: "excluding jet models" }],
+    evidence: [
+      { section: "Results", quote: "excluding jet models", supports: ["reason", "result"] },
+    ],
     research_progress: "Rules out jet models viable for SN 2025ulz.",
     figures: [],
     inspectedSections: ["Introduction", "Observations", "Methods", "Results", "Discussion"],
   };
 
   // 1. Model omits own_direction -> deterministic fallback sets true for 2611.33319
+  //    (must_read needs a body source whose text actually contains the cited evidence)
+  const fullSource = {
+    ...source,
+    sections: checked.inspectedSections.map((title) => ({ title, level: 0 })),
+    sectionMap: new Map(
+      checked.inspectedSections.map((title) => [
+        title,
+        title === "Results"
+          ? "Deep VLA data, excluding jet models, were obtained."
+          : `${title} text.`,
+      ])
+    ),
+    bodyText: "Deep VLA data, excluding jet models, were obtained.",
+  };
   const omittedRecord = buildAnalysisRecord(snEntry, { priority: "must_read" }, checked, {
     modelName: "test-model",
-    source,
+    source: fullSource,
   });
+  assert.equal(omittedRecord.priority, "must_read");
   assert.equal(omittedRecord.own_direction, true);
 
   // 2. Model explicitly sets own_direction: false on unrelated paper
@@ -2183,4 +2199,192 @@ test("buildAnalysisRecord persists own_direction from model output or determinis
     { modelName: "test-model" }
   );
   assert.equal(skipRecord.own_direction, false);
+});
+
+// ---------------------------------------------------------------------------
+// Hard gate B: Must Read can only be promoted after verifiable full-body evidence
+// ---------------------------------------------------------------------------
+
+const GATE_SECTIONS = [
+  "Introduction",
+  "Model assumptions",
+  "Methods",
+  "Results",
+  "Discussion and conclusion",
+];
+
+function gateBodySource(item) {
+  const texts = {
+    Introduction: "This study asks how dense surroundings shape radio transients.",
+    "Model assumptions": "We assume a spherical uniform ambient medium.",
+    Methods: "We solve radiation hydrodynamics with a numerical transport model.",
+    Results: "The model produces a measurable radio transient.",
+    "Discussion and conclusion": "The inferred density remains uncertain.",
+  };
+  return {
+    url: `https://export.arxiv.org/src/${item.arxiv_id}v${item.revision}`,
+    sha256: "d".repeat(64),
+    sections: GATE_SECTIONS.map((title) => ({ title, level: 0 })),
+    sectionMap: new Map(Object.entries(texts)),
+    bodyText: Object.values(texts).join("\n"),
+    abstractText: item.abstract,
+  };
+}
+
+function gateChecked(item, source, output = fullBodyOutput()) {
+  return validateScientificOutput(output, {
+    entry: item,
+    sourceSections: source.sections,
+    sourceSectionMap: source.sectionMap,
+    sourceAbstractText: source.abstractText,
+  });
+}
+
+test("buildAnalysisRecord promotes must_read only with verifiable full-body evidence", () => {
+  const item = entry("2611.60001", "2026-11-25");
+  const source = gateBodySource(item);
+  const output = fullBodyOutput();
+  const checked = gateChecked(item, source, output);
+
+  const record = buildAnalysisRecord(item, output, checked, { modelName: "m", source });
+  assert.equal(record.priority, "must_read");
+  assert.equal(record.coverage.level, "full_body");
+});
+
+test("buildAnalysisRecord demotes must_read to worth_knowing when body evidence cannot be verified", () => {
+  const item = entry("2611.60002", "2026-11-25");
+  const source = gateBodySource(item);
+
+  // (1) evidence quote is not present in the source package text
+  {
+    const output = fullBodyOutput();
+    const checked = gateChecked(item, source, output);
+    checked.evidence = checked.evidence.map((ev) => ({
+      ...ev,
+      quote: "A fabricated sentence that never appears in any section of the source.",
+    }));
+    const record = buildAnalysisRecord(item, output, checked, { modelName: "m", source });
+    assert.equal(record.priority, "worth_knowing");
+    assert.equal(record.coverage.level, "body_partial");
+  }
+
+  // (2) no evidence at all
+  {
+    const output = fullBodyOutput();
+    const checked = { ...gateChecked(item, source, output), evidence: [] };
+    const record = buildAnalysisRecord(item, output, checked, { modelName: "m", source });
+    assert.equal(record.priority, "worth_knowing");
+  }
+
+  // (3) the source has no readable body text / sections
+  {
+    const output = fullBodyOutput();
+    const checked = gateChecked(item, source, output);
+    const bare = { url: source.url, sha256: source.sha256 };
+    const record = buildAnalysisRecord(item, output, checked, { modelName: "m", source: bare });
+    assert.equal(record.priority, "worth_knowing");
+    assert.notEqual(record.coverage.level, "full_body");
+  }
+
+  // (4) not every core section was inspected -> coverage is not full_body
+  {
+    const output = fullBodyOutput();
+    const checked = gateChecked(item, source, output);
+    checked.inspectedSections = ["Results"];
+    const record = buildAnalysisRecord(item, output, checked, { modelName: "m", source });
+    assert.equal(record.priority, "worth_knowing");
+    assert.equal(record.coverage.level, "body_partial");
+    assert.ok(record.analysis.unresolved_checks.some((text) => /Must Read/u.test(text)));
+  }
+});
+
+test("buildAnalysisRecord never returns a ready must_read without any body source", () => {
+  const item = entry("2611.60003", "2026-11-25");
+  const source = gateBodySource(item);
+  const checked = gateChecked(item, source);
+  assert.throws(
+    () => buildAnalysisRecord(item, fullBodyOutput(), checked, { modelName: "m" }),
+    /without full\/partial body source/u
+  );
+});
+
+test("abstract-stage must_read is capped to a candidate and only a passing body read promotes it", async (t) => {
+  const paths = await setup(t);
+  const item = entry("2609.60010", "2026-09-07");
+  await writeFeed(paths, feed([item]));
+  const stages = [];
+  await runAiAnalyzer({
+    ...paths,
+    limit: 1,
+    concurrency: 1,
+    syncArchives: false,
+    modelRunner: async ({ stage }) => {
+      stages.push(stage);
+      return stage === "abstract"
+        ? { ...abstractWorthKnowing(), priority: "must_read" }
+        : fullBodyOutput();
+    },
+    sourceLoader: async (candidate) => sourceFor(candidate),
+  });
+
+  const queue = JSON.parse(await readFile(paths.statePath, "utf8"));
+  const saved = queue.items.find((q) => q.entry.arxiv_id === item.arxiv_id);
+  assert.equal(saved.triage.priority, "worth_knowing");
+  assert.equal(saved.triage.must_read_candidate, true);
+  assert.ok(stages.includes("body"));
+
+  const model = buildDailyRadarModel(feed([item]), JSON.parse(await readFile(paths.radar, "utf8")));
+  assert.equal(model.groups.must_read.length, 1);
+  assert.equal(model.groups.must_read[0].analysis.coverage.level, "full_body");
+});
+
+test("abstract-stage must_read without a readable source package never becomes Must Read", async (t) => {
+  const paths = await setup(t);
+  const item = entry("2609.60011", "2026-09-07");
+  await writeFeed(paths, feed([item]));
+  await runAiAnalyzer({
+    ...paths,
+    limit: 1,
+    concurrency: 1,
+    syncArchives: false,
+    modelRunner: async ({ stage }) =>
+      stage === "abstract"
+        ? { ...abstractWorthKnowing(), priority: "must_read" }
+        : fullBodyOutput(),
+    sourceLoader: async () => {
+      throw new Error("source package unavailable");
+    },
+  });
+
+  const radarRaw = await readFile(paths.radar, "utf8");
+  const model = buildDailyRadarModel(feed([item]), JSON.parse(radarRaw));
+  assert.equal(model.groups.must_read.length, 0);
+  const queue = JSON.parse(await readFile(paths.statePath, "utf8"));
+  const saved = queue.items.find((q) => q.entry.arxiv_id === item.arxiv_id);
+  assert.notEqual(saved.state, "complete");
+  assert.notEqual(saved.analysis?.priority, "must_read");
+});
+
+test("a Must Read body output whose cited quote is unverifiable is not published as Must Read", async (t) => {
+  const paths = await setup(t);
+  const item = entry("2609.60012", "2026-09-07");
+  await writeFeed(paths, feed([item]));
+  await runAiAnalyzer({
+    ...paths,
+    limit: 1,
+    concurrency: 1,
+    syncArchives: false,
+    modelRunner: async ({ stage }) => {
+      if (stage === "abstract") return abstractWorthKnowing();
+      const output = fullBodyOutput();
+      output.evidence = output.evidence.map((ev) => ({
+        ...ev,
+        quote: "A fabricated sentence that never appears in any section of the source.",
+      }));
+      return output;
+    },
+    sourceLoader: async (candidate) => sourceFor(candidate),
+  });
+  const model = buildDailyRadarModel(feed([item]), JSON.parse(await readFile(paths.radar, "utf8")));
+  assert.equal(model.groups.must_read.length, 0);
 });

@@ -184,6 +184,10 @@ export const HE_TRANSIENT_CORE_TEXT =
 
 export const CORE_DOMAIN_SCOPE_TEXT = `高能瞬变天体物理及本方向核心研究方向：${HE_TRANSIENT_CORE_TEXT}；并明确纳入本方向主题：${OWN_DIRECTION_SCOPE_TEXT}。`;
 
+/**
+ * Informal examples of research utility. They illustrate what "useful" can look like;
+ * they are NOT a required checklist and must never be presented as a hard OR gate.
+ */
 export const MUST_READ_CRITERIA = Object.freeze([
   "新观测或新样本会改变或显著收紧现有图景",
   "提出可被采用或检验的新机制、模型或标度律",
@@ -193,16 +197,25 @@ export const MUST_READ_CRITERIA = Object.freeze([
 ]);
 
 export const MUST_READ_CRITERIA_TEXT = `Must Read 判定标准：
-1. 论文必须先属于核心研究方向（上述高能瞬变方向或本方向主题）。
-2. 必须通过正文文本证据门槛（依据完整正文文本与可核验摘录判断，不得跳过正文检查）。
-3. 满足以上前提后，以下五条满足其一即可（OR 关系，而非先后顺序）：
+1. 两道硬门槛（缺一不可）：
+   - 先属于核心研究方向（上述高能瞬变方向或本方向主题）；领域外工作一律 skip。
+   - 必须通过正文文本证据门槛：依据完整正文文本与可核验摘录判断，不得只依据摘要定为 must_read；摘要阶段最多把论文标为 Must Read 候选（priority 记为 worth_knowing，并设 must_read_candidate: true）。
+2. 通过两道硬门槛后，按研究效用判断：不以“是否突破”作为唯一标准。增量观测、理论限制、方法改进和能检验研究假设的结果都可能有用。
+3. 下列仅为研究效用的非正式示例，不是必须命中的清单，不得作为硬性 OR 门槛：
 ${MUST_READ_CRITERIA.map((item) => `   - ${item}`).join("\n")}
-注意：因果链条推进只是上述五条并列 OR 条件之一，不是前置门槛（并非前置条件，未命中因果链但满足其余四条之一同样可评为 must_read）；仅仅把因果链条文献作背景引用不构成升格理由。整体不得无差别放水，但属于本方向的方法/工具论文与强约束/未探测排除情景论文具有明确进入 must_read 的通道，不得被系统性低估。`;
+4. 因果链条仅作加分或参考，不是前置门槛，也不享有优先升格的特权；仅仅把因果链条文献作背景引用不构成升格理由。
+5. 整体不得无差别放水；但属于本方向的方法/工具论文与强约束/未探测排除情景论文同样按研究效用评级，不得被系统性低估。`;
 
 export const PRIORITY_DEFINITIONS_TEXT = `分级定义：
-- must_read：属于核心研究方向、通过正文证据门槛，且满足五条 OR 条件之一。
-- worth_knowing（Follow）：领域内值得了解、但还不够决定性的增量工作。
+- must_read：属于核心研究方向、通过正文证据门槛，且按研究效用值得作为 Must Read。
+- worth_knowing（Follow）：属于领域内、值得了解，但尚未同时满足两道硬门槛与研究效用标准、因而还不能定为 Must Read 的工作。
 - skip：与高能瞬变及本方向无实质联系。`;
+
+/**
+ * Abstract/batch triage may only mark a Must Read candidate. The pipeline enforces this
+ * (normalizeTriageOutput caps must_read); this text tells the model the same rule.
+ */
+export const ABSTRACT_STAGE_PRIORITY_RULE_TEXT = `摘要阶段规则：摘要阶段不得最终定为 must_read（未读正文，无法通过正文文本证据门槛）。若认为论文可能达到 Must Read 的研究效用，请将 priority 记为 worth_knowing，并设 must_read_candidate: true；是否升格为 must_read 只在随后的正文阅读中决定。`;
 
 /**
  * Shared SSOT domain + priority criteria prompt block used by triage and body prompts.
@@ -222,7 +235,7 @@ ${PRIORITY_DEFINITIONS_TEXT}${ownRule}`;
 
 /**
  * Shared guidance block for causal-chain context across triage and body reading prompts.
- * Ensures causal-chain contribution remains one OR condition rather than a privileged gate.
+ * Causal-chain context is a plus/reference only: not a prerequisite and not a privileged upgrade path.
  *
  * @param {string} causalContext
  * @param {object} [options]
@@ -234,12 +247,12 @@ export function formatCausalContextGuidance(causalContext, { includeAnchorContra
   const anchorSuffix = includeAnchorContract
     ? "；当正文结果确实实质作用于给定节点时，请在 causal_anchor 中严格引用给定 stage_id 与 work_slug"
     : "";
-  return `\n参考相关经典因果链条（Top 相关文献阶段，用于辅助价值判别；因果链条推进只是 Must Read 五条并列 OR 条件之一，并非前置门槛，未命中因果链节点但满足其余 OR 条件的核心方向/本方向论文同样可评为 must_read；仅将经典文献作背景引用不构成升格理由${anchorSuffix}）：\n${causalContext}\n`;
+  return `\n参考相关经典因果链条（Top 相关文献阶段，仅作加分或参考；因果链条不是前置门槛，也不享有优先升格的特权，未命中因果链节点的核心方向/本方向论文同样按研究效用评级；仅将经典文献作背景引用不构成升格理由${anchorSuffix}）：\n${causalContext}\n`;
 }
 
 export const ASTROPHYSICS_SYSTEM_PROMPT = `你是高能瞬变天体物理研究组的论文筛选与研读助手。${CORE_DOMAIN_SCOPE_TEXT}
 
-按研究效用与科学增量判断相关性：
+按研究效用判断相关性：
 ${MUST_READ_CRITERIA_TEXT}
 
 ${PRIORITY_DEFINITIONS_TEXT}

@@ -53,7 +53,7 @@ The core domain entity representing a screened, analyzed, or classified academic
 - `doi`: Digital Object Identifier string (optional for bare preprints).
 - `url`: Primary landing URL (arXiv abstract page or Journal publication page).
 - `pdf_url`: PDF download link where accessible.
-- `priority`: Classification level (`must_read`, `worth_knowing`, `skim`, `skip`).
+- `priority`: Classification level (`must_read`, `worth_knowing`, `skim`, `skip`). `must_read` requires the core-field gate plus a passing full-body evidence check (never abstract-only); it is then graded by research utility. Abstract triage can only mark `must_read_candidate: true` on a `worth_knowing` record (optional field).
 - `own_direction`: Optional boolean (`false` when omitted or on `skip` papers) indicating whether the paper belongs to the group's primary research focus («本方向»: cosmic-ray acceleration/propagation/composition, high-energy neutrino sources and search methods/tools, astrophysical radiation mechanisms including jets/shocks/CSM, and closely related multi-messenger counterparts). Stacks independently with `Must Read` and `Follow`.
 - `summary` / `bluf`: Structured reading analysis (core question, findings, methodology).
 

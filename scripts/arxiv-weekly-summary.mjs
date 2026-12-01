@@ -36,7 +36,7 @@ const DEFAULT_API_KEY = resolveDefaultApiKey();
 const FALLBACK_BASE_URL = process.env.FALLBACK_OPENAI_BASE_URL || "";
 const FALLBACK_API_KEY = process.env.FALLBACK_OPENAI_API_KEY || process.env.ZHANG_API_KEY || "";
 const DEFAULT_MODEL =
-  process.env.AI_MODEL_WEEKLY || process.env.AI_MODEL_BODY || "gemini-3.8-flash-medium";
+  process.env.AI_MODEL_WEEKLY || process.env.AI_MODEL_BODY || "gemini-4-hydrogen-medium";
 const DEFAULT_EFFORT = process.env.REASONING_EFFORT || "medium";
 const DEFAULT_TIMEOUT_MS = Number(process.env.WEEKLY_TIMEOUT_MS) || 180_000;
 const DEFAULT_WEEKLY_OUTPUT = resolve(
@@ -177,7 +177,7 @@ export async function executeChatCompletion({
   const envFallbacks = (
     process.env.AI_BODY_FALLBACK_MODELS ||
     process.env.AI_FALLBACK_MODELS ||
-    "gemini-3.8-flash-medium,gpt-6.1-sol,claude-sonnet-4-6,gpt-6-luna"
+    "gemini-4-hydrogen-medium,gpt-6.1-sol,claude-sonnet-4-6,gpt-6-luna"
   )
     .split(",")
     .map((m) => m.trim())
@@ -397,6 +397,9 @@ export async function runWeeklySummary({
         edition.papers.set(paperKey, {
           ...item,
           priority,
+          ...(typeof item.analysis?.own_direction === "boolean"
+            ? { own_direction: item.analysis.own_direction }
+            : {}),
           announcement_date: date,
           historical_edition: batchId,
           source_fingerprint: fingerprint,
@@ -541,6 +544,7 @@ export async function runWeeklySummary({
         revision: paper.revision,
         historical_edition: paper.historical_edition,
         source_fingerprint: paper.source_fingerprint,
+        ...(typeof paper.own_direction === "boolean" ? { own_direction: paper.own_direction } : {}),
       },
     ];
   });
@@ -591,6 +595,7 @@ export async function runWeeklySummary({
         title: p.title || `Paper ${p.arxiv_id}`,
         authors: Array.isArray(p.authors) ? p.authors : [],
         priority: p.priority,
+        ...(typeof p.own_direction === "boolean" ? { own_direction: p.own_direction } : {}),
         result: guide.result || p.result || "",
         problem: guide.problem || p.problem || "",
         method: guide.method || p.method || "",

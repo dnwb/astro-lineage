@@ -20,6 +20,9 @@ import {
   sortQueueItems,
   checkedBodyChunk,
   parseQueue,
+  buildBodyPrompt,
+  buildChunkSynthesisPrompt,
+  buildAnalysisRecord,
 } from "../scripts/arxiv-ai-analyzer.mjs";
 import { syncArxivArchives } from "../scripts/arxiv-archive.mjs";
 import { runWeeklySummary } from "../scripts/arxiv-weekly-summary.mjs";
@@ -1928,6 +1931,11 @@ test("five regression IDs survive bounded screening, daily archive sync, and wee
     weekly.papers.find(({ arxiv_id }) => arxiv_id === samples[2].arxiv_id).priority,
     "skip"
   );
+  assert.equal(typeof weekly.top_picks[0].own_direction, "boolean");
+  assert.equal(
+    weekly.papers.find(({ arxiv_id }) => arxiv_id === samples[2].arxiv_id).own_direction,
+    false
+  );
 });
 
 test("parseMarkdownSections cleanly extracts headings and sectionMap from Markdown and text", () => {
@@ -2061,4 +2069,118 @@ test("checkedBodyChunk accepts verbatim quotes with LaTeX math and Unicode trans
   const verified = checkedBodyChunk(modelOutput, rawSourceChunk);
   assert.equal(verified.summary, modelOutput.summary);
   assert.ok(verified.quote.includes("177"));
+});
+
+test("buildBodyPrompt and buildChunkSynthesisPrompt enforce SSOT Must Read OR criteria, 本方向 scope, and own_direction field", () => {
+  const sampleEntry = entry(
+    "2611.33324",
+    "2026-11-25",
+    "We present NuSrcAgent for high-energy neutrino source searches on IceCube data."
+  );
+  sampleEntry.title = "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches";
+  const source = {
+    url: "https://export.arxiv.org/src/2611.33324v1",
+    sha256: "b".repeat(64),
+    sections: [{ title: "Introduction" }, { title: "Methods" }, { title: "Results" }],
+    sectionMap: new Map([
+      ["Introduction", "High-energy cosmic neutrino source searches."],
+      ["Methods", "Likelihood analysis on IceCube public data."],
+      ["Results", "Consistent single-source and stacking results."],
+    ]),
+    bodyText: "Full source text",
+  };
+  const progress = {
+    completed: [
+      {
+        summary: "Introduces NuSrcAgent for IceCube neutrino point-source and stacking searches.",
+        quote: "High-energy cosmic neutrino source searches.",
+      },
+    ],
+  };
+
+  const bodyPrompt = buildBodyPrompt(sampleEntry, source);
+  const synthPrompt = buildChunkSynthesisPrompt(sampleEntry, source, progress);
+  for (const prompt of [bodyPrompt, synthPrompt]) {
+    assert.ok(prompt.includes("宇宙线的加速、传播与成分"));
+    assert.ok(prompt.includes("高能中微子源"));
+    assert.ok(prompt.includes("天体物理辐射机制"));
+    assert.ok(prompt.includes("多信使对应体"));
+    assert.ok(prompt.includes("新观测或新样本会改变或显著收紧现有图景"));
+    assert.ok(prompt.includes("提出可被采用或检验的新机制、模型或标度律"));
+    assert.ok(prompt.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装"));
+    assert.ok(prompt.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
+    assert.ok(prompt.includes("对已有因果链条节点有实质性推进"));
+    assert.ok(prompt.includes("领域内值得了解、但还不够决定性的增量工作"));
+    assert.ok(prompt.includes("与高能瞬变及本方向无实质联系"));
+    assert.ok(prompt.includes('"own_direction"'));
+    assert.doesNotMatch(prompt, /优先评为\s*must_read/u);
+    assert.match(prompt, /并非前置门槛|不是前置门槛/u);
+  }
+});
+
+test("buildAnalysisRecord persists own_direction from model output or deterministic fallback and forces false on skip", () => {
+  const snEntry = {
+    arxiv_id: "2611.33319",
+    revision: 1,
+    title:
+      "A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers",
+    abstract:
+      "Deep VLA 6-10 GHz observations exclude jet models for SN 2025adtq, a candidate counterpart to GW trigger S251112cm.",
+    published: "2026-11-24T19:07:29Z",
+    updated: "2026-11-24T19:07:29Z",
+    authors: ["Tanner O'Dwyer"],
+    categories: ["astro-ph.HE"],
+    url: "https://arxiv.org/abs/2611.33319v1",
+  };
+  const source = {
+    url: "https://export.arxiv.org/src/2611.33319v1",
+    sha256: "c".repeat(64),
+  };
+  const checked = {
+    reason: "Strong radio upper limit excludes relativistic jet afterglow models for GW candidate.",
+    result: "3sigma upper limit ~7.8 uJy excludes jet models and constrains CSM interaction.",
+    reading_entry: "Results",
+    problem: "Whether candidate Type IIb SN hosts a relativistic jet.",
+    method: "Deep VLA 6-10 GHz radio follow-up and afterglow/CSM modeling.",
+    assumptions: ["On-axis/off-axis jet geometry."],
+    limits: ["Distance uncertainty."],
+    evidence: [{ section: "Results", quote: "excluding jet models" }],
+    research_progress: "Rules out jet models viable for SN 2025ulz.",
+    figures: [],
+    inspectedSections: ["Introduction", "Observations", "Methods", "Results", "Discussion"],
+  };
+
+  // 1. Model omits own_direction -> deterministic fallback sets true for 2611.33319
+  const omittedRecord = buildAnalysisRecord(snEntry, { priority: "must_read" }, checked, {
+    modelName: "test-model",
+    source,
+  });
+  assert.equal(omittedRecord.own_direction, true);
+
+  // 2. Model explicitly sets own_direction: false on unrelated paper
+  const genericFrb = {
+    ...snEntry,
+    arxiv_id: "2611.99920",
+    title: "Dispersion measure catalog of 100 FRBs",
+    abstract: "We tabulate DM values for 100 FRBs.",
+  };
+  const explicitFalseRecord = buildAnalysisRecord(
+    genericFrb,
+    { priority: "worth_knowing", own_direction: false },
+    { ...checked, reason: "FRB DM catalog.", result: "DM distribution.", problem: "DM scatter." },
+    {
+      modelName: "test-model",
+      source: { ...source, url: "https://export.arxiv.org/src/2611.99920v1" },
+    }
+  );
+  assert.equal(explicitFalseRecord.own_direction, false);
+
+  // 3. Skip forces own_direction: false even if parsed passed true
+  const skipRecord = buildAnalysisRecord(
+    snEntry,
+    { priority: "skip", own_direction: true },
+    checked,
+    { modelName: "test-model" }
+  );
+  assert.equal(skipRecord.own_direction, false);
 });

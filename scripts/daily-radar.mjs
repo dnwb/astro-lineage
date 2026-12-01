@@ -232,6 +232,12 @@ function analysisDiagnostics(analysis, entry) {
   }
   if (analysis.source_fingerprint !== sourceFingerprint(entry)) return ["source_changed"];
   if (!RADAR_PRIORITIES.includes(analysis.priority)) return ["analysis_invalid"];
+  if (Object.hasOwn(analysis, "own_direction") && typeof analysis.own_direction !== "boolean") {
+    return ["analysis_invalid"];
+  }
+  if (analysis.priority === "skip" && analysis.own_direction === true) {
+    return ["analysis_invalid"];
+  }
 
   const coverage = analysis.coverage;
   if (!isObject(coverage) || !RADAR_COVERAGE_LEVELS.includes(coverage.level)) {

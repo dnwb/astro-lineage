@@ -324,7 +324,7 @@ test("publisher and helper error literals remain in the delivery allowlist", asy
   const source = (await Promise.all(["tencent-channel-publisher.mjs", "channel-publication.mjs"]
     .map((name) => readFile(resolve(import.meta.dirname, "../scripts", name), "utf8")))).join("\n");
   const codes = [...new Set(source.match(/\bCHANNEL_[A-Z_]+\b/gu))]
-    .filter((code) => !["CHANNEL_ID", "CHANNEL_CLI_EXIT_"].includes(code));
+    .filter((code) => !["CHANNEL_ID", "CHANNEL_CLI_EXIT_", "CHANNEL_TOPIC_LABELS"].includes(code));
   for (let i = 0; i < codes.length; i += 20) {
     const batch = codes.slice(i, i + 20);
     const status = await deliverPublication({ cache: options.cache, buildId,

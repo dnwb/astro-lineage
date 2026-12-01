@@ -1068,3 +1068,35 @@ test("the cached edition keeps ineligible guides pending without requiring a for
     if (eligible === 0) assert.notEqual(validation.model.opening_brief?.status, "ready");
   }
 });
+
+test("buildDailyRadarModel accepts optional boolean own_direction and rejects invalid own_direction or skip+own_direction", () => {
+  const mustEntry = feedEntry("2611.33319");
+  const followEntry = feedEntry("2611.33324");
+  const badTypeEntry = feedEntry("2611.99901");
+  const badSkipEntry = feedEntry("2611.99902");
+
+  const validMust = { ...validAnalysis(mustEntry, { priority: "must_read" }), own_direction: true };
+  const validFollow = {
+    ...validAnalysis(followEntry, { priority: "worth_knowing" }),
+    own_direction: true,
+  };
+  const invalidType = {
+    ...validAnalysis(badTypeEntry, { priority: "worth_knowing" }),
+    own_direction: "yes",
+  };
+  const invalidSkip = {
+    ...validAnalysis(badSkipEntry, { priority: "skip" }),
+    own_direction: true,
+  };
+
+  const model = buildDailyRadarModel(
+    { entries: [mustEntry, followEntry, badTypeEntry, badSkipEntry] },
+    { analyses: [validMust, validFollow, invalidType, invalidSkip] }
+  );
+
+  assert.equal(model.groups.must_read.length, 1);
+  assert.equal(model.groups.must_read[0].analysis.own_direction, true);
+  assert.equal(model.groups.worth_knowing.length, 1);
+  assert.equal(model.groups.worth_knowing[0].analysis.own_direction, true);
+  assert.deepEqual(model.pending.map((item) => item.arxiv_id).sort(), ["2611.99901", "2611.99902"]);
+});

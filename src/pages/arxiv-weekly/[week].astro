@@ -306,6 +306,9 @@ ${(weeklyData.top_picks ?? []).map((p: any) => `### [${p.priority === "must_read
                       <div class="catalog-item">
                         <div class="catalog-item-header">
                           <span class={`catalog-badge ${badge.class}`}>{badge.en}</span>
+                          {p.priority !== "skip" && Boolean(p.own_direction ?? dailyRecord?.own_direction) && (
+                            <span class="catalog-badge own-direction-pill">本方向</span>
+                          )}
                           <a class="catalog-arxiv-link" href={p.url || `https://arxiv.org/abs/${p.arxiv_id}v${p.revision || 1}`} target="_blank" rel="noopener noreferrer">
                             arXiv:{p.arxiv_id}v{p.revision || 1}
                           </a>

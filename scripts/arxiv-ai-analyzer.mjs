@@ -95,11 +95,11 @@ const DEFAULT_RUN_LIMIT = Number(process.env.AI_RUN_LIMIT) || 10;
 export const FALLBACK_BASE_URL = process.env.FALLBACK_OPENAI_BASE_URL || "";
 export const FALLBACK_API_KEY =
   process.env.FALLBACK_OPENAI_API_KEY || process.env.ZHANG_API_KEY || "";
-export const FALLBACK_MODEL = process.env.FALLBACK_AI_MODEL || "gemini-3.8-flash-medium";
+export const FALLBACK_MODEL = process.env.FALLBACK_AI_MODEL || "gemini-4-hydrogen-medium";
 const DEFAULT_TRIAGE_MODEL =
   process.env.AI_MODEL_TRIAGE || process.env.AI_MODEL_SKIM || "gpt-6-luna";
 const DEFAULT_BODY_MODEL =
-  process.env.AI_MODEL_BODY || process.env.AI_MODEL_READING || "gemini-3.8-flash-medium";
+  process.env.AI_MODEL_BODY || process.env.AI_MODEL_READING || "gemini-4-hydrogen-medium";
 const DEFAULT_TRIAGE_FALLBACKS = (
   process.env.AI_TRIAGE_FALLBACK_MODELS || "gemini-3.5-flash-lite,claude-sonnet-4-6"
 )
@@ -354,7 +354,13 @@ export async function executeChatCompletion({
   throw lastError;
 }
 
-import { ASTROPHYSICS_SYSTEM_PROMPT } from "../src/domain/academic-domain.mjs";
+import {
+  ASTROPHYSICS_SYSTEM_PROMPT,
+  OWN_DIRECTION_SCOPE_TEXT,
+  formatCausalContextGuidance,
+  formatDomainCriteriaBlock,
+  resolveOwnDirection,
+} from "../src/domain/academic-domain.mjs";
 import { cleanTitleZh } from "../src/domain/paper-translation.mjs";
 import {
   loadCausalCatalog,
@@ -385,6 +391,7 @@ function scientificFieldsPrompt({ abstract = false } = {}) {
   return `Strictly return JSON with the following fields:
 {
   "priority":"must_read|worth_knowing|skip",
+  "own_direction":true,
   "reason":"Classification rationale in English (1-2 sentences)",
   "result":"Core physical results and quantitative findings in English; include key physical quantities and standard LaTeX scaling formulas (e.g. $L_{\\rm iso}$, $t_{\\rm delay} \\propto \\nu^{-2}$), write unknown if unconfirmed",
   "problem":"Core physical problem or observational conflict investigated in English, write unknown if unconfirmed",
@@ -397,18 +404,26 @@ function scientificFieldsPrompt({ abstract = false } = {}) {
   "evidence":[{"section":"${abstract ? "Abstract" : "Actual section title in source body (do not use Abstract)"}","quote":"Continuous exact English quote (12–120 characters verbatim from the input English section, never translated or paraphrased, must match source text verbatim)","supports":["reason","result","problem","method","research_progress","assumptions[0]","limits[0]"]}],
   "causal_anchor":{"primary_axis":"dynamics|emission|central_object|energy_transfer|observable","anchored_stages":[{"stage_id":"stage:...","work_slug":"...","relation":"supports|constrains|challenges|extends|tests","reason":"One concise sentence (20-80 chars) on how this paper acts on the stage"}]}
 }
+Own-direction badge contract ("own_direction" boolean): Set "own_direction": true ONLY if the paper belongs to ${OWN_DIRECTION_SCOPE_TEXT}; otherwise false. Any "skip" paper MUST have "own_direction": false.
 Causal anchor contract: Only include causal_anchor (1–3 most essential anchored_stages) for must_read or worth_knowing papers when the result substantially acts on a provided stage_id from the reference causal stages (never invent stage_id or work_slug); omit causal_anchor or set null for skip or unanchored papers.
 Mathematical notation and physics formulas: Prioritize explicit standard LaTeX math ($...$ or $$...$$) for key physical values, spectral indices, scaling relations, or thresholds. Symbols and units must adhere to standard LaTeX/KaTeX conventions (\\\\mathrm{...}, \\\\dot{M}, M_\\\\odot). Never use author-private macros. In JSON strings, all backslashes must be properly escaped (\\\\alpha, \\\\dot{M}).
 Source evidence citation rules: Quotes must be verbatim continuous English substrings from the input text (12-120 chars, matching input exactly); supports lists the specific fields supported.
 Verification contract: For non-unknown core fields (reason, result, problem, method, research_progress), at least one evidence quote must declare the field name in its supports array. If evidence cannot be confirmed from the text, set that field to unknown.`;
 }
 
-function buildBodyPrompt(entry, source) {
+/**
+ * Build the full-body TeX reading prompt for a paper candidate.
+ *
+ * @param {object} entry
+ * @param {object} source
+ * @returns {string}
+ */
+export function buildBodyPrompt(entry, source) {
   const causalContext = causalContextForEntry(entry);
-  const causalBlock = causalContext
-    ? `\n参考相关经典因果链条（Top 相关文献阶段；仅当正文结果对核心节点作出实质性 supports/constrains/challenges/extends/tests 时优先评为 must_read 并在 causal_anchor 中严格引用给定 stage_id 与 work_slug，仅作背景引用不升格）：\n${causalContext}\n`
-    : "";
+  const causalBlock = formatCausalContextGuidance(causalContext, { includeAnchorContract: true });
   return `阶段：正文文本阅读。输入包括 source package 中完整且版本匹配的 TeX 源文；Must Read 的 full_body 表示已提供全部正文文本，不表示图像、图表、附加数据或二进制文件已被视觉检查。不要声称独立核验图中数据或正文以外的材料；结论依赖未检查图表/数据时，应明确列为限制或 unresolved。证据只能引用下方实际 TeX 章节中的连续原文，不要引用上方摘要作正文证据。
+核心方向与分级标准：
+${formatDomainCriteriaBlock({ includeOwnDirectionRule: false })}
 MR 必须检查所有实际章节并依据整篇正文文本判断；WK 至少检查能支撑结论的实际正文章节；也可以根据正文把初筛候选改为 skip。
 arXiv ID: ${entry.arxiv_id} (v${entry.revision})
 标题: ${entry.title}
@@ -485,7 +500,17 @@ export function checkedBodyChunk(output, text) {
   return { summary: output.summary.trim(), quote };
 }
 
-function buildChunkSynthesisPrompt(entry, source, progress) {
+/**
+ * Build the final synthesis prompt after bounded chunk-by-chunk body reading.
+ *
+ * @param {object} entry
+ * @param {object} source
+ * @param {object} progress
+ * @returns {string}
+ */
+export function buildChunkSynthesisPrompt(entry, source, progress) {
+  const causalContext = causalContextForEntry(entry);
+  const causalBlock = formatCausalContextGuidance(causalContext, { includeAnchorContract: true });
   const portions = progress.completed
     .map((part, index) => {
       const locator = source.sections.find(({ title }) => {
@@ -496,7 +521,19 @@ function buildChunkSynthesisPrompt(entry, source, progress) {
       return `${index + 1}. ${part.summary}\n${locator ? `Source quote [${locator}]: ${part.quote}` : "Source quote [outside identified body sections; not body evidence]: omitted"}`;
     })
     .join("\n");
-  return `阶段：完整正文分段阅读后的综合导读。下列每段均已输入并留下来源摘录；只能依据这些摘要和有正文章节定位的摘录提出最终结论。没有正文章节定位的摘录已省略，不可当作正文证据。推荐论文（must_read 或 worth_knowing）必须明确写出主要物理结果 result 与核心物理量/标度律，不可写 unknown。Must Read 必须列出来源中的所有实际章节，且所有段落均已读完。不表示图像、图表、附加数据或二进制文件已被视觉检查；无法支持的次要字段写 unknown。\narXiv ID: ${entry.arxiv_id}v${entry.revision}\n标题: ${entry.title}\nSource URL: ${source.url}\nSource SHA-256: ${source.sha256}\n实际识别到的章节标题: ${source.sections.map((section) => section.title).join(" | ")}\n\n${scientificFieldsPrompt()}\n\n已读取的连续正文段落及原文摘录：\n${portions}`;
+  return `阶段：完整正文分段阅读后的综合导读。下列每段均已输入并留下来源摘录；只能依据这些摘要和有正文章节定位的摘录提出最终结论。没有正文章节定位的摘录已省略，不可当作正文证据。推荐论文（must_read 或 worth_knowing）必须明确写出主要物理结果 result 与核心物理量/标度律，不可写 unknown。Must Read 必须列出来源中的所有实际章节，且所有段落均已读完。不表示图像、图表、附加数据或二进制文件已被视觉检查；无法支持的次要字段写 unknown。
+核心方向与分级标准：
+${formatDomainCriteriaBlock({ includeOwnDirectionRule: false })}
+arXiv ID: ${entry.arxiv_id}v${entry.revision}
+标题: ${entry.title}
+Source URL: ${source.url}
+Source SHA-256: ${source.sha256}
+实际识别到的章节标题: ${source.sections.map((section) => section.title).join(" | ")}
+${causalBlock}
+${scientificFieldsPrompt()}
+
+已读取的连续正文段落及原文摘录：
+${portions}`;
 }
 
 function normalizeWhitespace(value) {
@@ -1054,6 +1091,12 @@ export function validateScientificOutput(
     typeof parsed.title_zh === "string" && parsed.title_zh.trim()
       ? cleanTitleZh(parsed.title_zh)
       : undefined;
+  const own_direction =
+    parsed.priority === "skip"
+      ? false
+      : typeof parsed.own_direction === "boolean"
+        ? parsed.own_direction
+        : undefined;
   return {
     ...fields,
     assumptions,
@@ -1061,6 +1104,7 @@ export function validateScientificOutput(
     inspectedSections,
     evidence,
     ...(title_zh ? { title_zh } : {}),
+    ...(typeof own_direction === "boolean" ? { own_direction } : {}),
   };
 }
 
@@ -1135,12 +1179,25 @@ export function buildAnalysisRecord(
         : {}),
     };
   }
+  const ownDirection = resolveOwnDirection(
+    {
+      priority,
+      own_direction:
+        typeof parsed?.own_direction === "boolean" ? parsed.own_direction : checked?.own_direction,
+    },
+    {
+      ...(entry || {}),
+      priority,
+      analysis: checked,
+    }
+  );
   return {
     arxiv_id: entry.arxiv_id,
     revision,
     status: "ready",
     source_fingerprint: sourceFingerprint(entry),
     priority,
+    own_direction: ownDirection,
     coverage,
     analysis: {
       origin: "ai",

@@ -123,7 +123,7 @@
                   /---------------\ -> 依托本地 .env 与真实测试群，测功能、测指令、测联调
                  /                 \
                 /                   \ Level 1: 【GitHub PR 纯净门禁】 (Hermetic CI Verification)
-               /                     \-> GitHub Actions 唯一运行内容：npm run verify:offline (alias: verify)
+               /                     \-> PR 必查运行 npm run verify:fast；定时/手动运行全量 npm run verify
               /-----------------------\-> 100% 静态、100% 脱离 API、100% 脱离 QQ 凭据、0 网络泄漏
 ```
 
@@ -136,9 +136,9 @@
 - **验证范围**：
   - 核心学术数据模型与格式校验（`validate`）
   - Astro 前端模板与 TypeScript 静态编译语法（`check`）
-  - 纯内存单元逻辑、数据流转换（纯静态计算）
   - 纯静态网站 HTML 构建（`build`）
-- **命令**：`npm run verify:offline`（与 `npm run verify` 等价对齐，单 Check 绿灯）。
+  - 快速单元套件与架构/契约卫生门禁（`test:fast` + `test:hygiene`）
+- **命令**：PR 必查（`Offline V0.1 verification`）必须执行 `npm run verify:fast`。独立工作流 `.github/workflows/verify-full.yml` 按计划或手动触发时，必须执行 `npm run verify`。
 
 ### 4.2 Level 2：本地集成测试（`npm run test:bot`）
 

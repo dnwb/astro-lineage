@@ -282,9 +282,4 @@ contract includes an independent clean-environment remote CI gate. Post-V0.1 com
 hardening uses the same local and clean-CI verification contract without
 reopening Tickets 01–14.
 
-The repository workflow at `.github/workflows/verify.yml` is verification-only:
-it checks out the repository on a clean Node.js 22.20.0 runner, installs the
-locked package set with `npm ci --ignore-scripts`, and runs `npm run verify`. The
-verification commands read committed canonical records and do not contact
-bibliographic providers or paper sources; dependency installation is the only
-package-registry operation. The workflow has no deployment step.
+After `npm ci --ignore-scripts` on Node.js 22.20.0, `.github/workflows/verify.yml` runs `npm run verify:fast` as the PR gate. On a daily schedule or manual dispatch, `.github/workflows/verify-full.yml` runs `npm run verify`. Both workflows read only committed canonical records. Neither workflow contacts bibliographic providers or deploys a site.

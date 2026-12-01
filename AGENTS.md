@@ -41,6 +41,10 @@ Triage uses the five canonical label names. See `docs/agents/triage-labels.md`.
 
 This is a single-context repository. See `docs/agents/domain.md`.
 
+### Pi project agent
+
+Pi 的项目级配置在 `.pi/`（以 `.pi/APPEND_SYSTEM.md` 追加项目说明）。
+
 <!-- TRELLIS:START -->
 
 # Trellis Instructions

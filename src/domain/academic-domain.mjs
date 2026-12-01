@@ -169,45 +169,241 @@ export function matchScientificTags(item) {
   return tags;
 }
 
-// 3. System Prompt & Research Group Core Persona
-export const ASTROPHYSICS_SYSTEM_PROMPT = `你是高能瞬变天体物理研究组的论文筛选与研读助手。研究兴趣包括 FRB/PRS 及其周围环境、超新星中心引擎、激波破越与周星介质相互作用、平台期、光电离与色散测量、相对论喷流、中微子及致密天体高能观测。
+// 3. System Prompt, Core Domain & Must Read SSOT
+export const OWN_DIRECTION_TOPICS = Object.freeze([
+  "宇宙线的加速、传播与成分",
+  "高能中微子源（含 AGN、点源与成组搜寻，以及相应方法/工具）",
+  "天体物理辐射机制（含喷流、激波、周星介质等辐射过程）",
+  "与上述紧密相关的多信使对应体",
+]);
 
-按研究效用判断相关性，不以“是否突破”作为唯一标准。增量观测、理论限制、方法改进和能检验研究假设的结果都可能有用。与上述方向无实质联系的工作应为 skip。输入中出现的教师优先论文只影响处理顺序，不能决定 priority。
+export const OWN_DIRECTION_SCOPE_TEXT = OWN_DIRECTION_TOPICS.join("；");
+
+export const HE_TRANSIENT_CORE_TEXT =
+  "FRB/PRS 及其周围环境、超新星中心引擎、激波破越与周星介质相互作用、平台期、光电离与色散测量、相对论喷流、中微子及致密天体高能观测";
+
+export const CORE_DOMAIN_SCOPE_TEXT = `高能瞬变天体物理及本方向核心研究方向：${HE_TRANSIENT_CORE_TEXT}；并明确纳入本方向主题：${OWN_DIRECTION_SCOPE_TEXT}。`;
+
+export const MUST_READ_CRITERIA = Object.freeze([
+  "新观测或新样本会改变或显著收紧现有图景",
+  "提出可被采用或检验的新机制、模型或标度律",
+  "方法或工具实质改变本领域的分析方式，而不只是复现或封装",
+  "强约束或未探测结果排除了核心方向里原先仍成立的情景",
+  "对已有因果链条节点有实质性推进",
+]);
+
+export const MUST_READ_CRITERIA_TEXT = `Must Read 判定标准：
+1. 论文必须先属于核心研究方向（上述高能瞬变方向或本方向主题）。
+2. 必须通过正文文本证据门槛（依据完整正文文本与可核验摘录判断，不得跳过正文检查）。
+3. 满足以上前提后，以下五条满足其一即可（OR 关系，而非先后顺序）：
+${MUST_READ_CRITERIA.map((item) => `   - ${item}`).join("\n")}
+注意：因果链条推进只是上述五条并列 OR 条件之一，不是前置门槛（并非前置条件，未命中因果链但满足其余四条之一同样可评为 must_read）；仅仅把因果链条文献作背景引用不构成升格理由。整体不得无差别放水，但属于本方向的方法/工具论文与强约束/未探测排除情景论文具有明确进入 must_read 的通道，不得被系统性低估。`;
+
+export const PRIORITY_DEFINITIONS_TEXT = `分级定义：
+- must_read：属于核心研究方向、通过正文证据门槛，且满足五条 OR 条件之一。
+- worth_knowing（Follow）：领域内值得了解、但还不够决定性的增量工作。
+- skip：与高能瞬变及本方向无实质联系。`;
+
+/**
+ * Shared SSOT domain + priority criteria prompt block used by triage and body prompts.
+ *
+ * @param {object} [options]
+ * @param {boolean} [options.includeOwnDirectionRule=true]
+ * @returns {string}
+ */
+export function formatDomainCriteriaBlock({ includeOwnDirectionRule = true } = {}) {
+  const ownRule = includeOwnDirectionRule
+    ? `\n同时判定是否属于「本方向」（own_direction: true|false）：仅当论文符合以下四个主题之一时设 own_direction 为 true（${OWN_DIRECTION_SCOPE_TEXT}）；skip/领域外论文必须设 own_direction 为 false。`
+    : "";
+  return `${CORE_DOMAIN_SCOPE_TEXT}
+${MUST_READ_CRITERIA_TEXT}
+${PRIORITY_DEFINITIONS_TEXT}${ownRule}`;
+}
+
+/**
+ * Shared guidance block for causal-chain context across triage and body reading prompts.
+ * Ensures causal-chain contribution remains one OR condition rather than a privileged gate.
+ *
+ * @param {string} causalContext
+ * @param {object} [options]
+ * @param {boolean} [options.includeAnchorContract=false]
+ * @returns {string}
+ */
+export function formatCausalContextGuidance(causalContext, { includeAnchorContract = false } = {}) {
+  if (!causalContext || typeof causalContext !== "string" || !causalContext.trim()) return "";
+  const anchorSuffix = includeAnchorContract
+    ? "；当正文结果确实实质作用于给定节点时，请在 causal_anchor 中严格引用给定 stage_id 与 work_slug"
+    : "";
+  return `\n参考相关经典因果链条（Top 相关文献阶段，用于辅助价值判别；因果链条推进只是 Must Read 五条并列 OR 条件之一，并非前置门槛，未命中因果链节点但满足其余 OR 条件的核心方向/本方向论文同样可评为 must_read；仅将经典文献作背景引用不构成升格理由${anchorSuffix}）：\n${causalContext}\n`;
+}
+
+export const ASTROPHYSICS_SYSTEM_PROMPT = `你是高能瞬变天体物理研究组的论文筛选与研读助手。${CORE_DOMAIN_SCOPE_TEXT}
+
+按研究效用与科学增量判断相关性：
+${MUST_READ_CRITERIA_TEXT}
+
+${PRIORITY_DEFINITIONS_TEXT}
+输入中出现的教师优先论文只影响处理顺序，不能决定 priority。
 
 不得补写来源中没有的信息。需要输出原文中可逐字核对的短证据摘录和对应实际章节标题；无法判断的字段写 unknown。所有论文事实都要能由给定材料支持。
 
 【数学物理与核心公式呈现要求】：
 对于理论推导、辐射机制、数值解或观测标度律论文，凡原文能用公式或标度关系更清晰呈现物理本质的内容（如光度 $L_{\\rm iso}$、特征时延 $t_{\\rm delay} \\propto \\nu^{-2}$、辐射效率 $\\eta$、临界磁场 $B$、洛伦兹因子 $\\Gamma$、质量损失率 $\\dot{M}$、能谱指数 $\\alpha, \\beta$ 等），在 result、method、research_progress 等研读字段中必须优先以标准 LaTeX 行内公式（如 $...$）或块级公式（$$...$$）精准呈现，切忌用模糊笼统的定性文字替代清晰的数学物理表述。注意在输出 JSON 字符串时反斜杠必须做合法转义（如 $\\\\nu$, $\\\\times$, \\\\mathrm{...}）。`;
 
-// 4. Deterministic Triage Skip Rules
+// 4. Deterministic Triage Skip Rules & Own-Direction Classifier
 export const DETERMINISTIC_SKIP_RULES = [
   {
     categoryPrefix: "astro-ph.EP",
     keywords:
       /\b(?:exoplanets?|hot jupiters?|transit transmission|habitable zone|planetary atmospheres?|sub-neptunes?|protoplanetary disks?|asteroids?|meteoroids?|lunar surface|orbital debris)\b/i,
     reason:
-      "论文属于行星科学、太阳系小天体或系外行星大气方向，与高能瞬变源（FRB、超新星、激波、喷流及致密天体）无实质联系。",
+      "论文属于行星科学、太阳系小天体或系外行星大气方向，与高能瞬变及本方向（宇宙线、高能中微子源、天体物理辐射机制及相关多信使对应体）无实质联系。",
   },
   {
     categoryPrefix: "astro-ph.SR",
     keywords:
       /\b(?:helioseismology|solar corona|solar wind|sunspots?|solar cycle|chromosphere|solar active region)\b/i,
-    reason: "论文属于太阳与日球物理观测方向，与高能瞬变天体物理及致密天体高能观测无实质联系。",
+    reason: "论文属于太阳与日球物理观测方向，与高能瞬变及本方向无实质联系。",
   },
   {
     categoryPrefix: "astro-ph.CO",
     keywords:
       /\b(?:baryon acoustic oscillations|cosmic microwave background|dark energy survey|weak lensing cosmic shear|dark matter halo mass function)\b/i,
-    reason: "论文属于宇宙学大尺度结构与暗能量测量方向，与高能瞬变天体物理核心研究方向无实质联系。",
+    reason: "论文属于宇宙学大尺度结构与暗能量测量方向，与高能瞬变及本方向无实质联系。",
   },
   {
     categoryPrefix: "astro-ph.IM",
     keywords:
       /\b(?:wavefront sens(?:ing|or)|pointing accuracy|mirror alignment|cryogenic detector readout|fiber positioner|ccd flat[- ]fielding|calibration of the ccd)\b/i,
-    reason:
-      "论文属于望远镜工程、光学波前传感或硬件测试标定方向，与高能瞬变天体物理及致密天体研究无实质联系。",
+    reason: "论文属于望远镜工程、光学波前传感或硬件测试标定方向，与高能瞬变及本方向无实质联系。",
   },
 ];
+
+const OWN_DIRECTION_PATTERNS = {
+  // 1. 宇宙线的加速、传播与成分
+  cosmicRaysSubject:
+    /(?:\b(?:UHECRs?|ultra[- ]high[- ]energy cosmic rays?|cosmic[- ]rays?|pevatrons?|air showers?|extensive air showers?)\b|宇宙线|高能宇宙线)/iu,
+  cosmicRaysPhysics:
+    /(?:\b(?:accelerat\w*|diffusive shock|shock acceleration|\bDSA\b|Fermi acceleration|propagat\w*|transport|diffus\w*|spallation|composition|mass composition|anisotrop\w*|spectrum|spectral|knee|ankle|hadronic|grammage|rigidity)\b|加速|传播|扩散|成分|能谱|强子)/iu,
+  cosmicRaysArtifact:
+    /\bcosmic[- ]ray\s+(?:rejection|removal|mitigation|hits?|masks?|cleaning|artifacts?)\b/iu,
+
+  // 2. 高能中微子源（含 AGN、点源与成组搜寻，以及相应方法/工具）
+  neutrinoHighEnergy:
+    /(?:\b(?:high[- ]energy\s+(?:cosmic\s+)?neutrinos?|astrophysical\s+neutrinos?|cosmic\s+neutrinos?|PeV\s+neutrinos?|TeV\s+neutrinos?|neutrino\s+(?:sources?|point[- ]sources?|stacking|catalogs?|associations?|counterparts?)|IceCube|KM3NeT|Baikal[- ]GVD|P[- ]ONE|TRIDENT|NuSrcAgent)\b|高能中微子|天体物理中微子|中微子源|点源搜寻|成组搜寻)/iu,
+  neutrinoSourceContext: /(?:\b(?:neutrinos?|neutrino)\b|中微子)/iu,
+  neutrinoHeContext:
+    /(?:\b(?:point[- ]sources?|stacking|catalog\s+stacking|\bAGN\b|blazars?|Seyfert|tidal disruption|PeV|TeV|multi[- ]messenger|hadronic|p\\gamma|pp\s+interaction|cosmogenic)\b|点源|成组|活动星系核|多信使)/iu,
+
+  // 3. 天体物理辐射机制（含喷流、激波、周星介质等辐射过程）
+  radiationMechanism:
+    /(?:\b(?:synchrotron|synchrotron self[- ]Compton|\bSSC\b|inverse Compton|Comptoniz\w*|bremsstrahlung|curvature radiation|pair cascade|photohadronic|photopion|Bethe[- ]Heitler|proton synchrotron|radiation mechanism\w*|emission mechanism\w*|radiative process\w*|non[- ]thermal emission|nonthermal emission)\b|同步辐射|逆康普顿|曲率辐射|辐射机制|辐射过程|非热辐射)/iu,
+  radiationContext:
+    /(?:\b(?:relativistic|jet|jets|shock|shocks|afterglow|circumstellar|\bCSM\b|magnetosphere|pulsar wind|magnetar|blazar|\bAGN\b|\bGRB\b|compact object|gamma[- ]ray|TeV|PeV|non[- ]thermal|nonthermal|radiation mechanism\w*|emission mechanism\w*|radiative process\w*)\b|喷流|激波|周星介质|星周介质|余辉|脉冲星风|磁星|辐射机制|辐射过程)/iu,
+  jetShockCsm:
+    /(?:\b(?:relativistic jets?|jet models?|jet[- ]afterglow|afterglows?|shock breakout|shock[- ]cooling|forward shock|reverse shock|bow shock|termination shock|blast wave|circumstellar\s+(?:medium|matter|material|interaction)|\bCSM\b|jet[- ]cocoon|cocoon emission|collimated ejecta)\b|相对论喷流|喷流|激波破越|激波冷却|正激波|反向激波|周星介质|星周介质|余辉)/iu,
+  radiativeOutcome:
+    /(?:\b(?:emission|radiat\w*|radio|afterglow|luminosity|flux|spectrum|spectra|SED|light[- ]curve|synchrotron|inverse Compton|non[- ]thermal|nonthermal|X[- ]ray|gamma[- ]ray|optical|cooling|breakout|interact\w*|excluding\s+jet|constraining)\b|辐射|光度|能谱|余辉|约束|排除)/iu,
+
+  // 4. 与上述紧密相关的多信使对应体
+  multimessengerMarker:
+    /(?:\b(?:multi[- ]messenger|gravitational[- ]wave|\bGW\b|kilonov[ae]|counterparts?|LIGO|Virgo|KAGRA|GW\d{6}[a-z]?|S\d{6}[a-z]{1,3})\b|多信使|引力波|千新星|对应体)/iu,
+  multimessengerProcess:
+    /(?:\b(?:jet|jets|afterglow|ejecta|collimated|shock|circumstellar|\bCSM\b|synchrotron|radio[- ]loud|radio[- ]silent|radio\s+luminosity|radio\s+observations?|non[- ]thermal|high[- ]energy\s+neutrinos?|IceCube|cosmic[- ]rays?|supernov[ae]|electromagnetic\s+counterparts?)\b|喷流|激波|周星介质|同步辐射|射电|余辉|高能中微子|宇宙线)/iu,
+};
+
+function matchesDeterministicOffDomainRule(entry) {
+  const cats = Array.isArray(entry?.categories) ? entry.categories : [];
+  if (cats.includes("astro-ph.HE") || cats.length === 0) return false;
+  const title = String(entry?.title || "");
+  return DETERMINISTIC_SKIP_RULES.some(
+    (rule) => cats.every((c) => c.startsWith(rule.categoryPrefix)) && rule.keywords.test(title)
+  );
+}
+
+/**
+ * Deterministic classifier for the 「本方向」 badge.
+ * Used in tests and as a fallback when a model omits `own_direction`.
+ *
+ * Scope:
+ * - Cosmic ray acceleration, propagation, and composition
+ * - High-energy neutrino sources (incl. AGN, point-source & stacking searches, methods/tools)
+ * - Astrophysical radiation mechanisms (incl. jets, shocks, CSM radiative processes)
+ * - Closely related multi-messenger counterparts
+ *
+ * @param {object} item
+ * @returns {boolean}
+ */
+export function classifyOwnDirection(item) {
+  if (!item || typeof item !== "object") return false;
+  const priority = item.priority ?? item.analysis?.priority;
+  if (priority === "skip") return false;
+  if (matchesDeterministicOffDomainRule(item)) return false;
+
+  const analysisBody = item.analysis?.analysis || item.analysis || {};
+  const cleanField = (val) =>
+    typeof val === "string" &&
+    !/^(?:unknown|not stated|not specified|未说明|未知)$/iu.test(val.trim())
+      ? val
+      : "";
+
+  const text = [
+    item.title || "",
+    item.abstract || "",
+    cleanField(analysisBody.problem),
+    cleanField(analysisBody.method),
+    cleanField(analysisBody.result),
+    cleanField(analysisBody.reason),
+    cleanField(analysisBody.research_progress),
+  ]
+    .filter(Boolean)
+    .join(" ");
+
+  if (!text.trim()) return false;
+
+  // 1. Cosmic ray acceleration, propagation, and composition
+  const isCosmicRay =
+    OWN_DIRECTION_PATTERNS.cosmicRaysSubject.test(text) &&
+    OWN_DIRECTION_PATTERNS.cosmicRaysPhysics.test(text) &&
+    !OWN_DIRECTION_PATTERNS.cosmicRaysArtifact.test(text);
+  if (isCosmicRay) return true;
+
+  // 2. High-energy neutrino sources & methods/tools
+  const isHeNeutrino =
+    OWN_DIRECTION_PATTERNS.neutrinoHighEnergy.test(text) ||
+    (OWN_DIRECTION_PATTERNS.neutrinoSourceContext.test(text) &&
+      OWN_DIRECTION_PATTERNS.neutrinoHeContext.test(text));
+  if (isHeNeutrino) return true;
+
+  // 3. Astrophysical radiation mechanisms (incl. jets, shocks, CSM)
+  const isRadiationMechanism =
+    (OWN_DIRECTION_PATTERNS.radiationMechanism.test(text) &&
+      OWN_DIRECTION_PATTERNS.radiationContext.test(text)) ||
+    (OWN_DIRECTION_PATTERNS.jetShockCsm.test(text) &&
+      OWN_DIRECTION_PATTERNS.radiativeOutcome.test(text));
+  if (isRadiationMechanism) return true;
+
+  // 4. Closely related multi-messenger counterparts
+  const isMultimessengerCounterpart =
+    OWN_DIRECTION_PATTERNS.multimessengerMarker.test(text) &&
+    OWN_DIRECTION_PATTERNS.multimessengerProcess.test(text);
+  if (isMultimessengerCounterpart) return true;
+
+  return false;
+}
+
+/**
+ * Resolve `own_direction` from model output with skip-guard and deterministic fallback.
+ *
+ * @param {object} parsed
+ * @param {object|null} [fallbackInput=null]
+ * @returns {boolean}
+ */
+export function resolveOwnDirection(parsed, fallbackInput = null) {
+  if (parsed?.priority === "skip") return false;
+  if (typeof parsed?.own_direction === "boolean") return parsed.own_direction;
+  return classifyOwnDirection(fallbackInput || parsed);
+}
 
 import {
   normalizeStructuredScientificClaim,

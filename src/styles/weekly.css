@@ -764,6 +764,16 @@ html {
   background: #334155;
   color: #cbd5e1;
 }
+.catalog-badge.own-direction-pill {
+  background: #ccfbf1;
+  color: #0f766e;
+  border: 1px solid #14b8a6;
+}
+:is([data-theme="dark"], body:has(#site-theme-toggle:checked)) .catalog-badge.own-direction-pill {
+  background: rgba(20, 184, 166, 0.18);
+  color: #5eead4;
+  border-color: rgba(45, 212, 191, 0.4);
+}
 .catalog-arxiv-link, .catalog-ads-link {
   font-family: monospace;
   font-size: 0.85rem;
@@ -1082,6 +1092,11 @@ html {
   body:not(:has(#site-theme-toggle:checked)) .catalog-badge {
     background: #334155;
     color: #cbd5e1;
+  }
+  body:not(:has(#site-theme-toggle:checked)) .catalog-badge.own-direction-pill {
+    background: rgba(20, 184, 166, 0.18);
+    color: #5eead4;
+    border-color: rgba(45, 212, 191, 0.4);
   }
   body:not(:has(#site-theme-toggle:checked)) .catalog-arxiv-link,
   body:not(:has(#site-theme-toggle:checked)) .catalog-ads-link {

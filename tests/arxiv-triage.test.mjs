@@ -281,3 +281,130 @@ test("safeParseTriageJson parses JSON with unescaped TeX commands without throwi
   assert.equal(parsed2.priority, "skip");
   assert.ok(parsed2.reason.includes("粒子"));
 });
+
+test("buildTriagePrompt and buildBatchTriagePrompt use SSOT Must Read OR criteria, 本方向 scope, and non-privileged causal wording", () => {
+  const entry = {
+    arxiv_id: "2611.33324",
+    revision: 1,
+    title: "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches",
+    authors: ["Bei Zhou", "Po-Wen Chang", "Kohta Murase"],
+    primary_category: "astro-ph.HE",
+    categories: ["astro-ph.HE", "hep-ex", "hep-ph"],
+    abstract:
+      "We present an AI agent for high-energy neutrino source searches on public IceCube data.",
+  };
+
+  const singlePrompt = buildTriagePrompt(entry, { causalContext: "- stage:demo: example stage" });
+  for (const prompt of [
+    singlePrompt,
+    buildBatchTriagePrompt([entry], { causalContextFor: () => "- stage:demo: example stage" }),
+  ]) {
+    assert.ok(prompt.includes("宇宙线的加速、传播与成分"));
+    assert.ok(prompt.includes("高能中微子源"));
+    assert.ok(prompt.includes("天体物理辐射机制"));
+    assert.ok(prompt.includes("多信使对应体"));
+    assert.ok(prompt.includes("新观测或新样本会改变或显著收紧现有图景"));
+    assert.ok(prompt.includes("提出可被采用或检验的新机制、模型或标度律"));
+    assert.ok(prompt.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装"));
+    assert.ok(prompt.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
+    assert.ok(prompt.includes("对已有因果链条节点有实质性推进"));
+    assert.ok(prompt.includes("领域内值得了解、但还不够决定性的增量工作"));
+    assert.ok(prompt.includes("与高能瞬变及本方向无实质联系"));
+    assert.ok(prompt.includes("own_direction"));
+    assert.doesNotMatch(prompt, /优先评为\s*must_read/u);
+    assert.match(prompt, /并非前置门槛|不是前置门槛/u);
+  }
+});
+
+test("deterministicTriageFilter does not skip 本方向 papers without astro-ph.HE", () => {
+  const neutrinoInCo = {
+    arxiv_id: "2611.99911",
+    revision: 1,
+    title: "High-energy neutrino sources and catalog stacking constraints from IceCube",
+    categories: ["astro-ph.CO", "hep-ph"],
+    abstract: "We perform stacking searches for astrophysical high-energy neutrino sources.",
+  };
+  assert.equal(deterministicTriageFilter(neutrinoInCo), null);
+
+  const offDomainEp = {
+    arxiv_id: "2611.99912",
+    revision: 1,
+    title: "Hot Jupiters atmospheric transmission spectrum",
+    categories: ["astro-ph.EP"],
+    abstract: "Exoplanet atmosphere transmission.",
+  };
+  const skipped = deterministicTriageFilter(offDomainEp);
+  assert.equal(skipped.priority, "skip");
+  assert.equal(skipped.own_direction, false);
+});
+
+test("normalizeTriageOutput and triageBatch persist own_direction, force false on skip, and fallback deterministically", async () => {
+  const entry261133319 = {
+    arxiv_id: "2611.33319",
+    revision: 1,
+    title:
+      "A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers",
+    categories: ["astro-ph.HE"],
+    abstract:
+      "Deep VLA radio observations of SN 2025adtq exclude jet models for a candidate counterpart to sub-solar GW trigger S251112cm.",
+  };
+
+  const skipForcedFalse = normalizeTriageOutput(
+    {
+      priority: "skip",
+      own_direction: true,
+      reason: "Off-domain",
+      evidence: [
+        { section: "Abstract", quote: "Deep VLA radio observations", supports: ["reason"] },
+      ],
+    },
+    entry261133319
+  );
+  assert.equal(skipForcedFalse.own_direction, false);
+
+  const omittedFallbackTrue = normalizeTriageOutput(
+    {
+      priority: "worth_knowing",
+      reason: "Strong radio upper limit excluding jet models for GW candidate counterpart.",
+      result: "Excludes jet afterglow models.",
+      problem: "Whether candidate SN hosts a relativistic jet.",
+      method: "VLA 6-10 GHz observations.",
+      evidence: [
+        { section: "Abstract", quote: "exclude jet models", supports: ["reason", "result"] },
+      ],
+    },
+    entry261133319
+  );
+  assert.equal(omittedFallbackTrue.own_direction, true);
+
+  const genericFrbEntry = {
+    arxiv_id: "2611.99913",
+    revision: 1,
+    title: "Dispersion measure variations of repeating FRB 20240114A",
+    categories: ["astro-ph.HE"],
+    abstract: "We measure burst rates and dispersion measures of FRB 20240114A.",
+  };
+
+  const batchResults = await triageBatch([entry261133319, genericFrbEntry], {
+    batchSize: 2,
+    concurrency: 1,
+    modelCall: async () =>
+      JSON.stringify([
+        {
+          arxiv_id: "2611.33319",
+          priority: "worth_knowing",
+          reason: "Radio constraint on GW SN counterpart",
+          quote: "exclude jet models for a candidate counterpart",
+        },
+        {
+          arxiv_id: "2611.99913",
+          priority: "worth_knowing",
+          own_direction: false,
+          reason: "Incremental FRB DM monitoring",
+          quote: "measure burst rates and dispersion measures",
+        },
+      ]),
+  });
+  assert.equal(batchResults.get("2611.33319").own_direction, true);
+  assert.equal(batchResults.get("2611.99913").own_direction, false);
+});

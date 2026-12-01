@@ -236,3 +236,43 @@ test("domain-schemas: contract test between buildAnalysisRecord and analysisDiag
   assert.equal(mustReadRadar.groups.must_read.length, 1);
   assert.equal(mustReadRadar.groups.must_read[0].arxiv_id, "2610.23456");
 });
+
+test("domain-schemas: RadarAnalysisSchema accepts optional boolean own_direction and preserves legacy payloads without it", () => {
+  const withoutField = RadarAnalysisSchema.safeParse({
+    arxiv_id: "2611.33319",
+    revision: 1,
+    source_fingerprint: "fp-legacy",
+    priority: "worth_knowing",
+  });
+  assert.equal(withoutField.success, true, withoutField.error?.message);
+  assert.equal(withoutField.data.own_direction, undefined);
+
+  const withTrue = RadarAnalysisSchema.safeParse({
+    arxiv_id: "2611.33319",
+    revision: 1,
+    source_fingerprint: "fp-true",
+    priority: "worth_knowing",
+    own_direction: true,
+  });
+  assert.equal(withTrue.success, true, withTrue.error?.message);
+  assert.equal(withTrue.data.own_direction, true);
+
+  const withFalse = RadarAnalysisSchema.safeParse({
+    arxiv_id: "2611.33326",
+    revision: 1,
+    source_fingerprint: "fp-false",
+    priority: "skip",
+    own_direction: false,
+  });
+  assert.equal(withFalse.success, true, withFalse.error?.message);
+  assert.equal(withFalse.data.own_direction, false);
+
+  const invalidType = RadarAnalysisSchema.safeParse({
+    arxiv_id: "2611.33319",
+    revision: 1,
+    source_fingerprint: "fp-invalid",
+    priority: "worth_knowing",
+    own_direction: "yes",
+  });
+  assert.equal(invalidType.success, false);
+});

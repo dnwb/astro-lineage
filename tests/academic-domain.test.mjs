@@ -12,6 +12,7 @@ import {
   MUST_READ_CRITERIA,
   MUST_READ_CRITERIA_TEXT,
   PRIORITY_DEFINITIONS_TEXT,
+  ABSTRACT_STAGE_PRIORITY_RULE_TEXT,
   formatCausalContextGuidance,
   classifyOwnDirection,
   ASTROPHYSICS_SYSTEM_PROMPT,
@@ -525,7 +526,7 @@ test("academic-domain: formatAuthorList handles strings, author objects, max lim
   );
 });
 
-test("academic-domain: SSOT scope, Must Read OR criteria, Follow/Skip definitions, and causal-chain rule", () => {
+test("academic-domain: SSOT scope, two hard gates, research-utility grading, Follow/Skip definitions, and reference-only causal chain", () => {
   assert.equal(OWN_DIRECTION_TOPICS.length, 4);
   assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("宇宙线的加速、传播与成分"));
   assert.ok(OWN_DIRECTION_SCOPE_TEXT.includes("高能中微子源"));
@@ -540,41 +541,77 @@ test("academic-domain: SSOT scope, Must Read OR criteria, Follow/Skip definition
   assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("天体物理辐射机制"));
   assert.ok(CORE_DOMAIN_SCOPE_TEXT.includes("多信使对应体"));
 
-  // Five OR criteria for Must Read
+  // Five items remain only as informal utility examples (not a hard OR checklist)
   assert.equal(MUST_READ_CRITERIA.length, 5);
-  assert.ok(MUST_READ_CRITERIA_TEXT.includes("新观测或新样本会改变或显著收紧现有图景"));
-  assert.ok(MUST_READ_CRITERIA_TEXT.includes("提出可被采用或检验的新机制、模型或标度律"));
-  assert.ok(
-    MUST_READ_CRITERIA_TEXT.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装")
+  for (const item of MUST_READ_CRITERIA) assert.ok(MUST_READ_CRITERIA_TEXT.includes(item));
+  assert.match(MUST_READ_CRITERIA_TEXT, /非正式示例/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /不是必须命中的清单/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /不得作为硬性 OR 门槛/u);
+
+  // Two hard gates: core field + body evidence (never from the abstract alone)
+  assert.match(MUST_READ_CRITERIA_TEXT, /两道硬门槛/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /核心研究方向/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /正文文本证据门槛/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /不得只依据摘要定为 must_read/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /must_read_candidate/u);
+
+  // After both gates: research utility, not "breakthrough" as the only standard
+  assert.match(MUST_READ_CRITERIA_TEXT, /研究效用/u);
+  assert.ok(MUST_READ_CRITERIA_TEXT.includes("不以“是否突破”作为唯一标准"));
+  assert.match(
+    MUST_READ_CRITERIA_TEXT,
+    /增量观测、理论限制、方法改进和能检验研究假设的结果都可能有用/u
   );
-  assert.ok(MUST_READ_CRITERIA_TEXT.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
-  assert.ok(MUST_READ_CRITERIA_TEXT.includes("对已有因果链条节点有实质性推进"));
 
-  // Causal chain is OR (not a prerequisite gate), method & strong constraints in 本方向 have explicit path
-  assert.match(MUST_READ_CRITERIA_TEXT, /满足其一即可|OR/u);
-  assert.match(MUST_READ_CRITERIA_TEXT, /不是前置门槛|并非前置条件/u);
-  assert.doesNotMatch(MUST_READ_CRITERIA_TEXT, /先过因果链/u);
-  assert.doesNotMatch(MUST_READ_CRITERIA_TEXT, /优先评为\s*must_read/u);
+  // No five-OR hard bar, no privileged causal gate
+  for (const text of [
+    MUST_READ_CRITERIA_TEXT,
+    PRIORITY_DEFINITIONS_TEXT,
+    ASTROPHYSICS_SYSTEM_PROMPT,
+  ]) {
+    assert.doesNotMatch(text, /满足(?:以下)?(?:五条)?.{0,6}其一/u);
+    assert.doesNotMatch(text, /OR 关系|五条并列|五条 OR/u);
+    assert.doesNotMatch(text, /先过因果链/u);
+    assert.doesNotMatch(text, /优先评为\s*must_read/u);
+  }
+  assert.match(MUST_READ_CRITERIA_TEXT, /因果链条仅作加分或参考/u);
+  assert.match(MUST_READ_CRITERIA_TEXT, /不是前置门槛/u);
   assert.match(MUST_READ_CRITERIA_TEXT, /背景引用.*不/u);
-  assert.match(MUST_READ_CRITERIA_TEXT, /本方向.*方法|方法.*本方向/u);
-  assert.match(MUST_READ_CRITERIA_TEXT, /强约束|未探测/u);
 
-  // Follow and Skip canonical definitions
-  assert.ok(PRIORITY_DEFINITIONS_TEXT.includes("领域内值得了解、但还不够决定性的增量工作"));
+  // Follow and Skip canonical definitions (restored utility split, not "不够决定性的增量")
+  assert.ok(PRIORITY_DEFINITIONS_TEXT.includes("按研究效用值得作为 Must Read"));
+  assert.match(PRIORITY_DEFINITIONS_TEXT, /worth_knowing（Follow）：属于领域内、值得了解/u);
+  assert.match(PRIORITY_DEFINITIONS_TEXT, /尚未同时满足两道硬门槛与研究效用标准/u);
   assert.ok(PRIORITY_DEFINITIONS_TEXT.includes("与高能瞬变及本方向无实质联系"));
+  for (const text of [
+    MUST_READ_CRITERIA_TEXT,
+    PRIORITY_DEFINITIONS_TEXT,
+    ASTROPHYSICS_SYSTEM_PROMPT,
+  ]) {
+    assert.doesNotMatch(text, /不够决定性的增量工作/u);
+  }
 
   // ASTROPHYSICS_SYSTEM_PROMPT integrates the SSOT
   assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes(OWN_DIRECTION_SCOPE_TEXT));
-  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes("领域内值得了解、但还不够决定性的增量工作"));
+  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes("不以“是否突破”作为唯一标准"));
   assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes("与高能瞬变及本方向无实质联系"));
-  assert.doesNotMatch(ASTROPHYSICS_SYSTEM_PROMPT, /优先评为\s*must_read/u);
 
-  // Causal context guidance removes privileged causal gate
+  // Causal context guidance is reference-only: no five-OR wording, no privileged upgrade
   const guidance = formatCausalContextGuidance("- stage:demo", { includeAnchorContract: true });
   assert.ok(guidance.includes("- stage:demo"));
   assert.doesNotMatch(guidance, /优先评为\s*must_read/u);
-  assert.match(guidance, /并非前置门槛|并列/u);
+  assert.doesNotMatch(guidance, /五条|OR 条件|并列/u);
+  assert.match(guidance, /仅作加分或参考/u);
+  assert.match(guidance, /不是前置门槛/u);
+  assert.match(guidance, /背景引用.*不构成升格理由/u);
   assert.ok(guidance.includes("causal_anchor"));
+});
+
+test("academic-domain: abstract-stage rule forbids finalizing must_read from an abstract", () => {
+  assert.match(ABSTRACT_STAGE_PRIORITY_RULE_TEXT, /摘要/u);
+  assert.match(ABSTRACT_STAGE_PRIORITY_RULE_TEXT, /不得.*must_read/u);
+  assert.match(ABSTRACT_STAGE_PRIORITY_RULE_TEXT, /worth_knowing/u);
+  assert.match(ABSTRACT_STAGE_PRIORITY_RULE_TEXT, /must_read_candidate/u);
 });
 
 test("academic-domain: classifyOwnDirection identifies 2611.33319 and 2611.33324 fixtures and rejects non-own-direction / skip papers", () => {

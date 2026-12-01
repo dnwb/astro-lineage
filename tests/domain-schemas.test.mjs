@@ -203,7 +203,13 @@ test("domain-schemas: contract test between buildAnalysisRecord and analysisDiag
     method: "Simultaneous radio and X-ray timing.",
     assumptions: ["Single impulsive trigger event."],
     limits: ["Bandwidth limited to 1.2-1.6 GHz."],
-    evidence: [{ section: "Method", quote: "Time difference was measured below 1 ms." }],
+    evidence: [
+      {
+        section: "Methodology",
+        quote: "Time difference was measured below 1 ms.",
+        supports: ["reason", "result"],
+      },
+    ],
     research_progress: "Confirms magnetar origin hypothesis.",
     figures: [],
     inspectedSections: [
@@ -214,9 +220,17 @@ test("domain-schemas: contract test between buildAnalysisRecord and analysisDiag
       "Discussion and Limits",
     ],
   };
+  // Must Read needs a real body source: every inspected core section present, quote verifiable.
+  const bodySections = Object.fromEntries(
+    mustReadChecked.inspectedSections.map((title) => [title, `${title} section text.`])
+  );
+  bodySections.Methodology = "Time difference was measured below 1 ms.";
   const source = {
     url: "https://arxiv.org/src/2610.23456v1",
     sha256: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+    sections: mustReadChecked.inspectedSections.map((title) => ({ title, level: 0 })),
+    sectionMap: new Map(Object.entries(bodySections)),
+    bodyText: Object.values(bodySections).join("\n"),
   };
   const mustReadRecord = buildAnalysisRecord(mustReadEntry, mustReadParsed, mustReadChecked, {
     modelName: "test-model",

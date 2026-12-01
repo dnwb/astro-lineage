@@ -12,6 +12,7 @@ import { deterministicTriageFilter } from "./arxiv-triage-filter.mjs";
 import { safeParseJson } from "./pipeline-evidence-gate.mjs";
 import { cleanTitleZh } from "../src/domain/paper-translation.mjs";
 import {
+  ABSTRACT_STAGE_PRIORITY_RULE_TEXT,
   formatCausalContextGuidance,
   formatDomainCriteriaBlock,
   resolveOwnDirection,
@@ -22,6 +23,7 @@ export function buildTriagePrompt(entry, { causalContext = "" } = {}) {
   return `阶段：摘要初筛（Triage）。
 目标：评估论文是否属于${formatDomainCriteriaBlock()}
 这里不是最终正文推荐，非 skip 候选之后还必须通过正文阅读门槛。
+${ABSTRACT_STAGE_PRIORITY_RULE_TEXT}
 ${causalBlock}
 arXiv ID: ${entry.arxiv_id} (v${entry.revision})
 标题: ${entry.title}
@@ -55,10 +57,11 @@ ${entry.abstract}
   ]
 }
 
-2. 若论文具有实质学术价值（must_read 或 worth_knowing）：
+2. 若论文属于领域内且值得了解（worth_knowing；摘要阶段不得返回 must_read，可能达到 Must Read 的请设 must_read_candidate: true）：
 严格返回如下结构化格式：
 {
-  "priority": "must_read" 或 "worth_knowing",
+  "priority": "worth_knowing",
+  "must_read_candidate": true 或 false,
   "own_direction": true 或 false,
   "reason": "1-2 concise sentences in English explaining scientific value and relevance",
   "result": "Main physical findings in English (unknown if unconfirmed)",
@@ -133,15 +136,24 @@ export function normalizeTriageOutput(parsed, entry = null) {
     };
   }
 
-  // For must_read / worth_knowing, ensure defaults, own_direction fallback, and evidence normalization
+  // Hard gate B: abstract-only triage can never finalize must_read. A must_read verdict (or an
+  // explicit candidate flag) is kept as an optional `must_read_candidate` marker on a Follow record;
+  // promotion happens only after a passing full-body read (see arxiv-ai-analyzer buildAnalysisRecord).
+  const mustReadCandidate = parsed.priority === "must_read" || parsed.must_read_candidate === true;
+  const priority = parsed.priority === "must_read" ? "worth_knowing" : parsed.priority;
+
+  // For worth_knowing, ensure defaults, own_direction fallback, and evidence normalization
   const ownDirection = resolveOwnDirection(parsed, {
     ...(entry || {}),
-    priority: parsed.priority,
+    priority,
     analysis: parsed,
   });
 
+  const { must_read_candidate: _ignored, ...rest } = parsed;
   return {
-    ...parsed,
+    ...rest,
+    priority,
+    ...(mustReadCandidate ? { must_read_candidate: true } : {}),
     own_direction: ownDirection,
     ...(title_zh ? { title_zh } : {}),
     result: typeof parsed.result === "string" ? parsed.result : "unknown",
@@ -221,6 +233,7 @@ ${causalBlock}`;
 
   return `阶段：批量摘要初筛（Batch Triage）。
 目标：逐篇评估下列 ${entries.length} 篇论文是否属于${formatDomainCriteriaBlock()}
+${ABSTRACT_STAGE_PRIORITY_RULE_TEXT}
 ${causalRule}
 
 待评估论文列表：
@@ -231,7 +244,8 @@ ${paperBlocks}
 [
   {
     "arxiv_id": "论文的精确 arXiv 编号，如 2609.12345",
-    "priority": "must_read" | "worth_knowing" | "skip",
+    "priority": "worth_knowing" | "skip",
+    "must_read_candidate": true | false,
     "own_direction": true | false,
     "reason": "1-2 concise sentences in English explaining assessment rationale (or why off-domain if skip)",
     "quote": "Short exact verbatim quote from abstract (12–200 characters)",
@@ -339,6 +353,7 @@ export async function triageBatch(
               ...(typeof item.own_direction === "boolean"
                 ? { own_direction: item.own_direction }
                 : {}),
+              ...(item.must_read_candidate === true ? { must_read_candidate: true } : {}),
               reason: item.reason,
               result: item.result || "unknown",
               problem: item.problem || "unknown",

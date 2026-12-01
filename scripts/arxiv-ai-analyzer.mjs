@@ -888,6 +888,29 @@ export function supplementChunkSynthesisEvidence(bodyOutput, source, progress) {
   }
 }
 
+function isAuxiliarySection(title) {
+  const lower = cleanSectionTitleForMatch(title);
+  return /^(?:acknowledg|data availability|code availability|author contribution|declaration|conflict of interest|supplement|appendix|references|bibliography)/iu.test(
+    lower
+  );
+}
+
+/**
+ * Section titles that a full-body (Must Read) inspection must cover: top-level, non-auxiliary
+ * sections when available, otherwise every non-auxiliary actual section.
+ */
+function requiredCoreSections(sourceSections, sectionNames) {
+  const coreSectionObjects = Array.isArray(sourceSections)
+    ? sourceSections.filter((s) => !isAuxiliarySection(s.title))
+    : [];
+  const level0Sections = coreSectionObjects.filter((s) => (s.level ?? 0) === 0).map((s) => s.title);
+  const candidateSections =
+    level0Sections.length > 0 ? level0Sections : coreSectionObjects.map((s) => s.title);
+  return candidateSections.length > 0
+    ? candidateSections
+    : sectionNames.filter((t) => !isAuxiliarySection(t));
+}
+
 export function validateScientificOutput(
   parsed,
   { entry, sourceSections, sourceSectionMap, sourceAbstractText = "", abstract = false }
@@ -1043,24 +1066,7 @@ export function validateScientificOutput(
       throw new Error("Evidence must point to a section the model marked inspected");
     }
 
-    const isAuxiliarySection = (title) => {
-      const lower = cleanSectionTitleForMatch(title);
-      return /^(?:acknowledg|data availability|code availability|author contribution|declaration|conflict of interest|supplement|appendix|references|bibliography)/iu.test(
-        lower
-      );
-    };
-    const coreSectionObjects = Array.isArray(sourceSections)
-      ? sourceSections.filter((s) => !isAuxiliarySection(s.title))
-      : [];
-    const level0Sections = coreSectionObjects
-      .filter((s) => (s.level ?? 0) === 0)
-      .map((s) => s.title);
-    const candidateSections =
-      level0Sections.length > 0 ? level0Sections : coreSectionObjects.map((s) => s.title);
-    const targetSections =
-      candidateSections.length > 0
-        ? candidateSections
-        : sectionNames.filter((t) => !isAuxiliarySection(t));
+    const targetSections = requiredCoreSections(sourceSections, sectionNames);
 
     if (
       parsed.priority === "must_read" &&
@@ -1120,13 +1126,51 @@ function sectionCoverage(sections) {
   };
 }
 
+/**
+ * Hard gate B (body evidence). A Must Read verdict is admitted only when the full TeX source
+ * was read and every cited quote is verifiable in actual body sections. Returns the reason on
+ * failure so the record can be demoted to Follow (worth_knowing) instead of published as Must Read.
+ */
+function mustReadBodyGate(checked, source) {
+  if (!source) return { passed: false, reason: "no matching source package" };
+  const sections = Array.isArray(source.sections) ? source.sections : [];
+  if (
+    sections.length === 0 ||
+    !(source.sectionMap instanceof Map) ||
+    typeof source.bodyText !== "string" ||
+    !source.bodyText.trim()
+  ) {
+    return { passed: false, reason: "source package has no readable body text" };
+  }
+  const evidence = Array.isArray(checked?.evidence) ? checked.evidence : [];
+  if (evidence.length === 0) return { passed: false, reason: "no body evidence cited" };
+  for (const item of evidence) {
+    const error = bodyEvidenceError(item, source.sectionMap, source.abstractText);
+    if (error) return { passed: false, reason: `unverifiable body evidence: ${error}` };
+  }
+  const inspected = Array.isArray(checked?.inspectedSections) ? checked.inspectedSections : [];
+  const required = requiredCoreSections(
+    sections,
+    sections.map(({ title }) => title)
+  );
+  if (required.some((title) => !inspected.some((name) => matchSectionTitle(name, title)))) {
+    return {
+      passed: false,
+      reason: "not every core section was inspected (coverage is not full_body)",
+    };
+  }
+  return { passed: true };
+}
+
 export function buildAnalysisRecord(
   entry,
   parsed,
   checked,
   { modelName, source, causalAnchor = null } = {}
 ) {
-  const priority = parsed.priority;
+  // Promotion to must_read is only allowed after a passing body-evidence gate; otherwise Follow.
+  const mustReadGate = parsed.priority === "must_read" ? mustReadBodyGate(checked, source) : null;
+  const priority = mustReadGate && !mustReadGate.passed ? "worth_knowing" : parsed.priority;
   const revision = Number(entry.revision);
   const sourceVersion = `arXiv:${normalizeArxivId(entry.arxiv_id)}v${revision}`;
   let coverage;
@@ -1219,6 +1263,9 @@ export function buildAnalysisRecord(
       unresolved_checks: [
         "No independent peer review or line-by-line recalculation performed.",
         ...(source ? ["Figures from source package have not undergone visual verification."] : []),
+        ...(mustReadGate && !mustReadGate.passed
+          ? [`Must Read body gate not met (${mustReadGate.reason}); recorded as Follow.`]
+          : []),
       ],
       potential_lineage: {
         status: "no_match",
@@ -1549,7 +1596,8 @@ function pendingAnalysis(entry, reason, priority) {
     source_fingerprint: sourceFingerprint(entry),
     status: "failed",
     failure_reason: reason,
-    ...(priority ? { priority } : {}),
+    // A pending record can never advertise Must Read: that needs a passing full-body read.
+    ...(priority ? { priority: priority === "must_read" ? "worth_knowing" : priority } : {}),
   };
 }
 
@@ -2041,7 +2089,15 @@ export async function runAiAnalyzer({
             : buildBodyPrompt(item.entry, source);
           let bodyOutput;
           let checked;
+          const validateBody = (output) =>
+            validateScientificOutput(output, {
+              entry: item.entry,
+              sourceSections: source.sections,
+              sourceSectionMap: source.sectionMap,
+              sourceAbstractText: source.abstractText,
+            });
           for (let attempt = 0; attempt < 2; attempt++) {
+            bodyOutput = undefined;
             const rawBodyOutput = await modelCall({
               stage: "body",
               prompt: bodyPrompt,
@@ -2073,15 +2129,27 @@ export async function runAiAnalyzer({
                   });
                 },
               });
-              checked = validateScientificOutput(bodyOutput, {
-                entry: item.entry,
-                sourceSections: source.sections,
-                sourceSectionMap: source.sectionMap,
-                sourceAbstractText: source.abstractText,
-              });
+              checked = validateBody(bodyOutput);
               break;
             } catch (error) {
-              if (attempt === 1) throw error;
+              if (attempt === 1) {
+                // Hard gate B: a Must Read verdict that cannot be validated against the body is
+                // demoted to Follow (when still valid as Follow) instead of being published as Must Read.
+                if (bodyOutput?.priority === "must_read") {
+                  try {
+                    const demoted = { ...bodyOutput, priority: "worth_knowing" };
+                    checked = validateBody(demoted);
+                    bodyOutput = demoted;
+                    console.log(
+                      `[AI Analyzer] ${item.entry.arxiv_id} Must Read demoted to Follow: ${safeError(error, apiKey)}`
+                    );
+                    break;
+                  } catch {
+                    // Not valid as Follow either: fall through and leave the paper pending.
+                  }
+                }
+                throw error;
+              }
               bodyPrompt += /JSON escape|escaped character/iu.test(String(error?.message))
                 ? `\n\n上一次输出的 JSON 转义有歧义：${safeError(error, apiKey)}。请重新生成严格合法的 JSON；TeX 反斜杠必须写成 JSON-escaped TeX backslashes（例如 \\\\Pi），不要改变物理内容或原文摘录。`
                 : `\n\n上一次输出未通过可核验性检查：${safeError(error, apiKey)}。请重新核对实际章节标题，并从相应章节逐字复制连续 TeX 原文作为 quote；不要引用摘要或自行改写摘录。`;

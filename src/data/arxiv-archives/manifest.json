@@ -1,0 +1,2378 @@
+{
+  "schema_version": "astrolineage-arxiv-archive-manifest-v1",
+  "updated_at": "2026-12-01T18:34:10.086Z",
+  "total_weeks": 13,
+  "total_daily_editions": 59,
+  "latest_week_id": "2026-W49",
+  "latest_daily_date": "2026-11-30",
+  "weeks": [
+    {
+      "week_id": "2026-W49",
+      "title": "Weekly Scientific Lineage · 2026-W49",
+      "date_range": "2026-11-30 ~ 2026-12-06",
+      "has_weekly_summary": true,
+      "executive_summary": "This week's high-energy astrophysics literature centers on the causal chain linking compact-object equation-of-state microphysics and central-engine stability to relativistic outflow collimation, shock-driven multi-wavelength radiation, and observable timing/polarimetric signatures.\n- **Central Engines & Compact-Object Microphysics (R1/R7)**: The authors of arXiv:2611.35154 demonstrate that delayed collapse of massive proto-neutron stars along constant-$M_b$ paths occurs in 14 of 16 finite-temperature non-nucleonic equations of state (with $M_{b,\\max}$ dropping by $0.03\\text{--}0.21\\ M_\\odot$ as deleptonization from $Y_L = 0.4 \\to 0.1$ increases hyperonic fractions $\\langle Y_{\\mathrm{hyp}+\\Delta}\\rangle$ by $1.5\\text{--}2\\times$), whereas 0 of 62 purely nucleonic models collapse; the authors of arXiv:2611.35701 show that differential rotation ($\\Omega_{\\mathrm{c}} = \\Omega_k$, $a = 0.2$) raises the BNS post-merger prompt-collapse ($< 5\\ \\mathrm{ms}$) threshold from $\\mathcal{M}_{\\mathrm{c}} \\gtrsim 1.07$ ($\\tilde{\\Lambda} \\lesssim 1376$) to $\\mathcal{M}_{\\mathrm{c}} \\gtrsim 1.08$ ($\\tilde{\\Lambda} \\lesssim 1275$) for the BHB$\\Lambda\\phi$ EoS; the authors of arXiv:2611.35703 derive a macroscopic rotational moment of inertia $\\Theta = \\tilde{\\Theta}/(1 - \\mathcal{T}_{t\\varphi})$ that bounds neutron-star radii between $r_g$ and $R_{\\mathrm{S}}$, showing adiabaticity holds for GW170817 low-spin priors ($P = 27\\ \\mathrm{ms}$) but breaks down for $P \\approx 2.2\\ \\mathrm{ms}$ rotators; and the authors of arXiv:2611.35903 test neutron $^3\\mathrm{P}_2$ superfluidity against late-time ($t > 10^3\\ \\mathrm{d}$) cooling in four transient X-ray binaries, finding $\\chi^2$ reductions of at most $\\sim 0.10\\text{--}0.20$ and divergence between paired and unpaired models at $t \\ge 10^4\\ \\mathrm{d}$ for Ter5 X-2 and XTE J1701-462.\n- **Relativistic Jets & Polarimetric Diagnostics (R2)**: The authors of arXiv:2611.35091 jointly model broadband SEDs and IXPE X-ray polarimetry of six HSP blazars, finding that compact-zone radius $R$ negatively correlates with X-ray polarization degree ($\\rho = -0.639$, $p = 0.002$) while the effective number of emitting cells $N_\\nu^{\\mathrm{eff}}$ increases from $\\mu = 64.7$ (X-ray) to $336.0$ (optical) and $1032.3$ ($225\\ \\mathrm{GHz}$), consistent with energy-stratified turbulent jets; meanwhile, the authors of arXiv:2611.35550 benchmark hierarchical Bayesian full-Stokes VLBA imaging (Comrade) at $14.976\\ \\mathrm{GHz}$ across 25 AGNs, achieving Stokes $I$ $\\mathrm{NXCORR} > 0.999$ against CLEAN while recovering sub-beam polarized structures and demonstrating that single-source $|G_L/G_R|$ scatter still limits sub-percent Stokes $V$ recovery.\n- **Shock Interaction & Dense Environments (R3/R6)**: The authors of arXiv:2611.35369 explain the $10^{10}\\ \\mathrm{Hz}$ radio flare ($93 \\pm 7\\ \\mu\\mathrm{Jy}$ at MJD 59842) in the QPE system Swift J0230+28 via forward-shock synchrotron emission from star-disk collision ejecta ($m_{\\mathrm{ej}} = 4\\times 10^{-4}\\ M_\\odot$, $v_{\\mathrm{ej}} = 0.06c$) sweeping into an accretion-disk wind, and show that shock breakout ($T_{\\mathrm{break}} \\sim 10^6\\ \\mathrm{K}$) rather than shock cooling ($T_{\\mathrm{cool}} \\sim 2\\times 10^4\\ \\mathrm{K}$) matches the observed $\\sim 1.4\\times 10^6\\ \\mathrm{K}$ X-ray flare temperature.\n- **Super-Eddington & Low-Luminosity Accretion Flows (R7)**: The authors of arXiv:2611.35953 perform 16 2D radiative GRMHD simulations at $M_* = 2.2\\ M_\\odot$, finding that compact magnetized stars ($10^{10}\\text{--}10^{11}\\ \\mathrm{G}$) reach $L_{\\mathrm{bol}} \\approx 4\\text{--}7\\ L_{\\mathrm{Edd}}$ (vs. $\\le 3\\ L_{\\mathrm{Edd}}$ for black holes) and launch $v_\\infty \\approx 0.35\\text{--}0.40\\,c$ winds, while larger magnetospheres ($R_{\\mathrm{m}} \\simeq 20\\,r_{\\mathrm{g}}$) widen the funnel ($1/b \\simeq 10$ vs. $18$) to yield comparable $L_{\\mathrm{iso}}$; additionally, the authors of arXiv:2611.35343 identify 13 gold high-proper-motion ($\\mathrm{PM} > 200\\ \\mathrm{mas/yr}$) candidates for nearby ISM-accreting black holes, with ADAF modeling of J121921.12$-$311501.3 yielding an Eddington-scaled accretion rate of $6.9\\times 10^{-9}$.\n- **Multi-Messenger Methodology (R6)**: The authors of arXiv:2611.35173 formalize algebraic conversions between per-chirality/per-flavour ($\\Phi_0$), per-flavour ($\\Phi_{\\nu+\\bar{\\nu}}^{\\mathrm{per\\text{-}flavour}}$), and all-flavour ($\\Phi_{\\mathrm{total}}$) neutrino fluxes, isolating spurious factors of $2$, $3$, and $6$ in upper limits and distinguishing time-integrated $\\int E^2\\Phi\\,\\mathrm{d}t$ from true fluence $\\mathcal{F}$.",
+      "statistics": {
+        "total_analyzed": 136,
+        "must_read_count": 0,
+        "worth_knowing_count": 21,
+        "skip_count": 115
+      },
+      "top_picks_count": 6,
+      "days": [
+        {
+          "date": "2026-11-30",
+          "weekday": "Mon",
+          "week_id": "2026-W49",
+          "batch_id": "announcement-2026-11-30",
+          "total_papers": 148,
+          "analyzed_count": 112,
+          "must_read_count": 0,
+          "worth_knowing_count": 0,
+          "skip_count": 112,
+          "pending_count": 36,
+          "brief_status": "ready",
+          "brief_intro": "Standard screening batch, focused primarily on abstract skimming.",
+          "highlights": [],
+          "data_file": "daily/2026-11-30.json"
+        },
+        {
+          "date": "2026-11-29",
+          "weekday": "Sun",
+          "week_id": "2026-W49",
+          "batch_id": "announcement-2026-11-29",
+          "total_papers": 136,
+          "analyzed_count": 136,
+          "must_read_count": 0,
+          "worth_knowing_count": 21,
+          "skip_count": 115,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Spectral modelling of IXPE HSP blazars: exploring one-zone and two-zone leptonic scenarios\" and 20 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-11-29.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W49.json"
+    },
+    {
+      "week_id": "2026-W48",
+      "title": "Weekly Scientific Lineage · 2026-W48",
+      "date_range": "2026-11-23 ~ 2026-11-29",
+      "has_weekly_summary": true,
+      "executive_summary": "High-energy transient research this week demonstrates a rigorous unification across the causal dynamical chain—from compact object engines and relativistic launch mechanisms, through circumstellar and circum-nuclear interaction zones, to multi-wavelength propagation signatures and cosmological population statistics.\n- **Fast Radio Bursts & Magnetar Environments**: Lead Author et al. (arXiv:2611.26696) demonstrated that aspherical accretion-induced collapse (AIC) ejecta interacting with structured binary wind bubbles produce sign reversals in local dispersion measure derivatives ($d{\\rm DM}_{\\rm loc}/dt$ shifting from negative to positive at $t \\simeq 9\\text{--}22\\ {\\rm yr}$ at $+3\\text{--}5\\ {\\rm pc\\,cm^{-3}\\,yr^{-1}}$) via forward-shock ionization of neutral circumstellar shells, providing a concrete diagnostic for repeating FRB environments in old stellar populations. Lead Author et al. (arXiv:2611.28250) established through dual-station CHIME/FRB and DSA-110 co-detections that non-repeating FRBs emit broadband radiation across $>1\\ {\\rm GHz}$ with median spectral index $\\beta = -0.3 \\pm 0.4$ and spectral turnovers at median $\\nu_{\\rm peak} \\approx 720\\ {\\rm MHz}$, while Lead Author et al. (arXiv:2611.28251) proved that low-frequency multipath scattering systematically flattens intrinsic polarization angle swings (e.g., from $60^\\circ$ at $1.4\\ {\\rm GHz}$ to $\\le 30^\\circ$ at $600\\ {\\rm MHz}$) while correlating rest-frame rotation measure dispersion $\\sigma_{\\rm RM,host}$ with scattering timescale $\\tau_{\\rm host}$ at $2.1\\sigma\\text{--}3.4\\sigma$. Lead Author et al. (arXiv:2611.28334) performed forward population synthesis on 1,683 CHIME Catalog 2 bursts to constrain the local FRB volumetric rate to $\\Phi_0 = 1.1^{+0.4}_{-0.3} \\times 10^5\\ {\\rm Gpc^{-3}\\,yr^{-1}}$ (above $E_{\\rm pivot} = 10^{39}\\ {\\rm erg}$) and determined a rest-frame host dispersion measure median of ${\\rm DM}_{\\rm host, med}^\\prime = 199^{+34}_{-36}\\ {\\rm pc\\,cm^{-3}}$. Lead Author et al. (arXiv:2611.27527) resolved finite-scintle bias in FRB spectra, showing that low scintle counts ($N_{\\rm scint} \\lesssim 60$) induce spurious auto-correlation oscillations and establishing an empirical filling factor $\\eta \\approx 0.055$. Lead Author et al. (arXiv:2611.27628) demonstrated that quantizing crustal magnetic fields $B \\gtrsim 2 \\times 10^{16}\\ {\\rm G}$ freeze electrons into the lowest Landau level, suppressing nuclear Urca neutrino cooling to naturally sustain high magnetar surface temperatures of $k_B T \\sim 0.28\\text{--}0.72\\ {\\rm keV}$.\n- **Super-Eddington Accretion & Ultraluminous X-ray Systems**: Lead Author et al. (arXiv:2611.30018) solved self-consistent two-fluid radiation-hydrodynamic equations along magnetic dipole columns of ultraluminous X-ray pulsars (ULXPs), uncovering that the radiation sonic surface $a_{\\rm rad} = |v|$ clusters invariant at $r_{\\rm sonic} \\simeq 15.0\\ {\\rm km}$ across diverse $B$-fields ($6\\times 10^{12}\\text{--}1.6\\times 10^{13}\\ {\\rm G}$) while thermal mound depths vary by orders of magnitude ($h_{\\rm th} = 0.07\\text{--}1.53\\ {\\rm km}$). Lead Author et al. (arXiv:2611.27693) detected a relativistic ultrafast outflow ($v_{\\rm LOS,xabs} \\approx -0.1c$) alongside photoionized circum-source gas ($n_e \\sim 3 \\times 10^{11}\\ {\\rm cm^{-3}}$) in the ULX pulsar RX J0209.6-7427 during its $L_{\\rm bol} \\approx 9.5 \\times 10^{38}\\ {\\rm erg\\,s^{-1}}$ super-Eddington outburst. Lead Author et al. (arXiv:2611.26733) uncovered 6 confirmed off-nuclear ULXs and a transient ULX X32 exhibiting an extreme dynamic range $R > 715$ peaking at $L_{\\rm X} \\simeq 1.46 \\times 10^{40}\\ {\\rm erg\\,s^{-1}}$ in NGC 1300. Lead Author et al. (arXiv:2611.27508) revealed that the post-shock temperature in the asynchronous polar IGR J19552+0044 remains pinned at $kT_{\\rm max} \\approx 44.5\\ {\\rm keV}$ ($M_{\\rm WD} \\ge 0.85\\ M_\\odot$) despite a factor of $4.5$ variation in accretion rate.\n- **Explosive Transients, Nuclear Disruption & Shock Dynamics**: Lead Author et al. (arXiv:2611.28443) revealed that the luminous fast blue optical transient (LFBOT) AT 2024qfm achieved an unprecedented early X-ray peak $L_{\\rm X} \\approx 10^{44}\\ {\\rm erg\\,s^{-1}}$ with steep decay $\\propto t^{-6}$, establishing that the ratio $L_{\\rm X}/L_{\\rm opt} \\approx 8.4$ at $14\\ {\\rm days}$ requires an inefficient reprocessing geometry with low Thomson optical depth $\\tau_{\\rm T} < 1$ and slow-ejecta covering fraction $\\phi_0 \\lesssim 0.1$. Lead Author et al. (arXiv:2611.28220) demonstrated that TDE accretion disk drag elevates the survival fraction of Hills-captured stars evolving into sub-day quasi-periodic eruption (QPE) orbits from $\\lesssim 5\\text{--}10\\%$ to $\\sim 30\\%$ by accelerating orbital migration ahead of destructive two-body loss-cone scattering. Lead Author et al. (arXiv:2611.29910) resolved Doppler line splitting in Tycho's SNR with XRISM/Resolve, measuring an intrinsic rear-shell expansion velocity ($+3920\\ {\\rm km\\,s^{-1}}$ for Si) exceeding the front shell ($-3320\\ {\\rm km\\,s^{-1}}$) by $\\sim 16\\%$. Lead Author et al. (arXiv:2611.26708) computed a comprehensive radiative shock library demonstrating that non-equilibrium photoionization precursor line ratios scale as $\\Psi \\propto v_s^\\alpha$ with ram pressure suppressing magnetic cushions. Lead Author et al. (arXiv:2611.27669) proved via variance decomposition that high-density core equation-of-state freedom suppresses nuclear experimental constraints on neutron star tidal deformability to $1.38\\%$, which can be resolved by combining pulsar radius with gravitational-wave tidal deformability measurements.\n- **Relativistic Jets, Blazars & Binary Black Hole Accretion**: Lead Author et al. (arXiv:2611.28376) demonstrated through 3D RMHD simulations that highly relativistic jets ($\\Gamma \\ge 12$) injected into underdense cosmic voids remain stabilized against Kelvin-Helmholtz and kink modes by relativistic thrust, accelerating to $\\Gamma > 20$ via recollimation shocks and propagating to $\\sim 9\\ {\\rm Mpc}$ scales over $19.6\\ {\\rm Myr}$. Lead Author et al. (arXiv:2611.28237) identified a new 'Dual Horizon-MAD' state in equal-mass binary black hole accretion disks where horizon magnetic flux saturates at $\\phi_{\\rm BH} \\sim 20$, driving relativistic jets with $1\\%$ Poynting efficiency and quasi-periodic mass transfer at $0.9f_{\\rm orb}$ and $1.8f_{\\rm orb}$. Lead Author et al. (arXiv:2611.26682) demonstrated that soft X-ray polarimetry at $0.2\\text{--}0.4\\ {\\rm keV}$ with REDSoX/GOSoX delivers polarization degrees of $\\approx 6.6\\%\\text{--}8.4\\%$ in HSP blazars, decisively breaking leptonic versus hadronic emission degeneracies.",
+      "statistics": {
+        "total_analyzed": 261,
+        "must_read_count": 8,
+        "worth_knowing_count": 56,
+        "skip_count": 197
+      },
+      "top_picks_count": 18,
+      "days": [
+        {
+          "date": "2026-11-25",
+          "weekday": "Wed",
+          "week_id": "2026-W48",
+          "batch_id": "announcement-2026-11-25",
+          "total_papers": 66,
+          "analyzed_count": 66,
+          "must_read_count": 0,
+          "worth_knowing_count": 20,
+          "skip_count": 46,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"A Tale of Two Type IIb Supernovae: Radio-loud and Radio-silent Candidate Counterparts to Sub-solar Mass Gravitational-wave Triggers\" and 19 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-11-25.json"
+        },
+        {
+          "date": "2026-11-24",
+          "weekday": "Tue",
+          "week_id": "2026-W48",
+          "batch_id": "announcement-2026-11-24",
+          "total_papers": 50,
+          "analyzed_count": 50,
+          "must_read_count": 0,
+          "worth_knowing_count": 9,
+          "skip_count": 41,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Tidally Induced Coda: Double Transients from Black Hole-Star Binary Encounters with Massive Black Holes\" and 8 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-11-24.json"
+        },
+        {
+          "date": "2026-11-23",
+          "weekday": "Mon",
+          "week_id": "2026-W48",
+          "batch_id": "announcement-2026-11-23",
+          "total_papers": 94,
+          "analyzed_count": 94,
+          "must_read_count": 7,
+          "worth_knowing_count": 19,
+          "skip_count": 68,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Long-Term Evolution of Hills-Captured Stars with TDE Disk Collisions: Links to Repeating Nuclear Transients\" and 25 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.28220",
+              "priority": "must_read",
+              "title": "Long-Term Evolution of Hills-Captured Stars with TDE Disk Collisions: Links to Repeating Nuclear Transients",
+              "reason": "This paper establishes the long-term coupled orbital evolution of Hills-captured stars under recurring TDE disk collisions, gravitational wave emission, and two-body relaxation, showing that traditional EMRI criteria severely overestimate survival rates and identifying disk gas drag as the essential channel to reach sub-day QPE orbits."
+            },
+            {
+              "arxiv_id": "2611.28250",
+              "priority": "must_read",
+              "title": "Fast Radio Bursts Co-detected by CHIME/FRB and DSA-110 from 400 to 1530 MHz",
+              "reason": "Presents the first ultra-wideband (400–1530 MHz) co-detection sample of 15 FRBs combining CHIME/FRB and DSA-110, resolving propagation degeneracies and constraining host scattering screens and spectral turnovers."
+            },
+            {
+              "arxiv_id": "2611.28251",
+              "priority": "must_read",
+              "title": "Spectropolarimetric properties of fast radio bursts co-detected by CHIME/FRB and DSA-110",
+              "reason": "This paper presents the first wideband (400–1530 MHz) spectropolarimetric study of 12 FRBs co-detected by CHIME/FRB and DSA-110, revealing significant evidence for both magnetospheric emission processes and turbulent multipath depolarizing host environments."
+            },
+            {
+              "arxiv_id": "2611.28334",
+              "priority": "must_read",
+              "title": "The FRB Population Revisited: Rate, Energy, Evolution, and Host-DM Constraints from the Second CHIME/FRB Catalog",
+              "reason": "This paper presents the benchmark population synthesis and joint parameter constraints for fast radio bursts using 1,683 events from the Second CHIME/FRB Catalog with rigorous injection-based selection effect corrections. It establishes that cataclysmic compact binary mergers cannot dominate the local non-repeating FRB population due to their much lower rates, whereas core-collapse supernovae remain viable."
+            },
+            {
+              "arxiv_id": "2611.28443",
+              "priority": "must_read",
+              "title": "The Most X-ray Luminous Fast Blue Optical Transient at Early Times: AT 2024qfm and Inefficient Reprocessing of Its High-Energy Emission",
+              "reason": "AT 2024qfm is the most X-ray luminous LFBOT observed at early times ($L_{\\rm x} \\approx 10^{44}\\,\\mathrm{erg\\,s^{-1}}$), providing critical observational constraints on central engine driving, high-energy reprocessing efficiency, and relativistic shock-CSM interaction."
+            },
+            {
+              "arxiv_id": "2611.29910",
+              "priority": "must_read",
+              "title": "The XRISM view of the front and rear ejecta dynamics in Tycho's SNR",
+              "reason": "This work presents the first high-resolution X-ray calorimetric 3D mapping of ejecta dynamics in Tycho's SNR with XRISM/Resolve, resolving Doppler splitting to disentangle velocity asymmetry from flux asymmetry."
+            },
+            {
+              "arxiv_id": "2611.30018",
+              "priority": "must_read",
+              "title": "Radiation-Hydrodynamical Modeling of Accretion Columns in Ultraluminous X-ray Pulsars",
+              "reason": "This paper presents a self-consistent two-fluid radiation-hydrodynamical framework for super-Eddington accretion columns in ultraluminous X-ray pulsars (ULXPs), directly addressing the physical mechanisms of high-energy compact object emission and deceleration dynamics."
+            }
+          ],
+          "data_file": "daily/2026-11-23.json"
+        },
+        {
+          "date": "2026-11-22",
+          "weekday": "Sun",
+          "week_id": "2026-W48",
+          "batch_id": "announcement-2026-11-22",
+          "total_papers": 51,
+          "analyzed_count": 51,
+          "must_read_count": 1,
+          "worth_knowing_count": 8,
+          "skip_count": 42,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"From Binary Wind to Radio Burst: Dispersion-Measure Evolution after Accretion-induced Collapse\" and 8 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.26696",
+              "priority": "must_read",
+              "title": "From Binary Wind to Radio Burst: Dispersion-Measure Evolution after Accretion-induced Collapse",
+              "reason": "Accretion-induced collapse (AIC) of massive white dwarfs in sculpted binary wind environments provides an attractive delayed formation channel for repeating FRBs in old stellar populations. The paper constructs an angle-dependent hydrodynamic toy model that naturally accounts for secular DM evolution, slope breaks, and sign reversals without relying on burst-associated photoionization."
+            }
+          ],
+          "data_file": "daily/2026-11-22.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W48.json"
+    },
+    {
+      "week_id": "2026-W47",
+      "title": "Weekly Scientific Lineage · 2026-W47",
+      "date_range": "2026-11-16 ~ 2026-11-22",
+      "has_weekly_summary": true,
+      "executive_summary": "High-energy transient astrophysics progresses along a unified causal continuum linking compact remnant central engines, relativistic and sub-relativistic outflows, circumstellar medium (CSM) shock interactions, and multi-wavelength radiation transfer. The key developments this week are structured as follows:\n- **Fast Radio Bursts & Magnetar Circumstellar Environments**: Lead Author et al. (arXiv:2611.17805) demonstrated that repeating FRB 20240114A exhibits a periodic modulation of linear polarization fraction at $P = 119.91^{+2.67}_{-2.04}\\,\\mathrm{d}$ with semi-amplitude $3.23\\%$, establishing an orbital separation $a \\simeq 1.03\\,\\mathrm{au}$ around a $10\\,M_\\odot$ companion and excluding a spin-down energy reservoir ($E_{\\rm rot} \\simeq 1.84 \\times 10^{32}\\,\\mathrm{erg} \\ll E_{\\rm iso}$). Lead Author et al. (arXiv:2611.17833) demonstrated that cluster strong lensing by MACS J0717.5+3745 extends the temporal baseline of repeating FRBs to source-frame spans $L_{95} \\simeq 42.6\\,\\mathrm{yr}$ with Bayes factor $\\mathrm{E}[\\ln B_{12}] > 3$ against shorter lifetimes. Lead Author et al. (arXiv:2611.19811) established that cold plasma generalized Faraday conversion and rotation reproduce FRB polarization angle swings at near-perpendicular angles $\\theta_B \\sim 90^\\circ$ with magnetic field $B \\lesssim 100\\,\\mathrm{G}$, while relativistic persistent-source plasma is severely suppressed by $(\\ln\\gamma_i)\\gamma_i^{-2(\\alpha+1)}$. Lead Author et al. (arXiv:2611.24202) showed via unseen-species statistics that repeating FRBs cease activity on a finite characteristic timescale $\\tau = 2.9^{+1.1}_{-0.9}\\,\\mathrm{yr}$ ($p < 10^{-4}$ against steady Poisson repetition), matching active magnetar decay. Lead Author et al. (arXiv:2611.25348) presented the 495-day FAST catalog of FRB 20240114A ($13261$ clusters, $29026$ sub-bursts), measuring a secular dispersion measure drift $\\dot{\\mathrm{DM}} = 1.29 \\pm 0.11\\,\\mathrm{pc\\,cm^{-3}\\,yr^{-1}}$ while proving that single-day DM fluctuations are morphology-induced pseudo-DM.\n- **Supernova Circumstellar Interaction & Progenitor Physics**: Lead Author et al. (arXiv:2611.19031) determined that SN 2024phv exploded from a red supergiant with $R = 390 \\pm 90\\,R_\\odot$, where early flash emission traces a confined CSM shell of density $\\sim 10^{-12}\\,\\mathrm{g\\,cm^{-3}}$ terminating abruptly within a few stellar radii. Lead Author et al. (arXiv:2611.20672) proved that geometric asphericity weakly alters CSM mass inferences from radio synchrotron observations, scaling as $M_{\\mathrm{CSM}} \\propto f_\\Omega^{0.15\\text{--}0.38}$, preventing order-of-magnitude reductions in derived mass-loss rates. Lead Author et al. (arXiv:2611.21742) demonstrated via HST/STIS flash UV spectroscopy that standard SNe II have quiescent mass loss $\\dot{M} \\approx 10^{-6}\\,M_\\odot\\,\\mathrm{yr}^{-1}$, whereas objects with confined dense shells require pre-explosion eruptions up to $\\dot{M} \\approx 10^{-2}\\,M_\\odot\\,\\mathrm{yr}^{-1}$ with optical depths $\\tau_{\\rm line} \\gg 1$ causing strong viewing-angle dependence. Lead Author et al. (arXiv:2611.22233) resolved the Red Supergiant Problem by applying empirical near-IR bolometric corrections ($\\\\Delta \\mathrm{BC} \\sim 2.8\\,\\mathrm{mag}$), showing that quiescent winds $\\dot{M} \\approx 10^{-6}\\text{--}10^{-5}\\,M_\\odot\\,\\mathrm{yr}^{-1}$ are physically decoupled from short-lived pre-explosion mass-ejection episodes ($M_{\\rm CSM} \\lesssim 0.1\\,M_\\odot$). Lead Author et al. (arXiv:2611.24204) established that the slowly evolving Type Ib SN 2025wiu requires late CSM interaction ($M_{\\mathrm{CSM}} \\sim 0.03\\,M_\\odot$ at $R \\sim 5 \\times 10^{15}\\,\\mathrm{cm}$) to power its $50$-day post-maximum bump ($E_{\\mathrm{bump}} \\sim 10^{49}\\,\\mathrm{erg}$), reconciling the discrepancy between early Arnett nickel mass ($0.47\\,M_\\odot$) and late tail deposition ($0.13\\,M_\\odot$).\n- **Relativistic Jets, Central Engines & Fast X-ray Transients**: Lead Author et al. (arXiv:2611.18210) identified EP260411a as a $T_{\\rm X,90} = 6.1_{-1.1}^{+0.7}\\,\\mathrm{s}$ soft X-ray counterpart to short GRB 260411A, matching Norris pulse spectral lag scalings $w \\propto E^{-0.24}$ and confirming a shared Type I compact binary merger origin. Lead Author et al. (arXiv:2611.26008) modeled extragalactic fast X-ray transients via radiation-mediated shock breakout and non-LTE Compton cooling in dense CSM shells, successfully reproducing the $L_{\\rm X} \\sim 10^{45}\\,\\mathrm{erg\\,s^{-1}}$ thermal peak of EP260321a without relativistic jets. Lead Author et al. (arXiv:2611.21788) showed through 3D GRMHD simulations that direct-horizon collapsars from massive stars produce hyperaccreting MAD disks driving $L_{\\rm j} > 10^{53}\\,\\mathrm{erg\\,s^{-1}}$ jets that rapidly eject the disk within $3\\,\\mathrm{s}$, yielding vast $^{56}\\mathrm{Ni}$ ($0.75\\text{--}3.6\\,M_\\odot$) and optical transients but negligible heavy lanthanides ($M_{\\rm La} \\lesssim 2 \\times 10^{-4}\\,M_\\odot$). Lead Author et al. (arXiv:2611.26468) constrained long GRB X-ray plateau engines, showing collapsar black hole spin-down models require initial masses $M_{\\rm BH} \\sim 24\\text{--}124\\,M_\\odot$ whose characteristic gravitational wave strains $h_c \\sim 1.5 \\times 10^{-24}$ at $200\\,\\mathrm{Hz}$ fall within the detection horizon of 3G ground-based interferometers.\n- **Binary Coalescence, Compact Accretion & High-Energy Radiative Transfer**: Lead Author et al. (arXiv:2611.24627) demonstrated using 3D Monte Carlo radiative transfer (ARTIS) that scaling BNS merger dynamical ejecta to $M = 0.04\\,M_\\odot$ with radial velocities $v_r \\lesssim 0.09c$ reproduces the early optical/NIR spectral features of AT2017gfo, identifying $\\mathrm{Sr\\,II}$, $\\mathrm{Y\\,II}$, $\\mathrm{La\\,III}$, and $\\mathrm{Gd\\,III}$ while proving 2D azimuthal averaging artificially suppresses early flux by a factor of 3. Lead Author et al. (arXiv:2611.23470) captured the optical eruption of AT 2025abao, demonstrating orbital drag dissipation $\\Delta E_{\\rm orb} \\approx 10^{48}\\,\\mathrm{erg}$ in an AGB common envelope merger is overwhelmingly channeled into kinetic ejecta ($KE_{\\rm ej} \\sim 10^{48}\\,\\mathrm{erg}$, $M_{\\rm ej} \\approx 0.1\\text{--}0.2\\,M_\\odot$) rather than envelope binding energy or radiative output. Lead Author et al. (arXiv:2611.21838) demonstrated that super-Eddington accretion disk radiative efficiency drops to $0.45\\%$ at $\\dot{M}/\\dot{M}_{\\rm Edd} \\approx 149$ due to radial photon advection within $R_{\\rm tr}$, with bulk Comptonization naturally explaining the soft X-ray excess. Lead Author et al. (arXiv:2611.24635) proved via NICER time-resolved spectroscopy of SAX J1808.4-3658 that PRE thermonuclear bursts cause strong geometric accretion disk puffing, increasing late absorption by $46\\%$ and modulating the persistent accretion component by $f_a \\approx 59.6$.",
+      "statistics": {
+        "total_analyzed": 350,
+        "must_read_count": 20,
+        "worth_knowing_count": 57,
+        "skip_count": 273
+      },
+      "top_picks_count": 20,
+      "days": [
+        {
+          "date": "2026-11-19",
+          "weekday": "Thu",
+          "week_id": "2026-W47",
+          "batch_id": "announcement-2026-11-19",
+          "total_papers": 65,
+          "analyzed_count": 65,
+          "must_read_count": 3,
+          "worth_knowing_count": 12,
+          "skip_count": 50,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"FAST Burst-Cluster Catalog of FRB 20240114A\" and 14 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.25348",
+              "priority": "must_read",
+              "title": "FAST Burst-Cluster Catalog of FRB 20240114A",
+              "reason": "This paper establishes the largest FAST burst-cluster catalog for the active repeating FRB 20240114A, providing vital empirical constraints on local magneto-ionic environment evolution (secular $\\dot{\\mathrm{DM}}$) and multi-timescale burst clustering directly relevant to repeating FRB central engines and PRS interactions."
+            },
+            {
+              "arxiv_id": "2611.26008",
+              "priority": "must_read",
+              "title": "Fast X-Ray Transients from Dense Circumstellar Material Shock Breakout and Cooling Emission",
+              "reason": "Directly investigates supernova shock breakout and cooling emission in dense circumstellar material shells to model extragalactic fast X-ray transients such as EP260321a, aligning directly with the group's core focus on shock breakout and CSM interaction."
+            },
+            {
+              "arxiv_id": "2611.26468",
+              "priority": "must_read",
+              "title": "Multimessenger constraints on the origin of long gamma-ray bursts with plateaus: three cases",
+              "reason": "This work directly investigates the central engine nature of long GRBs with X-ray plateaus by distinguishing collapsar black holes from magnetars using multimessenger gravitational wave signatures and accretion evolution."
+            }
+          ],
+          "data_file": "daily/2026-11-19.json"
+        },
+        {
+          "date": "2026-11-18",
+          "weekday": "Wed",
+          "week_id": "2026-W47",
+          "batch_id": "announcement-2026-11-18",
+          "total_papers": 68,
+          "analyzed_count": 68,
+          "must_read_count": 6,
+          "worth_knowing_count": 16,
+          "skip_count": 46,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"An inspiral of a star inside a common envelope with its giant companion\" and 21 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.23470",
+              "priority": "must_read",
+              "title": "An inspiral of a star inside a common envelope with its giant companion",
+              "reason": "This paper presents the first direct observational identification of common-envelope evolution (CEE) orbital inspiral and merger in M31 (AT 2025abao), directly revealing ejecta-CSM shock interaction and plateau energetics relevant to high-energy transient physics."
+            },
+            {
+              "arxiv_id": "2611.23783",
+              "priority": "must_read",
+              "title": "The Population of Radio Hypernebulae from Mass-Transferring Massive Binaries",
+              "reason": "This paper presents the first binary population synthesis coupled with time-dependent synchrotron nebular models for hyper-Eddington mass-transfer systems, directly constraining persistent radio source (PRS) counterparts to repeating FRBs, relativistic jet inflation, and radio transient surveys."
+            },
+            {
+              "arxiv_id": "2611.24202",
+              "priority": "must_read",
+              "title": "A Butterfly Collector's View of Fast Radio Bursts: Repeating Sources Go Quiet within a Few Years",
+              "reason": "This paper establishes a novel unseen-species statistical framework on CHIME/FRB repeaters, ruling out steady Poisson activity at $p < 10^{-4}$ and demonstrating that repeating FRBs go quiet on a timescale of a few years."
+            },
+            {
+              "arxiv_id": "2611.24204",
+              "priority": "must_read",
+              "title": "SN 2025wiu: A Slowly Evolving Type Ib Supernova with an Extraordinary Post-maximum Bump",
+              "reason": "SN 2025wiu provides exceptional multi-band photometric and spectroscopic coverage of an extraordinary Type Ib supernova with a post-maximum bump, providing quantitative constraints on shock cooling, central engine activity, and circumstellar medium interaction."
+            },
+            {
+              "arxiv_id": "2611.24627",
+              "priority": "must_read",
+              "title": "Early spectra of AT2017gfo from scaled 3D merger ejecta: mass--velocity distribution, 3D structure, and treatment of line opacity",
+              "reason": "This work presents 3D Monte Carlo radiative transfer simulations of the kilonova AT2017gfo, demonstrating that mass scaling and velocity compression of dynamical ejecta self-consistently reproduce the bolometric light curve and early multi-epoch spectra without requiring an ad hoc separate lanthanide-poor component."
+            },
+            {
+              "arxiv_id": "2611.24635",
+              "priority": "must_read",
+              "title": "Investigating the Impact of SAX J1808.4-3658's Very Bright Thermonuclear X-ray Burst on the Accretion Disc with NICER",
+              "reason": "This paper presents the first simultaneous detection and decoupling of relativistic disc reflection and an evolving persistent accretion component during a bright thermonuclear X-ray burst in SAX J1808.4-3658, providing compelling spectroscopic evidence for burst-induced accretion disc puffing."
+            }
+          ],
+          "data_file": "daily/2026-11-18.json"
+        },
+        {
+          "date": "2026-11-17",
+          "weekday": "Tue",
+          "week_id": "2026-W47",
+          "batch_id": "announcement-2026-11-17",
+          "total_papers": 73,
+          "analyzed_count": 73,
+          "must_read_count": 4,
+          "worth_knowing_count": 10,
+          "skip_count": 59,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Flash UV Spectroscopy: Decoding the Ultraviolet Diversity of Young Core-Collapse Supernovae with the Hubble Space Telescope\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.21742",
+              "priority": "must_read",
+              "title": "Flash UV Spectroscopy: Decoding the Ultraviolet Diversity of Young Core-Collapse Supernovae with the Hubble Space Telescope",
+              "reason": "This work presents the largest early-time ($\\delta t \\lesssim 2\\ \\mathrm{weeks}$) HST UV spectroscopic sample of young core-collapse supernovae to date, establishing decisive constraints on shock breakout cooling, progenitor radii, and circumstellar medium (CSM) interaction."
+            },
+            {
+              "arxiv_id": "2611.21788",
+              "priority": "must_read",
+              "title": "Neutron-Rich Disks, Nickel-Rich Ejecta: Can Direct-Horizon Collapsars Explain Early $r$-Process Enrichment?",
+              "reason": "This work presents the first 3D GRMHD simulations of direct-horizon collapsars with M1 neutrino transport, providing critical physical constraints on collapsar central engines, relativistic jet launching, and whether hyperaccreting disks can account for early $r$-process enrichment."
+            },
+            {
+              "arxiv_id": "2611.21838",
+              "priority": "must_read",
+              "title": "Super-Eddington Accretion onto Compact Objects: Theory Meets Observation",
+              "reason": "This review comprehensively synthesizes observational properties and multi-dimensional radiation MHD simulations of super-Eddington accretion across stellar-mass to supermassive black holes, directly addressing high-energy accretion dynamics, relativistic outflows, and early black hole growth."
+            },
+            {
+              "arxiv_id": "2611.22233",
+              "priority": "must_read",
+              "title": "The Lives and Deaths of Red Supergiants",
+              "reason": "This review comprehensively synthesizes RSG mass-loss rates, the Humphreys-Davidson limit, Type II-P plateau mechanics, and pre-supernova circumstellar medium interaction critical for transient modeling."
+            }
+          ],
+          "data_file": "daily/2026-11-17.json"
+        },
+        {
+          "date": "2026-11-16",
+          "weekday": "Mon",
+          "week_id": "2026-W47",
+          "batch_id": "announcement-2026-11-16",
+          "total_papers": 91,
+          "analyzed_count": 91,
+          "must_read_count": 3,
+          "worth_knowing_count": 14,
+          "skip_count": 74,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Early Spectroscopy of the Type II SN 2024phv Suggests Short-Lived Circumstellar Interaction\" and 16 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.19031",
+              "priority": "must_read",
+              "title": "Early Spectroscopy of the Type II SN 2024phv Suggests Short-Lived Circumstellar Interaction",
+              "reason": "This Type II supernova study directly tests shock-cooling emission against short-lived circumstellar interaction, a core interest of the group. The early light curve and spectra give quantitative progenitor-radius and near-star CSM constraints even though the advance is a single-object incremental result."
+            },
+            {
+              "arxiv_id": "2611.19811",
+              "priority": "must_read",
+              "title": "Polarization of Fast Radio Bursts due to Propagation in Magnetized Plasma",
+              "reason": "This work directly models how magnetized plasma around FRBs and associated persistent radio sources imprints frequency-dependent polarization, separating intrinsic emission from Faraday propagation."
+            },
+            {
+              "arxiv_id": "2611.20672",
+              "priority": "must_read",
+              "title": "The Effect of Asphericity to the Inference of Supernova Circumstellar Environment from Radio Observations",
+              "reason": "This paper directly quantifies how asphericity changes radio-inferred supernova CSM masses, a core input for shock–CSM interaction studies. The weak $M_{\\mathrm{CSM}}$–$f_{\\Omega}$ scaling is a concrete, usable constraint rather than a peripheral result."
+            }
+          ],
+          "data_file": "daily/2026-11-16.json"
+        },
+        {
+          "date": "2026-11-15",
+          "weekday": "Sun",
+          "week_id": "2026-W47",
+          "batch_id": "announcement-2026-11-15",
+          "total_papers": 54,
+          "analyzed_count": 54,
+          "must_read_count": 4,
+          "worth_knowing_count": 6,
+          "skip_count": 44,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Periodic Modulation of Linear Polarization Fraction in Repeating FRB 20240114A\" and 9 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.17805",
+              "priority": "must_read",
+              "title": "Periodic Modulation of Linear Polarization Fraction in Repeating FRB 20240114A",
+              "reason": "FRB 20240114A shows a roughly 120 day modulation of its linear polarization fraction, directly constraining emission geometry versus magneto-ionic propagation for a repeating FRB."
+            },
+            {
+              "arxiv_id": "2611.17833",
+              "priority": "must_read",
+              "title": "Probing the Activity History of Repeating Fast Radio Bursts with Cluster Lensing",
+              "reason": "The paper is directly about repeating-FRB engine lifetimes, burst-history reconstruction, and DM/RM/PRS environment tests using cluster-lens time delays, which matches the group's core FRB/PRS interests."
+            },
+            {
+              "arxiv_id": "2611.18056",
+              "priority": "must_read",
+              "title": "Unsupervised Machine Learning Classification of FRB 20121102A across Distinct Active Episodes: Implications for FRB Emission Physics and Source Environments",
+              "reason": "This FAST UMAP–HDBSCAN study of FRB 20121102A directly tests whether repeating bursts form emission subclasses whose mix changes between active episodes. The drop of the high-energy Cluster 1 from about 27% to about 8% is relevant to FRB radiation conditions and source environment."
+            },
+            {
+              "arxiv_id": "2611.18210",
+              "priority": "must_read",
+              "title": "Discovery of a Short-Duration Fast X-ray Transient Associated with a Short Gamma-Ray Burst",
+              "reason": "A seconds-long EFXT coincident with a hard short GRB directly tests whether merger X-rays and gamma rays share one on-axis jet versus a longer-lived engine. The timing indices and joint spectral break are usable constraints for compact-object jet studies."
+            }
+          ],
+          "data_file": "daily/2026-11-15.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W47.json"
+    },
+    {
+      "week_id": "2026-W46",
+      "title": "Weekly Scientific Lineage · 2026-W46",
+      "date_range": "2026-11-09 ~ 2026-11-15",
+      "has_weekly_summary": true,
+      "executive_summary": "This week’s retained work traces one causal chain: progenitor structure and natal mass loss set the compact remnant and its large-scale field or disk; that engine launches a jet or shock; the outflow then couples to fallback, CSM, or CGM; and the resulting dissipation, neutrino losses, and radiative transfer fix the observed light curve, spectrum, DM, and multi-messenger limits.\n- **Black-hole natal kicks**: arXiv:2611.08604 showed that asymmetric fallback (the Tug-boat) can raise or suppress kicks relative to the symmetric case, with $v_{\\rm Tug}\\sim 2$ at high $E_{\\rm SN}$ for $28$–$34\\,M_\\odot$ progenitors, but even $v_{\\rm kick}\\sim 1000\\,{\\rm km\\,s^{-1}}$ does not robustly flip the orbit or sustain $\\chi_{\\rm eff}<0$, while eccentricities deviate from the instantaneous mass-loss approximation by up to $\\sim 60\\%$.\n- **Neutrino-powered jets**: arXiv:2611.08742 found that equipartition flavour conversion changes $\\nu\\bar\\nu\\to e^+e^-$ deposition by $-54\\%$ in flat space but $+11\\%$ in Kerr ($a=0.99$), because GR boosts cross pairs by $6.3$–$7.4\\times$ and concentrates $50\\%$ of $\\dot E_\\infty$ inside $r<10M$.\n- **GRB X-ray flares**: arXiv:2611.13350 separated an early–narrow population ($\\sim 80\\%$, $\\langle t_{\\rm pk}\\rangle\\simeq 10^2\\,{\\rm s}$, $L\\propto t_{\\rm pk}^{-1.74}$) from a late–wide population ($\\sim 20\\%$, $w/t_{\\rm pk}\\gtrsim 2$), arguing that one $w$–$t_{\\rm pk}$ scaling does not describe all flares.\n- **GRB 221009A MeV spectrum**: arXiv:2611.15119 recovered a $\\sim 2\\,{\\rm MeV}$ thermal bump that is only $\\sim 6\\%$ of the peak luminosity and a drifting line from $\\sim 40\\,{\\rm MeV}$ with $E_{\\rm line}\\propto (t-t_0)^{-1.05}$ at $r\\approx 2.45\\times 10^{16}(\\Gamma/500)\\,{\\rm cm}$, while arXiv:2611.14363 showed that single-scattering line-seed inverse-Compton models miss the photon budget by factors of $\\sim 4$–$9$ or more and overproduce the LAT band.\n- **Prompt neutrino bounds**: arXiv:2611.14902 showed that summing time-resolved spectra tightens the $\\Gamma$ lower limit for GRB 221009A by $28\\%$–$40\\%$ relative to a time-integrated spectrum at fixed $R\\simeq 1.07\\times 10^{15}\\,{\\rm cm}$.\n- **UHE neutrinos**: arXiv:2611.14350 reported zero array-wide ARA events against $0.13\\pm 0.01$ background and the strongest $90\\%$ CL diffuse limit among techniques over $50$–$1000\\,{\\rm EeV}$.\n- **Hydrogen-rich SLSNe and CSM**: arXiv:2611.10140 found that $105/106$ ZTF events with $M\\le -19.9$ are SLSNe-IIn, with $\\dot M\\sim 0.028$–$0.30\\,M_\\odot\\,{\\rm yr^{-1}}$ and only $\\sim 6\\%$ Ia-CSM-like, so narrow Balmer lines plus high luminosity do not uniquely select core collapse.\n- **SN IIP peaks and young X-rays**: arXiv:2611.15385 reproduced the SN 1999em pre-plateau peak with an outer $\\sim 0.9\\,M_\\odot$ layer at $k=d\\ln\\rho/d\\ln r<-3$ and $M_{\\rm ej}=21.9\\pm 0.7\\,M_\\odot$, while arXiv:2611.16216 showed that thermal X-rays scale directly with wind density and mainly constrain $\\dot M/v_w$ via the reverse shock.\n- **Short-GRB jets and fallback**: arXiv:2611.16225 inferred a strictly constrained median $E_{\\rm k}\\simeq 3.8\\times 10^{49}\\,{\\rm erg}$, $\\eta_\\gamma\\simeq 0.35$, and $B_{\\rm BH}\\simeq 7\\times 10^{15}\\,{\\rm G}$ if Blandford–Znajek supplies the jet; arXiv:2611.16641 showed resistive thin disks can launch BZ jets and BP winds together; arXiv:2611.09216 found $r$-process heating yields only $L_{\\rm EE}\\sim 10^{43}$–$10^{44}\\,{\\rm erg\\,s^{-1}}$ and that polar fallback chokes the jet unless $f_{\\rm circ}\\gtrsim 0.08$ for $\\theta_j\\le 0.3$.\n- **FRB source counts and CGM**: arXiv:2611.15099 measured near-linear source-count growth ($\\beta_s=0.98\\pm 0.02$) and $\\alpha=2.06\\pm 0.14$, with on/off duty cycle $\\lesssim 0.2$, so the apparent repeater fraction is not the true repeating fraction; arXiv:2611.12860 found a halo DM excess of $119\\pm 44\\,{\\rm pc\\,cm^{-3}}$ within $50\\,{\\rm Mpc}$ and one virial radius.\n- **X-ray binary timing and coronae**: arXiv:2611.08769 and arXiv:2611.09635 accounted for QPO–noise bicoherence ridges by bilinear or multiplicative coupling, and arXiv:2611.08882 favoured a wedge corona in the Cyg X-1 hard state and $a>0.96$ in the soft state.",
+      "statistics": {
+        "total_analyzed": 358,
+        "must_read_count": 14,
+        "worth_knowing_count": 54,
+        "skip_count": 290
+      },
+      "top_picks_count": 16,
+      "days": [
+        {
+          "date": "2026-11-12",
+          "weekday": "Thu",
+          "week_id": "2026-W46",
+          "batch_id": "announcement-2026-11-12",
+          "total_papers": 156,
+          "analyzed_count": 156,
+          "must_read_count": 7,
+          "worth_knowing_count": 19,
+          "skip_count": 130,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Revisiting the Neutrino Emission and Physical Parameter Constraints from Time-Resolved Spectra of Gamma-Ray Bursts\" and 25 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.14902",
+              "priority": "must_read",
+              "title": "Revisiting the Neutrino Emission and Physical Parameter Constraints from Time-Resolved Spectra of Gamma-Ray Bursts",
+              "reason": "The paper quantitatively revises IceCube neutrino yields and jet-parameter bounds for bright GRBs by replacing duration-averaged spectra with time-resolved spectra, directly relevant to relativistic jets and high-energy neutrinos."
+            },
+            {
+              "arxiv_id": "2611.15099",
+              "priority": "must_read",
+              "title": "Fast Radio Burst Population Constrained by Source-Count Growth and Burst Clustering",
+              "reason": "Paper directly constrains FRB source population via CHIME Catalog 2 source-count growth (linear β_s, β_r) and repeat clustering, yielding rate index α ≃ 2 and requiring long-term on/off activity rather than stationary clustering."
+            },
+            {
+              "arxiv_id": "2611.15119",
+              "priority": "must_read",
+              "title": "Detection of 2 MeV spectral bump and ~40 MeV emission line from GRB 221009A",
+              "reason": "Unsaturated 2–255 MeV spectroscopy of GRB 221009A directly constrains prompt jet composition, separating a sub-dominant photosphere from magnetically powered emission and an evolving MeV annihilation line."
+            },
+            {
+              "arxiv_id": "2611.15385",
+              "priority": "must_read",
+              "title": "What stands behind luminosity peak of type IIP supernovae?",
+              "reason": "The work targets the pre-plateau luminosity peak of SNe IIP, contrasting shock propagation in a steep hydrogen-envelope density gradient with a massive CSM shell, which is directly useful for shock-breakout, plateau, and progenitor-structure studies."
+            },
+            {
+              "arxiv_id": "2611.16216",
+              "priority": "must_read",
+              "title": "What the X-ray Emission from Young Supernovae Can Tell Us About Their Progenitors",
+              "reason": "This review directly links young-supernova X-rays to progenitor winds, shock–CSM interaction, and pre-explosion mass-loss history, and it provides scaling relations that can test those hypotheses."
+            },
+            {
+              "arxiv_id": "2611.16225",
+              "priority": "must_read",
+              "title": "Jet energetics and remnant magnetism in short gamma-ray bursts from binary neutron-star mergers: A statistical study via broadband afterglow modeling",
+              "reason": "This statistical afterglow study directly constrains sGRB jet energy and the horizon magnetic field of BNS-merger black holes, which is central to relativistic-jet and compact-remnant engine physics. The reported $E_{\\rm k}$, $\\eta_\\gamma$ and $B_{\\rm BH}$ distributions can test whether a Blandford–Znajek engine is viable."
+            },
+            {
+              "arxiv_id": "2611.16641",
+              "priority": "must_read",
+              "title": "Double Blandford: Resistive GRMHD simulations of accreting black holes simultaneously launch winds and jets",
+              "reason": "Paper directly simulates simultaneous BZ jet and BP wind launching from thin accretion disks using resistive GRMHD, yielding quantitative power ratios, geometries and efficiencies relevant to relativistic outflows around compact objects."
+            }
+          ],
+          "data_file": "daily/2026-11-12.json"
+        },
+        {
+          "date": "2026-11-10",
+          "weekday": "Tue",
+          "week_id": "2026-W46",
+          "batch_id": "announcement-2026-11-10",
+          "total_papers": 68,
+          "analyzed_count": 68,
+          "must_read_count": 3,
+          "worth_knowing_count": 11,
+          "skip_count": 54,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Early--Narrow and Late--Wide Populations of GRB X-ray Flares\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.13350",
+              "priority": "must_read",
+              "title": "Early--Narrow and Late--Wide Populations of GRB X-ray Flares",
+              "reason": "This Swift-XRT population study separates early–narrow and late–wide GRB X-ray flares and tests prolonged accretion against external-shock variability, directly constraining compact-object central engines and relativistic outflows."
+            },
+            {
+              "arxiv_id": "2611.14350",
+              "priority": "must_read",
+              "title": "New Constraints on the Ultrahigh Energy Neutrino Flux from the First Array-Wide Search with the Askaryan Radio Array",
+              "reason": "This first array-wide ARA diffuse search is directly relevant to ultrahigh-energy neutrino and UHECR-source studies: zero events set the leading flux limit at $50$–$1000\\,\\mathrm{EeV}$ and exclude some trans-GZK proton source models."
+            },
+            {
+              "arxiv_id": "2611.14363",
+              "priority": "must_read",
+              "title": "Spectral Constraints on Line-Seed Inverse-Compton Models for the MeV Feature in GRB 221009A",
+              "reason": "This paper quantitatively tests whether atomic and molecular line photons, inverse-Compton scattered in a relativistic outflow, can produce the evolving MeV feature of GRB 221009A, a direct constraint on jet radiation and dense circumstellar or molecular seed supply."
+            }
+          ],
+          "data_file": "daily/2026-11-10.json"
+        },
+        {
+          "date": "2026-11-09",
+          "weekday": "Mon",
+          "week_id": "2026-W46",
+          "batch_id": "announcement-2026-11-09",
+          "total_papers": 77,
+          "analyzed_count": 77,
+          "must_read_count": 2,
+          "worth_knowing_count": 12,
+          "skip_count": 63,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Probing circumstellar interaction with spectroscopy of ZTF hydrogen-rich superluminous supernovae\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.10140",
+              "priority": "must_read",
+              "title": "Probing circumstellar interaction with spectroscopy of ZTF hydrogen-rich superluminous supernovae",
+              "reason": "This ZTF spectroscopic census of hydrogen-rich SLSNe directly constrains circumstellar interaction, pre-explosion mass loss, and possible Ia-CSM contamination, which are central to supernova-engine and CSM studies."
+            },
+            {
+              "arxiv_id": "2611.12860",
+              "priority": "must_read",
+              "title": "Search for a Dispersion Measure Excess Toward Nearby Galaxy Halos Using Fast Radio Bursts from the Second CHIME/FRB Baseband Catalog",
+              "reason": "This directly constrains the circumgalactic contribution to FRB dispersion measure using the second CHIME/FRB baseband catalog, including a radial and mass-dependent DM stack relevant to FRB sightline environments."
+            }
+          ],
+          "data_file": "daily/2026-11-09.json"
+        },
+        {
+          "date": "2026-11-08",
+          "weekday": "Sun",
+          "week_id": "2026-W46",
+          "batch_id": "announcement-2026-11-08",
+          "total_papers": 58,
+          "analyzed_count": 57,
+          "must_read_count": 2,
+          "worth_knowing_count": 12,
+          "skip_count": 43,
+          "pending_count": 1,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Hydrodynamic Natal Kicks and Formation of Black Hole Binaries\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.08604",
+              "priority": "must_read",
+              "title": "Hydrodynamic Natal Kicks and Formation of Black Hole Binaries",
+              "reason": "This study performs 3D SPH simulations to investigate the hydrodynamic Tug-boat mechanism and black hole natal kicks in core-collapse supernovae, providing critical physical limits on whether natal kicks can tilt binary orbits to produce negative effective inspiral spins $\\chi_{\\rm eff} < 0$."
+            },
+            {
+              "arxiv_id": "2611.08742",
+              "priority": "must_read",
+              "title": "Neutrino pair annihilation in curved spacetime: a fast moment method and the geometry of flavour conversion",
+              "reason": "This work establishes an exact angular moment framework for neutrino pair annihilation around black hole accretion discs and uncovers a fundamental general relativistic sign-reversal effect on flavour conversion, directly relevant to compact object central engines and relativistic jet launching in GRBs."
+            }
+          ],
+          "data_file": "daily/2026-11-08.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W46.json"
+    },
+    {
+      "week_id": "2026-W45",
+      "title": "Weekly Scientific Lineage · 2026-W45",
+      "date_range": "2026-11-02 ~ 2026-11-08",
+      "has_weekly_summary": true,
+      "executive_summary": "Together, arXiv:2611.05880, arXiv:2611.02126, arXiv:2610.41005, arXiv:2611.07022, and arXiv:2610.41119 connect progenitor and remnant conditions to magnetic amplification, energy dissipation, ejecta evolution, radiation, and selection-dependent physical inference, while leaving several links between these separately modeled stages untested.\n- **Relativistic jets and prompt spectral softness**: arXiv:2610.41005 (author names not supplied) constrains GRB 241113B to an intrinsically soft, approximately on-axis relativistic outflow with $E_{\\rm peak}^{\\rm obs}\\approx35$–$37\\,\\mathrm{keV}$ and $\\Gamma_0>100$, favoring a wind-like external medium over an interpretation based solely on off-axis viewing or a dirty fireball.\n- **Magnetar-flare ejecta and nucleosynthesis**: arXiv:2611.07022 (author names not supplied) finds only $1.2\\times10^{-10}$–$4.8\\times10^{-8}M_\\odot$ of escaping material in spherical flare-pressure-driven calculations and limits nuclei with $A\\ge90$ to at most $3.5\\times10^{-11}M_\\odot$, demonstrating that neutron-rich initial material does not guarantee efficient heavy-element production.\n- **Magnetic-field generation and dissipation**: arXiv:2611.05880 (author names not supplied) identifies a shear-winding, secondary-instability, and kinematic-dynamo sequence with high-Reynolds-number growth approaching $\\gamma_Et_\\Delta\\sim0.02$. arXiv:2611.02126 (author names not supplied) attributes secondary plasmoid birth in its pair-plasma reconnection calculations to current-filamentation/Weibel instability and finds suppression beyond $\\ell_{\\rm iso}\\sim(1+\\sigma_0)d_0/\\beta_{\\rm rec}$.\n- **Coherent-wave propagation**: arXiv:2611.05948 (author names not supplied) finds that a strong wave with $a_0=50$ transfers approximately $85\\%$ of its energy to pair kinetic energy in the simulated overdense plasma, primarily through longitudinal electric fields rather than simple channel-clearing work.\n- **Actionable multimessenger searches**: arXiv:2610.40958 (author names not supplied) reports simulated prompt-radio capture fractions of approximately $75\\%$–$90\\%$ for immediately observable binary-neutron-star mergers, a subset comprising $37\\%$ of mergers. arXiv:2610.41119 (author names not supplied) raises simulated kilonova Recall@1 to $39.8\\%$ in galleries of 5000 candidates by combining gravitational-wave information with optical evolution.\n- **Merger populations and nonthermal products**: arXiv:2611.00205 (author names not supplied) favors a two-component merger-outflow interpretation of ultrahigh-energy cosmic rays at a reported significance of at least $7.2\\sigma$ relative to its tested single-component models, with bulk-outflow cutoff rigidity $R_{\\max}\\approx7.2\\,\\mathrm{EV}$. arXiv:2610.40782 (author names not supplied) infers long minimum merger delays under its efficiency-normalized population model, highlighting sensitivity to assumptions about the connection between host histories and merger rates.\n- **Compact-star observations and collapse engines**: arXiv:2610.41846 (author names not supplied) obtains $R_{\\rm eq}=11.35^{+0.40}_{-0.39}\\,\\mathrm{km}$ for PSR J0437-4715 through joint ultraviolet-to-hard-X-ray pulse modeling. arXiv:2610.41242 (author names not supplied) produces relatively narrow, equation-of-state-dependent neutron-star mass concentrations through phase-transition-triggered secondary collapse and shock formation.",
+      "statistics": {
+        "total_analyzed": 355,
+        "must_read_count": 9,
+        "worth_knowing_count": 91,
+        "skip_count": 255
+      },
+      "top_picks_count": 10,
+      "days": [
+        {
+          "date": "2026-11-05",
+          "weekday": "Thu",
+          "week_id": "2026-W45",
+          "batch_id": "announcement-2026-11-05",
+          "total_papers": 66,
+          "analyzed_count": 66,
+          "must_read_count": 1,
+          "worth_knowing_count": 14,
+          "skip_count": 51,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"General-relativistic neutrino-radiation hydrodynamics of crust ejection in magnetar giant flares\" and 14 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.07022",
+              "priority": "must_read",
+              "title": "General-relativistic neutrino-radiation hydrodynamics of crust ejection in magnetar giant flares",
+              "reason": "Directly relevant to magnetar-powered transients, this work quantifies crustal baryon ejection, neutrino effects, and nucleosynthesis in giant flares. Its limits on deep-crust escape provide useful tests of heavy-element production and flare-outflow models, even though the assumed geometry restricts direct application."
+            }
+          ],
+          "data_file": "daily/2026-11-05.json"
+        },
+        {
+          "date": "2026-11-04",
+          "weekday": "Wed",
+          "week_id": "2026-W45",
+          "batch_id": "announcement-2026-11-04",
+          "total_papers": 64,
+          "analyzed_count": 64,
+          "must_read_count": 2,
+          "worth_knowing_count": 12,
+          "skip_count": 50,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"The kinematic Kelvin-Helmholtz instability-driven dynamo: implications for merging compact objects\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.05880",
+              "priority": "must_read",
+              "title": "The kinematic Kelvin-Helmholtz instability-driven dynamo: implications for merging compact objects",
+              "reason": "This work uncovers the physical chronology of the Kelvin-Helmholtz instability (KHI) kinematic dynamo in binary neutron star mergers, showing that the dynamo is not standard turbulence-driven because asymptotic growth rates become independent of $\\mathrm{Re}$, mediated instead by secondary Rayleigh-Taylor instability (RTI)."
+            },
+            {
+              "arxiv_id": "2611.05948",
+              "priority": "must_read",
+              "title": "Longitudinal-field particle acceleration in channels generated by strong electromagnetic waves in pair plasma",
+              "reason": "This paper investigates the nonlinear interaction of ultra-strong electromagnetic waves with dense pair plasma, discovering that wave depletion is dominated by surfing acceleration in self-generated longitudinal channel fields rather than plasma expulsion, directly revising wave-damping paradigms for fast radio bursts (FRBs)."
+            }
+          ],
+          "data_file": "daily/2026-11-04.json"
+        },
+        {
+          "date": "2026-11-03",
+          "weekday": "Tue",
+          "week_id": "2026-W45",
+          "batch_id": "announcement-2026-11-03",
+          "total_papers": 67,
+          "analyzed_count": 67,
+          "must_read_count": 0,
+          "worth_knowing_count": 20,
+          "skip_count": 47,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Jets and winds from the most powerful compact object in NGC 5408\" and 19 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-11-03.json"
+        },
+        {
+          "date": "2026-11-02",
+          "weekday": "Mon",
+          "week_id": "2026-W45",
+          "batch_id": "announcement-2026-11-02",
+          "total_papers": 98,
+          "analyzed_count": 98,
+          "must_read_count": 3,
+          "worth_knowing_count": 29,
+          "skip_count": 66,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Lightest and heaviest nuclei as keys to the origin of ultrahigh energy cosmic rays\" and 31 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2611.00205",
+              "priority": "must_read",
+              "title": "Lightest and heaviest nuclei as keys to the origin of ultrahigh energy cosmic rays",
+              "reason": "This paper presents a definitive multi-messenger test of binary neutron star mergers (BNSMs) as the primary sources of ultrahigh energy cosmic rays (UHECRs), demonstrating that Auger data strongly favor a two-component jet plus bulk outflow origin at $\\ge 7.2\\sigma$."
+            },
+            {
+              "arxiv_id": "2611.00440",
+              "priority": "must_read",
+              "title": "A temporally clustered gravitational wave pair and a Type IIb supernova",
+              "reason": "The paper reports a statistically significant triplet association between a temporally clustered gravitational wave pair (S190910d and S190910h, separated by $7.1\\,\\mathrm{hr}$) and the Type IIb stripped-envelope supernova SN 2019rsq ($D_{\\rm L} = 140.6\\,\\mathrm{Mpc}$). It introduces a physical collapsar accretion disk fragmentation framework that explains compact binary formation and sequential mergers inside a collapsing massive star's core engine."
+            },
+            {
+              "arxiv_id": "2611.02126",
+              "priority": "must_read",
+              "title": "The Birth of Plasmoids: Weibel-Driven Secondary Tearing and its Suppression in Relativistic Reconnection",
+              "reason": "The paper provides a foundational kinetic breakthrough by uncovering that plasmoids in relativistic magnetic reconnection are born via Weibel-driven current filamentation induced by counter-streaming carrier anisotropy at the primary x-line, with the instability quenched at an isotropization scale $\\ell_{\\rm iso} \\sim \\frac{1+\\sigma_0}{\\beta_{\\rm rec}} d_0$, governing plasmoid formation and reconnection morphology in relativistic jets and magnetar environments."
+            }
+          ],
+          "data_file": "daily/2026-11-02.json"
+        },
+        {
+          "date": "2026-11-01",
+          "weekday": "Sun",
+          "week_id": "2026-W45",
+          "batch_id": "announcement-2026-11-01",
+          "total_papers": 60,
+          "analyzed_count": 60,
+          "must_read_count": 3,
+          "worth_knowing_count": 16,
+          "skip_count": 41,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Optimizing Prompt Radio Counterpart Searches for Gravitational-Wave Events with the Deep Synoptic Array\" and 18 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2610.40958",
+              "priority": "must_read",
+              "title": "Optimizing Prompt Radio Counterpart Searches for Gravitational-Wave Events with the Deep Synoptic Array",
+              "reason": "The paper directly addresses prompt coherent radio counterpart searches (FRB-like emission) from compact binary coalescences using gravitational-wave early warnings, combining RL-based telescope pointing optimization with DSA and the Chronoscope backend."
+            },
+            {
+              "arxiv_id": "2610.41005",
+              "priority": "must_read",
+              "title": "GRB 241113B: the first SVOM and EP gamma-ray burst A soft GRB likely seen on-axis, from soft X-rays to gamma-rays",
+              "reason": "This is the first joint detection of a gamma-ray burst (GRB 241113B) by both SVOM and Einstein Probe, bridging the gap between soft X-ray transients and classic GRBs with high-precision broadband spectro-temporal modeling."
+            },
+            {
+              "arxiv_id": "2610.41846",
+              "priority": "must_read",
+              "title": "A multi-wavelength view of PSR J0437-4715 with NICER and other missions: Radius measurements from far-ultraviolet to hard X-ray pulse profile modeling",
+              "reason": "This work performs an unprecedented multi-wavelength pulse profile modeling (PPM) of the nearest millisecond pulsar PSR J0437-4715 combining HST, NICER, XMM-Newton, and NuSTAR datasets to obtain the tightest neutron star radius and equation of state constraints to date."
+            }
+          ],
+          "data_file": "daily/2026-11-01.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W45.json"
+    },
+    {
+      "week_id": "2026-W44",
+      "title": "Weekly Scientific Lineage · 2026-W44",
+      "date_range": "2026-10-26 ~ 2026-11-01",
+      "has_weekly_summary": true,
+      "executive_summary": "This week's advances trace the causal chain of high-energy transients from accretion disk microphysics and jet launching to circum-burst environmental interactions and multi-messenger neutrino signatures.\n- **Central Engines & Heavy Element Nucleosynthesis**: arXiv:2610.31758 proved analytically across weak-to-strong magnetic flux regimes that collapsar accretion disks cannot synthesize heavy $r$-process elements ($Y_e \\le 0.25$), bounding the minimum electron fraction to $Y_e^{\\min} > 0.28$ (and $Y_e^{\\min} \\approx 0.49$ at the MAD limit) due to the fundamental conflict between rapid magnetic unbinding and the inflow timescales required for electron-capture neutronization.\n- **Accretion Disks, Magnetic Flux Transport & Black Hole Spin**: arXiv:2610.37758 demonstrated via 3D GRMHD simulations that thin disks ($h/r \\le 0.1$) struggle to launch relativistic jets because poloidal flux inward advection scales steeply as $(h/r)^{3.5}$, requiring unphysically large flux reservoirs ($r \\sim 1200\\,r_g$) and timescales $t_{\\rm MAD} \\sim 10^8\\,r_g/c$; concurrently, arXiv:2610.38673 demonstrated that sustained MAD accretion rapidly spins down black holes to an equilibrium spin of $a_{\\star;{\\rm eq}} \\approx 0.05\\text{--}0.06$ after accreting $\\lesssim 50\\%$ of their initial mass, while arXiv:2610.31754 showed that disk-spin misalignment in moderate-spin MAD systems biases spin inference by $>50\\%$ when fitted with standard aligned models.\n- **Relativistic Jets & Gamma-Ray Bursts**: arXiv:2610.32861 deciphered the record energetics of GRB 260924A ($E_{\\gamma,{\\rm iso}} \\simeq 9.79\\times 10^{54}\\,{\\rm erg}$), attributing early LAT excess and sub-TeV photons exceeding the synchrotron burn-off limit to thick-shell reverse-shock SSC in a stratified medium ($n \\propto R^{-1.2}$); arXiv:2610.37044 resolved a long-standing kinetic puzzle by analytically solving the non-steady fast-cooling electron continuity equation below $\\gamma_m$, uncovering a smooth broken power law $f_U(\\gamma_e, t) \\propto \\gamma_e^{-2}[1 + \\gamma_0(t)/\\gamma_e]^{-\\beta}$ rather than the canonical $\\gamma_e^{-2}$ distribution; and arXiv:2610.32786 proved that high-resolution X-ray spectroscopy with XRISM and NewAthena can resolve multi-phase photoionized metal absorption lines (EW $\\sim 1\\text{--}10\\,{\\rm eV}$) to diagnose cosmic chemical enrichment.\n- **Engine-Driven Transients & Fast X-Ray Transients**: arXiv:2610.34810 identified a double X-ray plateau in EP251129a, deciphering the transition from millisecond-magnetar spin-down dominated by gravitational radiation to black hole fallback accretion ($E_{\\rm inj} \\simeq 6\\times 10^{51}\\,{\\rm erg}$, $M_{\\rm acc} \\simeq 0.2\\,M_\\odot$); arXiv:2610.34217 resolved the off-nuclear nature ($0.95\\,{\\rm kpc}$) of the month-long transient EP241021a in a dwarf starburst, favoring an intermediate-mass black hole ($M_{\\rm BH} \\lesssim 10^4\\,M_\\odot$) micro-TDE over standard core-collapse engines; and arXiv:2610.39240 established a universal chirp-rate relation in SLSNe that accurately predicted the period reversal in SN 2024afav, validating Lense-Thirring precession of a hot advective fallback disk around a newborn magnetar.\n- **Compact Binaries & Multi-Messenger Neutrinos**: arXiv:2610.35539 discovered an intermediate-mass stripped helium star in a tight $4.2\\,{\\rm h}$ orbit with a compact object ($M_2 \\approx 1.58\\,M_\\odot$), confirming the missing evolutionary precursor to Case BB mass transfer, Type Ibn explosions, and double neutron star mergers; arXiv:2610.35619 reported $2.6\\sigma$ evidence for electron antineutrinos from the Diffuse Supernova Neutrino Background (DSNB) in Super-Kamiokande with an event rate of $4.8^{+2.2}_{-2.0}\\,{\\rm yr}^{-1}$; arXiv:2610.40053 presented the detection of the highest-energy cosmic neutrino candidate KM3-230213A ($E_\\nu \\sim 220\\,{\\rm PeV}$) by KM3NeT/ARCA, constraining cosmogenic neutrino production and transient flaring models; and arXiv:2610.35675 detailed the flight performance of PUEO, demonstrating ultra-sensitive interferometric phased-array triggering down to ${\\rm SNR}=1.4$ for $\\gtrsim 1\\,{\\rm EeV}$ Askaryan neutrino monitoring.",
+      "statistics": {
+        "total_analyzed": 348,
+        "must_read_count": 13,
+        "worth_knowing_count": 99,
+        "skip_count": 236
+      },
+      "top_picks_count": 23,
+      "days": [
+        {
+          "date": "2026-10-29",
+          "weekday": "Thu",
+          "week_id": "2026-W44",
+          "batch_id": "announcement-2026-10-29",
+          "total_papers": 81,
+          "analyzed_count": 81,
+          "must_read_count": 3,
+          "worth_knowing_count": 21,
+          "skip_count": 57,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Black Hole Spin Evolution in Magnetized Accretion Flows\" and 23 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2610.38673",
+              "priority": "must_read",
+              "title": "Black Hole Spin Evolution in Magnetized Accretion Flows",
+              "reason": "This paper presents the first systematic study of black hole spin evolution across the continuous transition from weakly magnetized (SANE) to magnetically arrested disks (MAD) using 3D GRMHD simulations with live spacetime updates, providing an analytical subgrid prescription for spin-up/spin-down equilibria in relativistic jets and compact accretors."
+            },
+            {
+              "arxiv_id": "2610.39240",
+              "priority": "must_read",
+              "title": "A universal relation predicts the observed reversal of a supernova chirp",
+              "reason": "The paper develops a universal scaling relation linking the modulation chirp rate to the supernova dimming rate for magnetar-disk engines and confirms its predicted chirp reversal (antichirp) in the superluminous supernova SN 2024afav, providing direct evidence for magnetar-driven advective thick disks."
+            },
+            {
+              "arxiv_id": "2610.40053",
+              "priority": "must_read",
+              "title": "KM3-230213A: The Highest-Energy Cosmic Neutrino",
+              "reason": "KM3-230213A is the highest-energy cosmic neutrino recorded to date ($E_\\mu = 120^{+110}_{-60}\\,\\mathrm{PeV}$, median parent neutrino energy $\\sim 220\\,\\mathrm{PeV}$), establishing multi-PeV/EeV detection capabilities and setting crucial multi-messenger constraints on AGN/GRB hadronic models, cosmogenic neutrino production, and BSM physics."
+            }
+          ],
+          "data_file": "daily/2026-10-29.json"
+        },
+        {
+          "date": "2026-10-28",
+          "weekday": "Wed",
+          "week_id": "2026-W44",
+          "batch_id": "announcement-2026-10-28",
+          "total_papers": 31,
+          "analyzed_count": 31,
+          "must_read_count": 1,
+          "worth_knowing_count": 8,
+          "skip_count": 22,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Thinner Disks Struggle to Launch Jets: GRMHD Simulations of Magnetic Field Generation and Transport\" and 8 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2610.37758",
+              "priority": "must_read",
+              "title": "Thinner Disks Struggle to Launch Jets: GRMHD Simulations of Magnetic Field Generation and Transport",
+              "reason": "This work directly addresses the physical mechanism of magnetic flux generation, transport, and relativistic jet launching in black hole accretion systems across varying disk thicknesses ($h/r=0.1$--$0.3$) using 3D GRMHD simulations, providing crucial scaling relations for MAD formation timescales and jet power relevant to GRBs, TDEs, and high-energy transients."
+            }
+          ],
+          "data_file": "daily/2026-10-28.json"
+        },
+        {
+          "date": "2026-10-27",
+          "weekday": "Tue",
+          "week_id": "2026-W44",
+          "batch_id": "announcement-2026-10-27",
+          "total_papers": 85,
+          "analyzed_count": 85,
+          "must_read_count": 2,
+          "worth_knowing_count": 25,
+          "skip_count": 58,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Discovery of a New Electron Spectrum Produced by Fast Cooling of Relativistic Electrons\" and 26 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2610.37044",
+              "priority": "must_read",
+              "title": "Discovery of a New Electron Spectrum Produced by Fast Cooling of Relativistic Electrons",
+              "reason": "The paper provides an analytical, unified fast-cooling electron spectrum $f_{\\rm U}(\\gamma_e, t) = A(t) \\gamma_e^{-2} [1 + \\gamma_0(t)/\\gamma_e]^{-\\beta}$ for non-steady relativistic jet systems (GRBs, blazars), solving the long-standing discrepancy from the standard steady-state $\\gamma_e^{-2}$ distribution below $\\gamma_m$."
+            },
+            {
+              "arxiv_id": "2610.37214",
+              "priority": "must_read",
+              "title": "Coherent Radio Emission from Flux Rope Mergers in 3D Relativistic Reconnection",
+              "reason": "This work presents 3D PIC simulations of coherent radio emission from flux rope mergers in relativistic reconnection with outflow boundary conditions and guide fields, directly testing FRB and pulsar emission engine models."
+            }
+          ],
+          "data_file": "daily/2026-10-27.json"
+        },
+        {
+          "date": "2026-10-26",
+          "weekday": "Mon",
+          "week_id": "2026-W44",
+          "batch_id": "announcement-2026-10-26",
+          "total_papers": 103,
+          "analyzed_count": 103,
+          "must_read_count": 5,
+          "worth_knowing_count": 34,
+          "skip_count": 64,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《EP241021a as An Off-nuclear Month-duration Transient in a Dwarf Starburst Galaxy》等 39 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.34217",
+              "priority": "must_read",
+              "title": "EP241021a as An Off-nuclear Month-duration Transient in a Dwarf Starburst Galaxy",
+              "reason": "This paper presents critical deep HST and Gemini-N follow-up of the peculiar fast X-ray transient EP241021a, uncovering a sharp synchronous optical/X-ray drop at $\\sim 47\\ \\mathrm{d}$ and an off-nuclear location ($0.95 \\pm 0.13\\ \\mathrm{kpc}$) in a dwarf starburst galaxy, which directly constrains relativistic jet shut-off and long-duration non-SMBH tidal disruption engines."
+            },
+            {
+              "arxiv_id": "2610.34810",
+              "priority": "must_read",
+              "title": "EP251129a: A Fast X-ray Transient with Two X-Ray Plateaus and Its Off-axis Afterglow",
+              "reason": "The paper presents multi-wavelength observations and detailed theoretical modeling of EP251129a, an extragalactic fast X-ray transient (EFXT) exhibiting a unique double X-ray plateau, an off-axis afterglow, and evidence for a millisecond magnetar collapsing into a black hole with fallback energy injection."
+            },
+            {
+              "arxiv_id": "2610.35539",
+              "priority": "must_read",
+              "title": "An Intermediate Mass Stripped Star in a 4.2-hour Orbit around a Compact Object",
+              "reason": "This paper presents the discovery and characterization of DGL-3, an ultra-short-period ($P \\approx 4.2\\text{ h}$) binary in the SMC hosting an intermediate-mass stripped star and an unseen compact companion ($M_2 \\approx 1.58\\,M_\\odot$), providing direct observational evidence of an immediate progenitor to a merging double neutron star system."
+            },
+            {
+              "arxiv_id": "2610.35619",
+              "priority": "must_read",
+              "title": "Indication of Electron Antineutrinos from the Diffuse Supernova Neutrino Background",
+              "reason": "This work presents an observational indication of electron antineutrinos from the Diffuse Supernova Neutrino Background (DSNB) with Super-Kamiokande, yielding a 2.6 sigma tension with the null hypothesis and critical constraints on core-collapse supernova physics."
+            },
+            {
+              "arxiv_id": "2610.35675",
+              "priority": "must_read",
+              "title": "The design and flight of the Payload for Ultrahigh Energy Observations (PUEO)",
+              "reason": "This paper presents the complete instrument architecture, flight performance, and calibration of PUEO, a premier balloon-borne experiment targeting ultrahigh-energy neutrinos ($E \\gtrsim 1\\text{ EeV}$) and cosmic rays via Askaryan radio impulses and EAS radio emission."
+            }
+          ],
+          "data_file": "daily/2026-10-26.json"
+        },
+        {
+          "date": "2026-10-25",
+          "weekday": "Sun",
+          "week_id": "2026-W44",
+          "batch_id": "announcement-2026-10-25",
+          "total_papers": 48,
+          "analyzed_count": 48,
+          "must_read_count": 2,
+          "worth_knowing_count": 11,
+          "skip_count": 35,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Collapsars Are Not Heavy $r$-Process Factories》等 13 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.31758",
+              "priority": "must_read",
+              "title": "Collapsars Are Not Heavy $r$-Process Factories",
+              "reason": "文章直面高能瞬变与超新星中心引擎核心争议，利用解析极值与观测能量标度，证明长 GRB 驱动喷流所需的磁应力与合成重 $r$-过程所需的盘内中子化条件存在根本动力学冲突，从物理上排除了坍缩星盘风作为重 $r$-过程主要来源的假设。"
+            },
+            {
+              "arxiv_id": "2610.32861",
+              "priority": "must_read",
+              "title": "GRB 260924A: Extreme Energetics, Bright GeV Emission, and Exceptional X-ray and Optical Luminosity",
+              "reason": "该文详细报道并建模了极端明亮伽马暴 GRB 260924A，其红移高达 $z=3.51$，各向同性等效伽马射线释放能量 $E_{\\gamma,\\mathrm{iso}} \\simeq 9.79\\times 10^{54}\\,\\mathrm{erg}$，与 GRB 221009A 相当；Fermi/LAT 探测到最高达 $43.31\\,\\mathrm{GeV}$ 的光子。论文建立了包含前向激波同步辐射与正/反向激波同步自康普顿（SSC）过程的分层介质余辉模型，对相对论激波微观物理参数与极端能量引擎提供了重要约束。"
+            }
+          ],
+          "data_file": "daily/2026-10-25.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W44.json"
+    },
+    {
+      "week_id": "2026-W43",
+      "title": "每周学术脉络 · 2026-W43",
+      "date_range": "2026-10-19 ~ 2026-10-25",
+      "has_weekly_summary": true,
+      "executive_summary": "本周高能天体物理与瞬变爆发研究在“前身星演化与坍缩 -> 中心引擎磁流体与辐射动力学 -> 抛射物相互作用与多波段观测印证”这一因果链条上取得了多项定量化突破：\n- **磁星磁层耗散与FRB起源**：arXiv:2610.22653v1 论证了扭缠磁通管在非均匀电阻下的相对论磁重联机制，阐明占截面仅 $0.1\\%\\sim 3\\%$ 的电荷匮乏区贡献了 $20\\%\\sim 55\\%$ 的欧姆耗散并能驱动巨耀斑重子抛射；arXiv:2610.27311v1 基于重复 FRB 的色散量年变率导出了中央致密天体的最小空间运动速度下限达 $20\\text{--}2800\\,{\\rm km\\,s^{-1}}$，强力支持年轻高速磁星图景；arXiv:2610.27489v1 利用 FRB 20240114A 伴随持续射电源的月度光变，首次拟合得到注入电子洛伦兹因子 $\\gamma_{\\rm b}\\sim 2\\times 10^2$ 与射电辐射效率 $\\eta_{\\rm r}\\sim 10^{-5}\\text{--}10^{-4}$，约束了磁星风云与超活跃相的物理边界。\n- **致密吸积与强引力场爆发**：arXiv:2610.24849v1 开展了 3D 辐射 MHD 模拟，揭示 TDE 恒星碎屑撞击预存 AGN 盘导致南极磁通量暴增 33 倍，激发出高达 $L_{\\rm BZ}\\sim 3\\times 10^{42}\\,{\\rm erg\\,s^{-1}}$ 的相对论喷流并形成显著的双极不对称性；arXiv:2610.28734v1 对爱因斯坦探针（EP）72 例快速 X 射线暂现源进行伽马射线对应体系统搜寻，限定 68% 的无伽马对应源初始洛伦兹因子 $\\Gamma_0 \\lesssim 100$，指示其偏离经典高能 GRB 轴向外流。\n- **超新星激波动力学与前身星极限**：arXiv:2610.29226v1 构建了非 LTE 正激波与 LTE 反激波的双激波辐射模型，成功解释了 EP260321a 呈现的软 X 射线暴发与早期光学发射时延；arXiv:2610.27312v1 通过极化与星云谱观测，将超亮超新星 SN 2023iop 归因于 $190\\,M_\\odot$ 的富氢对不稳定超新星（PISN）或深埋非球对称 CSM 相互作用。\n- **相对论双星系统与演化基准**：arXiv:2610.29838v1 利用 FAST 测时发现了目前已知偏心率最高（$e=0.992387$）的近侧向双中子星系统 PSR J0653+0443，通过近星点进动精准测定中子星质量并给出 Case BB 转移与核塌缩反冲的坚实演化约束。\n> 🎯 **筛选边界**：本周重点聚焦相对论磁流体破缺、极端超新星辐射转移、致密喷流激波以及极端相对论双星动力学，严格剔除缺乏高能物理因果机制的常规星系与低能段巡天编目。所有物理参数均以标准 LaTeX 公式呈现。",
+      "statistics": {
+        "total_analyzed": 320,
+        "must_read_count": 8,
+        "worth_knowing_count": 90,
+        "skip_count": 222
+      },
+      "top_picks_count": 18,
+      "days": [
+        {
+          "date": "2026-10-22",
+          "weekday": "Thu",
+          "week_id": "2026-W43",
+          "batch_id": "announcement-2026-10-22",
+          "total_papers": 73,
+          "analyzed_count": 73,
+          "must_read_count": 1,
+          "worth_knowing_count": 24,
+          "skip_count": 48,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters》等 25 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.31365",
+              "priority": "must_read",
+              "title": "FRB 20210601A: Extreme Temporal Clustering in a Repeating Fast Radio Burst Source as Evidence for a Hidden Class of Episodic Repeaters",
+              "reason": "文章报告了 CHIME/FRB 发现的具有迄今最高瞬时暴发率的极端聚集重复源 FRB 20210601A，在仅 106.5 s 内暴发 9 次（主瓣归一化 $\\gtrsim 21$ 次）且长期跨年静默（$>320\\text{ hr}$ 曝光），为联系非重复暴与重复暴的阵发机制及磁星风暴模型提供了关键观测约束。"
+            }
+          ],
+          "data_file": "daily/2026-10-22.json"
+        },
+        {
+          "date": "2026-10-21",
+          "weekday": "Wed",
+          "week_id": "2026-W43",
+          "batch_id": "announcement-2026-10-21",
+          "total_papers": 75,
+          "analyzed_count": 75,
+          "must_read_count": 3,
+          "worth_knowing_count": 19,
+          "skip_count": 53,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《The (missing) gamma-ray counterparts to EP events》等 22 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.28734",
+              "priority": "must_read",
+              "title": "The (missing) gamma-ray counterparts to EP events",
+              "reason": "系统性分析了爱因斯坦探针（EP/WXT）首年72例河外快速X射线暂现源（FXTs）的高能（keV–GeV）伽马射线辐射特征，联合Fermi/GBM与LAT建立了严格的能谱与光度限制，直接回答了FXT是传统GRB的低能延伸、离轴观测喷流还是超新星激波破越（SBO）的核心物理疑问，契合相对论喷流与高能暂现源中心引擎研究。"
+            },
+            {
+              "arxiv_id": "2610.29226",
+              "priority": "must_read",
+              "title": "Double-Shock Radiation in Supernova Wind Breakout and EP260321a",
+              "reason": "文章系统构建了超新星（SN）抛射物与光学厚致密周星介质（CSM）相互作用的双激波（前向激波 FS 与反向激波 RS）辐射介导激波破越（SBO）模型，并成功应用于解释爱因斯坦探针（EP）新近探测到的软 X 射线暂现源 EP260321a，高度契合本组关于激波破越、周星介质相互作用及早期高能瞬变源观测的研究方向。"
+            },
+            {
+              "arxiv_id": "2610.29838",
+              "priority": "must_read",
+              "title": "PSR J0653+0443: An Eclipsing Millisecond Pulsar in an Extremely Eccentric Double Neutron Star System",
+              "reason": "该工作利用 FAST 发现并测时监测了迄今偏心率最高（$e = 0.99238692$）的银河系双中子星（DNS）系统 PSR J0653+0443，观测到由于近侧向轨道几何引发的伴星磁层掩食效应，精确测量后开普勒参数并限制了双星质量与非相对论进动率，对超新星反冲速度机制、双星演化通道以及极端偏心引力波暴源提供了关键物理基准。"
+            }
+          ],
+          "data_file": "daily/2026-10-21.json"
+        },
+        {
+          "date": "2026-10-20",
+          "weekday": "Tue",
+          "week_id": "2026-W43",
+          "batch_id": "announcement-2026-10-20",
+          "total_papers": 78,
+          "analyzed_count": 78,
+          "must_read_count": 3,
+          "worth_knowing_count": 23,
+          "skip_count": 52,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Source velocities of fast radio bursts constrained by their dispersion measure variations》等 26 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.27311",
+              "priority": "must_read",
+              "title": "Source velocities of fast radio bursts constrained by their dispersion measure variations",
+              "reason": "该工作直接关联 FRB 及其周围介质、致密天体中心引擎的出生反冲（natal kick）速度约束。文章建立了通过重复暴的色散量时变率 $d{\\rm DM}/dt$ 分解并约束源径向速度 $v_r$ 与横向速度 $v_t$ 的理论方法，为检验 FRB 产生通道（如年轻大质量恒星超新星坍缩产生的高速中子星/磁星）提供了直接动力学工具。"
+            },
+            {
+              "arxiv_id": "2610.27312",
+              "priority": "must_read",
+              "title": "SN 2023iop: An Extreme 1987A-like Supernova and the Death of Very Massive Stars",
+              "reason": "该工作详细分析了目前已知光度最高、演化最极端的类 SN 1987A 超新星 SN 2023iop（峰值 $M_r \\approx -20.14~\\mathrm{mag}$，全波段辐射能量 $E_{\\rm rad} \\approx 4.3 \\times 10^{50}~\\mathrm{erg}$）。其极长上升时标（$\\gtrsim 88$ 天）、巨大抛射物质量与 $^{56}\\mathrm{Ni}$ 需求（$\\approx 2.2~M_\\odot$）以及晚期证认出的稳定 $[\\mathrm{Ni\\;II}]\\,\\lambda 7378$（对应 $^{58}\\mathrm{Ni} \\approx 0.02~M_\\odot$），直接挑战了传统中微子驱动核塌缩机制，并为极高质量恒星（$\\sim 190~M_\\odot$）在贫金属环境下发生对不稳定性超新星（PISN）爆发结合星周介质（CSM）相互作用提供了罕见而关键的观测判例。"
+            },
+            {
+              "arxiv_id": "2610.27489",
+              "priority": "must_read",
+              "title": "Constraining the FRB Central Engine from Flux Variations of Persistent Radio Sources: FRB 20240114A as the First Attempt",
+              "reason": "本文高度切合课题组关于 FRB/PRS 及其周围介质、超新星中心引擎的研究方向；首次建立了利用重复暴超活跃期驱动磁星风云（MWN）同步辐射光变以反推 FRB 中心引擎物理参量（能量注入、洛伦兹因子、辐射效率及占空比）的定量建模方案，提供了关键的物理定标关系与判据。"
+            }
+          ],
+          "data_file": "daily/2026-10-20.json"
+        },
+        {
+          "date": "2026-10-19",
+          "weekday": "Mon",
+          "week_id": "2026-W43",
+          "batch_id": "announcement-2026-10-19",
+          "total_papers": 46,
+          "analyzed_count": 46,
+          "must_read_count": 1,
+          "worth_knowing_count": 9,
+          "skip_count": 36,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Tidal Disruption Events in Active Galactic Nuclei: Thermal Radiation and Jets》等 10 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.24849",
+              "priority": "must_read",
+              "title": "Tidal Disruption Events in Active Galactic Nuclei: Thermal Radiation and Jets",
+              "reason": "该工作利用三维全辐射磁流体动力学（RMHD）模拟，首次自洽研究了活动星系核（AGN）中超爱丁顿恒星碎屑流撞击磁化吸积盘的动力学、非对称热辐射以及磁通量向黑洞汇聚触发相对论喷流的过程，直接关乎致密天体超爱丁顿吸积、高能辐射及相对论喷流产生机制。"
+            }
+          ],
+          "data_file": "daily/2026-10-19.json"
+        },
+        {
+          "date": "2026-10-18",
+          "weekday": "Sun",
+          "week_id": "2026-W43",
+          "batch_id": "announcement-2026-10-18",
+          "total_papers": 57,
+          "analyzed_count": 57,
+          "must_read_count": 1,
+          "worth_knowing_count": 19,
+          "skip_count": 37,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Sparking Dynamic, Relativistic Magnetic Reconnection in a Twisted Flux Tube》等 20 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.22653",
+              "priority": "must_read",
+              "title": "Sparking Dynamic, Relativistic Magnetic Reconnection in a Twisted Flux Tube",
+              "reason": "本文深入研究了磁星磁层细长扭缠磁通管中的相对论磁重联，结合非均匀电阻率与电荷匮乏机制，对解释磁星快速射电暴（FRB）前身辐射微结构、射电瞬变及巨耀斑重子抛射机制具有关键理论指导价值。"
+            }
+          ],
+          "data_file": "daily/2026-10-18.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W43.json"
+    },
+    {
+      "week_id": "2026-W42",
+      "title": "每周学术脉络 · 2026-W42",
+      "date_range": "2026-10-12 ~ 2026-10-18",
+      "has_weekly_summary": true,
+      "executive_summary": "本周高能爆发现象研究聚焦于中心引擎吸积外流转化、多相介质能量耗散与磁层辐射微观物理的完整因果链条。\n\n- **快速射电暴与磁星磁层**：arXiv:2610.13062 (Sharma 等) 通过 34 例 FRB 宿主星系轴比与静止系过剩色散量之间显著负相关（$r_S = -0.437$）排除了对侧向星系的选择偏倚，并成功将 Macquart 关系弥散降低 $40\\%$；arXiv:2610.14581 (Gao 等) 标定磁星 X 射线爆发子结构能通量阈值幂律指数为 $\\alpha_F = 2.23\\pm 0.10$ 与等待时间幂律长尾，确立自组织临界磁重联机制；arXiv:2610.18710 (Spicer 等) 基于 CHIME Catalog 2 利用贝叶斯推断证实单发与重复爆发源呈现内禀分立子群（相对无单发模型 $\\Delta\\ln\\mathrm{BF}=114.41$）。\n- **相对论喷流与伽马射线暴**：arXiv:2610.15703 (Duan 等) 揭示 GRB 240825A 前兆软平台与硬主暴分别起源于原磁星磁偶极辐射与黑洞 BZ 回落吸积喷流，并证实宿主消光非单调时变由强辐射场大颗粒尘埃瓦解（RATD）主导；arXiv:2610.20741 (Laskar 等) 论证了次世代毫米/亚毫米波干涉阵列通过极早期自吸收拐折测量以解除喷流洛伦兹因子 $\\Gamma$ 与磁化度 $\\sigma$ 简并的理论判据；arXiv:2610.13288 (Brodbeck 等) 通过电阻 GRMHD 模拟确立了黑洞磁层与自旋轴对齐率遵循 $\\Gamma_\\chi \\propto \\eta_{\\rm m} a_*^2$ 的电阻耗散标度律。\n- **超亮超新星与周星介质相互作用**：arXiv:2610.16527 (Bricman 等) 通过宽线富氢超亮超新星近紫外超额恒定比值（$L_{\\rm ex}/L_{\\rm bol} \\approx 0.01\\text{--}0.1$）推断前身星暴前质量损失率达 $\\dot{M} \\sim 10^{-4}\\text{--}0.3\\,M_\\odot\\,\\mathrm{yr^{-1}}$，且辐射总能排除了纯中微子驱动而要求中心引擎介入；arXiv:2610.13011 (Dobie 等) 基于 ASKAP 射电无偏监测揭示 SN 2024abfo 爆炸前数百年的变率外流（$\\dot{M} \\approx 2.5\\times 10^{-5}\\,M_\\odot\\,\\mathrm{yr^{-1}}$）。\n- **致密天体动力学与极高能吸积**：arXiv:2610.17982 (Bissaldi 等) 发现 A0538-66 在 $L_{\\rm X} \\approx 1.5\\times 10^{39}\\,\\mathrm{erg\\,s^{-1}}$ 超爱丁顿吸积下存在 $v_{\\rm LOS} \\approx -0.12c$ 相对论外流并伴随脉动能谱半周期相移，提出辐射压主导漏斗盘遮挡解耦模型；arXiv:2610.18475 (Poisson 等) 基于哈密顿复双线性形式严格求解了致密星潮汐微扰的 QNM 激发振幅 $|C_\\ell/\\mathcal{N}_n| \\approx Q_n^{-1}$ 与割线波尾演化。\n\n> 🎯 **筛选边界**：本周重点聚焦高能瞬变动力学演化、极端介质耗散与致密星辐射时变，凡不具备能量释放物理约束的泛低能巡天与静态天体测光已完全排除。",
+      "statistics": {
+        "total_analyzed": 364,
+        "must_read_count": 8,
+        "worth_knowing_count": 77,
+        "skip_count": 279
+      },
+      "top_picks_count": 18,
+      "days": [
+        {
+          "date": "2026-10-15",
+          "weekday": "Thu",
+          "week_id": "2026-W42",
+          "batch_id": "announcement-2026-10-15",
+          "total_papers": 93,
+          "analyzed_count": 93,
+          "must_read_count": 1,
+          "worth_knowing_count": 17,
+          "skip_count": 75,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《mm-jets in the multi-messenger era》等 18 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.20741",
+              "priority": "must_read",
+              "title": "mm-jets in the multi-messenger era",
+              "reason": "该白皮书系统规划了下一代毫米/亚毫米波阵列（ALMA2040）在相对论喷流物理（GRB、jetted-TDE、XRB、AGN 及双中子星并合引力波对应体）中的科学前沿。毫米波段直接锁定相对论外流自吸收拐折（synchrotron turnover）频段，对解决喷流初始体洛伦兹因子 $\\Gamma$、磁化参数 $\\sigma$、早期反向激波及多信使（中微子、引力波）耗散机制至关重要，与本组关于高能瞬变天体物理、激波与中心引擎的研究高度吻合。"
+            }
+          ],
+          "data_file": "daily/2026-10-15.json"
+        },
+        {
+          "date": "2026-10-14",
+          "weekday": "Wed",
+          "week_id": "2026-W42",
+          "batch_id": "announcement-2026-10-14",
+          "total_papers": 93,
+          "analyzed_count": 93,
+          "must_read_count": 0,
+          "worth_knowing_count": 15,
+          "skip_count": 78,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Nonlinear Perturbations of Relativistic Stars》等 15 篇核心进展。",
+          "highlights": [],
+          "data_file": "daily/2026-10-14.json"
+        },
+        {
+          "date": "2026-10-13",
+          "weekday": "Tue",
+          "week_id": "2026-W42",
+          "batch_id": "announcement-2026-10-13",
+          "total_papers": 65,
+          "analyzed_count": 65,
+          "must_read_count": 3,
+          "worth_knowing_count": 18,
+          "skip_count": 44,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《A0538-66: A transient ultraluminous X-ray source with a relativistic outflow, 69ms pulsations, and anomalous optical activity》等 21 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.17982",
+              "priority": "must_read",
+              "title": "A0538-66: A transient ultraluminous X-ray source with a relativistic outflow, 69ms pulsations, and anomalous optical activity",
+              "reason": "该工作报道了大麦哲伦云著名 Be/X 射线双星 A0538-66 在沉寂约 45 年后重返超爱丁顿光度（$L_{\\rm X} \\approx 1.5\\times 10^{39}\\,\\mathrm{erg\\,s^{-1}}$）的超亮 X 射线脉冲星（ULXP）爆发。高分辨率光谱探测到速度高达 $v_{\\rm LOS} \\approx -0.12c$ 的相对论超爱丁顿外流，并确证了 $69\\,\\mathrm{ms}$ 的脉动演化以及反常的光学-X射线去耦现象，为揭示中子星超临界吸积动力学与漏斗几何遮蔽效应提供了关键观测锚点。"
+            },
+            {
+              "arxiv_id": "2610.18475",
+              "priority": "must_read",
+              "title": "Tidal Excitation of Relativistic Stars",
+              "reason": "该工作首次构建了相对论致密星在含时潮汐外力驱动下的完全因果格林函数与准正则模（QNM）正交展开理论，解决了相对论非厄米辐射系统无法使用简正模展开的基础难题，对中子星双星潮汐共振激发、引力波波形建模及动态 Love 数物理机制有重大理论价值。"
+            },
+            {
+              "arxiv_id": "2610.18710",
+              "priority": "must_read",
+              "title": "Evidence for Distinct One-Off and Repeating Subpopulations in CHIME/FRB Catalog 2",
+              "reason": "该工作利用模拟推断（SBI）框架对 CHIME/FRB Catalog 2 进行星族统计建模，首次在统计上决定性地证实了 FRB 存在独立的本质单发（truly one-off）和重复（repeating）两个子星族，并给出了重复源总数上限及体积发生率，直接关乎 FRB 起源与中心引擎的本质划分。"
+            }
+          ],
+          "data_file": "daily/2026-10-13.json"
+        },
+        {
+          "date": "2026-10-12",
+          "weekday": "Mon",
+          "week_id": "2026-W42",
+          "batch_id": "announcement-2026-10-12",
+          "total_papers": 75,
+          "analyzed_count": 75,
+          "must_read_count": 3,
+          "worth_knowing_count": 20,
+          "skip_count": 52,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Magnetar X-ray flares as elementary reconnection events in a self-organized critical magnetosphere》等 23 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.14581",
+              "priority": "must_read",
+              "title": "Magnetar X-ray flares as elementary reconnection events in a self-organized critical magnetosphere",
+              "reason": "该研究基于 Fermi/GBM 与 GECAM 对磁星 SGR J1935+2154 活跃期 789 个 X 射线耀斑（MXFs）进行时间与热力学统计，证实其具有三维分形扩散自组织临界（FD-SOC）磁层雪崩行为，为理解磁星磁层重联机制及 FRB 与高能 X 射线爆发的一对一关联机制提供了核心标度律约束。"
+            },
+            {
+              "arxiv_id": "2610.15703",
+              "priority": "must_read",
+              "title": "Revisiting the Multiwavelength Data of GRB 240825A: Implications for a Two-Stage Central Engine and a Dusty Environment",
+              "reason": "该工作深入探讨了 GRB 240825A 的两阶段中心引擎（原中子星磁偶极辐射过渡到黑洞回落吸积 BZ 喷流）演化以及时变尘埃环境与超新星关联，与中心引擎、相对论喷流和周星环境高度契合。"
+            },
+            {
+              "arxiv_id": "2610.16527",
+              "priority": "must_read",
+              "title": "Blackbody evolution and circumstellar medium properties of broad-lined H-rich superluminous supernovae",
+              "reason": "系统分析了15例宽线富氢超亮超新星（SLSNe II）的多波段SED黑体演化、近紫外超额与晚期光谱，限制了前身星质量损失率，并指出盘状非对称CSM相互作用几何（填充因子 $f \\ll 1$）与高达 $(1\\text{--}3) \\times 10^{51}\\,\\mathrm{erg}$ 的辐射能量强烈支持磁星等中心引擎机制，与本组周星介质相互作用和中心引擎研究高度契合。"
+            }
+          ],
+          "data_file": "daily/2026-10-12.json"
+        },
+        {
+          "date": "2026-10-11",
+          "weekday": "Sun",
+          "week_id": "2026-W42",
+          "batch_id": "announcement-2026-10-11",
+          "total_papers": 38,
+          "analyzed_count": 38,
+          "must_read_count": 1,
+          "worth_knowing_count": 7,
+          "skip_count": 30,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《A Relationship Between Fast Radio Burst Dispersion Measure and Host Galaxy Inclination》等 8 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.13062",
+              "priority": "must_read",
+              "title": "A Relationship Between Fast Radio Burst Dispersion Measure and Host Galaxy Inclination",
+              "reason": "该论文直接研究快速射电暴（FRB）的宿主星系色散量（$\\mathrm{DM_{host}}$）与宿主星系倾角/轴比（$q = b/a$）的关系，直接关联本组核心研究方向“FRB及其周围环境”与“色散测量”。研究不仅检验了侧向宿主星系的观测选择偏倚，为FRB起源于星系盘（支持年轻磁星/CCSNe中心引擎假说）提供几何证据，还将Macquart关系的均方根误差降低了40%，对FRB宇宙学和宿主环境建模具有重要价值。"
+            }
+          ],
+          "data_file": "daily/2026-10-11.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W42.json"
+    },
+    {
+      "week_id": "2026-W41",
+      "title": "每周学术脉络 · 2026-W41",
+      "date_range": "2026-10-05 ~ 2026-10-11",
+      "has_weekly_summary": true,
+      "executive_summary": "本周高能天体物理聚焦于“致密天体中心引擎能量注入—激波破越与外流多波段辐射—相对论粒子加速”全链条的动力学与观测印证。\n\n- **中央引擎与极端瞬变**：arXiv:2610.12359 (Dai et al.) 论证双中子星并合后早期星云处于饱和正负对级联主导的深光学厚状态（$\\tau_{\\rm n} \\sim 10^3$），极区漏斗中的相对论对流外流主导了饱和 Wien 火球（$kT \\sim 10\\text{--}100\\,\\mathrm{keV}$）的准热泄漏，成功重现了短 GRB 延展辐射与 X 射线平台期的非热/准热演化特征；arXiv:2610.02889 (Chen et al.) 针对双阶段超长爆发 GRB 220627A（$E_{\\rm iso} = (1.56\\pm0.14)\\times10^{54}\\,\\mathrm{erg}$），通过时变谱分析揭示其低能指数由 slow-cooling 向 fast-cooling 演化，并结合静默间隔与潜在热成分指出其前身星倾向于蓝超巨星（BSG）坍缩星而非单纯磁星回落。\n- **激波动力学与周星介质相互作用**：arXiv:2610.04367 (Gao et al.) 结合爱因斯坦探针（EP）对快速 X 射线暂现源 EP260321a 的观测，利用 Monte Carlo 光子输运模拟表明该事件源自剥离包层超新星激波在致密延伸 CSM 壳层（$R_{\\rm in} \\sim 160R_\\odot$，$R_{\\rm out} \\sim 612R_\\odot$，$M_{\\rm csm} \\sim 5\\times10^{-4}M_\\odot$）内的辐射扩散破越，排除了传统裸 WR 星极短破越模型的解释；arXiv:2610.02988 (Mooley et al.) 利用 VLBI 测量 GRB 221009A 射电余辉角尺寸膨胀率（$s \\propto t^{0.52}$），发现基于标准均匀前向激波的现有理论模型均无法自洽复现晚期角尺寸与光变曲线，向标准喷流演化范式提出关键挑战。\n- **微类星体粒子加速与超高能辐射起源**：arXiv:2610.02962 (Zhang et al.) 与 arXiv:2610.02966 (Safi-Harb et al.) 联合 EP-FXT 与 XMM-Newton 空间分辨观测，确认微类星体 PeVatron 候选体 V4641 Sgr 沿喷流轴存在数十秒差距量级的弥散 X 射线结（n1、s1），其非热同步拟合给出微高斯量级磁场（$B \\sim 1.3\\text{--}5\\,\\mu\\mathrm{G}$），直接约束了极高能电子在对流与 Bohm 扩散极限下的多波段输运物理。\n\n> 🎯 **筛选边界**：本周重点聚焦具备中心引擎能量注入、激波辐射转移定量求解或多信使观测约束的爆发现象工作，已严格排除低能段常规测光普查及缺乏物理自洽建模的巡天统计报告。",
+      "statistics": {
+        "total_analyzed": 240,
+        "must_read_count": 6,
+        "worth_knowing_count": 34,
+        "skip_count": 200
+      },
+      "top_picks_count": 16,
+      "days": [
+        {
+          "date": "2026-10-08",
+          "weekday": "Thu",
+          "week_id": "2026-W41",
+          "batch_id": "announcement-2026-10-08",
+          "total_papers": 72,
+          "analyzed_count": 72,
+          "must_read_count": 1,
+          "worth_knowing_count": 12,
+          "skip_count": 59,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Funnel Leakage of the Wien Fireball in the Early Nebula after a Binary Neutron Star Merger》等 13 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.12359",
+              "priority": "must_read",
+              "title": "Funnel Leakage of the Wien Fireball in the Early Nebula after a Binary Neutron Star Merger",
+              "reason": "本文建立了双中子星并合后新生毫秒磁星驱动早期星云火球在极区漏斗（polar funnel）中泄漏的解析与数值演化模型，完美连接了短 GRB 早期 X 射线延展辐射/平台期（准热 Wien 谱向非热谱转变）与千新星中心引擎供能过程，为高能瞬变源平台期辐射起源提供了核心动力学与辐射传输理论。"
+            }
+          ],
+          "data_file": "daily/2026-10-08.json"
+        },
+        {
+          "date": "2026-10-07",
+          "weekday": "Wed",
+          "week_id": "2026-W41",
+          "batch_id": "announcement-2026-10-07",
+          "total_papers": 46,
+          "analyzed_count": 46,
+          "must_read_count": 0,
+          "worth_knowing_count": 1,
+          "skip_count": 45,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Can LISA See Inside the Little Red Dots?》。",
+          "highlights": [],
+          "data_file": "daily/2026-10-07.json"
+        },
+        {
+          "date": "2026-10-06",
+          "weekday": "Tue",
+          "week_id": "2026-W41",
+          "batch_id": "announcement-2026-10-06",
+          "total_papers": 50,
+          "analyzed_count": 50,
+          "must_read_count": 0,
+          "worth_knowing_count": 3,
+          "skip_count": 47,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Magnus: neutrino oscillation probabilities for any Hermitian Hamiltonian, any number of flavors, and any matter profile》等 3 篇核心进展。",
+          "highlights": [],
+          "data_file": "daily/2026-10-06.json"
+        },
+        {
+          "date": "2026-10-05",
+          "weekday": "Mon",
+          "week_id": "2026-W41",
+          "batch_id": "announcement-2026-10-05",
+          "total_papers": 35,
+          "analyzed_count": 35,
+          "must_read_count": 1,
+          "worth_knowing_count": 10,
+          "skip_count": 24,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Fast X-ray Transient EP260321a: Shock Breakout through an Extended Circumstellar Matter》等 11 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.04367",
+              "priority": "must_read",
+              "title": "Fast X-ray Transient EP260321a: Shock Breakout through an Extended Circumstellar Matter",
+              "reason": "直接涉及研究组关注的激波破越与周星介质相互作用：以扩展 CSM 内的破越及未激波 CSM 中的光子扩散解释 EP260321a 的软 X 射线时标与温度，并给出爆炸前数日质量损失的模型依赖约束。其研究价值在于可检验的机制区分和 CSM 定量反演，而非是否构成突破。"
+            }
+          ],
+          "data_file": "daily/2026-10-05.json"
+        },
+        {
+          "date": "2026-10-04",
+          "weekday": "Sun",
+          "week_id": "2026-W41",
+          "batch_id": "announcement-2026-10-04",
+          "total_papers": 37,
+          "analyzed_count": 37,
+          "must_read_count": 4,
+          "worth_knowing_count": 8,
+          "skip_count": 25,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Study of the Ultra-Long GRB 220627A: Exploring a Possible Blue Supergiant Collapsar Origin》等 12 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.02889",
+              "priority": "must_read",
+              "title": "Study of the Ultra-Long GRB 220627A: Exploring a Possible Blue Supergiant Collapsar Origin",
+              "reason": "与长寿命中心引擎、相对论喷流内部耗散和喷流—茧热辐射直接相关。双阶段GBM/LAT观测可用于检验蓝超巨星坍缩与磁星引擎的简并，并约束高能辐射机制；研究价值在于联合时域、谱演化及能量预算的检验，而非已经唯一确定前身星。"
+            },
+            {
+              "arxiv_id": "2610.02962",
+              "priority": "must_read",
+              "title": "Candidate X-ray Counterparts of Ultra-High-Energy Emission of the Galactic Microquasar V4641 Sgr Revealed by Einstein Probe",
+              "reason": "直接关联研究组的相对论喷流、致密天体高能观测及超高能粒子输运方向。本文提供微类星体 V4641 Sgr 周围候选弥散 X 射线对应体，并利用 X 射线与伽马射线联合建模限制磁场、电子冷却和传播条件。其研究效用在于检验轻子解释与中心源注入假设，而非已经确立超高能辐射起源。"
+            },
+            {
+              "arxiv_id": "2610.02966",
+              "priority": "must_read",
+              "title": "XMM-Newton Resolves Parsec-scale X-ray Jets in the PeVatron Microquasar V4641 Sgr",
+              "reason": "与研究组的相对论喷流、致密天体高能观测及粒子加速方向直接相关。论文将V4641 Sgr的延展X射线结构与TeV辐射区联系起来，利用谱形、空间尺度和宽带建模约束非热辐射、局部磁场及粒子输运；即使结构起源尚未确定，这些观测和限制也具有研究效用。"
+            },
+            {
+              "arxiv_id": "2610.02988",
+              "priority": "must_read",
+              "title": "Comparing the size evolution of GRB 221009A with afterglow models",
+              "reason": "直接关联相对论喷流动力学、周围介质及余辉辐射机制。论文以VLBI角尺寸提供独立于光变和能谱的模型检验，约束喷流能量与环境密度的组合，并揭示能够复现的既有余辉模型与尺寸观测之间的张力，适合用于检验喷流结构、侧向膨胀和射电辐射来源假设。"
+            }
+          ],
+          "data_file": "daily/2026-10-04.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W41.json"
+    },
+    {
+      "week_id": "2026-W40",
+      "title": "每周学术脉络 · 2026-W40",
+      "date_range": "2026-09-28 ~ 2026-10-04",
+      "has_weekly_summary": true,
+      "executive_summary": "本周重点工作沿着**“爆发前环境—能量注入与外流—辐射及多信使观测—物理反演”**因果链条展开：\n\n- **⚡ 快速射电暴与磁星环境 (FRB & Magnetars)**：Beniamini & Kumar (arXiv:2609.31842) 基于一维透镜模型提出由重复爆发时延与放大率检验等离子体焦散；Nishiura 等 (arXiv:2609.36114) 探索磁星极区火球受激康普顿上散射驱动相干辐射；CHIME/FRB (arXiv:2609.38344) 则通过 Outriggers 甚长基线给出了毫角秒级天体测量定位。\n- **💥 超新星与周星环境 (SNe & CSM)**：Géron 等 (arXiv:2609.31844) 通过 ATLAS 8年巡天对 SN 2024ggi 施加爆前爆发式失质量上限；Sand 等 (arXiv:2609.38304) 模拟评估了高频深时域巡天捕获先兆爆发的统计探测效能；Mocak 等 (arXiv:2610.01239) 开展三维流体动力学模拟揭示同位素对流层对传统一维扩散处方的挑战。\n- **🔭 伽马暴与相对论喷流 (GRBs & Jets)**：Schroeder 等 (arXiv:2610.00508) 依据 GRB 250419A 宽波段余辉排除脏火球并限定初始洛伦兹因子 $\\Gamma_0\\gtrsim100$；Du 等 (arXiv:2610.01061) 基于时间分辨谱分析探讨热辐射成分；Cao 等 (arXiv:2609.35994) 通过分层贝叶斯推断约束了本地短暴真实发生率与并合时延分布。\n- **🌟 潮汐瓦解、千新星与引力波背景 (TDEs, Kilonovae & SGWB)**：Mukhopadhyay 等 (arXiv:2610.00965) 提出红外 TDE 强冷却可驱动高效 $pp$ 相互作用产生高能中微子；Sfaradi 等 (arXiv:2609.35998) 首次在核外 TDE 2023mfm 检出近千天迟发光学薄射电外流；Rahmouni 等 (arXiv:2609.38682) 针对 GW170817 晚期近红外谱重元素丰度给出了定量反演；De Luca 等 (arXiv:2609.36005) 基于塌缩星盘碎裂模型约束了亚太阳质量致密星对随机引力波背景的贡献。\n\n> 🎯 **筛选边界**：相关性按课题组爆发现象主线严选；AGN 长期喷流演化及纯仪器工程标定工作虽具参考价值，不纳入核心爆发现象研判推荐。",
+      "statistics": {
+        "total_analyzed": 189,
+        "must_read_count": 24,
+        "worth_knowing_count": 40,
+        "skip_count": 125
+      },
+      "top_picks_count": 8,
+      "days": [
+        {
+          "date": "2026-10-01",
+          "weekday": "Thu",
+          "week_id": "2026-W40",
+          "batch_id": "announcement-2026-10-01",
+          "total_papers": 34,
+          "analyzed_count": 34,
+          "must_read_count": 7,
+          "worth_knowing_count": 10,
+          "skip_count": 17,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Three New Likely Spider Millisecond Pulsar Binaries and Optical Kinematic Tracers of Intrabinary Shocks》等 17 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2610.00455",
+              "priority": "must_read",
+              "title": "Three New Likely Spider Millisecond Pulsar Binaries and Optical Kinematic Tracers of Intrabinary Shocks",
+              "reason": "论文直接研究毫秒脉冲星双星、双星内激波及其光学运动学示踪，并结合伽马射线、X射线和光谱观测，对致密天体周围环境与激波诊断具有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2610.00508",
+              "priority": "must_read",
+              "title": "X-ray Through Radio Observations and Modeling of the Soft X-ray Flash GRB 250419A",
+              "reason": "与研究组的相对论喷流、高能瞬变多波段观测及浅衰减阶段的物理解释直接相关。论文利用软X射线闪的射电至X射线余辉检验低洛伦兹因子脏火球、偏轴喷流与能量注入解释；射电洛伦兹因子约束及仍未消除的模型简并，均可用于检验喷流研究假设，研究价值不依赖于是否具有突破性。"
+            },
+            {
+              "arxiv_id": "2610.00632",
+              "priority": "must_read",
+              "title": "AT2018hyz: Predictions for a Sky Projection from a Delayed Off-Axis Jet",
+              "reason": "论文直接研究 AT2018hyz 晚期射电增亮，涉及延迟相对论喷流、离轴观测、喷流与星际介质相互作用、余辉光变及未来 VLBI 可检验预言，与研究方向高度相关。"
+            },
+            {
+              "arxiv_id": "2610.00699",
+              "priority": "must_read",
+              "title": "Coexistence of strange quark stars and neutron stars: metastability and nucleation in proto-neutron stars",
+              "reason": "论文直接研究原中子星中的奇异夸克物质热成核、NS-QS转化条件及转化后可能的中微子、引力波和GRB信号，与超新星中心引擎、致密天体高能观测和状态方程约束高度相关。"
+            },
+            {
+              "arxiv_id": "2610.00965",
+              "priority": "must_read",
+              "title": "High-energy neutrinos from shocked circumnuclear material around optically-bright and infrared-only tidal disruption events",
+              "reason": "论文直接研究非喷流TDE外流与核周介质相互作用、激波冷却与压缩、宇宙线加速、pp相互作用及高能中微子产生，并给出弥散中微子通量和未来探测器堆叠搜索预期，与研究组关注的激波—周介质相互作用、致密环境和中微子观测高度相关。"
+            },
+            {
+              "arxiv_id": "2610.01061",
+              "priority": "must_read",
+              "title": "Eight Gamma-Ray Bursts Observed with the Fermi Gamma-ray Burst Monitor: Significant Quasi-Thermal Components and Conditional Jet Constraints",
+              "reason": "与研究组的相对论喷流、GRB中心引擎及辐射机制方向直接相关。其主要研究效用在于区分谱成分的统计偏好、模型内的热通量占比和光球起源识别，并展示喷流初始热份额与磁化度对发射半径、效率及谱分解假设的敏感性。适合用于审查由准热谱反演喷流组成的可靠性，而不是作为统一喷流类别或唯一辐射机制的确证。"
+            },
+            {
+              "arxiv_id": "2610.01239",
+              "priority": "must_read",
+              "title": "Structure of Convective-Reactive Zone in a Supernova Progenitor",
+              "reason": "论文直接研究超新星前身星氧—氖壳层合并中的对流、核燃烧、湍流输运及反应分层，与超新星中心引擎前身结构、激波破越前的周星环境和恒星演化建模高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-10-01.json"
+        },
+        {
+          "date": "2026-09-30",
+          "weekday": "Wed",
+          "week_id": "2026-W40",
+          "batch_id": "announcement-2026-09-30",
+          "total_papers": 29,
+          "analyzed_count": 29,
+          "must_read_count": 4,
+          "worth_knowing_count": 6,
+          "skip_count": 19,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Nearby Supernova Science in the Era of High Cadence, Deep Time Domain Surveys》等 10 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.38304",
+              "priority": "must_read",
+              "title": "Nearby Supernova Science in the Era of High Cadence, Deep Time Domain Surveys",
+              "reason": "与研究组的激波破越、周星介质相互作用、爆前失质量、早期光电离及平台期几何研究直接相关。其主要效用是将早期超新星诊断与巡天深度、采样频率、快速光谱和基础设施要求联系起来，为样本建设与观测方案提供规划依据；不是新的爆炸机制实测验证。"
+            },
+            {
+              "arxiv_id": "2609.38341",
+              "priority": "must_read",
+              "title": "HESS J1507-622: A Plausible Young Galactic Kilonova Remnant",
+              "reason": "与致密天体高能观测、遗迹激波粒子加速及中微子方向有实质联系。论文提出将一个缺少可信低能对应体的银河系扩展伽马射线源解释为年轻千新星遗迹，并给出年龄、距离及多波段检验途径。研究效用在于提供可检验的候选源模型和参数约束，而非已经确认其千新星起源。"
+            },
+            {
+              "arxiv_id": "2609.38344",
+              "priority": "must_read",
+              "title": "VLBI Astrometric Procedure and Performance with CHIME/FRB Outriggers",
+              "reason": "与FRB宿主关联、局部环境及磁离子介质研究直接相关：本文提供一次性FRB精密定位的实现方法、校准策略和误差检验，是构建可解析宿主内部环境样本的方法基础。研究效用在于定位流程与可信区间的可靠性，而非直接给出FRB起源或环境的物理结论。"
+            },
+            {
+              "arxiv_id": "2609.38682",
+              "priority": "must_read",
+              "title": "New Constraints on $r$-process Nucleosynthesis in Neutron Star Mergers from GW170817 Late-Phase Spectra",
+              "reason": "论文直接研究中子星并合事件GW170817对应千新星AT2017gfo的晚期光谱，并给出r过程元素丰度和未检出元素的定量约束，与中子星并合、r过程核合成及光谱诊断方向高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-30.json"
+        },
+        {
+          "date": "2026-09-29",
+          "weekday": "Tue",
+          "week_id": "2026-W40",
+          "batch_id": "announcement-2026-09-29",
+          "total_papers": 47,
+          "analyzed_count": 47,
+          "must_read_count": 5,
+          "worth_knowing_count": 9,
+          "skip_count": 33,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Discovery of the Infrared Counterpart of the Rapid Burster with JWST》等 14 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.35956",
+              "priority": "must_read",
+              "title": "Discovery of the Infrared Counterpart of the Rapid Burster with JWST",
+              "reason": "Rapid Burster 是同时出现 I 型和 II 型 X 射线暴的中子星；本文定位其红外对应体，并给出活动期光变及供体限制，直接服务于致密天体高能观测和吸积物理研究。其红外耀发尚不能与具体 X 射线暴对应。"
+            },
+            {
+              "arxiv_id": "2609.35980",
+              "priority": "must_read",
+              "title": "The long period radio transient ASKAP J1448-68 is a cataclysmic variable",
+              "reason": "论文直接研究长周期射电暂现源 ASKAP J1448–68，将其与白矮星吸积双星、激变变星及射电周期起源联系起来；其结果可用于长周期射电暂现源和致密双星环境研究。"
+            },
+            {
+              "arxiv_id": "2609.35994",
+              "priority": "must_read",
+              "title": "Hierarchical Bayesian Inference on the intrinsic event rate of Type I gamma-ray bursts from the {\\it Fermi}/GBM catalogue",
+              "reason": "与研究组的相对论喷流、致密天体高能观测及并合种群研究直接相关。论文同时推断结构化喷流参数、光度分布和本征事件率，并讨论选择效应、缺失红移和样本污染如何影响结论；其分层贝叶斯方法和系统误差分析具有研究效用，不依赖结果是否构成突破。全部11段输入均已阅读；此判断不表示图像、图表、附加数据或二进制文件已经过视觉检查。"
+            },
+            {
+              "arxiv_id": "2609.36005",
+              "priority": "must_read",
+              "title": "Stochastic gravitational-wave background from subsolar neutron stars in collapsar disks",
+              "reason": "与超新星中心引擎及致密天体高能观测方向有实质联系：论文把塌缩星吸积盘碎裂、亚太阳质量中子星形成与可检验的引力波信号联系起来，并利用当前背景非探测限制发生此类并合的塌缩星比例。研究效用尤其在于区分现有数据的真实约束、依赖专用搜索的潜在灵敏度，以及受致密双星前景影响的下一代探测器预报；不应将这些预报统一理解为已获得的限制。"
+            },
+            {
+              "arxiv_id": "2609.36114",
+              "priority": "must_read",
+              "title": "Fast Radio Bursts from Induced Upscattering. I. Magnetar Polar Fireballs",
+              "reason": "直接研究FRB相干辐射的磁星起源，连接X射线爆发、相对论电子–正电子外流、受激散射及射电可观测性质，与研究组的FRB和致密天体高能方向高度相关。研究效用在于提供可检验的光度、带宽及能量预算关系，并明确额外对加载、加热和传播逃逸等关键缺口；推荐精读不代表这些物理条件已经得到验证。"
+            }
+          ],
+          "data_file": "daily/2026-09-29.json"
+        },
+        {
+          "date": "2026-09-28",
+          "weekday": "Mon",
+          "week_id": "2026-W40",
+          "batch_id": "announcement-2026-09-28",
+          "total_papers": 31,
+          "analyzed_count": 31,
+          "must_read_count": 4,
+          "worth_knowing_count": 6,
+          "skip_count": 21,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Correlated Signatures of Plasma Lensing in Fast Radio Bursts》等 10 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.31842",
+              "priority": "must_read",
+              "title": "Correlated Signatures of Plasma Lensing in Fast Radio Bursts",
+              "reason": "论文直接研究 FRB 等离子体透镜的可检验信号及观测限制，与 FRB 周围等离子体环境和透镜诊断高度相关；正文摘录也明确指出重复 FRB 适合检验透镜。"
+            },
+            {
+              "arxiv_id": "2609.31844",
+              "priority": "must_read",
+              "title": "Probing the Nature of the Circumstellar Material Surrounding SN 2024ggi: A Search for Precursor Emission and Constraints from Radio Observations",
+              "reason": "直接涉及研究组关注的超新星激波与周星介质相互作用、爆前失质量及致密近星环境。其研究效用在于联合前兆非探测、探测效率和射电密度约束，检验爆发式抛质与较稳定失质量机制，而不是仅报告一次非探测；也为解释早期闪光光谱和光变所推断的致密CSM提供交叉检验。"
+            },
+            {
+              "arxiv_id": "2609.32164",
+              "priority": "must_read",
+              "title": "Spin wandering of an accreting neutron star near torque balance: implications for gravitational wave searches",
+              "reason": "论文直接研究吸积中子星在力矩平衡附近的自旋游走，并将其与连续引力波搜索、X射线通量、吸积盘—磁层相互作用及多信使测量联系起来，对致密天体高能观测和引力波搜索策略具有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2609.32726",
+              "priority": "must_read",
+              "title": "Pulse profiles of tall accretion columns in X-ray pulsars",
+              "reason": "与致密天体高能观测直接相关：研究高吸积率 X 射线脉冲星的脉冲轮廓，以及吸积柱和柱上方流动对辐射的影响；其中对脉冲非对称性、脉冲分数和相位变化的分析可用于理解和检验脉冲星观测。价值在于提供模型和定量限制，并非以是否取得突破作为判断依据。"
+            }
+          ],
+          "data_file": "daily/2026-09-28.json"
+        },
+        {
+          "date": "2026-09-27",
+          "weekday": "Sun",
+          "week_id": "2026-W40",
+          "batch_id": "announcement-2026-09-27",
+          "total_papers": 48,
+          "analyzed_count": 48,
+          "must_read_count": 4,
+          "worth_knowing_count": 9,
+          "skip_count": 35,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Spectral and Polarization Properties of Coherent Radio Emission from Relativistic Magnetized Pair Plasma Shocks》等 13 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.30494",
+              "priority": "must_read",
+              "title": "Spectral and Polarization Properties of Coherent Radio Emission from Relativistic Magnetized Pair Plasma Shocks",
+              "reason": "直接研究 FRB 外部相对论磁化激波的同步辐射脉泽机制，并将局部三维 PIC 结果连接到球面激波的可观测频谱与偏振。其研究效用在于提供可检验的联合预测：窄带选择性探测与强线偏振、近恒定偏振角相联系，可用来检验部分重复 FRB 是否符合该模型，而不只是比较谱宽。"
+            },
+            {
+              "arxiv_id": "2609.30616",
+              "priority": "must_read",
+              "title": "Tracing the Host-Galaxy Environments of FRBs with a New Sample of Localized Sources Detected with the DSA-110",
+              "reason": "与研究组的FRB宿主及近源环境、色散与法拉第旋转、散射介质和前身星通道直接相关。论文结合定位与红移信息研究宿主环境，并用散射测量和模拟比较检验年轻前身星解释；即使结论不是排他性确认，其环境约束、选择效应和宿主DM估计仍有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2609.31106",
+              "priority": "must_read",
+              "title": "Probing the cosmic web with fast radio bursts: II. Scintillation",
+              "reason": "与研究组的 FRB 周围环境、传播效应及多屏散射判别直接相关。论文将前景宇宙网冷云团造成的源展宽转化为银河系闪烁抑制这一可检验信号，并讨论宿主屏混淆、观测分辨率和模型偏离，适合用于高红移 FRB 样本设计及环境约束。其研究效用在于理论预测与诊断方法，不依赖是否已有观测发现。"
+            },
+            {
+              "arxiv_id": "2609.31362",
+              "priority": "must_read",
+              "title": "The Molecular Circumstellar Environments of Red Supergiants in Galactic Open Clusters",
+              "reason": "本文直接约束红超巨星的爆炸前周星气体，是研究II-P型超新星周星介质及后期激波相互作用的有用输入。其研究价值不只是质量损失率测量，还包括揭示紧致CO包层、空间尺度与质量损失率之间的退化，以及简化估算方法可能产生的偏差。正文综合指出，所测气体区域对应超新星爆炸后约1–3年激波到达的位置，而不是闪光光谱探测的近星区域；使用这些结果时应区分两类尺度。"
+            }
+          ],
+          "data_file": "daily/2026-09-27.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W40.json"
+    },
+    {
+      "week_id": "2026-W39",
+      "title": "每周学术脉络 · 2026-W39",
+      "date_range": "2026-09-21 ~ 2026-09-27",
+      "has_weekly_summary": true,
+      "executive_summary": "本周高能天体物理聚焦于从前身星结构扰动与双星剥离、磁星/黑洞中心引擎多尺度能量耗散，到相对论外流激波及其复杂星周/星系介质相互作用的完整因果链条。\n- **快速射电暴与磁星辐射机制**：arXiv:2609.21076 提出磁星外磁层相对论脉冲内的快磁声波参数衰变（$F\\to F+A$）机制，解释了 GHz 辐射放大及 $\\sim 0.5$ 的相对窄谱宽；arXiv:2609.21177 基于 CRAFT 样本测量了 64 例非重复 FRB 的偏振，给出河外 $|\\mathrm{RM}|$ 中位数 $119.8\\,\\mathrm{rad\\,m^{-2}}$ 并测得约 $6\\%$ 的谱去偏振发生率；arXiv:2609.24240 证实携带持续射电源（PRS）的 FRB 宿主显著偏好贫金属、高比恒星形成率矮星系，与贫氢超亮超新星（SLSN-I）宿主环境高度吻合；arXiv:2609.27282 在考虑重复率分布的前提下进行多巡天联合种群拟合，推得重复率斜率 $R_\\gamma=-2.20$ 且源形成率约为 $1$--$400\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$；arXiv:2609.28629 结合 CHIME Outriggers 定位确认重复 FRB 宿主的气相氧丰度显著低于非重复宿主（$p=0.001$）。\n- **磁星爆发与磁重联物理**：arXiv:2609.25958 与 arXiv:2609.25990 利用 EP 与 IXPE 联合确认新磁星 EP J223759.5+531421，测得自转周期 $P\\simeq6\\,\\mathrm{s}$、磁场 $B\\simeq2.6\\times10^{14}\\,\\mathrm{G}$ 以及硬能段高达 $\\sim 63\\%$ 的脉冲偏振度；arXiv:2609.26897 利用 Fermi/GBM 开展相干搜索构建了含 1720 次爆发的磁星爆发星表并证认出 7 个新候选体；arXiv:2609.21118 借助二维与三维 PIC 模拟揭示了相对论对-离子磁重联中离子能量份额随质量比 $\\mu$ 和磁化度 $\\sigma$ 的幂律衰减标度 $\\varepsilon_i/\\varepsilon_e\\propto(\\sigma/\\mu)^{-1/3}$。\n- **相对论喷流与伽马射线暴**：arXiv:2609.22426 在超长暴 GRB 220706A 中证认出持续至静止系约 27 天的极晚期中心引擎耀发及峰值 $M_r\\le -20.25$ 的超亮超新星伴随物；arXiv:2609.25342 利用高时间采样光学监测结合外激波模型，论证 GRB 251013C 余辉中的多尺度起伏源于刷新激波与新注入硬电子群；arXiv:2609.26910 提出仅持续 2 秒的中心引擎通过结构喷流扩展与高纬度辐射叠加可自然重现长达数百秒的延展辐射；arXiv:2609.27127 在红移 $z=5.47$ 的快速 X 射线暂现源 EP260119a 中通过轴上慢冷却前向激波拟合，推得各向同性能量 $E_{\\mathrm{k,iso}}=10^{52.89}\\,\\mathrm{erg}$，证实其为被伽马触发遗漏的高红移相对论爆发；arXiv:2609.27649 构建了磁星驱动的“喷流+准各向同性风”双分量模型，自洽解释了 GRB 060218/SN 2006aj 的软 X 射线激波破越与早期紫外/光学演化。\n- **超新星前身星、星周相互作用与致密星演化**：arXiv:2609.28667 通过三维流体模拟发现氧燃烧对流激发的内重力波可在数小时内削弱碳燃烧壳底 $N^2$ 浮力峰约 $35\\%$--$40\\%$；arXiv:2609.21836 与 arXiv:2609.21742 针对剥层超新星 SN 2026dix 和相互作用超新星 SN 2022prr 确立了相互作用双星起源与闪光电离周星介质结构；arXiv:2609.25233 在 IIn 型 SN 2024kgi 中探测到早期红外回声并测得包层外密度分布 $\\rho_{\\mathrm{csm}}\\propto r^{-2.74}$；arXiv:2609.29211 利用 POPKIN 种群合成预言银河系内约有 $3.8\\times10^7$ 个孤立恒星级黑洞并在 $13$--$17\\,M_\\odot$ 处存在质量缺口。\n- **高能多信使辐射与黑洞吸积流**：arXiv:2609.26436 综述了高能中微子观测现状，强调弥散折断幂律谱达 $4.7\\sigma$ 偏好而瞬变源仍缺乏确定性关联；arXiv:2609.29761 预言吸积驱动的原中子星一阶强子-夸克相变将先后激发 kHz 结构重组与 MHz 声学剪切引力波并伴随约 2 秒延迟的中微子次级脉冲；arXiv:2609.27608 利用 NICER 与 HXMT 同步观测发现黑洞双星 MAXI J1820+070 在硬态低频段低于 $1\\,\\mathrm{keV}$ 与高于 $80\\,\\mathrm{keV}$ 的 X 射线通量呈现约 $\\pi$ 反相关相位滞后；arXiv:2609.29787 建立了潮汐瓦解事件（TDE）翘曲吸积盘的自照射与遮挡模型，定量解释了光学变红与延迟 X 射线增强现象。\n> 🎯 **筛选边界**：本周重点保留直接推动中心引擎动力学、磁重联粒子加速、激波辐射机制及前身星物理的精细观测与第一性原理模拟，筛除非瞬变泛星系巡天统计与未约束物理机制的常规低能段数据工作。",
+      "statistics": {
+        "total_analyzed": 358,
+        "must_read_count": 25,
+        "worth_knowing_count": 68,
+        "skip_count": 265
+      },
+      "top_picks_count": 10,
+      "days": [
+        {
+          "date": "2026-09-24",
+          "weekday": "Thu",
+          "week_id": "2026-W39",
+          "batch_id": "announcement-2026-09-24",
+          "total_papers": 51,
+          "analyzed_count": 51,
+          "must_read_count": 6,
+          "worth_knowing_count": 9,
+          "skip_count": 36,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Probing the Metallicity Dependence of Fast Radio Burst Progenitors with CHIME/FRB Outrigger Dwarf Host Galaxies》等 15 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.28629",
+              "priority": "must_read",
+              "title": "Probing the Metallicity Dependence of Fast Radio Burst Progenitors with CHIME/FRB Outrigger Dwarf Host Galaxies",
+              "reason": "直接对应研究组的FRB/PRS形成渠道、宿主环境及色散、旋转量和散射研究。论文新增矮宿主测量，比较重复与表观非重复FRB的金属丰度分布，并检验整体宿主性质与传播效应的联系，可用于约束低金属丰度磁星形成假说及区分整体ISM与源周环境的作用。其价值在于新增观测、总体统计约束和选择效应分析，不取决于是否构成机制上的突破。"
+            },
+            {
+              "arxiv_id": "2609.28667",
+              "priority": "must_read",
+              "title": "The physics of deep-interior convective shell boundaries in a massive pre-supernova star: Internal gravity wave mixing at the $N^2$ peak",
+              "reason": "论文直接研究大质量前超新星恒星中燃烧壳层边界的内重力波混合，并讨论其对壳层结构、壳层并合及超新星激波相关吸积率的潜在影响，与研究方向高度相关。"
+            },
+            {
+              "arxiv_id": "2609.29139",
+              "priority": "must_read",
+              "title": "SN 2025aedz: A typical short-plateau type IIP supernova with rapid post-peak decline",
+              "reason": "与研究组的平台期、低质量氢包层及超新星—周星介质相互作用方向直接相关。其研究价值在于将短平台、快速峰后下降和光谱速度演化结合起来，并用辐射流体动力学模型检验早期额外光度是否来自周星介质相互作用；同时明确提示模型简并和质量损失史推断的限制。并非对中心引擎或激波破越的直接探测。"
+            },
+            {
+              "arxiv_id": "2609.29211",
+              "priority": "must_read",
+              "title": "A Census of Stellar-mass Black Holes in the Milky Way with POPKIN. I. Isolated Black Holes",
+              "reason": "与超新星遗迹质量、出生踢、双星解体、银河系致密天体种群及X射线和微引力透镜可探测性直接相关，可为超新星中心引擎、致密天体形成和高能观测建模提供种群层面的限制。"
+            },
+            {
+              "arxiv_id": "2609.29761",
+              "priority": "must_read",
+              "title": "Multi-messenger and multi-band signal from first-order phase transitions in proto-neutron stars",
+              "reason": "直接涉及原中子星一阶相变、致密星高能过程及延迟中微子信号，与研究组的超新星中心引擎、中微子和致密天体多信使研究有实质联系。其价值在于以同一后验加权状态方程集合连接宏观结构调整与微观相变动力学，提供可用于检验中心引擎假设的双频段引力波预测，而不取决于是否构成突破。输入中的全部正文段落均已读完；不表示图像、图表或附加数据已被视觉检查。"
+            },
+            {
+              "arxiv_id": "2609.29787",
+              "priority": "must_read",
+              "title": "Observational signatures of warped accretion flows in tidal disruption events",
+              "reason": "论文直接研究TDE中的翘曲吸积盘及其观测后果，覆盖光学/UV辐照与颜色、内盘X射线遮挡和延迟显露、回响、平台期演化及候选事件比较，与超新星中心引擎无关但与TDE吸积流、光电离/再处理、X射线观测和致密天体高能瞬变高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-24.json"
+        },
+        {
+          "date": "2026-09-23",
+          "weekday": "Wed",
+          "week_id": "2026-W39",
+          "batch_id": "announcement-2026-09-23",
+          "total_papers": 54,
+          "analyzed_count": 54,
+          "must_read_count": 7,
+          "worth_knowing_count": 16,
+          "skip_count": 31,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《A Coherent Search for New Galactic Magnetars using Fermi/GBM and follow-up Swift/BAT: 7 Candidates and a Large Burst Catalog》等 23 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.26897",
+              "priority": "must_read",
+              "title": "A Coherent Search for New Galactic Magnetars using Fermi/GBM and follow-up Swift/BAT: 7 Candidates and a Large Burst Catalog",
+              "reason": "与研究组的致密天体高能观测及磁星相关研究直接相关。论文提供未知银河系磁星候选体、已知源的扩充爆发样本，以及处理弱暴定位和源归属的方法，可用于后随目标筛选和磁星爆发统计研究。其价值在于观测样本和方法增量，而非已确认发现新磁星；给定材料不支持其直接检验FRB或PRS环境模型。"
+            },
+            {
+              "arxiv_id": "2609.26908",
+              "priority": "must_read",
+              "title": "Supernova Gamma-Ray Echo as an Astrophysical Near Detector for Galactic Neutrino Propagation",
+              "reason": "与研究组的超新星中微子、恒星包层环境及 MeV 高能瞬变观测直接相关。论文把包层产生的 511 keV 回声与地面中微子计数结合，提出检验传播效应的近—远比较方法，并量化光子输运校准要求；即使目前尚不能稳健解释通量亏损，这些方法与限制也具有明确研究效用。"
+            },
+            {
+              "arxiv_id": "2609.26910",
+              "priority": "must_read",
+              "title": "Waiting in the wings: extended emission GRBs from high latitude emission and jet expansion",
+              "reason": "与相对论喷流、致密天体并合后的中心引擎及平台状高能辐射直接相关。论文检验短时引擎活动能否通过高纬度辐射和喷流扩展产生长时延展辐射，并给出光学厚度筛选和谱演化不足的限制，对区分引擎持续供能与几何、运动学延迟具有研究效用。分类不依赖其是否构成突破。"
+            },
+            {
+              "arxiv_id": "2609.27127",
+              "priority": "must_read",
+              "title": "EP260119a: A High-Redshift Gamma-Ray Quiet Fast X-ray Transient Probing a Potentially Hidden Population of Relativistic Explosions",
+              "reason": "与相对论喷流、外部介质结构及高能暂现源选择效应直接相关。该高红移事件在多台伽马射线仪器覆盖下未被检出，但光学和X射线余辉可用标准相对论前向激波解释，适合检验软X射线选择是否揭示伽马触发遗漏的爆发群体。其研究价值在于多波段观测约束及明确的模型退化，而不是已经证明存在新的物理类别。"
+            },
+            {
+              "arxiv_id": "2609.27282",
+              "priority": "must_read",
+              "title": "A multi-telescope fit to the FRB population, allowing for FRB repetition",
+              "reason": "直接关联 FRB 重复性、宿主环境与色散测量：将重复探测选择效应纳入多望远镜种群联合拟合，能用于检验“所有 FRB 均会重复”的工作假设，并约束源演化及磁星形成率解释。其价值在于方法与限制的增量，而非仅在于作者所称的首次分析。研读时必须区分条件性模型结论与对单一种群假设的独立验证。"
+            },
+            {
+              "arxiv_id": "2609.27608",
+              "priority": "must_read",
+              "title": "Broad-band spectral-timing: simultaneous NICER and HXMT observations reveal an anticorrelation between the softest and hardest X-ray fluxes in MAXI J1820+070",
+              "reason": "论文直接研究黑洞X射线双星的宽能段光变、相位滞后与相干性，涉及吸积盘—日冕耦合、热/非热康普顿化及高能致密天体观测，与研究组的致密天体高能观测和X射线瞬变方向有实质联系。其主要价值是提供跨越0.3–250 keV的同时谱-时序约束，并提出可检验的高能谱成分和变异机制假设。"
+            },
+            {
+              "arxiv_id": "2609.27649",
+              "priority": "must_read",
+              "title": "A magnetar-powered jet-wind outflow in gamma-ray burst-associated supernovae: Application to the thermal components of GRB 060218-SN 2006aj",
+              "reason": "与超新新星中心引擎、磁星注能、相对论喷流及激波破越方向直接相关。论文用同一磁星的喷流与准各向同性风解释GRB 060218–SN 2006aj不同时间尺度的热辐射，并明确展示参数退化、消光依赖及谱形假设的影响。其研究效用不仅在于多波段拟合，也在于提供可检验的双通道注能框架及清晰的适用边界；不能将拟合成功视为磁星引擎的唯一证明。"
+            }
+          ],
+          "data_file": "daily/2026-09-23.json"
+        },
+        {
+          "date": "2026-09-22",
+          "weekday": "Tue",
+          "week_id": "2026-W39",
+          "batch_id": "announcement-2026-09-22",
+          "total_papers": 62,
+          "analyzed_count": 62,
+          "must_read_count": 5,
+          "worth_knowing_count": 10,
+          "skip_count": 47,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Early NIR echo and the time variable mass loss history of Type IIn SN 2024kgi》等 15 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.25233",
+              "priority": "must_read",
+              "title": "Early NIR echo and the time variable mass loss history of Type IIn SN 2024kgi",
+              "reason": "该工作直接研究 IIn 型超新星激波与致密周星介质相互作用、辐射扩散和尘埃回声，属于 R3 的核心问题；其长时标光变转折与时变质量损失反演为爆前演化提供了关键约束。"
+            },
+            {
+              "arxiv_id": "2609.25342",
+              "priority": "must_read",
+              "title": "Multi-scale variability in the optical afterglow of GRB 251013C from high-cadence LAST observations",
+              "reason": "该工作直接聚焦 GRB 光学余辉的多时间尺度变化，并以刷新外激波和抛射物内部结构解释，属于 R2 中喷流动力学、激波能量注入与余辉辐射机制的核心问题。高时间分辨率数据对区分中心引擎活动、外激波刷新和周围介质密度起伏具有关键约束力。"
+            },
+            {
+              "arxiv_id": "2609.25958",
+              "priority": "must_read",
+              "title": "IXPE observation of the new magnetar source EP J223759.5+531421",
+              "reason": "该工作首次对新发现的银河系磁星 EP J223759.5+531421 给出显著的相位分辨 X 射线偏振探测，直接约束磁星表面辐射区、磁场几何与辐射转移，紧密关联 R5 和 R7。"
+            },
+            {
+              "arxiv_id": "2609.25990",
+              "priority": "must_read",
+              "title": "Einstein Probe discovery of the magnetar EP J223759.5+531421",
+              "reason": "该文报道一颗新银河系磁星的发现及爆发首月演化，直接关联 R5 的磁星爆发机制与 R7 的致密星 X 射线时变研究。多波段计时、宽能段能谱和短暴发探测共同提供了关键物理约束。"
+            },
+            {
+              "arxiv_id": "2609.26436",
+              "priority": "must_read",
+              "title": "Neutrino Astronomy at High Energies - An Experimental Review",
+              "reason": "与研究组的高能中微子、相对论喷流、超新星及多信使瞬变观测直接相关。其价值在于系统汇总探测器响应、源关联证据、非探测约束及联合观测方法，可用于判断强子加速和伽马不透明环境假设，也能帮助设计瞬变后随搜索。它是实验综述，而非新的单项发现；研究效用不依赖是否具有突破性。输入的全部11段已读完。"
+            }
+          ],
+          "data_file": "daily/2026-09-22.json"
+        },
+        {
+          "date": "2026-09-21",
+          "weekday": "Mon",
+          "week_id": "2026-W39",
+          "batch_id": "announcement-2026-09-21",
+          "total_papers": 113,
+          "analyzed_count": 113,
+          "must_read_count": 2,
+          "worth_knowing_count": 21,
+          "skip_count": 90,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《GRB 220706A: a gamma-ray burst with a month-long engine and a luminous supernova》等 23 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.22426",
+              "priority": "must_read",
+              "title": "GRB 220706A: a gamma-ray burst with a month-long engine and a luminous supernova",
+              "reason": "该论文直接聚焦超长伽马射线暴的中心引擎持续时间、喷流活动与超新星伴随现象，核心关联 R1 中的引擎驱动瞬变和 R2 中的 GRB 喷流动力学。其观测结果对传统紧致 Wolf–Rayet 前身星难以提供超长供能的假设构成重要挑战。"
+            },
+            {
+              "arxiv_id": "2609.24240",
+              "priority": "must_read",
+              "title": "Fast Radio Bursts Associated with Persistent Radio Sources Prefer Hydrogen-poor Superluminous Supernova Host Environments",
+              "reason": "该论文直接连接 FRB-PRS、SLSN-I 主体环境与年轻磁星形成通道，涉及 R1 中的 SLSN/磁星引擎和 R5 中的 FRB 环境，是对 FRB 起源及其前身通道的重要观测约束。其结果还为 FRB-PRS 周围抛射物的自由-自由吸收透明时间提供了与 SLSN-I 类环境相关的物理解释。"
+            }
+          ],
+          "data_file": "daily/2026-09-21.json"
+        },
+        {
+          "date": "2026-09-20",
+          "weekday": "Sun",
+          "week_id": "2026-W39",
+          "batch_id": "announcement-2026-09-20",
+          "total_papers": 78,
+          "analyzed_count": 78,
+          "must_read_count": 5,
+          "worth_knowing_count": 12,
+          "skip_count": 61,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《A mechanism for fast radio bursts and their narrow spectra》等 17 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.21076",
+              "priority": "must_read",
+              "title": "A mechanism for fast radio bursts and their narrow spectra",
+              "reason": "与研究组的FRB产生机制、磁星周围环境及相对论磁化脉冲方向直接相关。论文将环境kHz波、爆炸脉冲动力学和GHz受激散射连接起来，同时计算未饱和与泵浦耗尽后的饱和辐射，给出可检验的谱宽、频率漂移、偏振及微秒结构预测。其效用在于提供可与观测和其他FRB机制比较的定量模型，而非已经完成观测验证。"
+            },
+            {
+              "arxiv_id": "2609.21118",
+              "priority": "must_read",
+              "title": "Energy Partition in Relativistic Electron-Positron-Ion Reconnection",
+              "reason": "研究相对论电子–正电子–离子磁重联中的能量分配，给出离子能量份额、单离子能量及其对质量比、磁化度和离子丰度的依赖，并通过二维和三维 PIC 模拟检验闭合关系；这些结果可用于约束致密天体周围等离子体中的强子及中微子辐射预算。"
+            },
+            {
+              "arxiv_id": "2609.21177",
+              "priority": "must_read",
+              "title": "CRAFT HTR2: Polarimetry of 64 non-repeating fast radio bursts from the updated CRAFT catalogue",
+              "reason": "直接服务于FRB周围磁离子化环境、传播去偏振及FRB/PRS关联研究。64个表观非重复FRB的偏振样本、跨巡天RM比较及谱去偏振观测，可用于检验环境复杂度与爆发宽度、光度和偏振之间的关系。研究效用主要在于新增观测和统计约束，而非已经确立新的物理关联。"
+            },
+            {
+              "arxiv_id": "2609.21742",
+              "priority": "must_read",
+              "title": "Core-collapse supernovae 2022prr, 2023ucy, and 2024ljc in the luminous infrared galaxy NGC 6745",
+              "reason": "论文直接涉及核心坍缩超新星、激波破越与致密周星介质相互作用、闪光电离、偏振、宿主消光、星暴环境及LIRG中超新星漏检率，对研究组关注方向具有直接相关性。"
+            },
+            {
+              "arxiv_id": "2609.21836",
+              "priority": "must_read",
+              "title": "SN 2026dix: a nearby, transitional Type IIb/Ib supernova consistent with a warm supergiant progenitor",
+              "reason": "论文直接研究IIb/Ib过渡型超新星、剥离包层前身星、双星相互作用、激波冷却信号以及光变曲线和辐射转移建模，与超新星中心引擎、激波破越和前身星环境研究高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-20.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W39.json"
+    },
+    {
+      "week_id": "2026-W38",
+      "title": "每周学术脉络 · 2026-W38",
+      "date_range": "2026-09-14 ~ 2026-09-20",
+      "has_weekly_summary": true,
+      "executive_summary": "本周高能天体物理聚焦于从前身星晚期质量损失到致密天体中心引擎驱动及其相对论流相互作用的全因果链条解析：\n- **超新星激波与周星介质相互作用**：arXiv:2609.13540v1 基于二维多群辐射流体动力学揭示辐射前驱体预加速受限 CSM 并维持显著 $\\mathrm{He\\;II}$ 闪光电离发射；arXiv:2609.16394v1 将不稳定对超新星候选体 SN 2018ibb 约 $300$–$430$ 天的光变转折归因于外边缘截断在 $8.5\\times10^{16}\\,\\mathrm{cm}$ 的致密风壳相互作用；arXiv:2609.18226v1 计算了红超巨星激波在光球与背景辐射严重衰减下产生 $\\ge100\\,\\mathrm{TeV}$ 强子伽马射线的 CTA 探测窗口；arXiv:2609.19344v1 则利用 JWST/NIRCam 构建了包含超十万颗红超巨星的大样本参数库并找回超新星前身星。\n- **相对论喷流、茧冷却与伽马射线暴**：arXiv:2609.14508v1 论证中子星并合短暴喷流的激波茧在破越后产生光度达 $10^{46}$–$10^{48}\\,\\mathrm{erg\\,s^{-1}}$、峰值能量 $0.3$–$3\\,\\mathrm{keV}$ 的早期离轴软 X 射线冷却辐射；arXiv:2609.14411v1 联合 Fermi 谱截止分析约束了外流洛伦兹因子 $\\Gamma\\sim10^1$–$10^3$ 及辐射半径，并确立静止系截止与峰值能量强相关；arXiv:2609.20787v1 实施体积限制近邻长暴系统搜寻，证明约 15 例无伴随超新星事件难以被常规坍缩星模型解释。\n- **磁星动力学、等离子体微观物理与快速射电暴**：arXiv:2609.17661v1 通过一维 PIC 模拟揭示共振逆康普顿辐射阻力在磁星磁层触发单半球加速间隙与不对称对级联；arXiv:2609.21076v1 提出磁星外流压缩 MHD 激波中的三波参数不稳定性能够将低频快磁声波上转换并天然再现窄谱 FRB；arXiv:2609.17275v1 报告首个 300 MHz 以下非定向巡天 FRB 20191203A 并给出膨胀超新星遗迹环境的下限约束；arXiv:2609.21177v1 扩展了 CRAFT 高时间分辨偏振星表并发现约 6% 的谱去偏振现象；arXiv:2609.21118v1 借助二维与三维 PIC 模拟给出了相对论正负电子-离子重联中能量分配随质量比与磁化度的定量标度律。\n- **致密双星并合与强场多信使检验**：arXiv:2609.16330v1 与 arXiv:2609.17936v1 分别利用夸克-强子平滑交叉态方程与多信使综合先验，更新了双中子星并合后引力波能释放及 $M_{\\mathrm{TOV}}$ 上限（$2.18\\pm0.09\\,M_\\odot$）；arXiv:2609.18523v1 基于 WFST 快速后随将亚太阳质量双星候选体 S251112cm 的千新星抛射物质量与快速光学暂现源峰值施加了严苛限制。\n> 🎯 **筛选边界**：本周保留并深度剖析了 45 篇紧扣高能爆发现象因果链条的核心文献，严格剔除 269 篇缺乏时域或高能机制联系的静态星系场巡天及低频低能例行天测论文。",
+      "statistics": {
+        "total_analyzed": 342,
+        "must_read_count": 33,
+        "worth_knowing_count": 70,
+        "skip_count": 239
+      },
+      "top_picks_count": 13,
+      "days": [
+        {
+          "date": "2026-09-17",
+          "weekday": "Thu",
+          "week_id": "2026-W38",
+          "batch_id": "announcement-2026-09-17",
+          "total_papers": 68,
+          "analyzed_count": 68,
+          "must_read_count": 5,
+          "worth_knowing_count": 8,
+          "skip_count": 55,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Extragalactic Multi-Band Exploration of Red Supergiants (EMBERS): Pipeline, Source Classification, and Bolometric Properties of 101,219 Red Supergiants from James Webb Space Telescope Imaging》等 13 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.19344",
+              "priority": "must_read",
+              "title": "Extragalactic Multi-Band Exploration of Red Supergiants (EMBERS): Pipeline, Source Classification, and Bolometric Properties of 101,219 Red Supergiants from James Webb Space Telescope Imaging",
+              "reason": "与II型超新星前身星、爆前质量损失及周星介质环境有直接研究联系。大规模、统一推断的RSG星表及异常源筛选可为前身星光度分布、尘埃遮蔽和增强质量损失假设提供群体参照，也有助于选择爆前监测目标。其研究价值主要是样本、方法及可检验的环境趋势，而非直接测量激波破越或证明异常RSG即将爆炸；参考文献中的FRB、高能观测题名不作为本文相关性依据。"
+            },
+            {
+              "arxiv_id": "2609.19477",
+              "priority": "must_read",
+              "title": "Lepto-hadronic modeling of blazars associated with well-reconstructed high-energy neutrino events",
+              "reason": "论文直接研究高能中微子与耀变体、相对论喷流及外部光子场相互作用，使用轻子—强子模型约束中微子产生效率和源的物理参数；对高能中微子源搜寻、喷流辐射建模和多信使解释具有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2609.19984",
+              "priority": "must_read",
+              "title": "A 32-day Quasi-periodic Modulation in the Post-peak Light Curve of the Superluminous Supernova SN 2018bsz",
+              "reason": "与超新星中心引擎及激波—结构化周星介质相互作用直接相关。全文提供了一个可用于检验物理时钟的多波段观测案例：约32天的准周期调制、跨波段相位一致性及向蓝端增强的振幅，可约束磁星回落盘进动、爆前周期性质量损失和爆后伴星吸积模型。研究价值在于新增观测约束及稳健性检验，而非已经确定供能机制。"
+            },
+            {
+              "arxiv_id": "2609.20787",
+              "priority": "must_read",
+              "title": "A systematic search for long GRBs without supernovae: global properties and rate of events",
+              "reason": "论文直接关联超新星—相对论喷流联系、非坍缩星长伽马暴及致密双星并合的高能观测。其研究效用不仅在于候选事件整理，还在于将宿主关联可靠性、SN/KN非探测和仪器选择效应结合起来，约束前身通道及事件率。适合用于检验“长持续时间是否意味着大质量恒星坍缩”和“并合通道能否解释无SN长暴群体”等研究假设。"
+            },
+            {
+              "arxiv_id": "2609.20795",
+              "priority": "must_read",
+              "title": "Systematic Effects of Hydrogen and Helium Atmosphere Mismatch on Radius Inference in PSR~J0740+6620-like Synthetic NICER Data",
+              "reason": "与研究组的致密天体高能观测及其参数推断系统误差直接相关。本文用NICER类合成数据展示：大气成分误配可能在拟合优度仍可接受时显著偏移中子星半径，而贝叶斯证据可提供补充诊断。其研究效用在于检验半径推断的可靠性和模型选择方法，不依赖是否构成突破；结论不应直接外推到FRB或超新星环境。"
+            }
+          ],
+          "data_file": "daily/2026-09-17.json"
+        },
+        {
+          "date": "2026-09-16",
+          "weekday": "Wed",
+          "week_id": "2026-W38",
+          "batch_id": "announcement-2026-09-16",
+          "total_papers": 63,
+          "analyzed_count": 63,
+          "must_read_count": 8,
+          "worth_knowing_count": 6,
+          "skip_count": 49,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《1D PIC Simulations of Resonant Scattering-Driven Pair Cascades in Magnetar Magnetospheres》等 14 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.17661",
+              "priority": "must_read",
+              "title": "1D PIC Simulations of Resonant Scattering-Driven Pair Cascades in Magnetar Magnetospheres",
+              "reason": "该论文直接研究磁星磁层中由共振逆康普顿散射驱动的正负电子对级联，属于磁星爆发与持续硬X射线辐射的核心微观物理机制，与高能瞬变源（磁星、FRB、FXT）的能量释放和辐射过程密切相关。"
+            },
+            {
+              "arxiv_id": "2609.17776",
+              "priority": "must_read",
+              "title": "The Hidden Evolution of Gamma-Ray Burst Jets Revealed by Gravitational Waves",
+              "reason": "与相对论喷流、超新星中心引擎及致密天体高能多信使研究直接相关。论文研究中央引擎变光如何经过恒星内部喷流传播而被重塑，以及引力波能否提供电磁观测难以保留的早期演化信息；其传播效应、频谱预测和探测限制可用于检验中心引擎与喷流变异之间的联系。模拟过程中直接计算引力波的方法也具有研究效用。这里的探测前景是模型预测，不是观测探测。"
+            },
+            {
+              "arxiv_id": "2609.17936",
+              "priority": "must_read",
+              "title": "Updated estimates of post-merger gravitational wave energy released in GW170817 and the maximum neutron star mass",
+              "reason": "论文直接研究GW170817并合后的引力波能量、超大质量中子星遗迹及最大非旋转中子星质量约束，与致密天体高能观测、并合后演化和状态方程研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.18086",
+              "priority": "must_read",
+              "title": "FRB 20250607A: Weirder Than Fiction",
+              "reason": "与FRB近源环境、色散测量、磁化等离子体传播及偏振诊断直接相关。研究将分量DM、散射、闪烁和时间分辨偏振联合分析，既提供双屏传播几何的条件性限制，也展示了表观DM和RM可能受分析方法及散射混合影响的情形。其研究效用在于检验环境解释和识别诊断退化，而非确认了唯一机制。"
+            },
+            {
+              "arxiv_id": "2609.18226",
+              "priority": "must_read",
+              "title": "Detectability of 100 TeV Gamma Rays from PeV Cosmic Rays Accelerated in the Early Phase of a Supernova Shock Wave",
+              "reason": "直接关联早期超新星激波、致密周星介质相互作用、PeV宇宙线加速和高能多信使观测。论文将动力学-MHD加速计算与伽马射线产生、光球吸收及CTA可探测性联系起来，能够检验致密CSM是否支持早期PeV加速的研究假设；其吸收修正与环境限制也具有实际研究效用。"
+            },
+            {
+              "arxiv_id": "2609.18233",
+              "priority": "must_read",
+              "title": "Toward Autonomous Radio Follow-up of Multi-messenger Transients with RADAR: From Alert Parsing to Inference and Observation Scheduling",
+              "reason": "论文直接面向多信使瞬变的射电自动随访，涵盖GCN告警解析、结构化喷流余辉推断加速、联邦数据分析以及VLA调度块生成与合规评估，与引力波瞬变、相对论喷流和射电随访研究高度相关。其结果既包括性能增量，也明确给出了自动化闭环的验证条件和限制。"
+            },
+            {
+              "arxiv_id": "2609.18247",
+              "priority": "must_read",
+              "title": "Probing Feebly Interacting Particles with 511 keV Line from Circumstellar Medium of Supernovae",
+              "reason": "与研究组的超新星周星介质、激波破越前环境及致密天体高能瞬变观测直接相关。论文将CSM中的正电子减速、湮灭和伽马射线逃逸连接为可观测的511 keV前兆信号，提供了环境参数如何影响高能信号时标和粒子物理灵敏度的具体计算框架，具有研究效用；其价值不依赖于是否构成突破。"
+            },
+            {
+              "arxiv_id": "2609.18523",
+              "priority": "must_read",
+              "title": "WFST Follow-up of S251112cm: Searching for an Optical Counterpart to a Subsolar-mass Compact-binary Merger Candidate",
+              "reason": "论文直接研究次太阳质量致密双星并合候选体 S251112cm 的光学对应体搜索、千新星模型约束和快速光学暂现源限制，与致密天体高能观测、激波/抛射物环境及电磁对应体研究高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-16.json"
+        },
+        {
+          "date": "2026-09-15",
+          "weekday": "Tue",
+          "week_id": "2026-W38",
+          "batch_id": "announcement-2026-09-15",
+          "total_papers": 71,
+          "analyzed_count": 71,
+          "must_read_count": 10,
+          "worth_knowing_count": 14,
+          "skip_count": 47,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《A pair of unequal jets imparted the kick velocity to the neutron star of Cassiopeia A》等 24 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.16138",
+              "priority": "must_read",
+              "title": "A pair of unequal jets imparted the kick velocity to the neutron star of Cassiopeia A",
+              "reason": "论文直接研究核心坍缩超新星遗迹中的喷流、环状结构形成、激波与抛射物相互作用，以及喷流动量不对称对中子星踢速度的影响，与超新星中心引擎和激波—周围介质相互作用高度相关。"
+            },
+            {
+              "arxiv_id": "2609.16167",
+              "priority": "must_read",
+              "title": "Jet Feedback and the Self-Regulated Growth of Black Holes Embedded in AGN Disks",
+              "reason": "与研究组关注的喷流—环境相互作用、激波包层冷却、致密天体吸积反馈和突破条件有直接联系。研究效用在于：它给出自由自相似膨胀失效的数值实例，并将Bondi尺度的动量调节、界面混合和辐射冷却联系起来，可用于检验包层能否持续膨胀及产生逃逸信号的假设。其价值主要是反馈机制与适用边界，而不是对FRB、PRS或相对论喷流的直接预测。"
+            },
+            {
+              "arxiv_id": "2609.16330",
+              "priority": "must_read",
+              "title": "Neutron Star Merger Universality Relations for a Quark--Hadron Crossover Equation of State",
+              "reason": "论文直接研究双中子星并合中的夸克—强子交叉相变、后并合引力波及普适关系，能够为相变观测判据和后并合引力波分析提供模型限制，与致密天体高能观测和状态方程研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.16335",
+              "priority": "must_read",
+              "title": "Determination of the Angular Distributions of Dynamical and Emission Parameters of GRB Relativistic Outflows",
+              "reason": "与相对论喷流角结构、GRB平台期及瞬时—延迟辐射的统一解释直接相关。论文提供可用于检验大角度辐射模型的时间分界、光变曲率和联合光学/X射线约束，并明确讨论参数退化与模型失配；其研究效用在于提供替代解释及可检验限制，而非证明该模型已成立。"
+            },
+            {
+              "arxiv_id": "2609.16394",
+              "priority": "must_read",
+              "title": "Properties of the circumstellar matter around the pair-instability supernova candidate SN 2018ibb revealed by its light curve",
+              "reason": "与研究组的超新星抛射物—周星介质相互作用及爆前质量损失方向直接相关。论文用辐射流体模型和解析模型解释晚期额外光度及光变转折，并讨论如何分别约束爆炸与 CSM 参数；对检验晚期相互作用供能和有限半径致密 CSM 的研究假设有直接效用。"
+            },
+            {
+              "arxiv_id": "2609.16447",
+              "priority": "must_read",
+              "title": "Charging of rotating black holes: kinetic simulations of black hole magnetospheres",
+              "reason": "论文直接研究旋转黑洞磁层中的电荷分离、等离子体选择性吸积和平衡电荷，并涉及Blandford–Znajek能量提取过程，与黑洞磁层、相对论等离子体和高能瞬变中心引擎研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.16826",
+              "priority": "must_read",
+              "title": "Testing a Pre-Supernova Contribution to $^{44}$Ti in Cassiopeia A",
+              "reason": "论文直接研究超新星爆炸前壳层并合、爆炸性核合成及其对 Cas A 中 44Ti 来源的贡献，并利用 XRISM 稳定铁族元素丰度比对核心坍缩超新星模型进行约束，与超新星中心引擎、爆炸核合成和喷出物环境研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.17275",
+              "priority": "must_read",
+              "title": "A fast radio burst from a non-targeted low-frequency survey",
+              "reason": "与研究组的FRB传播及周围环境方向直接相关。非定向巡天在200 MHz以下的探测、低频事件率估计和透明性条件，可用于检验低频散射或吸收导致FRB缺失的假设；基于局部DM和自由—自由吸收的超新星遗迹尺度、年龄限制尤其值得研读。其价值既包括观测增量，也包括可复用的成像搜索方法，但不能把单次探测解释为对所有低频抑制模型的排除。"
+            },
+            {
+              "arxiv_id": "2609.17365",
+              "priority": "must_read",
+              "title": "Large ${\\rm Pm}$ small-scale kinematic dynamo in protoneutron stars",
+              "reason": "研究直接涉及原中子星对流发电机与磁星强磁场的形成条件，对超新星中心引擎及磁星相关高能瞬变模型具有实质研究效用。其价值在于结合全球模拟与高 Pm 外推，检验有限对流寿命内磁场能否快速放大，并明确区分小尺度磁能增长与大尺度表面偶极场形成；并未直接预测 FRB 或 PRS 观测。"
+            },
+            {
+              "arxiv_id": "2609.17507",
+              "priority": "must_read",
+              "title": "Constraints on the central engine of merger-driven long gamma-ray bursts",
+              "reason": "论文直接研究并合型长GRB的磁星中心引擎、晚期抛射物—环境激波辐射及相对论喷流，与研究组的中心引擎、环境相互作用和致密天体高能观测方向有实质联系。其研究效用在于将环境密度敏感的射电限制与回落吸积、喷流重子负载下的能量—持续时间检验结合，能够检验长时间辐射是否足以支持长寿命磁星假设，而非仅提供事件分类。"
+            }
+          ],
+          "data_file": "daily/2026-09-15.json"
+        },
+        {
+          "date": "2026-09-14",
+          "weekday": "Mon",
+          "week_id": "2026-W38",
+          "batch_id": "announcement-2026-09-14",
+          "total_papers": 89,
+          "analyzed_count": 89,
+          "must_read_count": 7,
+          "worth_knowing_count": 25,
+          "skip_count": 57,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Observable Signatures of Supernova Shock Breakout in Confined Circumstellar Medium》等 32 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.13540",
+              "priority": "must_read",
+              "title": "Observable Signatures of Supernova Shock Breakout in Confined Circumstellar Medium",
+              "reason": "论文直接研究超新星激波在致密受限周星介质中的破越、辐射前驱体与流体混合，属于 R3 的核心物理问题。二维多群辐射流体模拟还给出了面向 Einstein Probe 和 ULTRASAT 的关键可观测诊断。"
+            },
+            {
+              "arxiv_id": "2609.14277",
+              "priority": "must_read",
+              "title": "Parameter Estimation of Ringdown Quasinormal Modes with Autoencoder",
+              "reason": "论文直接研究黑洞振铃中的准正常模参数估计与模型泛化，方法和限制对振铃信号分析、黑洞谱学及强场引力检验具有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2609.14411",
+              "priority": "must_read",
+              "title": "High-energy spectral cutoffs in the prompt emission of Fermi gamma-ray bursts: bulk Lorentz factors, emission radii, and a cutoff-peak energy relation",
+              "reason": "论文直接研究伽马暴 prompt emission 的高能谱截止，并利用内部 γγ 不透明度和最小变异时标约束相对论外流的洛伦兹因子与辐射半径，同时检验截止能量与谱峰能量的关系，与相对论喷流、激波破越及高能瞬变观测方向高度相关。"
+            },
+            {
+              "arxiv_id": "2609.14508",
+              "priority": "must_read",
+              "title": "First Light of Neutron Star Mergers: Off-axis Cocoon Cooling X-ray Emission from Short Gamma-Ray Burst Jets",
+              "reason": "与研究组的相对论喷流、致密天体高能观测及激波破越相关方向直接相连。论文把中子星并合喷流产生的茧冷却软X射线与早期激波破越辐射区分，提供视角相关的光变、能谱、EP探测率和多波段验证方案，可用于判断快速X射线暂现源的并合起源及检验喷流—抛射物模型。其研究效用来自可检验的辐射预测和模型限制，而不依赖是否属于突破性结果。"
+            },
+            {
+              "arxiv_id": "2609.15672",
+              "priority": "must_read",
+              "title": "Compelling evidence of a link between the lags of the quasi-periodic oscillations and the radio jet in the black-hole X-ray binary GRS 1915+105",
+              "reason": "论文直接研究黑洞X射线双星中的QPO相位滞后、射电喷流及吸积—喷流耦合，对相对论喷流、致密天体高能观测和日冕—喷流几何研究具有直接参考价值。"
+            },
+            {
+              "arxiv_id": "2609.15896",
+              "priority": "must_read",
+              "title": "Impact of uncertainties on the cosmic optical and infrared backgrounds on the propagation of astroparticles",
+              "reason": "论文直接研究宇宙光学/红外背景不确定性对甚高能伽马射线传播和超高能宇宙线传播、能谱及质量组成推断的影响，与高能天体粒子传播和高能观测研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.15913",
+              "priority": "must_read",
+              "title": "Common Excitation Patterns of Star Formation, Active Galactic Nuclei, and Shocks in Seyfert Galaxies",
+              "reason": "论文直接研究恒星形成、AGN光电离与激波的分离，并讨论AGN反馈、喷流或风与周围ISM的相互作用，和研究组关注的激波破越、周星介质相互作用、光电离及AGN环境高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-14.json"
+        },
+        {
+          "date": "2026-09-13",
+          "weekday": "Sun",
+          "week_id": "2026-W38",
+          "batch_id": "announcement-2026-09-13",
+          "total_papers": 51,
+          "analyzed_count": 51,
+          "must_read_count": 3,
+          "worth_knowing_count": 17,
+          "skip_count": 31,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Probing Lorentz Invariance Violation in Cosmogenic Neutrino Propagation with KM3-230213A》等 20 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.12120",
+              "priority": "must_read",
+              "title": "Probing Lorentz Invariance Violation in Cosmogenic Neutrino Propagation with KM3-230213A",
+              "reason": "论文直接研究超高能宇宙线成因中微子传播、洛伦兹不变性破缺及KM3-230213A高能观测，对中微子传播和致密天体高能观测方向具有直接研究效用。"
+            },
+            {
+              "arxiv_id": "2609.12308",
+              "priority": "must_read",
+              "title": "Electromagnetic Probes of the Supernova Engine",
+              "reason": "与研究组的超新星中心引擎、激波破越、周星介质相互作用、相对论喷流及致密遗迹方向直接相关。论文综合比较不同电磁诊断对中微子驱动、喷流/吸积盘和磁星引擎的约束能力，并强调供能机制、混合、辐射输运及环境造成的简并。其主要效用是指导观测量选择与模型解释，而非提供单一突破性结果。"
+            },
+            {
+              "arxiv_id": "2609.12618",
+              "priority": "must_read",
+              "title": "Optical Follow-Up of Two Spider Pulsar Candidates: An Irradiated Redback and a Possible Double Giant Impostor",
+              "reason": "论文直接研究蜘蛛脉冲星候选体的光学伴星、辐照、双星内相互作用及X射线和伽马射线性质，与FRB/PRS周围环境以外的致密双星、超新星中心引擎和高能观测方向中的蜘蛛脉冲星及双星内激波问题高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-13.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W38.json"
+    },
+    {
+      "week_id": "2026-W37",
+      "title": "高能天体物理 arXiv 每周学术脉络与前沿精选",
+      "date_range": "2026-09-07 ~ 2026-09-13",
+      "has_weekly_summary": true,
+      "executive_summary": "本周论文覆盖磁星与快速射电暴、引擎驱动超新星、伽马射线暴、致密星并合及高能粒子等多个方向。值得关注的共同脉络是：从辐射与多信使观测反推引擎和外流性质，并进一步检验外流与周围介质相互作用的动力学。T CrB 下一次新星爆发的多信使预报、SN 2025fhm 与 X 射线瞬变的关联，以及千新星中自由中子衰变的辐射后果，分别提供了不同爆发系统中连接源区物理与可观测信号的切入点。",
+      "statistics": {
+        "total_analyzed": 312,
+        "must_read_count": 26,
+        "worth_knowing_count": 89,
+        "skip_count": 197
+      },
+      "top_picks_count": 7,
+      "days": [
+        {
+          "date": "2026-09-10",
+          "weekday": "Thu",
+          "week_id": "2026-W37",
+          "batch_id": "announcement-2026-09-10",
+          "total_papers": 62,
+          "analyzed_count": 62,
+          "must_read_count": 5,
+          "worth_knowing_count": 13,
+          "skip_count": 44,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Strong Black Hole Natal Kicks in Magnetized Accretion-Powered Explosions》等 18 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.10694",
+              "priority": "must_read",
+              "title": "Strong Black Hole Natal Kicks in Magnetized Accretion-Powered Explosions",
+              "reason": "该工作直接研究磁化坍缩星的中心引擎、相对论喷流及非对称抛射物动力学，紧密对应 R1、R2，并影响 R6 中致密环境内黑洞留存与并合前身演化。其三维广义相对论磁流体结果对“GRB 喷流形成是否天然伴随强黑洞诞生踢速”这一关键假设给出直接约束。"
+            },
+            {
+              "arxiv_id": "2609.10931",
+              "priority": "must_read",
+              "title": "IceCube neutrino point-source searches in the direction of the KM3NeT ultra-high-energy event",
+              "reason": "论文直接研究 KM3NeT 超高能中微子事件方向的 IceCube 点源、瞬变和耀发搜索，与中微子、瞬变源及高能致密天体环境研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.11031",
+              "priority": "must_read",
+              "title": "A prolonged plateau-to-tail transition in the Type II supernova SN2025abyc",
+              "reason": "与研究组的平台期演化及周星介质相互作用方向直接相关。论文提供一个平台—尾部过渡延长的II型超新星观测案例，并比较周星介质、56Ni分布和氢包层结构三类解释，可用于检验光变形态与物理机制之间的对应关系。其研究效用主要在增量观测和模型简并限制，而非确定发现相互作用或中心引擎。"
+            },
+            {
+              "arxiv_id": "2609.11479",
+              "priority": "must_read",
+              "title": "Spin-down of the accreting magnetar candidate 4U 0114+65: possible first evidence for a strong coupling regime",
+              "reason": "论文直接研究吸积中子星候选体的自转减慢、磁层耦合、吸积效率和可能的部分离心抑制，涉及致密天体高能观测、吸积流与磁层相互作用，和研究组关注方向有实质联系。"
+            },
+            {
+              "arxiv_id": "2609.11629",
+              "priority": "must_read",
+              "title": "One Precessing Jet Pair, Diverse Core-Collapse Supernova Remnant Morphologies",
+              "reason": "论文直接研究抖动喷流爆炸机制、核心坍缩超新星抛射物及超新星遗迹形态，并讨论喷流不稳定性、团块和细丝形成，与研究组关注的超新星中心引擎、激波及周围环境高度相关。"
+            }
+          ],
+          "data_file": "daily/2026-09-10.json"
+        },
+        {
+          "date": "2026-09-09",
+          "weekday": "Wed",
+          "week_id": "2026-W37",
+          "batch_id": "announcement-2026-09-09",
+          "total_papers": 64,
+          "analyzed_count": 64,
+          "must_read_count": 9,
+          "worth_knowing_count": 18,
+          "skip_count": 37,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《Dispersion Measure Variability in Fast Radio Bursts from Photoionization》等 27 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.09285",
+              "priority": "must_read",
+              "title": "Dispersion Measure Variability in Fast Radio Bursts from Photoionization",
+              "reason": "直接对应研究组的FRB/PRS环境、光电离、色散测量及超新星抛射物—中心引擎相互作用方向。论文提供局域DM变化的可计算机制，将冷密壳层的电离—复合响应与中心引擎平均高能活动联系起来，并对FRB 121102提出可用持续监测检验的预测。其价值在于可检验的环境诊断与理论标度关系，不依赖是否属于突破性结果。"
+            },
+            {
+              "arxiv_id": "2609.09311",
+              "priority": "must_read",
+              "title": "Free Neutron Decay in Kilonova Ejecta: X-ray/UV Flashes with Non-Thermal Effects",
+              "reason": "与致密天体并合的高能瞬变、早期热辐射及电离—不透明度耦合直接相关。本文提供分钟级软X射线与分钟至小时级紫外信号的可检验预测，并讨论如何区别自由中子衰变、茧冷却和中心引擎辐射。其频率依赖输运与非热电离处理也有助于检验灰不透明度模型的适用性，研究效用不依赖于是否构成突破。"
+            },
+            {
+              "arxiv_id": "2609.09322",
+              "priority": "must_read",
+              "title": "cuDART: a GPU-accelerated ray tracing code for generating synthetic observations of relativistic astrophysical sources",
+              "reason": "与研究组的相对论喷流和超新星—喷流相互作用方向有直接方法学联系。其研究效用在于将时间演化模拟转换为可比较的合成观测，并检验仅做相对论束射或使用单快照会引入的运动、形态和通量偏差；这是可用于检验观测解释和模拟假设的方法改进，而非新的瞬变观测发现。"
+            },
+            {
+              "arxiv_id": "2609.09520",
+              "priority": "must_read",
+              "title": "Multi-Wavelength Identification of a Luminous Mid-Infrared Supernova Powered by Circumstellar Interaction with Binary-Driven Pre-supernova Mass Loss",
+              "reason": "与研究组的超新星—周星介质相互作用、致密介质中的激波破越、爆炸前质量损失及双星环境方向直接相关。本文结合晚期中红外筛选、紫外探测和光学线型，检验单幂律与分段周星介质密度模型，并讨论持续相互作用和尘埃回声的区别，具有观测约束和模型检验价值。所有输入段落均已读完；此判断不表示图像、图表、附加数据或二进制文件已被视觉检查。"
+            },
+            {
+              "arxiv_id": "2609.09539",
+              "priority": "must_read",
+              "title": "First Detection of Radio Polarization During Jet Formation in the Changing-Look AGN 1ES 1927+654",
+              "reason": "与研究组的相对论喷流、磁化周围介质及法拉第传播效应方向直接相关。论文将新生喷流的空间结构、宽带射电谱和时间分辨偏振联系起来，可用于检验连续外流、磁化鞘层及传播扰动引起磁场重组等假设。其价值在于喷流形成阶段的增量观测和模型限制，而不只在于首次偏振探测；不能据此直接推断FRB/PRS环境具有相同性质。"
+            },
+            {
+              "arxiv_id": "2609.09710",
+              "priority": "must_read",
+              "title": "The Evolution of Thermal and Non-thermal Emission Components in GRB 250920C",
+              "reason": "与相对论喷流及高能瞬变中心引擎研究直接相关：同一GRB的两个活动阶段提供了比较热光球辐射与非热同步辐射、检验外流成分演化的案例。其研究效用不仅在于提出喷流转变解释，还在于区分谱模型可辨识性、模型内一致性检查与磁化约束的适用范围。所有输入段落均已读完；这不表示图像、图表或附加文件已被视觉检查。"
+            },
+            {
+              "arxiv_id": "2609.10041",
+              "priority": "must_read",
+              "title": "Evidence of a Low-Energy Cutoff in the Injected Spectrum of a Pulsar Wind Nebula",
+              "reason": "论文直接研究脉冲星风云中注入粒子的低能谱形及其与激波加速、磁重联和同步辐射冷却的关系，并利用Mouse的多波段SED约束GeV粒子注入分布，与PWN周围环境和高能辐射研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.10128",
+              "priority": "must_read",
+              "title": "Hadronic origin of gamma rays and neutrinos from blazars: Multi-messenger implications and observational constraints",
+              "reason": "与相对论喷流、强子加速、高能中微子及多信使观测约束直接相关。研究效用主要在于区分喷流本征辐射与UHECR传播次级辐射，量化磁场对到达比例的影响，并指出将宇生分量加入点源SED可能高估可探测性。这些限制可用于检验耀变体强子情景，而非将伽马射线探测直接等同于宇生中微子点源证据。"
+            },
+            {
+              "arxiv_id": "2609.10213",
+              "priority": "must_read",
+              "title": "Anisotropic wind in tidal disruption events",
+              "reason": "论文直接研究潮汐瓦解事件中的喷嘴激波、超爱丁顿各向异性风、辐射再处理、视角依赖光变与谱线，并讨论风与周核介质相互作用产生同步辐射的可能性，与超新星中心引擎、激波—周介质相互作用、光电离和高能瞬变观测等研究方向具有实质联系。"
+            }
+          ],
+          "data_file": "daily/2026-09-09.json"
+        },
+        {
+          "date": "2026-09-08",
+          "weekday": "Tue",
+          "week_id": "2026-W37",
+          "batch_id": "announcement-2026-09-08",
+          "total_papers": 67,
+          "analyzed_count": 67,
+          "must_read_count": 6,
+          "worth_knowing_count": 20,
+          "skip_count": 41,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《SN 2024afyu interpreted as a Pair Instability Supernova》等 26 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.07931",
+              "priority": "must_read",
+              "title": "SN 2024afyu interpreted as a Pair Instability Supernova",
+              "reason": "与超新星中心引擎、周星介质相互作用及晚期供能机制判别直接相关。研究利用硫、硅星云谱线及核合成质量约束，而非仅凭宽光变曲线，比较PISN、磁星、回落吸积和CSM相互作用解释；这些诊断及其模型依赖性可用于检验研究组的供能机制假设。必读价值在于多机制判别与现有模型的不足，不意味着PISN已被确认。"
+            },
+            {
+              "arxiv_id": "2609.08324",
+              "priority": "must_read",
+              "title": "Radio Emission with Dust: A Bow-Shock Interpretation for the TDE Candidate AT 2019avd",
+              "reason": "论文直接研究TDE候选体AT 2019avd的长期射电耀斑，并比较外流—周核介质正向激波与外流—致密云团弓形激波模型，涉及激波破越、周核环境、射电光变和同步自吸收等研究方向。"
+            },
+            {
+              "arxiv_id": "2609.08356",
+              "priority": "must_read",
+              "title": "SN 2025fhm: A central-engine powered Ic-BL supernova associated with X-ray transient EP250304a",
+              "reason": "与超新新星中心引擎、激波加热喷流茧、相对论喷流及高能瞬变多波段观测直接相关。本文将快速X射线瞬变、Ic-BL超新星、早期光学冷却和晚期额外供能联系起来，可用于检验放射性衰变与持续中心引擎注能的区分，以及无已探测GRB的相对论超新星与GRB-SN之间的联系。其研究效用不依赖磁星解释是否具有唯一性。"
+            },
+            {
+              "arxiv_id": "2609.08430",
+              "priority": "must_read",
+              "title": "Near-Horizon Tidal Disruption Events",
+              "reason": "论文系统研究高自旋超大质量黑洞附近的近视界潮汐瓦解事件，涉及相对论轨道、碎片能量—角动量分布、回落率、质量亏损及观测诊断，与高能瞬变和致密天体环境研究具有直接相关性。"
+            },
+            {
+              "arxiv_id": "2609.08456",
+              "priority": "must_read",
+              "title": "Sharpening the Mass Measurement of PSR J1048+2339 via High-Cadence Photometry",
+              "reason": "论文直接研究蜘蛛脉冲星的质量测量、星内双星激波、光学与伽马射线掩食差异及伴星磁场约束，与致密天体高能观测和激波环境研究高度相关。"
+            },
+            {
+              "arxiv_id": "2609.08668",
+              "priority": "must_read",
+              "title": "Constraints on the Low-frequency Radio Emission of the Galactic FRB Source SGR 1935+2154",
+              "reason": "直接研究银河系FRB源SGR 1935+2154的低频射电辐射，与FRB及磁星高能瞬变研究有实质联系。其价值在于约110 MHz的非探测约束、对爆发率模型依赖性的量化，以及针对散射展宽和弱周期信号的搜索方法检验，而非确认新的射电探测。可用于检验低频辐射可见性和活动期爆发统计假设，但不能据此单独判定吸收或辐射机制。"
+            }
+          ],
+          "data_file": "daily/2026-09-08.json"
+        },
+        {
+          "date": "2026-09-07",
+          "weekday": "Mon",
+          "week_id": "2026-W37",
+          "batch_id": "announcement-2026-09-07",
+          "total_papers": 68,
+          "analyzed_count": 68,
+          "must_read_count": 3,
+          "worth_knowing_count": 21,
+          "skip_count": 44,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "本期首看《The First Multi-Messenger Nova: External Shocks, TeV Photons, and Neutrinos in the Next Eruption of T CrB》等 24 篇核心进展。",
+          "highlights": [
+            {
+              "arxiv_id": "2609.06201",
+              "priority": "must_read",
+              "title": "The First Multi-Messenger Nova: External Shocks, TeV Photons, and Neutrinos in the Next Eruption of T CrB",
+              "reason": "与研究组的外激波、周围介质相互作用、粒子加速及中微子多信使方向直接相关。本文以T CrB历史速度观测和RS Oph为基准，提出可由下一次爆发的GeV/TeV与中微子观测检验的外激波解释，并明确指出环境密度造成的预测退化。其价值主要是观测组织与研究假设检验，而非已确认的多信使发现。"
+            },
+            {
+              "arxiv_id": "2609.06369",
+              "priority": "must_read",
+              "title": "Constraining the Equation of State of Neutron Stars with third-generation Gravitational Wave detectors",
+              "reason": "论文直接研究双中子星并合引力波对中子星状态方程、潮汐形变、半径及核物质参数的约束，涉及致密天体高能观测和核物质理论模型；其对质量分布、亚太阳质量中子星、参数简并及实验先验影响的分析具有明确研究效用。"
+            },
+            {
+              "arxiv_id": "2609.07647",
+              "priority": "must_read",
+              "title": "Interior Magnetic Fields in Magnetars and Radio Pulsars",
+              "reason": "研究直接聚焦磁星和射电脉冲星内部磁场的拓扑、稳定性及演化，并讨论隐藏环向场、磁螺度和连续引力波等与致密天体高能观测和中心引擎物理相关的问题。"
+            }
+          ],
+          "data_file": "daily/2026-09-07.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W37.json"
+    }
+  ]
+}

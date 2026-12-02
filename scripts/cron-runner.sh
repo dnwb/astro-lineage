@@ -25,6 +25,10 @@ if [ -f "${PROJECT_DIR}/.env" ]; then
   set +a
 fi
 
+# 隔离定时任务工作区的 Git hooks，防止数据提交触发预提交检查或改写数据树
+export HUSKY=0
+export ASTRO_LINEAGE_CRON_WORKTREE=1
+
 TASK="${1:-auto}"
 TIMESTAMP="$(TZ="Asia/Shanghai" date '+%Y-%m-%d %H:%M:%S CST')"
 # ponytail: one host-wide runner lock; split locks only if independent builds are needed.
@@ -82,6 +86,44 @@ sync_with_origin_master() {
   return 0
 }
 
+check_staged_data_deletions() {
+  local staged_data_deletions
+  staged_data_deletions="$(git diff --cached --no-renames --name-status --diff-filter=D -- src/data/ 2>/dev/null || true)"
+  if [ -n "${staged_data_deletions}" ]; then
+    echo "[cron-runner] ✗ 错误: 检测到暂存区包含已跟踪 src/data 文件的删除，已中止提交与推送以保护数据树：" >&2
+    echo "${staged_data_deletions}" >&2
+    return 1
+  fi
+  return 0
+}
+
+commit_staged_paths() {
+  local commit_message="$1"
+  shift
+
+  if ! check_staged_data_deletions; then
+    DELIVERY_FAILED=1
+    return 1
+  fi
+
+  local -a commit_paths=()
+  local path
+  for path in "$@"; do
+    if ! git diff --cached --quiet -- "${path}"; then
+      commit_paths+=("${path}")
+    fi
+  done
+
+  if [ "${#commit_paths[@]}" -gt 0 ]; then
+    if ! HUSKY=0 ASTRO_LINEAGE_CRON_WORKTREE=1 git commit --no-verify -m "${commit_message}" -- "${commit_paths[@]}"; then
+      echo "[cron-runner] ✗ 错误: git commit (${commit_message}) 失败" >&2
+      DELIVERY_FAILED=1
+      return 1
+    fi
+  fi
+  return 0
+}
+
 sync_git_data() {
   if [ "${CRON_GIT_PUSH:-false}" = "true" ]; then
     echo "[cron-runner] 检查并同步数据变更与最近 7 周图表至 Git 仓库以触发 Cloudflare 部署..."
@@ -103,9 +145,7 @@ sync_git_data() {
       return 0
     fi
 
-    # 暂时停用滑动窗口解绑历史图片 (保留更早以前的图片，避免 git rm --cached 解绑历史图)
-    node scripts/sync-recent-figures.mjs --no-untrack --weeks "${SYNC_FIGURES_WEEKS:-7}" --max-mb "${SYNC_FIGURES_MAX_MB:-300}" || true
-
+    # 3. 数据提交（仅含 src/data/ 与 public/arxiv-weekly/，不含图片树）
     if [ -n "$(git status --porcelain src/data/)" ]; then
       git add src/data/
     fi
@@ -114,15 +154,20 @@ sync_git_data() {
       git add public/arxiv-weekly/
     fi
 
+    if ! commit_staged_paths "chore(arxiv): sync recent editions & archives" "src/data/" "public/arxiv-weekly/"; then
+      return 0
+    fi
+
+    # 4. 图表独立提交（仅含 public/arxiv-figures/ 与 public/gcn-figures/）
+    # 暂时停用滑动窗口解绑历史图片 (保留更早以前的图片，避免 git rm --cached 解绑历史图)
+    node scripts/sync-recent-figures.mjs --no-untrack --weeks "${SYNC_FIGURES_WEEKS:-7}" --max-mb "${SYNC_FIGURES_MAX_MB:-300}" || true
+
     if [ -d "public/gcn-figures" ] && [ -n "$(git status --porcelain public/gcn-figures/)" ]; then
       git add public/gcn-figures/
     fi
 
-    # 检查暂存区是否有更新需要提交
-    if ! git diff --cached --quiet; then
-      if ! git commit -m "chore(arxiv): sync recent 7-week editions, archives & figures"; then
-        echo "[cron-runner] ⚠️ 警告: git commit 失败" >&2
-      fi
+    if ! commit_staged_paths "chore(arxiv): sync recent 7-week figures" "public/arxiv-figures/" "public/gcn-figures/"; then
+      return 0
     fi
 
     # 检查是否有待推送的提交（含本次提交或历史未推送成功的提交）

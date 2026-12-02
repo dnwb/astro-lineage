@@ -14,6 +14,7 @@ import {
 import {
   parseCliArgs,
   runAiAnalyzer,
+  buildNextRadarPayload,
   parseMarkdownSections,
   DeepxivCircuitBreaker,
   validateScientificOutput,
@@ -1781,16 +1782,19 @@ test("an explicit only-IDs retry leaves every other queued candidate untouched",
 
 test("five regression IDs survive bounded screening, daily archive sync, and weekly eligibility without forced picks", async (t) => {
   const paths = await setup(t);
+  // Production-realistic chronology: current edition (2026-09-10) follows archived
+  // editions (2026-09-07..09-09) in the same week, so historical_analyses keeps the
+  // two most recent editions strictly before current (09-08 and 09-09).
   const samples = [
-    entry("2609.24240", "2026-09-07"),
-    entry("2609.13540", "2026-09-07"),
+    entry("2609.24240", "2026-09-10"),
+    entry("2609.13540", "2026-09-10"),
     entry(
       "2609.12308",
-      "2026-09-08",
+      "2026-09-07",
       "This paper studies galaxy clustering and reports a measured bias in large scale structure."
     ),
-    entry("2609.11031", "2026-09-09"),
-    entry("2609.09285", "2026-09-10"),
+    entry("2609.11031", "2026-09-08"),
+    entry("2609.09285", "2026-09-09"),
   ].map((item, index) => ({
     ...item,
     title:
@@ -1801,10 +1805,10 @@ test("five regression IDs survive bounded screening, daily archive sync, and wee
           : `Must Read sample ${item.arxiv_id}`,
   }));
   const currentItems = samples.slice(0, 2);
-  await writeFeed(paths, feed(currentItems, "2026-09-07"));
-  await writeArchive(paths, samples[2], "2026-09-08");
-  await writeArchive(paths, samples[3], "2026-09-09");
-  await writeArchive(paths, samples[4], "2026-09-10");
+  await writeFeed(paths, feed(currentItems, "2026-09-10"));
+  await writeArchive(paths, samples[2], "2026-09-07");
+  await writeArchive(paths, samples[3], "2026-09-08");
+  await writeArchive(paths, samples[4], "2026-09-09");
   const priorityIds = samples.map(({ arxiv_id }) => arxiv_id);
   const modelRunner = async ({ stage, entry: candidate }) => {
     if (stage === "abstract")
@@ -1834,7 +1838,7 @@ test("five regression IDs survive bounded screening, daily archive sync, and wee
   );
   const currentRadar = JSON.parse(await readFile(paths.radar, "utf8"));
   assert.equal(
-    validateDailyRadarPayload(feed(currentItems, "2026-09-07"), currentRadar).valid,
+    validateDailyRadarPayload(feed(currentItems, "2026-09-10"), currentRadar).valid,
     true
   );
   assert.equal(currentRadar.analyses.length, 2);
@@ -1899,7 +1903,7 @@ test("five regression IDs survive bounded screening, daily archive sync, and wee
           {
             arxiv_id: mr.arxiv_id,
             revision: 1,
-            historical_edition: "announcement-2026-09-07",
+            historical_edition: "announcement-2026-09-10",
             source_fingerprint: sourceFingerprint(mr),
             priority: "must_read",
             recommendation_reason: "fixture",
@@ -1909,7 +1913,7 @@ test("five regression IDs survive bounded screening, daily archive sync, and wee
           {
             arxiv_id: skim.arxiv_id,
             revision: 1,
-            historical_edition: "announcement-2026-09-08",
+            historical_edition: "announcement-2026-09-07",
             source_fingerprint: sourceFingerprint(skim),
             priority: "skip",
             recommendation_reason: "fixture",
@@ -2387,4 +2391,105 @@ test("a Must Read body output whose cited quote is unverifiable is not published
   });
   const model = buildDailyRadarModel(feed([item]), JSON.parse(await readFile(paths.radar, "utf8")));
   assert.equal(model.groups.must_read.length, 0);
+});
+
+test("analyzer never writes current edition into historical_analyses and keeps two editions before current", async (t) => {
+  const paths = await setup(t);
+  const old24 = entry("2611.00024", "2026-11-24");
+  const hist25 = entry("2611.00025", "2026-11-25");
+  const hist29 = entry("2611.00029", "2026-11-29");
+  const current30 = entry("2611.00030", "2026-11-30");
+
+  const currentFeed = feed([current30], "2026-11-30");
+  await writeFeed(paths, currentFeed);
+  await writeArchive(paths, old24, "2026-11-24");
+  await writeArchive(paths, hist25, "2026-11-25");
+  await writeArchive(paths, hist29, "2026-11-29");
+  // Simulate current edition already present in daily archive on re-run/reconcile
+  await writeArchive(paths, current30, "2026-11-30");
+
+  await runAiAnalyzer({
+    ...paths,
+    limit: 10,
+    concurrency: 2,
+    syncArchives: false,
+    modelRunner: async ({ stage }) =>
+      stage === "abstract" ? abstractWorthKnowing() : fullBodyOutput(),
+    sourceLoader: async (candidate) => sourceFor(candidate),
+  });
+
+  const currentRadar = JSON.parse(await readFile(paths.radar, "utf8"));
+  assert.deepEqual(
+    currentRadar.analyses.map(({ arxiv_id }) => arxiv_id),
+    [current30.arxiv_id]
+  );
+
+  const historicalEditions = Array.from(
+    new Set((currentRadar.historical_analyses || []).map((r) => r.historical_edition))
+  ).sort();
+  assert.equal(
+    historicalEditions.includes("announcement-2026-11-30"),
+    false,
+    "current edition must never be written into historical_analyses"
+  );
+  assert.deepEqual(historicalEditions, ["announcement-2026-11-25", "announcement-2026-11-29"]);
+});
+
+test("buildNextRadarPayload strips leaked current or later editions from existing historical_analyses", () => {
+  const e24 = entry("2611.00024", "2026-11-24");
+  const e25 = entry("2611.00025", "2026-11-25");
+  const e29 = entry("2611.00029", "2026-11-29");
+  const e30 = entry("2611.00030", "2026-11-30");
+  const e01 = entry("2612.00001", "2026-12-01");
+  const currentFeed = feed([e30], "2026-11-30");
+  const makeRecord = (item) => {
+    const source = gateBodySource(item);
+    const output = fullBodyOutput();
+    const checked = gateChecked(item, source, output);
+    return buildAnalysisRecord(item, output, checked, { modelName: "m", source });
+  };
+  const currentAnalysis = makeRecord(e30);
+
+  const makeHist = (item, edition) => ({
+    ...makeRecord(item),
+    historical_edition: edition,
+    historical_edition_fingerprint: "0".repeat(64),
+  });
+
+  const nextRadar = buildNextRadarPayload({
+    feed: currentFeed,
+    radar: {
+      edition: { window: currentFeed.window },
+      analyses: [currentAnalysis],
+      historical_analyses: [
+        makeHist(e24, "announcement-2026-11-24"),
+        makeHist(e25, "announcement-2026-11-25"),
+        makeHist(e29, "announcement-2026-11-29"),
+        makeHist(e30, "announcement-2026-11-30"),
+        makeHist(e01, "announcement-2026-12-01"),
+      ],
+    },
+    analyses: [currentAnalysis],
+    queueItems: [
+      {
+        state: "complete",
+        analysis: currentAnalysis,
+        editions: [
+          {
+            historical_edition: "announcement-2026-11-30",
+            historical_edition_fingerprint: "1".repeat(64),
+          },
+        ],
+      },
+    ],
+  });
+
+  assert.deepEqual(
+    nextRadar.analyses.map((a) => a.arxiv_id),
+    [e30.arxiv_id]
+  );
+  assert.deepEqual(nextRadar.historical_analyses.map((r) => r.historical_edition).sort(), [
+    "announcement-2026-11-25",
+    "announcement-2026-11-29",
+  ]);
 });

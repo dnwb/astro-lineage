@@ -7,10 +7,12 @@ if (typeof process.loadEnvFile === "function" && existsSync(".env")) {
   process.loadEnvFile();
 }
 import {
+  boundHistoricalEditions,
   buildDailyRadarModel,
   buildOpeningBrief,
   editionFingerprint,
   normalizeArxivId,
+  reconcileDailyRadarEdition,
   sourceFingerprint,
   validateDailyRadarPayload,
 } from "./daily-radar.mjs";
@@ -1645,6 +1647,62 @@ export function sortQueueItems(
   });
 }
 
+/**
+ * Build the next Daily Radar payload for the current feed while keeping
+ * historical_analyses bounded to the two most recent editions strictly before
+ * the current edition.
+ */
+export function buildNextRadarPayload({
+  feed,
+  radar = {},
+  analyses = [],
+  queueItems = [],
+  now = () => new Date(),
+}) {
+  const previousEditionFeed =
+    radar?.edition?.window || radar?.edition?.generated_at
+      ? { window: radar.edition?.window, generated_at: radar.edition?.generated_at }
+      : null;
+  const reconciled = reconcileDailyRadarEdition(previousEditionFeed, radar, feed);
+  const historicalMap = new Map();
+  for (const record of Array.isArray(reconciled.historical_analyses)
+    ? reconciled.historical_analyses
+    : []) {
+    if (typeof record?.historical_edition === "string" && record.historical_edition.trim()) {
+      const key = `${record.historical_edition}|${identityKey(record)}`;
+      historicalMap.set(key, record);
+    }
+  }
+  for (const item of queueItems) {
+    if (item.state !== "complete" || !item.analysis) continue;
+    for (const edition of item.editions || []) {
+      const record = {
+        ...item.analysis,
+        historical_edition: edition.historical_edition,
+        historical_edition_fingerprint: edition.historical_edition_fingerprint,
+      };
+      const key = `${edition.historical_edition}|${identityKey(record)}`;
+      historicalMap.set(key, record);
+    }
+  }
+  const boundedHistoricalAnalyses = boundHistoricalEditions([...historicalMap.values()], feed, 2);
+  const nextRadar = {
+    ...reconciled,
+    edition: {
+      ...(reconciled.edition || {}),
+      generated_at: feed.generated_at || now().toISOString(),
+      query: feed.query || null,
+      coverage_kind: feed.window?.kind || "announcement_batch",
+      window: feed.window || reconciled.edition?.window || null,
+    },
+    analyses,
+    historical_analyses: boundedHistoricalAnalyses,
+    opening_brief: { status: "unavailable", reason: "正在汇总已核验导读。" },
+  };
+  nextRadar.opening_brief = buildOpeningBrief(feed, nextRadar);
+  return nextRadar;
+}
+
 export async function runAiAnalyzer({
   feed: feedPath = DEFAULT_OUTPUT,
   radar: radarPath = DEFAULT_RADAR_OUTPUT,
@@ -2234,49 +2292,13 @@ export async function runAiAnalyzer({
         currentAnalysisMap.set(identityKey(entry), currentExisting.get(identityKey(entry)));
     }
     const analyses = [...currentAnalysisMap.values()];
-    const historicalMap = new Map();
-    for (const record of Array.isArray(radar.historical_analyses)
-      ? radar.historical_analyses
-      : []) {
-      if (typeof record?.historical_edition === "string" && record.historical_edition.trim()) {
-        const key = `${record.historical_edition}|${identityKey(record)}`;
-        historicalMap.set(key, record);
-      }
-    }
-    for (const item of queue.items) {
-      if (item.state !== "complete" || !item.analysis) continue;
-      for (const edition of item.editions || []) {
-        const record = {
-          ...item.analysis,
-          historical_edition: edition.historical_edition,
-          historical_edition_fingerprint: edition.historical_edition_fingerprint,
-        };
-        const key = `${edition.historical_edition}|${identityKey(record)}`;
-        historicalMap.set(key, record);
-      }
-    }
-    const allHistoricalRecords = [...historicalMap.values()];
-    const distinctEditions = Array.from(
-      new Set(allHistoricalRecords.map((r) => r.historical_edition).filter(Boolean))
-    ).sort();
-    const keptEditions = new Set(distinctEditions.slice(-2));
-    const boundedHistoricalAnalyses = allHistoricalRecords.filter((r) =>
-      keptEditions.has(r.historical_edition)
-    );
-    const nextRadar = {
-      ...radar,
-      edition: {
-        ...(radar.edition || {}),
-        generated_at: feed.generated_at || now().toISOString(),
-        query: feed.query || null,
-        coverage_kind: feed.window?.kind || "announcement_batch",
-        window: feed.window || radar.edition?.window || null,
-      },
+    const nextRadar = buildNextRadarPayload({
+      feed,
+      radar,
       analyses,
-      historical_analyses: boundedHistoricalAnalyses,
-      opening_brief: { status: "unavailable", reason: "正在汇总已核验导读。" },
-    };
-    nextRadar.opening_brief = buildOpeningBrief(feed, nextRadar);
+      queueItems: queue.items,
+      now,
+    });
     const validation = validateDailyRadarPayload(feed, nextRadar);
     if (!validation.valid)
       throw Object.assign(

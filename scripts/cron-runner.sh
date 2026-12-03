@@ -97,6 +97,41 @@ check_staged_data_deletions() {
   return 0
 }
 
+check_push_data_deletions() {
+  if ! git rev-parse --verify --quiet "origin/master^{tree}" >/dev/null || \
+     ! git rev-parse --verify --quiet "HEAD^{tree}" >/dev/null; then
+    echo "[cron-runner] ✗ 错误: pre-push 数据保护门禁无法解析 origin/master 或 HEAD 树，已中止推送" >&2
+    return 1
+  fi
+
+  local push_data_deletions
+  if ! push_data_deletions="$(git diff --no-renames --name-status --diff-filter=D origin/master HEAD -- src/data/)"; then
+    echo "[cron-runner] ✗ 错误: pre-push 数据保护门禁检查失败，已中止推送" >&2
+    return 1
+  fi
+
+  if [ -n "${push_data_deletions}" ]; then
+    local deletion_count=0
+    local sample_lines=""
+    local line
+    while IFS= read -r line; do
+      [ -n "${line}" ] || continue
+      deletion_count=$((deletion_count + 1))
+      if [ "${deletion_count}" -le 20 ]; then
+        sample_lines+="${line}"$'\n'
+      fi
+    done <<< "${push_data_deletions}"
+
+    echo "[cron-runner] ✗ 错误: pre-push 数据保护门禁检测到待推送提交相对 origin/master 缺失 ${deletion_count} 个受保护 src/data 文件，已中止推送并保留本地提交：" >&2
+    printf '%s' "${sample_lines}" >&2
+    if [ "${deletion_count}" -gt 20 ]; then
+      echo "[cron-runner] ... 其余 $((deletion_count - 20)) 条缺失已省略" >&2
+    fi
+    return 1
+  fi
+  return 0
+}
+
 commit_staged_paths() {
   local commit_message="$1"
   shift
@@ -176,11 +211,13 @@ sync_git_data() {
       echo "[cron-runner] 检测到待同步提交，正在同步远程 master 并推送..."
       if ! sync_with_origin_master; then
         DELIVERY_FAILED=1
+      elif ! check_push_data_deletions; then
+        DELIVERY_FAILED=1
       elif git push origin master:master; then
         echo "[cron-runner] ✓ 数据与图表已成功推送到远程 master 分支"
       else
         echo "[cron-runner] ⚠️ 警告: 首次推送失败，正在重新 fetch + rebase 后重试一次..." >&2
-        if sync_with_origin_master && git push origin master:master; then
+        if sync_with_origin_master && check_push_data_deletions && git push origin master:master; then
           echo "[cron-runner] ✓ 重试成功：数据与图表已推送到远程 master 分支"
         else
           echo "[cron-runner] ✗ 错误: 重试推送至远程 master 分支仍失败，本地提交已保留" >&2

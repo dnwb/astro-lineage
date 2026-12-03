@@ -1,9 +1,9 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
 import { existsSync } from "node:fs";
-import { chmod, copyFile, mkdir, readFile, writeFile } from "node:fs/promises";
+import { chmod, copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
-import { resolve } from "node:path";
+import { dirname, resolve } from "node:path";
 import { createTemporaryWorkspace } from "./helpers/temporary-workspace.mjs";
 
 const runner = resolve(import.meta.dirname, "../scripts/cron-runner.sh");
@@ -570,4 +570,345 @@ test("prepare-hooks skips husky install in cron worktrees and installs in dev wo
     assert.equal(res.installed, false);
   }
   assert.equal(calls, 1, "cron worktrees must never invoke husky installer");
+});
+
+const PROTECTED_DATA_BASELINE_PATHS = [
+  "src/data/arxiv-archives/daily/2026-09-07.json",
+  "src/data/arxiv-archives/daily/2026-09-08.json",
+  "src/data/arxiv-archives/daily/2026-09-09.json",
+  "src/data/arxiv-archives/daily/2026-09-10.json",
+  "src/data/arxiv-archives/daily/2026-09-13.json",
+  "src/data/arxiv-archives/daily/2026-09-14.json",
+  "src/data/arxiv-archives/daily/2026-09-15.json",
+  "src/data/arxiv-archives/daily/2026-09-16.json",
+  "src/data/arxiv-archives/daily/2026-09-17.json",
+  "src/data/arxiv-archives/daily/2026-09-20.json",
+  "src/data/arxiv-archives/daily/2026-09-21.json",
+  "src/data/arxiv-archives/daily/2026-09-22.json",
+  "src/data/arxiv-archives/daily/2026-09-23.json",
+  "src/data/arxiv-archives/daily/2026-09-24.json",
+  "src/data/arxiv-archives/daily/2026-09-27.json",
+  "src/data/arxiv-archives/daily/2026-09-28.json",
+  "src/data/arxiv-archives/daily/2026-09-29.json",
+  "src/data/arxiv-archives/daily/2026-09-30.json",
+  "src/data/arxiv-archives/daily/2026-10-01.json",
+  "src/data/arxiv-archives/daily/2026-10-04.json",
+  "src/data/arxiv-archives/daily/2026-10-05.json",
+  "src/data/arxiv-archives/daily/2026-10-06.json",
+  "src/data/arxiv-archives/daily/2026-10-07.json",
+  "src/data/arxiv-archives/daily/2026-10-08.json",
+  "src/data/arxiv-archives/daily/2026-10-11.json",
+  "src/data/arxiv-archives/daily/2026-10-12.json",
+  "src/data/arxiv-archives/daily/2026-10-13.json",
+  "src/data/arxiv-archives/daily/2026-10-14.json",
+  "src/data/arxiv-archives/daily/2026-10-15.json",
+  "src/data/arxiv-archives/daily/2026-10-18.json",
+  "src/data/arxiv-archives/daily/2026-10-19.json",
+  "src/data/arxiv-archives/daily/2026-10-20.json",
+  "src/data/arxiv-archives/daily/2026-10-21.json",
+  "src/data/arxiv-archives/daily/2026-10-22.json",
+  "src/data/arxiv-archives/daily/2026-10-25.json",
+  "src/data/arxiv-archives/daily/2026-10-26.json",
+  "src/data/arxiv-archives/daily/2026-10-27.json",
+  "src/data/arxiv-archives/daily/2026-10-28.json",
+  "src/data/arxiv-archives/daily/2026-10-29.json",
+  "src/data/arxiv-archives/daily/2026-11-01.json",
+  "src/data/arxiv-archives/daily/2026-11-02.json",
+  "src/data/arxiv-archives/daily/2026-11-03.json",
+  "src/data/arxiv-archives/daily/2026-11-04.json",
+  "src/data/arxiv-archives/daily/2026-11-05.json",
+  "src/data/arxiv-archives/daily/2026-11-08.json",
+  "src/data/arxiv-archives/daily/2026-11-09.json",
+  "src/data/arxiv-archives/daily/2026-11-10.json",
+  "src/data/arxiv-archives/daily/2026-11-12.json",
+  "src/data/arxiv-archives/daily/2026-11-15.json",
+  "src/data/arxiv-archives/daily/2026-11-16.json",
+  "src/data/arxiv-archives/daily/2026-11-17.json",
+  "src/data/arxiv-archives/daily/2026-11-18.json",
+  "src/data/arxiv-archives/daily/2026-11-19.json",
+  "src/data/arxiv-archives/daily/2026-11-22.json",
+  "src/data/arxiv-archives/daily/2026-11-23.json",
+  "src/data/arxiv-archives/daily/2026-11-24.json",
+  "src/data/arxiv-archives/daily/2026-11-25.json",
+  "src/data/arxiv-archives/daily/2026-11-29.json",
+  "src/data/arxiv-archives/daily/2026-11-30.json",
+  "src/data/arxiv-archives/dirty-weeks.json",
+  "src/data/arxiv-archives/manifest.json",
+  "src/data/arxiv-archives/weekly/2026-W37.json",
+  "src/data/arxiv-archives/weekly/2026-W38.json",
+  "src/data/arxiv-archives/weekly/2026-W39.json",
+  "src/data/arxiv-archives/weekly/2026-W40.json",
+  "src/data/arxiv-archives/weekly/2026-W41.json",
+  "src/data/arxiv-archives/weekly/2026-W42.json",
+  "src/data/arxiv-archives/weekly/2026-W43.json",
+  "src/data/arxiv-archives/weekly/2026-W44.json",
+  "src/data/arxiv-archives/weekly/2026-W45.json",
+  "src/data/arxiv-archives/weekly/2026-W46.json",
+  "src/data/arxiv-archives/weekly/2026-W47.json",
+  "src/data/arxiv-archives/weekly/2026-W48.json",
+  "src/data/arxiv-archives/weekly/2026-W49.json",
+  "src/data/arxiv-daily.json",
+  "src/data/arxiv-weekly.json",
+  "src/data/daily-radar.json",
+  "src/data/gcn-events/ep-240414a.json",
+  "src/data/gcn-events/ep-241021a.json",
+  "src/data/gcn-events/ep-260321a.json",
+  "src/data/gcn-events/ep-261025a.json",
+  "src/data/gcn-events/grb-060218.json",
+  "src/data/gcn-events/grb-060614.json",
+  "src/data/gcn-events/grb-090618.json",
+  "src/data/gcn-events/grb-110503a.json",
+  "src/data/gcn-events/grb-111209a.json",
+  "src/data/gcn-events/grb-181201a.json",
+  "src/data/gcn-events/grb-191019a.json",
+  "src/data/gcn-events/grb-200415a.json",
+  "src/data/gcn-events/grb-210619b.json",
+  "src/data/gcn-events/grb-211211a.json",
+  "src/data/gcn-events/grb-211227a.json",
+  "src/data/gcn-events/grb-220627a.json",
+  "src/data/gcn-events/grb-220706a.json",
+  "src/data/gcn-events/grb-221009a.json",
+  "src/data/gcn-events/grb-230307a.json",
+  "src/data/gcn-events/grb-240825a.json",
+  "src/data/gcn-events/grb-241030a.json",
+  "src/data/gcn-events/grb-241113b.json",
+  "src/data/gcn-events/grb-250419a.json",
+  "src/data/gcn-events/grb-250920c.json",
+  "src/data/gcn-events/grb-251013c.json",
+  "src/data/gcn-events/grb-251222a.json",
+  "src/data/gcn-events/grb-260730b.json",
+  "src/data/gcn-events/grb-260924a.json",
+  "src/data/gcn-events/grb-261024d.json",
+  "src/data/gcn-events/grb-261026a.json",
+  "src/data/gcn-events/grb-261029a.json",
+  "src/data/gcn-events/grb-261103a.json",
+  "src/data/gcn-events/grb-261104a.json",
+  "src/data/gcn-events/grb-261108a.json",
+  "src/data/gcn-events/grb-261108c.json",
+  "src/data/gcn-events/grb-261108d.json",
+  "src/data/gcn-events/grb-261110a.json",
+  "src/data/gcn-events/grb-261113a.json",
+  "src/data/gcn-events/grb-261113b.json",
+  "src/data/gcn-events/grb-261114a.json",
+  "src/data/gcn-events/grb-261122b.json",
+  "src/data/gcn-events/gw170817.json",
+  "src/data/gcn-events/index.json",
+  "src/data/paper-translations.json",
+  "src/data/scientific-events.json",
+];
+
+function getRemoteMasterHead(repoDir) {
+  return runGit(repoDir, ["ls-remote", "origin", "refs/heads/master"]).split(/\s+/)[0];
+}
+
+async function commitPlaceholderDataFiles(repoDir, paths, message = "seed protected src/data") {
+  for (const relPath of paths) {
+    const fullPath = resolve(repoDir, relPath);
+    await mkdir(dirname(fullPath), { recursive: true });
+    await writeFile(fullPath, "{}\n", "utf8");
+  }
+  runGit(repoDir, ["add", "src/data/"]);
+  runGit(repoDir, ["commit", "-m", message]);
+}
+
+async function seedProtectedBaseline(dev, cron, paths = PROTECTED_DATA_BASELINE_PATHS) {
+  await commitPlaceholderDataFiles(dev, paths);
+  runGit(dev, ["push", "origin", "master"]);
+  runGit(cron, ["pull", "origin", "master"]);
+}
+
+async function commitWipedDataFiles(repoDir, paths, message = "wipe src/data") {
+  for (const relPath of paths) {
+    await rm(resolve(repoDir, relPath));
+  }
+  runGit(repoDir, ["add", "-A", "src/data/"]);
+  runGit(repoDir, ["commit", "-m", message]);
+}
+
+test("sync_git_data blocks first push when a local commit already deleted protected src/data files", async (t) => {
+  const { dev, cron } = await setupBareAndTwoClones(t);
+  await seedProtectedBaseline(dev, cron);
+
+  await commitWipedDataFiles(cron, PROTECTED_DATA_BASELINE_PATHS, "accidental wipe");
+  const wipeHead = runGit(cron, ["rev-parse", "HEAD"]);
+  const remoteBefore = getRemoteMasterHead(dev);
+
+  const res = spawnSync("bash", ["scripts/cron-runner.sh", "sync-git"], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv({ CRON_GIT_PUSH: "true" }),
+  });
+
+  assert.equal(res.status, 1, `expected exit 1 when pushing wiped src/data, got ${res.status}`);
+  assert.match(res.stderr, /pre-push.*src\/data/u);
+  assert.equal(runGit(cron, ["rev-parse", "HEAD"]), wipeHead, "local wipe commit must be retained");
+  assert.equal(getRemoteMasterHead(dev), remoteBefore, "origin/master must remain unchanged");
+});
+
+test("sync_git_data blocks retry push after fetch+rebase when post-rebase tip lacks protected src/data files", async (t) => {
+  const { root, dev, cron } = await setupBareAndTwoClones(t);
+
+  // Local cron creates + deletes the 122 files before origin/master has them,
+  // so origin/master vs HEAD has 0 deletions prior to the first push attempt.
+  await commitPlaceholderDataFiles(cron, PROTECTED_DATA_BASELINE_PATHS, "local seed");
+  await commitWipedDataFiles(cron, PROTECTED_DATA_BASELINE_PATHS, "local wipe");
+
+  // Remote dev prepares the same 122 protected files plus a non-conflicting commit,
+  // which will be pushed right as cron's first push fires (simulating a push race).
+  await commitPlaceholderDataFiles(dev, PROTECTED_DATA_BASELINE_PATHS, "remote seed");
+  await writeFile(resolve(dev, "README.md"), "remote advance\n", "utf8");
+  runGit(dev, ["add", "README.md"]);
+  runGit(dev, ["commit", "-m", "remote non-data advance"]);
+  const expectedRemoteHead = runGit(dev, ["rev-parse", "HEAD"]);
+
+  const attemptFile = resolve(root, "retry-block-attempts.txt");
+  const script = `
+git() {
+  if [[ "$1" == "push" ]]; then
+    local n=0
+    if [[ -f "${attemptFile}" ]]; then n=$(cat "${attemptFile}"); fi
+    n=$((n + 1))
+    printf '%s' "$n" > "${attemptFile}"
+    if [[ "$n" -eq 1 ]]; then
+      command git -C "${dev}" push origin master:master >/dev/null 2>&1
+    fi
+  fi
+  command git "$@"
+}
+export -f git
+CRON_GIT_PUSH=true bash scripts/cron-runner.sh sync-git
+`;
+
+  const res = spawnSync("bash", ["-c", script], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv(),
+  });
+
+  assert.equal(
+    res.status,
+    1,
+    `expected exit 1 on post-rebase wipe block, got ${res.status}\n${res.stderr}`
+  );
+  assert.equal(
+    await readFile(attemptFile, "utf8"),
+    "1",
+    "retry push must be blocked before calling git push a second time"
+  );
+  assert.match(res.stderr, /pre-push.*src\/data/u);
+  assert.equal(runGit(cron, ["symbolic-ref", "--short", "HEAD"]), "master");
+  assert.equal(runGit(cron, ["status", "--porcelain"]), "");
+  assert.equal(runGit(cron, ["log", "-1", "--format=%s"]), "local wipe");
+  assert.equal(
+    getRemoteMasterHead(dev),
+    expectedRemoteHead,
+    "origin/master must remain on the protected remote commit"
+  );
+});
+
+test("sync_git_data allows incremental src/data updates and additions when protected files remain intact", async (t) => {
+  const { dev, cron } = await setupBareAndTwoClones(t);
+  await seedProtectedBaseline(dev, cron);
+
+  // Remote advances with a non-conflicting non-data commit
+  await writeFile(resolve(dev, "README.md"), "remote docs update\n", "utf8");
+  runGit(dev, ["add", "README.md"]);
+  runGit(dev, ["commit", "-m", "remote docs update"]);
+  runGit(dev, ["push", "origin", "master"]);
+
+  // Local cron updates an existing protected file and adds a new daily archive
+  await writeFile(resolve(cron, "src/data/arxiv-daily.json"), '{"updated":true}\n', "utf8");
+  await writeFile(
+    resolve(cron, "src/data/arxiv-archives/daily/2026-12-02.json"),
+    '{"new":true}\n',
+    "utf8"
+  );
+
+  const res = spawnSync("bash", ["scripts/cron-runner.sh", "sync-git"], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv({ CRON_GIT_PUSH: "true" }),
+  });
+
+  assert.equal(
+    res.status,
+    0,
+    `expected exit 0 on valid data update, got ${res.status}\n${res.stderr}`
+  );
+  const remoteHead = getRemoteMasterHead(dev);
+  assert.equal(runGit(cron, ["rev-parse", "HEAD"]), remoteHead);
+  runGit(dev, ["pull", "origin", "master"]);
+  assert.equal(
+    await readFile(resolve(dev, "src/data/arxiv-daily.json"), "utf8"),
+    '{"updated":true}\n'
+  );
+  assert.equal(
+    await readFile(resolve(dev, "src/data/arxiv-archives/daily/2026-12-02.json"), "utf8"),
+    '{"new":true}\n'
+  );
+});
+
+test("sync_git_data blocks push for 123-file 574c0ea wipe even when followed by a harmless commit", async (t) => {
+  const { dev, cron } = await setupBareAndTwoClones(t);
+  const wipe123Paths = [
+    ...PROTECTED_DATA_BASELINE_PATHS,
+    "src/data/arxiv-archives/daily/2026-12-01.json",
+  ];
+  await seedProtectedBaseline(dev, cron, wipe123Paths);
+
+  await commitWipedDataFiles(cron, wipe123Paths, "wipe 123 src/data files");
+  await writeFile(resolve(cron, "README.md"), "harmless follow-up commit\n", "utf8");
+  runGit(cron, ["add", "README.md"]);
+  runGit(cron, ["commit", "-m", "harmless follow-up"]);
+
+  const localHead = runGit(cron, ["rev-parse", "HEAD"]);
+  const remoteBefore = getRemoteMasterHead(dev);
+
+  const res = spawnSync("bash", ["scripts/cron-runner.sh", "sync-git"], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv({ CRON_GIT_PUSH: "true" }),
+  });
+
+  assert.equal(res.status, 1, `expected exit 1 on 123-file wipe, got ${res.status}`);
+  assert.match(res.stderr, /缺失 123 个受保护 src\/data 文件/u);
+  assert.equal(runGit(cron, ["rev-parse", "HEAD"]), localHead);
+  assert.equal(getRemoteMasterHead(dev), remoteBefore);
+});
+
+test("sync_git_data fails closed and skips push when pre-push tree inspection fails", async (t) => {
+  const { root, dev, cron } = await setupBareAndTwoClones(t);
+  await writeFile(resolve(cron, "src/data/edition.json"), '{"ok":true}\n', "utf8");
+  runGit(cron, ["add", "src/data/edition.json"]);
+  runGit(cron, ["commit", "-m", "valid data commit"]);
+  const remoteBefore = getRemoteMasterHead(dev);
+
+  const pushLog = resolve(root, "fail-closed-push.log");
+  const script = `
+git() {
+  if [[ "$1" == "diff" && "$*" == *"--diff-filter=D origin/master HEAD"* ]]; then
+    printf 'simulated tree diff error\\n' >&2
+    return 128
+  fi
+  if [[ "$1" == "push" ]]; then
+    printf 'push called\\n' >> "${pushLog}"
+  fi
+  command git "$@"
+}
+export -f git
+CRON_GIT_PUSH=true bash scripts/cron-runner.sh sync-git
+`;
+
+  const res = spawnSync("bash", ["-c", script], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv(),
+  });
+
+  assert.equal(res.status, 1, `expected exit 1 on fail-closed tree check, got ${res.status}`);
+  assert.equal(existsSync(pushLog), false, "must not invoke git push when tree check fails");
+  assert.equal(
+    runGit(dev, ["ls-remote", "origin", "refs/heads/master"]).split(/\s+/)[0],
+    remoteBefore
+  );
 });

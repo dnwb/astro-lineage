@@ -1,10 +1,10 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-02T18:39:30.993Z",
+  "updated_at": "2026-12-03T18:34:54.008Z",
   "total_weeks": 13,
-  "total_daily_editions": 60,
+  "total_daily_editions": 61,
   "latest_week_id": "2026-W49",
-  "latest_daily_date": "2026-12-01",
+  "latest_daily_date": "2026-12-02",
   "weeks": [
     {
       "week_id": "2026-W49",
@@ -20,6 +20,47 @@
       },
       "top_picks_count": 10,
       "days": [
+        {
+          "date": "2026-12-02",
+          "weekday": "Wed",
+          "week_id": "2026-W49",
+          "batch_id": "announcement-2026-12-02",
+          "total_papers": 115,
+          "analyzed_count": 104,
+          "must_read_count": 4,
+          "worth_knowing_count": 11,
+          "skip_count": 89,
+          "pending_count": 11,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash\" and 14 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.02756",
+              "priority": "must_read",
+              "title": "DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash",
+              "reason": "DIFFLIRT introduces a real-time commensal fast-imaging pipeline on LOFAR2.0/EuroFlash that bypasses compute-intensive post-correlator calibration to search for second-to-minute radio transients such as LPTs, dispersed FRBs, and slow pulsars. It substantially advances low-frequency, low-latency transient discovery and follow-up."
+            },
+            {
+              "arxiv_id": "2612.02837",
+              "priority": "must_read",
+              "title": "A Stable Super-Orbital Clock in NGC 5907 ULX-1",
+              "reason": "This paper investigates high-energy X-ray timing of the compact object NGC 5907 ULX-1 across multiple epochs, establishing phase-coherent super-orbital periodicity ($P = 78.06 \\pm 0.05~\\mathrm{d}$) that strongly constrains Lense-Thirring and spin-tracking free-precession models in favour of tidally forced precession."
+            },
+            {
+              "arxiv_id": "2612.03079",
+              "priority": "must_read",
+              "title": "Breaking the $H_0$-$ω_{\\rm b}f_d$ Degeneracy of Fast Radio Bursts with a Calibrated Energy Distribution",
+              "reason": "This paper falls directly within the FRB and dispersion-measure core direction and passes the full-text evidence threshold, presenting a joint hierarchical Bayesian method that breaks the $H_0$-$\\omega_{\\mathrm{b}} f_d$ degeneracy using 1893 unlocalized CHIME/FRB Catalog II bursts and 125 localized FRBs."
+            },
+            {
+              "arxiv_id": "2612.03594",
+              "priority": "must_read",
+              "title": "The atypical radio-bright outburst of 4U 1630-47 as seen by MeerKAT",
+              "reason": "This study investigates the black hole candidate X-ray binary 4U 1630-47 during its 2025 outburst with quasi-simultaneous MeerKAT and Swift observations, providing the first inference of a compact jet in this source and constraining jet-accretion coupling ($L_{\\mathrm{radio}} \\propto L_X^{0.50 \\pm 0.02}$) in a failed-outburst regime."
+            }
+          ],
+          "data_file": "daily/2026-12-02.json"
+        },
         {
           "date": "2026-12-01",
           "weekday": "Tue",

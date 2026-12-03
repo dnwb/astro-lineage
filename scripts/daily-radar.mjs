@@ -730,13 +730,46 @@ export function projectPotentialLineage(lineage, visibleWorkIds) {
   };
 }
 
-function historicalEditionFor(feed) {
+export function historicalEditionFor(feed) {
   return (
     feed?.window?.batch_id ??
     feed?.window?.announcement_date ??
     feed?.generated_at ??
     "previous-edition"
   );
+}
+
+function extractEditionDate(editionId) {
+  const match = typeof editionId === "string" ? editionId.match(/(\d{4}-\d{2}-\d{2})/u) : null;
+  return match ? match[1] : null;
+}
+
+export function isHistoricalEditionBefore(editionId, currentFeed) {
+  if (!hasText(editionId)) return false;
+  const currentEditionId = historicalEditionFor(currentFeed);
+  if (editionId === currentEditionId) return false;
+  const editionDate = extractEditionDate(editionId);
+  const currentDate = extractEditionDate(currentEditionId);
+  if (editionDate && currentDate) {
+    return editionDate < currentDate;
+  }
+  return true;
+}
+
+export function boundHistoricalEditions(records, currentFeed, maxEditions = 2) {
+  const eligible = (Array.isArray(records) ? records : []).filter((record) =>
+    isHistoricalEditionBefore(record?.historical_edition, currentFeed)
+  );
+  const distinctEditions = Array.from(
+    new Set(eligible.map((record) => record.historical_edition))
+  ).sort((a, b) => {
+    const dateA = extractEditionDate(a) ?? "";
+    const dateB = extractEditionDate(b) ?? "";
+    if (dateA !== dateB) return dateA.localeCompare(dateB);
+    return a.localeCompare(b);
+  });
+  const keptEditions = new Set(distinctEditions.slice(-maxEditions));
+  return eligible.filter((record) => keptEditions.has(record.historical_edition));
 }
 
 function currentFeedIdentitySet(feed) {
@@ -786,7 +819,8 @@ export function reconcileDailyRadarEdition(previousFeed, radar, nextFeed) {
         ? identityKey(analysis.arxiv_id, analysis.revision)
         : null;
     if (key && currentIds.has(key)) analyses.push(analysis);
-    else appendHistorical(historicalAnalyses, analysis, "analysis", historicalEdition);
+    else if (isHistoricalEditionBefore(historicalEdition, nextFeed))
+      appendHistorical(historicalAnalyses, analysis, "analysis", historicalEdition);
   }
 
   const knowledgePoints = [];
@@ -799,8 +833,15 @@ export function reconcileDailyRadarEdition(previousFeed, radar, nextFeed) {
         ? identityKey(point.source.arxiv_id, point.source.revision)
         : null;
     if (key && currentIds.has(key)) knowledgePoints.push(point);
-    else appendHistorical(historicalKnowledgePoints, point, "knowledge_point", historicalEdition);
+    else if (isHistoricalEditionBefore(historicalEdition, nextFeed))
+      appendHistorical(historicalKnowledgePoints, point, "knowledge_point", historicalEdition);
   }
+
+  const boundedHistoricalAnalyses = boundHistoricalEditions(historicalAnalyses, nextFeed);
+  const boundedHistoricalKnowledgePoints = boundHistoricalEditions(
+    historicalKnowledgePoints,
+    nextFeed
+  );
 
   const nextEdition = {
     ...(isObject(source.edition) ? source.edition : {}),
@@ -821,9 +862,11 @@ export function reconcileDailyRadarEdition(previousFeed, radar, nextFeed) {
       status: "unavailable",
       reason: "本期缓存版本已变化，导读需要重新绑定当前论文后才能显示。",
     },
-    ...(historicalAnalyses.length > 0 ? { historical_analyses: historicalAnalyses } : {}),
-    ...(historicalKnowledgePoints.length > 0
-      ? { historical_knowledge_points: historicalKnowledgePoints }
+    ...(boundedHistoricalAnalyses.length > 0
+      ? { historical_analyses: boundedHistoricalAnalyses }
+      : {}),
+    ...(boundedHistoricalKnowledgePoints.length > 0
+      ? { historical_knowledge_points: boundedHistoricalKnowledgePoints }
       : {}),
   };
 }

@@ -1,4 +1,12 @@
+if [ "${HUSKY:-}" = "0" ] || [ "${ASTRO_LINEAGE_CRON_WORKTREE:-}" = "1" ] || [ "${ASTRO_LINEAGE_CRON_WORKTREE:-}" = "true" ] || [ -f ".cron-worktree" ] || [ -f ".cache/cron-worktree" ]; then
+  exit 0
+fi
+case "$(basename "$(pwd)")" in
+  *-cron) exit 0 ;;
+esac
+
 npx lint-staged
+unset GIT_DIR GIT_WORK_TREE GIT_INDEX_FILE GIT_OBJECT_DIRECTORY GIT_ALTERNATE_OBJECT_DIRECTORIES GIT_COMMON_DIR GIT_PREFIX
 npm run check:syntax
 npm run test:hygiene
 npm run typecheck

@@ -49,7 +49,7 @@
     "verify:fast": "npm run validate && npm run check && npm run build && npm run test:fast && npm run test:hygiene",
     "verify": "npm run validate && npm run test && npm run check && npm run build",
     "verify:offline": "npm run validate && npm run test && npm run check && npm run build",
-    "prepare": "husky"
+    "prepare": "node scripts/prepare-hooks.mjs"
   },
   "dependencies": {
     "astro": "6.4.8",

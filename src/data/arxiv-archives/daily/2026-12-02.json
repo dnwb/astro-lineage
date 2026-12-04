@@ -7,16 +7,16 @@
   "generated_at": "2026-12-03T18:00:01.292Z",
   "counts": {
     "total": 115,
-    "analyzed": 104,
-    "must_read": 4,
-    "worth_knowing": 11,
-    "skip": 89,
-    "pending": 11
+    "analyzed": 115,
+    "must_read": 6,
+    "worth_knowing": 17,
+    "skip": 92,
+    "pending": 0
   },
   "opening_brief": {
     "status": "ready",
     "edition_fingerprint": "1066bc878faf6df24a73d978d3f21c7219a90f049c171fb8cc89709d3d351582",
-    "intro": "Featured reading: \"DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash\" and 14 other key developments.",
+    "intro": "Featured reading: \"DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash\" and 22 other key developments.",
     "focus_paper": {
       "arxiv_id": "2612.02756",
       "revision": 1,
@@ -59,6 +59,24 @@
         "label": "The atypical radio-bright outburst of 4U 1630-47 as seen by MeerKAT",
         "text": "During the 2025 outburst, 4U 1630-47 exhibited an unprecedented $1.284\\,\\mathrm{GHz}$ radio flare rising from $0.71 \\pm 0.14\\,\\mathrm{mJy}$ (MJD $60777.132 \\pm 0.004$) to a peak flux density of $26.45 \\pm 0.10\\,\\mathrm{mJy}$ (MJD $60785.992 \\pm 0.004$) with an in-band spectral index $\\alpha = -0.31 \\pm 0.04$ ($S_{\\nu} \\propto \\nu^{\\alpha}$), followed by decay and spectral steepening (e.g., $\\alpha = -0.84 \\pm 0.17$).",
         "anchor": "radar-paper-2612-03594-v1"
+      },
+      {
+        "arxiv_id": "2612.04229",
+        "revision": 1,
+        "source_fingerprint": "b5602123df7e75003e8640f0dcef56a3b56f5c59b1ad5ab930fa4c5dc4ea2529",
+        "guide_fingerprint": "58533963ec1b21b1a37400c120c616b67d0a26b635a6ac81c4684f323581cb61",
+        "label": "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+        "text": "Fitting proton, helium, and $\\langle \\ln A \\rangle$ spectra requires four Peters' cycles (c0--c3), with $\\chi^2$ decreasing successively across 1 to 4 cycles as $6314.8, 4979.4, 1196.1,$ and $313.3$ (d.o.f.",
+        "anchor": "radar-paper-2612-04229-v1"
+      },
+      {
+        "arxiv_id": "2612.04242",
+        "revision": 1,
+        "source_fingerprint": "a09d7ded61b55de9a4c139fb291cc39170bddc35f3fd24a46a76c7646c1edab2",
+        "guide_fingerprint": "9ef5cbb2bd30bf6888100643d8ab52372fe5c5b2857f759dddd74f4809c6ed5c",
+        "label": "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+        "text": "In the slow-diffusion disk model ($D_0 \\simeq 10^{26.5}\\,\\mathrm{cm}^2/\\mathrm{s}$), for $D_d \\sim 10^{-2} D_h$ and $h \\sim 0.1 H$, cosmic rays spend half of their residence time in the Galactic disk ($f_d = \\frac{\\tau_d}{\\tau_d+\\tau_h} \\simeq \\frac{2D_d hH + D_h h^2}{D_h h^2 + D_d H^2}$), yielding a mean disk CR density $\\sim 10$ times that in the halo.",
+        "anchor": "radar-paper-2612-04242-v1"
       }
     ],
     "key_highlights": [
@@ -150,6 +168,42 @@
         "revision": 1,
         "source_fingerprint": "10ab70275d612cb2715ecd27e7fa172d1400703dadaeb791088f407c1bb61526",
         "guide_fingerprint": "12434e1028a2fc2ecdf147fadefb5d88d3b6c620c59246573b48f57fccd3fbcd"
+      },
+      {
+        "arxiv_id": "2612.03590",
+        "revision": 1,
+        "source_fingerprint": "fb3b66469c91f4a05f7b22e05b46c7a8a1a6ff67d9d3218a49eefc6d7f06f248",
+        "guide_fingerprint": "a43b52292128f078dd5ee9741da9e152d1ac2f48717b1d01bcff822781bee6e6"
+      },
+      {
+        "arxiv_id": "2612.03649",
+        "revision": 1,
+        "source_fingerprint": "82d58f154b56bfc36bb2e75e631657ddba30fbc7282d3e281bbac5617df4b012",
+        "guide_fingerprint": "32387c0b588e134f1e5ab89b5e4a3011db789249516baa96d95f1d148aff1058"
+      },
+      {
+        "arxiv_id": "2612.03688",
+        "revision": 1,
+        "source_fingerprint": "d3d5e2ae20ccff9be1ef6c61fc999b28219540f24c0f9847b203fa5850d84114",
+        "guide_fingerprint": "3282176e69e503279dcce8fe4a50baa32b8408cc17c97fdcb3a3db3c8e971893"
+      },
+      {
+        "arxiv_id": "2612.04041",
+        "revision": 1,
+        "source_fingerprint": "204127331aaf605b675997658b945cb21adfa1b4db5b5482ff77a209bd8284cb",
+        "guide_fingerprint": "5b3a2b8c2c7659d668dd3b331544de69cfd31b00478e52f7baea04d7d52573d2"
+      },
+      {
+        "arxiv_id": "2612.04092",
+        "revision": 1,
+        "source_fingerprint": "b2017425c35fccf6cc004a7a17764d829f37a1fb24a4f2198f14957c6847c669",
+        "guide_fingerprint": "f57204de3625ab8abe1c8161c8eaac60bdfa1f84d12342ba228589949d8fab2b"
+      },
+      {
+        "arxiv_id": "2612.04200",
+        "revision": 1,
+        "source_fingerprint": "4cf33ddde086f865e8524f637cec9971af1621be01563d19ef2976f3c8fd0c1f",
+        "guide_fingerprint": "01cc6c2c659f70e8f3d35f2ba1b232485e077e2e4e5df5beb78d2e0e2e17d3d8"
       }
     ],
     "skim_topics": [
@@ -649,10 +703,22 @@
         "guide_fingerprint": "db9ff0270acead654245b5436e8b56eb918d43a1f76ae7274ba1a2580a7a1a46"
       },
       {
+        "arxiv_id": "2612.04153",
+        "revision": 1,
+        "source_fingerprint": "281bf7dc2a32015fb38a47cf4508ffab735d0c62e2489d489f94d20bb16dec23",
+        "guide_fingerprint": "587ec4b2760b495cf9171c59889918b37c37001a9bd816861321b47e7a05aa55"
+      },
+      {
         "arxiv_id": "2612.04173",
         "revision": 1,
         "source_fingerprint": "598e1335eb69dcec348665dbbef5d3f6509407339693ee8ec6ecbad97f93bb8c",
         "guide_fingerprint": "2e044eb16265653c1d452fc1f337af83a2314032d5ddde1e862dbe7b65ad409c"
+      },
+      {
+        "arxiv_id": "2612.04193",
+        "revision": 1,
+        "source_fingerprint": "227682b4a45eb8093013de2c12fc7d8f7d913c33cccba5b3753263b9cb4eb6d7",
+        "guide_fingerprint": "45e076448a2d5804404fe5e4328c0e804549943462d7ae20afa7d5cbbe18c411"
       },
       {
         "arxiv_id": "2612.04247",
@@ -703,6 +769,12 @@
         "guide_fingerprint": "086c5db2f02d1651430272037deea7804beb09f8c286b9b3e3308f32ee05c03c"
       },
       {
+        "arxiv_id": "2612.04337",
+        "revision": 1,
+        "source_fingerprint": "fa454b24bc97915d17d5e235c3d0caf11310f4de883b542ad5c619b9d1f039cf",
+        "guide_fingerprint": "524b68f88759b1863ae6dd54d1f8e48da12febdffe4ab5cd266a96ed7967913f"
+      },
+      {
         "arxiv_id": "2612.04341",
         "revision": 1,
         "source_fingerprint": "d03011ecf2482600f3346bb715b3bb7760d854b0507b9094e3115ed1ae9520e3",
@@ -742,6 +814,18 @@
       "priority": "must_read",
       "title": "The atypical radio-bright outburst of 4U 1630-47 as seen by MeerKAT",
       "reason": "This study investigates the black hole candidate X-ray binary 4U 1630-47 during its 2025 outburst with quasi-simultaneous MeerKAT and Swift observations, providing the first inference of a compact jet in this source and constraining jet-accretion coupling ($L_{\\mathrm{radio}} \\propto L_X^{0.50 \\pm 0.02}$) in a failed-outburst regime."
+    },
+    {
+      "arxiv_id": "2612.04229",
+      "priority": "must_read",
+      "title": "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+      "reason": "This paper directly addresses cosmic-ray acceleration, propagation, and composition by testing a local-source Peters' cycles model with slow Galactic-disk diffusion against primary and secondary cosmic-ray spectra from $\\mathrm{GV}$ to $10\\,\\mathrm{PV}$. Based on full-body evidence, it quantitatively reproduces multiple spectral breaks, heavy-nuclei abundances, the $\\mathrm{B}/\\mathrm{C}$ ratio, and $e^++e^-$ constraints."
+    },
+    {
+      "arxiv_id": "2612.04242",
+      "priority": "must_read",
+      "title": "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+      "reason": "This paper directly addresses Galactic cosmic-ray origin and propagation, proposing a slow-diffusion model in the Galactic disk that links local supernovae and pulsar halos to observed CR spectral features with full-text analytical and phenomenological support."
     },
     {
       "arxiv_id": "2612.02569",
@@ -808,6 +892,42 @@
       "priority": "worth_knowing",
       "title": "Radiated versus stored energy in black hole growth",
       "reason": "This paper quantifies the energy partition between radiated energy and the stored Kerr rotational energy reservoir ($E_{\\mathrm{rot}} \\equiv M - M_{\\mathrm{irr}}$) during black-hole accretion and binary mergers, which constrains the energy budget available for electromagnetic jet extraction, though it does not directly model high-energy transient radiation or multi-messenger emission mechanisms."
+    },
+    {
+      "arxiv_id": "2612.03590",
+      "priority": "worth_knowing",
+      "title": "XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleus",
+      "reason": "This paper uses XRISM Resolve and Chandra spectroscopy to study accreting compact objects (white dwarfs in cataclysmic variables) and diffuse hot plasma in the Galactic nucleus, making it relevant to high-energy observations of compact objects but outside high-energy transients and the core own-direction topics."
+    },
+    {
+      "arxiv_id": "2612.03649",
+      "priority": "worth_knowing",
+      "title": "Simulation of atmospheric muons using the \\texttt{Daemonflux} model in the KM3NeT experiment and comparison to data",
+      "reason": "This paper addresses the cosmic-ray Muon Puzzle and improves atmospheric muon background simulation in the KM3NeT high-energy neutrino telescope by integrating the data-driven Daemonflux model into MUPAGE, reducing Data-MC discrepancies from 40%–70% to below 10%."
+    },
+    {
+      "arxiv_id": "2612.03688",
+      "priority": "worth_knowing",
+      "title": "A MeerKAT spectropolarimetric investigation of the tailed FRI radio galaxy NGC 1044",
+      "reason": "This paper investigates synchrotron spectral ageing, diffusive shock acceleration at jet bases ($\\alpha \\sim 0.45$), and magnetic field/Faraday rotation structures in the tailed FRI radio galaxy NGC 1044, placing it within astrophysical radiation and jet-shock mechanisms. Because it focuses on a single long-lived low-power FRI galaxy in a galaxy group rather than high-energy transients or a broad new physical scaling, it is classified as worth_knowing."
+    },
+    {
+      "arxiv_id": "2612.04041",
+      "priority": "worth_knowing",
+      "title": "A Two-Station Search for Extragalactic Sub-Minute Optical Bursts",
+      "reason": "This paper is relevant to high-energy transient astrophysics (potential optical counterparts to GRBs and FRBs) and demonstrates a two-station coincidence and parallax method to reject satellite glints, though it is a relatively shallow 13-night pilot survey with no extragalactic burst detections."
+    },
+    {
+      "arxiv_id": "2612.04092",
+      "priority": "worth_knowing",
+      "title": "R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron Stars in Full General Relativity",
+      "reason": "The paper computes full general-relativistic $l=m=2$ $r$-mode frequencies and gravitational-wave driving rates for rapidly rotating cold and hot newborn neutron stars, which directly informs newborn compact-object spin-down and gravitational-wave stability estimates, though it does not model electromagnetic transient radiation or central-engine ejecta coupling."
+    },
+    {
+      "arxiv_id": "2612.04200",
+      "priority": "worth_knowing",
+      "title": "The black hole impostor HD 96670 has a variable radio counterpart: evidence for colliding winds in a O + stripped helium star binary",
+      "reason": "The paper investigates shock-accelerated synchrotron radiation and free-free absorption in the colliding-wind region of the black hole impostor HD 96670 (an O + stripped helium star binary), directly addressing astrophysical shock/wind radiation mechanisms and compact-object binary diagnostics, though it is not a genuine high-energy transient or compact-object source."
     }
   ],
   "feed": {
@@ -12847,10 +12967,120 @@
       {
         "arxiv_id": "2612.03590",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "fb3b66469c91f4a05f7b22e05b46c7a8a1a6ff67d9d3218a49eefc6d7f06f248",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.03590v1",
+          "inspected_sections": [
+            "XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleusFacilities: XRISM (Resolve), CXO (ACIS)",
+            "I Introduction",
+            "II.1 XRISM Resolve",
+            "II.2 Chandra ACIS",
+            "II.3 Stellar mass and kinematics",
+            "III.2 Broadband spectral model",
+            "III.3 The Chandra particle background",
+            "III.4 Stellar and diffuse emission of N2 and S2",
+            "III.6 Systematic uncertainties of the velocities",
+            "III.7 Hard X-ray intensity per unit stellar mass",
+            "IV.1 The unresolved stellar emission of GC3",
+            "IV.2 The diffuse plasma of N2 and S2",
+            "IV.3 Fe K line fluxes, widths, and ratios",
+            "IV.4 Line velocities",
+            "IV.5 Tests for a second line component",
+            "IV.6 Hard X-ray emission across the inner Galactic center",
+            "V.1 The emissivity of the stars and its increase toward Sgr A",
+            "V.2 The diffuse plasma near Sgr A",
+            "V.3 The CV population",
+            "V.4 The origin of the redshift",
+            "V.5 The origin of the Fe I K$alpha$ line",
+            "V.6 Implications",
+            "VI Summary and conclusions",
+            "Appendix B Tests of the broadband model",
+            "References",
+            "Introduction",
+            "II Observations and data reduction",
+            "II.1.1 Stray light from two bright sources",
+            "II.1.2 Effective area for extended emission",
+            "III Spectral analysis",
+            "III.1 Absorption of the stars",
+            "III.5 Line fluxes and velocities",
+            "IV Results",
+            "V Discussion",
+            "Appendix A The observed fraction of the Chandra extraction region",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.03590v1",
+              "locator": "XRISM and Chandra X-ray spectroscopy of the unresolved stellar emission in the Galactic nucleusFacilities: XRISM (Resolve), CXO (ACIS); I Introduction; II.1 XRISM Resolve; II.2 Chandra ACIS; II.3 Stellar mass and kinematics; III.2 Broadband spectral model; III.3 The Chandra particle background; III.4 Stellar and diffuse emission of N2 and S2; III.6 Systematic uncertainties of the velocities; III.7 Hard X-ray intensity per unit stellar mass; IV.1 The unresolved stellar emission of GC3; IV.2 The diffuse plasma of N2 and S2; IV.3 Fe K line fluxes, widths, and ratios; IV.4 Line velocities; IV.5 Tests for a second line component; IV.6 Hard X-ray emission across the inner Galactic center; V.1 The emissivity of the stars and its increase toward Sgr A; V.2 The diffuse plasma near Sgr A; V.3 The CV population; V.4 The origin of the redshift; V.5 The origin of the Fe I K$alpha$ line; V.6 Implications; VI Summary and conclusions; Appendix B Tests of the broadband model; References; Introduction; II Observations and data reduction; II.1.1 Stray light from two bright sources; II.1.2 Effective area for extended emission; III Spectral analysis; III.1 Absorption of the stars; III.5 Line fluxes and velocities; IV Results; V Discussion; Appendix A The observed fraction of the Chandra extraction region; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "3c4a748dc8319b93531de970715da78f0d176563bd3eca4a5f99c51a6690291c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:03:12.505Z",
+          "reason": "This paper uses XRISM Resolve and Chandra spectroscopy to study accreting compact objects (white dwarfs in cataclysmic variables) and diffuse hot plasma in the Galactic nucleus, making it relevant to high-energy observations of compact objects but outside high-energy transients and the core own-direction topics.",
+          "result": "In GC_3 ($9.6'$ west of Sgr A*, projected $23\\,\\mathrm{pc}$), unresolved emission above $3\\,\\mathrm{keV}$ is dominated by cataclysmic variables (CVs) and active binaries (ABs) with $L_{2-10}/M_* = (8.8 \\pm 0.8) \\times 10^{27}\\,\\mathrm{erg\\,s^{-1}}\\,M_\\odot^{-1}$ and $L_{5-8}/M_* \\approx (3.0 \\pm 0.2) \\times 10^{27}\\,\\mathrm{erg\\,s^{-1}}\\,M_\\odot^{-1}$ ($\\sim 3\\times$ the solar-neighborhood value of $(3.1 \\pm 0.9) \\times 10^{27}\\,\\mathrm{erg\\,s^{-1}}\\,M_\\odot^{-1}$) and CV Fe abundance $1.49^{+0.11}_{-0.12}\\,Z_\\odot$. In Sgr A N2 and S2 ($4'$–$5'$ from Sgr A*), scaling the GC_3 stellar template by $\\Sigma_*$ plus a $\\sim 1\\,\\mathrm{keV}$ diffuse CIE plasma reproduces the spectra, with the diffuse plasma contributing $15\\%$ (N2) and $26\\%$ (S2) of the Fe XXV He$\\alpha$ flux. Fe K line ratios in GC_3 ($\\mathrm{Ly}\\alpha/\\mathrm{He}\\alpha = 0.41 \\pm 0.06$, $\\mathrm{Fe\\,I\\,K}\\alpha/\\mathrm{He}\\alpha \\approx 0.19$, $G = (x+y+z)/w = 1.30 \\pm 0.24$) indicate a mixed magnetic and non-magnetic CV population with few intermediate polars. Relative to the stars ($v_*$), Fe XXVI Ly$\\alpha$ is redshifted by $142 \\pm 47\\,(\\mathrm{stat}) \\pm 27\\,(\\mathrm{sys})\\,\\mathrm{km\\,s^{-1}}$ ($2.6\\sigma$), exceeding Fe XXV ($46 \\pm 44\\,\\mathrm{km\\,s^{-1}}$) and Fe I K$\\alpha$ ($18 \\pm 29\\,\\mathrm{km\\,s^{-1}}$). Across the inner Galactic center ($6\\text{–}9\\,\\mathrm{keV}$), stars account for $91\\%$ of emission west of Sgr A* and along the minor axis ($93\\%$ where $\\Sigma_* > 5.6 \\times 10^4\\,M_\\odot\\,\\mathrm{pc^{-2}}$), $58\\%$ east of Sgr A*, and $70\\%$ overall.",
+          "reading_entry": "IV.1 The unresolved stellar emission of GC3",
+          "problem": "The unresolved hard X-ray emissivity per unit stellar mass and Fe XXV line emission increase toward Sgr A* ($\\lesssim 0.5^\\circ$), and prior CCD-resolution X-ray spectra could not cleanly separate competing explanations such as enhanced Fe abundance, heavier accreting white dwarfs (WDs) in magnetic CVs, or diffuse thermal plasma.",
+          "method": "Joint spectral and kinematic analysis of closed-gate-valve XRISM Resolve observations ($\\gtrsim 2\\,\\mathrm{keV}$) of three Galactic nuclear disk fields (GC_3: $102.8\\,\\mathrm{ks}$, Sgr A N2: $51.4\\,\\mathrm{ks}$, Sgr A S2: $49.2\\,\\mathrm{ks}$), $1.457\\,\\mathrm{Ms}$ of merged Chandra ACIS-I data (excluding point sources brighter than $F_{\\rm lim} = 2.45 \\times 10^{-6}\\,\\mathrm{photons\\,cm^{-2}\\,s^{-1}} \\approx 6 \\times 10^{32}\\,\\mathrm{erg\\,s^{-1}}$, fraction $f_b = 4.3\\%$), and an AGAMA Galactic mass model ($R_0 = 8.18\\,\\mathrm{kpc}$, $1' = 2.4\\,\\mathrm{pc}$). The broadband stellar model includes ABs ($0.5\\,Z_\\odot$ APEC), Fe I $\\mathrm{K}\\alpha_1/\\mathrm{K}\\alpha_2$ ($2:1$) and $\\mathrm{K}\\beta$ Gaussians, soft plasma ($kT \\approx 0.6\\,\\mathrm{keV}$), and CXB ($\\Gamma = 1.4$), with an optically thin CIE diffuse plasma added in N2 and S2; CV line redshifts are interpreted via WD gravitational redshift $GM/(Rc)$ and strong-shock post-shock settling flow $v = v_{\\rm ff}/4$, $kT_s = \\frac{3}{16}\\mu m_{\\rm H} v_{\\rm ff}^2$ with $v_{\\rm ff} = (2GM/R)^{1/2}$.",
+          "assumptions": [
+            "The Galactic center distance is adopted as $8.18\\,\\mathrm{kpc}$ ($1' = 2.4\\,\\mathrm{pc}$), with stellar surface mass density $\\Sigma_*$ and mass-weighted line-of-sight mean velocity $v_*$ taken from the AGAMA Galactic model.",
+            "The diffuse plasma in Sgr A N2 and S2 is modeled as an optically thin plasma in collisional ionization equilibrium (CIE) behind its own uniform absorbing column."
+          ],
+          "limits": [
+            "XRISM Resolve observations were conducted with the gate valve closed, blocking $<2\\,\\mathrm{keV}$ photons and preventing decoupling of potential extra $2\\text{–}5\\,\\mathrm{keV}$ soft stellar continuum that could dilute Si–Ca abundances.",
+            "In GC_3, a thermal gas contribution of up to $\\sim 30\\%$ of the Fe XXV He$\\alpha$ flux cannot be excluded, and deeper ($\\sim 700\\text{–}800\\,\\mathrm{ks}$) Resolve observations are needed to reduce the statistical uncertainty on the Fe XXVI–Fe I velocity difference from $\\pm 61\\,\\mathrm{km\\,s^{-1}}$ to the systematic floor ($\\pm 22\\,\\mathrm{km\\,s^{-1}}$)."
+          ],
+          "citation_leads": [
+            "II.3 Stellar mass and kinematics: “The reference for the X-ray line velocities is the mean line-of-sight velocity $v_{*}$ of the stars”",
+            "III.4 Stellar and diffuse emission of N2 and S2: “The diffuse term is an optically thin plasma in collisional ionization equilibrium (CIE)”",
+            "IV.2 The diffuse plasma of N2 and S2: “We adopt the CIE plasma as the description of the diffuse emission in both fields.”",
+            "IV.5 Tests for a second line component: “Diffuse gas would add lines at the velocity of the interstellar medium, narrower than those of the CVs.”",
+            "V.1 The emissivity of the stars and its increase toward Sgr A: “Three factors set the CV emissivity per unit stellar mass: the number of accreting WDs per unit mass”",
+            "V.3 The CV population: “The Ly$\\alpha$/He$\\alpha$ ratio of 0.41 lies between those of polars (0.44) and dwarf novae (0.27)”",
+            "VI Summary and conclusions: “The limit on the mean WD mass and the line ratios disfavor heavier WDs and a population dominated by intermediate polars”"
+          ],
+          "research_progress": "Line-resolved XRISM Resolve spectroscopy kinematically and spectrally separates unresolved CV/AB stellar emission from diffuse $\\sim 1\\,\\mathrm{keV}$ CIE plasma in the Galactic nucleus, showing that the Fe XXV excess at $4'\\text{–}5'$ originates mainly from diffuse plasma while disfavoring heavier WDs or an intermediate-polar-dominated CV population as the primary driver of the elevated nuclear emissivity ($L_{2-10}/M_* = (8.8 \\pm 0.8) \\times 10^{27}\\,\\mathrm{erg\\,s^{-1}}\\,M_\\odot^{-1}$).",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.03590/fig_ratio.png",
+              "caption": "Figure 5: Chandra 6–9 keV intensity per unit stellar surface density, relative to GC_3, over the area of Figure 1 a (point sources suppressed with a $1^{\\prime}$ median filter; X-ray and stellar-mass images smoothed with the same $3^{\\prime}$ boxcar; Section III.7 ). Solid contours: ratios of 0.8 and 1.2 (thin) and 1.5 (thick). Dashed contours: $\\log\\Sigma_{*}=4.75$, 5.0, 5.25, and 5.5 ($M_{\\odot}\\,\\mathrm{pc^{-2}}$) of the G. H. Hunter et al. [19] model. Squares: the Resolve fields (orange) and the superbubble fields (green); cross: Sgr A*.",
+              "label": "Fig. 5",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Spatial map of the Chandra 6–9 keV intensity per unit stellar surface density normalized to the GC_3 field across the inner Galactic center, showing that the GC_3 calibration accounts for the emission west of Sgr A* while the excess (contours at 1.2 and 1.5) is located to the east.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.03590/fig_layout.png",
+              "caption": "Figure 1: (a) Chandra ACIS-I image of the inner Galactic center in Galactic coordinates (adaptively smoothed; red 1–2.5 keV, green 2.5–6 keV, blue 6–9 keV; Q. D. Wang 62 ), with MeerKAT 1.28 GHz contours at 3, 5, 10, and 40 mJy beam -1 (white; the faint levels trace the Arches filaments; I. Heywood et al. 16 ), contours of the stellar surface density of the G. H. Hunter et al. [19] model (yellow dashed; $\\log\\Sigma_{*}=4.75$, 5.0, 5.25, and 5.5 in $M_{\\odot}\\,\\mathrm{pc^{-2}}$), the Resolve arrays of the fields used here (orange), and those of the superbubble fields (green). (b) Chandra 2–8 keV intensity around GC_3 from the two on-axis observations (ObsIDs 7035 and 2293; smoothed, logarithmic scale), with the $3^{\\prime}$ circle used for the spectra (blue), the Resolve array (orange), and the sources excluded from the unresolved Chandra spectrum (red).",
+              "label": "Fig. 1",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Multi-wavelength view of the inner Galactic center combining Chandra X-ray bands (1–2.5, 2.5–6, and 6–9 keV), MeerKAT 1.28 GHz radio contours, and stellar surface density contours with the XRISM Resolve fields, plus the GC_3 Chandra 2–8 keV map showing point-source exclusion.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.03594",
@@ -13089,10 +13319,75 @@
       {
         "arxiv_id": "2612.03649",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "82d58f154b56bfc36bb2e75e631657ddba30fbc7282d3e281bbac5617df4b012",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": true,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.03649v1",
+          "inspected_sections": [
+            "Introduction",
+            "Simulation of atmospheric muons using the Daemonflux model in the KM3NeT experiment and comparison to data The KM3NeT Collaboration Thanks: Corresponding Author: km3net-pc@km3net.de",
+            "1 Introduction",
+            "2 The KM3NeT Experiment",
+            "3 Inclusion of Daemonflux in the simulations of atmospheric muons in KM3NeT",
+            "3.1 Correction Factors",
+            "3.2 Tuning on CORSIKA weighted by Daemonflux",
+            "3.3 Validation",
+            "4 Event Selection and Evaluation of Systematic Uncertainties",
+            "4.1 Event selection",
+            "4.2 Systematic Uncertainties",
+            "5 Data-MC Comparison",
+            "5.1 Comparisons as a function of $costheta$",
+            "5.2 Comparisons as a function of $Emu$",
+            "6 Conclusions",
+            "7 Acknowledgements",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.03649v1",
+              "locator": "Introduction; Simulation of atmospheric muons using the Daemonflux model in the KM3NeT experiment and comparison to data The KM3NeT Collaboration Thanks: Corresponding Author: km3net-pc@km3net.de; 1 Introduction; 2 The KM3NeT Experiment; 3 Inclusion of Daemonflux in the simulations of atmospheric muons in KM3NeT; 3.1 Correction Factors; 3.2 Tuning on CORSIKA weighted by Daemonflux; 3.3 Validation; 4 Event Selection and Evaluation of Systematic Uncertainties; 4.1 Event selection; 4.2 Systematic Uncertainties; 5 Data-MC Comparison; 5.1 Comparisons as a function of $costheta$; 5.2 Comparisons as a function of $Emu$; 6 Conclusions; 7 Acknowledgements; References; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "abbb576e66e034012f00d706311e4f5b4db13de191ec3dca6e655d9a592ccbf5"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:01:54.032Z",
+          "reason": "This paper addresses the cosmic-ray Muon Puzzle and improves atmospheric muon background simulation in the KM3NeT high-energy neutrino telescope by integrating the data-driven Daemonflux model into MUPAGE, reducing Data-MC discrepancies from 40%–70% to below 10%.",
+          "result": "Implementing the Daemonflux-based MUPAGE parameterization reduces the KM3NeT Data-MC discrepancy from $\\sim 40\\%$–$70\\%$ (previously $\\sim 40\\%$ in ORCA and $\\sim 60\\%$ in ARCA at low-level selection) to $<10\\%$ and significantly lowers flux systematic uncertainties (below detector uncertainties such as $\\lambda_{\\mathrm{abs}}$ and $\\epsilon_{\\mathrm{PMT}}$ in ARCA21). At $\\cos\\theta \\approx 0.8$, the average Data/MC ratios under high-level (low-level) selection are $1.01\\ (0.95)$ [$0.98\\ (0.98)$] for ARCA21 and $0.96\\ (0.95)$ [$0.93\\ (0.95)$] for ORCA13; at $E_{\\mu} \\approx 10^{3}~\\mathrm{GeV}$, the ratios are $0.98\\ (0.99)$ [$1.00\\ (0.98)$] for ARCA21 and $0.98\\ (0.95)$ [$0.95\\ (1.03)$] for ORCA13.",
+          "reading_entry": "5 Data-MC Comparison",
+          "problem": "Cosmic-ray extensive air shower simulations exhibit a systematic muon deficit relative to observations (the Muon Puzzle), causing KM3NeT's previous CORSIKA-tuned MUPAGE simulation (GSF + Sibyll 2.3d) to underestimate atmospheric muon event rates by $\\sim 40\\%$ to $\\sim 70\\%$.",
+          "method": "The data-driven Daemonflux atmospheric lepton flux model (combining a 6-parameter PCA reduction of GSF, the DDM fixed-target model in MCEq, and sea-level muon calibration) is incorporated into KM3NeT's MUPAGE generator. The single-muon flux parameterization $K_{0}(h)\\cos\\theta \\cdot e^{K_{1}(h)\\cdot\\sec\\theta}$ with $K_{0}(h)=K_{0a}\\cdot h^{K_{0b}}$ and $K_{1}(h)=K_{1a}\\cdot h+K_{1b}$ is fitted to Daemonflux-weighted CORSIKA at $2~\\mathrm{km}$ water depth, while retaining default single-muon energy spectrum and multi-muon/lateral parameters. Validation is performed via run-by-run Data-MC comparisons on 10 high-uptime ($>99\\%$) runs each for ARCA21 and ORCA13 under low-level ($N_{\\mathrm{hits}}>20$, $\\ln\\mathcal{L}>50$, $\\cos\\theta>0.3$) and high-level event selections.",
+          "assumptions": [],
+          "limits": [],
+          "citation_leads": [
+            "Introduction: “Simulation of atmospheric muons using the Daemonflux model in the KM3NeT experiment and comparison to data”",
+            "Simulation of atmospheric muons using the Daemonflux model in the KM3NeT experiment and comparison to data The KM3NeT Collaboration Thanks: Corresponding Author: km3net-pc@km3net.de: “A novel, data-driven atmospheric lepton flux model Daemonflux has recently been shown to address this discrepancy”",
+            "1 Introduction: “The combination of GSF+DDM, also incorporated in MCEq, is then calibrated to sea-level muon data”",
+            "4.1 Event selection: “For the remainder of this article, the high-level event selection is used.”",
+            "6 Conclusions: “The new MUPAGE parameterisation derived in this study is shown to bring about a remarkable improvement”"
+          ],
+          "research_progress": "Provides a validated deep-sea atmospheric muon parameterization $K_{0}(h)\\cos\\theta \\cdot e^{K_{1}(h)\\cdot\\sec\\theta}$ based on Daemonflux for KM3NeT, cutting the Data-MC rate discrepancy from $\\sim 40\\%$–$70\\%$ down to $<10\\%$ and reducing atmospheric flux systematics below detector uncertainties in ARCA21.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.03650",
@@ -13197,10 +13492,110 @@
       {
         "arxiv_id": "2612.03688",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "d3d5e2ae20ccff9be1ef6c61fc999b28219540f24c0f9847b203fa5850d84114",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": true,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.03688v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "2.1.3 Additional calibration of Stokes I to prepare for spectral analysis",
+            "2.1.4 Flux scale",
+            "2.2 Polarization imaging and RM synthesis",
+            "2.3 LOFAR data",
+            "3.1.1 Morphology",
+            "3.1.2 Spectral Index",
+            "3.1.3 Spectral Ageing",
+            "3.2.1 Linear polarized intensity",
+            "3.2.2 Faraday rotation measure",
+            "3.2.3 Structure Function",
+            "3.2.4 Depolarization",
+            "4.1 Source age and expansion speed",
+            "4.2 Jet Power",
+            "4.3 Polarization interpretation",
+            "5 Conclusions",
+            "Introduction",
+            "A MeerKAT spectropolarimetric investigation of the tailed FRI radio galaxy NGC $1044$",
+            "2 Observations and data reduction",
+            "2.1 MeerKAT data reduction",
+            "2.1.1 S-band data calibration",
+            "2.1.2 L-band data calibration",
+            "3 Results",
+            "3.1 Total Intensity",
+            "3.2 Polarimetry",
+            "4 Discussion",
+            "Acknowledgements",
+            "Data Availability",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.03688v1",
+              "locator": "1 Introduction; 2.1.3 Additional calibration of Stokes I to prepare for spectral analysis; 2.1.4 Flux scale; 2.2 Polarization imaging and RM synthesis; 2.3 LOFAR data; 3.1.1 Morphology; 3.1.2 Spectral Index; 3.1.3 Spectral Ageing; 3.2.1 Linear polarized intensity; 3.2.2 Faraday rotation measure; 3.2.3 Structure Function; 3.2.4 Depolarization; 4.1 Source age and expansion speed; 4.2 Jet Power; 4.3 Polarization interpretation; 5 Conclusions; Introduction; A MeerKAT spectropolarimetric investigation of the tailed FRI radio galaxy NGC $1044$; 2 Observations and data reduction; 2.1 MeerKAT data reduction; 2.1.1 S-band data calibration; 2.1.2 L-band data calibration; 3 Results; 3.1 Total Intensity; 3.2 Polarimetry; 4 Discussion; Acknowledgements; Data Availability; References; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "297106c4a31dd1ad80fcadd5b3c284b7f9390722bad225ee2ac7a01a4d2dcc32"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:05:29.087Z",
+          "reason": "This paper investigates synchrotron spectral ageing, diffusive shock acceleration at jet bases ($\\alpha \\sim 0.45$), and magnetic field/Faraday rotation structures in the tailed FRI radio galaxy NGC 1044, placing it within astrophysical radiation and jet-shock mechanisms. Because it focuses on a single long-lived low-power FRI galaxy in a galaxy group rather than high-energy transients or a broad new physical scaling, it is classified as worth_knowing.",
+          "result": "MeerKAT L-band ($1.28\\ \\mathrm{GHz}$) and S-band ($2.62\\ \\mathrm{GHz}$) observations of NGC 1044 ($z=0.021208$) reveal an angular extent of $24.1\\ \\mathrm{arcmin}$ ($641\\ \\mathrm{kpc}$ projected linear size) with $>300\\ \\mathrm{kpc}$ tails. The jet-base spectral index is $\\alpha \\sim 0.45$ (consistent with the DSA value $0.5$), steepening symmetrically to $\\alpha \\approx 0.6$ at $45\\text{--}60\\ \\mathrm{kpc}$ and $\\alpha = 0.7\\text{--}0.9$ in the outer northern lobe ($90\\ \\mathrm{kpc}$). Under pressure equilibrium with $B = 7.94 \\times 10^{-10}\\ \\mathrm{T}$ and $\\alpha_{\\rm inj} = 0.5$ (JP model), the spectral age is $\\tau_{\\rm sp} \\approx 45\\ \\mathrm{Myr}$ ($Q_{\\rm sp} = 28.6 \\times 10^{36}\\ \\mathrm{W}$) versus an average sound-crossing time $\\tau_{\\rm cs,avg} = 608.5\\ \\mathrm{Myr}$ ($Q_{\\rm cs} = 2.12 \\times 10^{36}\\ \\mathrm{W}$), requiring an expansion Mach number $\\mathcal{M} = 13.5$ to equate them. L-band polarimetry shows low central fractional polarization ($p \\le 0.1$ within $3\\ \\mathrm{arcmin}$) and high edge polarization ($p \\approx 0.5\\text{--}0.8$), a narrow RM distribution ($-20 < \\mathrm{RM} < +20\\ \\mathrm{rad\\ m^{-2}}$, median $-4.7\\ \\mathrm{rad\\ m^{-2}}$, $\\langle\\sigma_{\\rm RM}\\rangle = 4.7 \\pm 0.5\\ \\mathrm{rad\\ m^{-2}}$), Burn-law depolarization mean $k = 70\\ \\mathrm{rad^2\\ m^{-4}}$, and RM structure-function power-spectrum slopes $q = 2.51$ and $2.48$ (below the Kolmogorov/Goldreich-Sridhar value $q = 11/3$).",
+          "reading_entry": "3.1.2 Spectral Index",
+          "problem": "Constraining the long-term energy injection history, jet power, AGN feedback, and magnetic-field/ambient-medium properties of the nearby tailed FRI radio galaxy NGC 1044 out to $>300\\ \\mathrm{kpc}$, where previous MWA/GLEAM, LOFAR, and VLA observations lacked sufficient high-frequency coverage, sensitivity, and spatial resolution.",
+          "method": "Full-polarization MeerKAT L-band ($856\\text{--}1711\\ \\mathrm{MHz}$) and S-band ($2187\\text{--}3062\\ \\mathrm{MHz}$) data reduction using oxkat and polkat, with 12-subband primary-beam correction $B_{\\rm pb}(\\theta,\\nu)=\\exp[-4\\log(2)(\\theta/\\theta_0)^2(\\nu/\\nu_0)^2]$ and $10\\%$ flux-scale uncertainty. Spectral index and JP/KP spectral-ageing fitting ($S_\\nu \\propto \\nu^{-\\alpha}$, $N(E)=N_0 E^{-\\delta}$) were performed in BRATS and pysynch ($\\gamma_{\\rm min}=10, \\gamma_{\\rm max}=10^4$). Three-dimensional RM synthesis ($\\phi(L)=0.81\\int_{\\rm L}^{\\rm obs} n_{\\rm e} B_{||}\\,dl$) was carried out with RM-Tools over $54$ channels ($0.91\\text{--}1.44\\ \\mathrm{GHz}$), alongside Burn-law depolarization fitting $P(\\lambda)=P(0)e^{-k\\lambda^4}$ and RM structure-function power-spectrum conversion $q = \\beta + 2$.",
+          "assumptions": [
+            "A $10\\%$ flux-scale uncertainty is assumed for the MeerKAT L-band and S-band measurements."
+          ],
+          "limits": [],
+          "citation_leads": [
+            "3.1.1 Morphology: “This corresponds to a projected linear size of $641$ kpc.”",
+            "3.1.2 Spectral Index: “The spectral index at the base of the jets is $\\sim 0.45$”",
+            "3.1.2 Spectral Index: “with the theoretical value of $0.5$ predicted by DSA”",
+            "3.1.2 Spectral Index: “consistent, within the large uncertainty arising from our conservative assumptions about flux scale uncertainties”",
+            "3.2.2 Faraday rotation measure: “The median RM value is $-4.7$ rad m-2 and the majority of RM values are between $-20$ and $+20$ rad m-2.”",
+            "3.2.4 Depolarization: “The most depolarized parts of the source are the centre of the northern tail”",
+            "4.3 Polarization interpretation: “The spread of RM values for NGC$1044$ is relatively small”"
+          ],
+          "research_progress": "Provides spatially resolved $1.28\\text{--}2.62\\ \\mathrm{GHz}$ spectropolarimetric constraints on a $>300\\ \\mathrm{kpc}$ tailed FRI galaxy, confirming jet-base DSA spectral index $\\alpha \\sim 0.45 \\approx 0.5$, bracketing source age ($45\\text{--}608.5\\ \\mathrm{Myr}$) and jet power ($2.12\\text{--}28.6 \\times 10^{36}\\ \\mathrm{W}$), and finding toroidal outer magnetic fields with turbulence power-spectrum slopes $q \\approx 2.48\\text{--}2.51 < 11/3$.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.03688/12_chan_spec_index_map.png",
+              "caption": "Figure 4: Spectral index maps from MeerKAT L to S band of NGC $1044$ at $7$ (left), $12$ (middle) and $20$ (right) arcsecond resolution, where the beam size is indicated by the solid circle in the bottom left corner. In each map, the contours represent $4,10,50,100,500$ $\\times$ the rms noise of the MFS primary beam corrected S-band map.",
+              "label": "Fig. 4",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Multi-resolution (7, 12, and 20 arcsec) MeerKAT L-to-S band (1.28 to 2.62 GHz) spectral index maps of NGC 1044, tracing the spatial variation of synchrotron spectral steepening from the inner jet out to the >300 kpc outer regions, which constrains spectral ageing relative to dynamical timescales.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.03688/fractional_polarisation_angle_RMcorr.png",
+              "caption": "Figure 15: The apparent magnetic field vectors, $(\\chi_{0}+\\pi/2)+RM\\lambda^{2}$, where $\\chi_{0}$ is the observed $E$ vector position angle and $\\lambda^{2}=0.05$. The vector lengths are proportional to the fractional linear polarization. The colour-bar is the L-band surface brightness, measured from the total intensity image.",
+              "label": "Fig. 15",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Apparent magnetic field orientation vectors, (\\chi_0 + \\pi/2) + RM \\lambda^2, scaled by fractional linear polarization and overlaid on L-band total intensity, revealing a B-field topology predominantly perpendicular to the jet flow in the centre and parallel at the edges.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.03724",
@@ -13655,10 +14050,95 @@
       {
         "arxiv_id": "2612.04041",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "204127331aaf605b675997658b945cb21adfa1b4db5b5482ff77a209bd8284cb",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04041v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Observations and Methods",
+            "II.1 Dataset",
+            "II.2 Data Reduction",
+            "III.1 Candidate Population",
+            "III.2 Upper Limits",
+            "IV.1 Candidate Events",
+            "IV.1.1 ZTF26abcvhox",
+            "IV.1.2 Solar System Objects",
+            "IV.2 Upper Limits",
+            "IV.3 Glints in LNSD Telescope Arrays",
+            "V Conclusions",
+            "References",
+            "Introduction",
+            "A Two-Station Search for Extragalactic Sub-Minute Optical BurstsFacilities: PO:1.2m, ADDem",
+            "III Results",
+            "IV Discussion",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04041v1",
+              "locator": "I Introduction; II Observations and Methods; II.1 Dataset; II.2 Data Reduction; III.1 Candidate Population; III.2 Upper Limits; IV.1 Candidate Events; IV.1.1 ZTF26abcvhox; IV.1.2 Solar System Objects; IV.2 Upper Limits; IV.3 Glints in LNSD Telescope Arrays; V Conclusions; References; Introduction; A Two-Station Search for Extragalactic Sub-Minute Optical BurstsFacilities: PO:1.2m, ADDem; III Results; IV Discussion; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "162c63c249bece06aba1ee1a42b09d55e7dfc88b8d0faac633bbcd7a8a22647c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:04:28.641Z",
+          "reason": "This paper is relevant to high-energy transient astrophysics (potential optical counterparts to GRBs and FRBs) and demonstrates a two-station coincidence and parallax method to reject satellite glints, though it is a relatively shallow 13-night pilot survey with no extragalactic burst detections.",
+          "result": "Over $106.7\\,\\mathrm{deg}^2\\,\\mathrm{hr}$ of simultaneous open-shutter exposure ($9.36\\,\\mathrm{hr}$), cross-matching 96,708 ZTF alerts with ADDem yielded 2,597 two-station detections within $3''$ and 1,392 detections across $\\ge 2$ ADDem cameras; after removing 1,368 known variables, visual inspection of 24 candidates found 18 bright-star subtraction residuals, 5 known main-belt asteroids at $0.9\\text{–}1.9\\,\\mathrm{AU}$ ($<1''$ parallax), and 1 M5–M6 dwarf flare (ZTF26abcvhox, peak $g = 18.25\\,\\mathrm{mag}$, $\\Delta g \\simeq 4.9\\,\\mathrm{mag}$, rise $<1.3\\,\\mathrm{min}$). Zero extragalactic sub-minute optical bursts (SMOBs) were detected, yielding a 95% confidence rate upper limit of $0.028\\,\\mathrm{deg}^{-2}\\,\\mathrm{hr}^{-1}$ ($0.68\\,\\mathrm{deg}^{-2}\\,\\mathrm{day}^{-1}$; $0.67\\,\\mathrm{deg}^{-2}\\,\\mathrm{day}^{-1}$ in §IV.2) at $V \\simeq 17.5\\,\\mathrm{mag}$ for durations $\\ge 60\\,\\mathrm{s}$.",
+          "reading_entry": "II Observations and Methods",
+          "problem": "Single-station optical searches for extragalactic sub-minute optical bursts (potential GRB, FRB, or unknown fast transient counterparts) suffer high false-positive rates from satellite and space-debris glints (reaching $\\sim 4.7\\,\\mathrm{deg}^{-2}\\,\\mathrm{hr}^{-1}$ down to $15.5\\,\\mathrm{mag}$ in $0.5\\,\\mathrm{s}$ exposures) and detector artifacts, while shallow Earth-shadow observations only suppress low-Earth-orbit foregrounds.",
+          "method": "A 13-night two-station pilot survey (2026 June 11–23) combining ZTF ($g$-band, $400\\text{–}550\\,\\mathrm{nm}$, $30\\,\\mathrm{s}$ exposures, $g \\simeq 20.6\\,\\mathrm{mag}$ limit, median PSF FWHM $1.86''$) and 5 ADDem $20\\,\\mathrm{cm}$ telescopes (Bessell $V$-band, $490\\text{–}575\\,\\mathrm{nm}$, $60\\,\\mathrm{s}$ exposures, $V \\simeq 18.2/18.6\\,\\mathrm{mag}$ limit for $30/60\\,\\mathrm{s}$, median PSF FWHM $3.22''$) separated by a $\\sim 472\\,\\mathrm{km}$ baseline (producing $\\gtrsim 1''$ parallax at $<0.65\\,\\mathrm{AU}$). ZTF alerts without real–bogus filtering (43% negative flux) were spatially matched within $3''$ and temporally overlapped with difference-imaged ADDem catalogs across 1,638 overlapping exposures.",
+          "assumptions": [
+            "Orbital and nearby foregrounds within $0.65\\,\\mathrm{AU}$ exhibit $\\gtrsim 1''$ parallax across the $\\sim 472\\,\\mathrm{km}$ baseline, allowing rejection via $3''$ two-station spatial matching."
+          ],
+          "limits": [
+            "The 95% confidence rate upper limit of $0.028\\,\\mathrm{deg}^{-2}\\,\\mathrm{hr}^{-1}$ applies to bursts brighter than $V \\simeq 17.5\\,\\mathrm{mag}$ with durations $\\ge 60\\,\\mathrm{s}$ over $106.7\\,\\mathrm{deg}^2\\,\\mathrm{hr}$ of simultaneous exposure."
+          ],
+          "citation_leads": [
+            "I Introduction: “reject detector artifacts through coincidence and distinguish nearby foreground events from celestial sources”",
+            "III.1 Candidate Population: “Cross-matching ADDem sources with ZTF alerts within $3^{\\prime\\prime}$ and requiring temporal overlap yielded 2,597”"
+          ],
+          "research_progress": "Demonstrates an end-to-end two-station coincidence and parallax pipeline (ZTF + ADDem) that eliminates detector artifacts and foreground glints without real–bogus machine-learning cuts, establishing a 95% confidence extragalactic SMOB rate upper limit of $0.028\\,\\mathrm{deg}^{-2}\\,\\mathrm{hr}^{-1}$ at $V \\simeq 17.5\\,\\mathrm{mag}$ ($\\ge 60\\,\\mathrm{s}$).",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.04041/rates_vs_literature.png",
+              "caption": "Figure 3: Event rate versus limiting magnitude for short-timescale optical transient searches. Open triangles indicate published 95% confidence upper limits from different surveys, with their corresponding timescales: [ 38 ], using two small wide-field cameras with 21-ms exposures; W-FAST (0.1–0.3 s; Nir et al. 29 ); OASES (0.1–1.3 s; Arimatsu et al. 5 ); the Tomo-e Gozen prototype (1.5–11.5 s; Richmond et al. 31 ); Tomo-e Gozen (1–15 s; Arima et al. 4 ); and the Deeper, Wider, Faster survey using DECam (1.2 min; Andreoni et al. 3 ). The red triangle shows the 95% upper limit from this work for events lasting at least 60 s.",
+              "label": "Fig. 3",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Constraints on the areal event rate versus limiting magnitude for short-timescale optical transients, placing this campaign's 95% confidence upper limit of 0.028 deg^-2 hr^-1 (0.68 deg^-2 day^-1) for events brighter than V ~ 17.5 mag lasting >= 60 s in context against published upper limits from prior surveys (such as W-FAST, OASES, Tomo-e Gozen, and Deeper, Wider, Faster).",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.04041/lc_20260619_4967086.png",
+              "caption": "Figure 2: ZTF and ADDem light curves of ZTF26abcvhox (RA $=224.74803^{\\circ}$, Dec $=+47.29157^{\\circ}$), an M-dwarf flare detected by all five ADDem cameras. Black circles show ZTF $g$ -band forced photometry (30 s), while gray squares show ADDem forced photometry (60 s), combining measurements from all cameras. Open triangles indicate $3\\sigma$ upper limits in the same colours. Times are measured at exposure midpoints relative to the ADDem exposure associated with the first cross-match. The ADDem detection 11.5 min before the peak had no simultaneous ZTF coverage.",
+              "label": "Fig. 2",
+              "category": "observational",
+              "category_badge": "Observational Light Curve / SED",
+              "physical_core": "Simultaneous two-station optical light curves of the M-dwarf flare ZTF26abcvhox combining 30-s ZTF g-band forced photometry, 60-s ADDem forced photometry across all five cameras, and 3-sigma upper limits.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04042",
@@ -13763,10 +14243,79 @@
       {
         "arxiv_id": "2612.04092",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "b2017425c35fccf6cc004a7a17764d829f37a1fb24a4f2198f14957c6847c669",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04092v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Methodology",
+            "II.4 Numerical Uncertainties",
+            "III Results and Discussion",
+            "IV Conclusions",
+            "A.1 Equations of State and Equilibrium Stars",
+            "A.3 Frequency Coefficients",
+            "A.4 Uncertainties and Excluded Spins",
+            "A.5 Tests against Published Results",
+            "A.6 Hot Newborn Stars",
+            "References",
+            "Introduction",
+            "R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron Stars in Full General Relativity",
+            "II.1 Stellar Models",
+            "II.2 Oscillation Modes",
+            "II.3 Comparison with the Leading-Order Growth Time",
+            "Appendix A Numerical methodology and tests",
+            "A.2 Mode Calculation and Identification",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04092v1",
+              "locator": "I Introduction; II Methodology; II.4 Numerical Uncertainties; III Results and Discussion; IV Conclusions; A.1 Equations of State and Equilibrium Stars; A.3 Frequency Coefficients; A.4 Uncertainties and Excluded Spins; A.5 Tests against Published Results; A.6 Hot Newborn Stars; References; Introduction; R-mode Frequencies and Growth Times of Rapidly Rotating Cold and Hot Newborn Neutron Stars in Full General Relativity; II.1 Stellar Models; II.2 Oscillation Modes; II.3 Comparison with the Leading-Order Growth Time; Appendix A Numerical methodology and tests; A.2 Mode Calculation and Identification; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "aa905d245de640fb38571f28011e21f0677abc7d3c16bab410acd5ca50d0b84c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:06:58.243Z",
+          "reason": "The paper computes full general-relativistic $l=m=2$ $r$-mode frequencies and gravitational-wave driving rates for rapidly rotating cold and hot newborn neutron stars, which directly informs newborn compact-object spin-down and gravitational-wave stability estimates, though it does not model electromagnetic transient radiation or central-engine ejecta coupling.",
+          "result": "Using full general relativity (GR) across 14 cold neutron star (NS) sequences and 12 hot newborn NS sequences, the growth-time ratio $F = \\tau_{\\rm GW}/\\tau_{\\rm LOM98}$ (with rest-mass density $\\rho = m_u n$) exceeds unity at low spin, decreases overall with spin, crosses $F=1$ at $630\\text{--}770\\text{ Hz}$ for the 10 RMF-NL and cold DD2 sequences, and reaches $F = 0.45\\text{--}0.83$ near the mass-shedding limit ($96.4\\%\\text{--}99.8\\%\\,f_K$), demonstrating that full-GR gravitational-wave driving grows faster than the leading-order Newtonian $\\Omega^6$ scaling. At $\\nu = 716.3556\\text{ Hz}$, these 10 sequences yield critical damping rates $D_{\\rm crit} = 1/\\tau_{\\rm GW} = (6.5\\text{--}14.0)\\times 10^{-3}\\text{ s}^{-1}$ ($\\tau_{\\rm GW} = 72\\text{--}153\\text{ s}$), scaling upward with $M_0 R_0^4$; more compact APR4 stars give $D_{\\rm crit} = (5.0\\text{--}5.9)\\times 10^{-3}\\text{ s}^{-1}$ with $F=1$ at $780\\text{--}930\\text{ Hz}$, while hot newborn DD2 stars shift the $F=1$ crossing down to $450\\text{--}660\\text{ Hz}$. Consequently, LOM98 overestimates GW driving by up to $47\\%$ at $435$ and $582\\text{ Hz}$ (cold RMF-NL/DD2) and underestimates it by up to a factor of $2.2$ near mass-shedding. Slow-rotation expansions using $(\\kappa_0, \\kappa_2)$ overestimate $f_{\\rm GW}$ at $716\\text{ Hz}$ by up to $12.6\\text{ Hz}$ (cold) and $19.7\\text{ Hz}$ (hot), improving to $4.1\\text{ Hz}$ and $8.7\\text{ Hz}$ when adding $\\kappa_4$ (determined in 20 of 26 sequences within $30\\%$ uncertainty), but neither expansion matches full GR within numerical uncertainties near mass-shedding.",
+          "reading_entry": "III Results and Discussion",
+          "problem": "Determining the accuracy and breakdown of the slow-rotation approximation and the leading-order Newtonian gravitational-wave growth-time formula (LOM98) for $l=m=2$ $r$-modes in rapidly rotating cold neutron stars and hot newborn proto-neutron stars up to the mass-shedding limit.",
+          "method": "Linearized Einstein and ideal-fluid oscillation equations are solved in full GR under the Hilbert gauge retaining all metric perturbations for 14 uniformly rotating cold sequences (RMF-NL, DD2 N/NY/NY$\\Delta$, APR4; $M_0 = 1.4\\text{--}2.0\\,M_\\odot$) and 12 hot newborn DD2 sequences (S1: $s=1\\,k_{\\rm B}, Y_L=0.4$; S2: $s=2\\,k_{\\rm B}, Y_L=0.2$; S3: $s=2\\,k_{\\rm B}$ without neutrinos) from $\\eta = \\Omega^2/(\\pi G \\bar{\\rho}_0) = 0.015$ ($109\\text{--}242\\text{ Hz}$) up to $95.6\\%\\text{--}99.8\\%\\,f_K$ (APR4 $2.0\\,M_\\odot$ stops at $71\\%\\,f_K$). Modes are parameterized by $\\kappa = (\\sigma + 2\\Omega)/\\Omega$, giving $f_{\\rm GW} = (2 - \\mathrm{Re}\\,\\kappa)\\nu$ and $\\tau_{\\rm GW} = 1/(\\Omega|\\mathrm{Im}\\,\\kappa|)$, with $\\mathrm{Re}\\,\\kappa \\simeq \\kappa_0 + \\kappa_2\\eta + \\kappa_4\\eta^2$ fitted and compared against $\\tau_{\\rm LOM98}$ via $F = \\tau_{\\rm GW}/\\tau_{\\rm LOM98}$ (evaluating $\\rho = m_u n$ and $\\varepsilon/c^2$) under empirical numerical error bounds (retaining 404 of 447 spin points for frequencies and 393 for growth times).",
+          "assumptions": [
+            "Uniformly rotating ideal-fluid stellar models solved with linearized Einstein and fluid perturbation equations in full GR.",
+            "Hot newborn sequences S1 and S2 assume trapped electron and muon neutrinos with fixed lepton fraction $Y_L$ ($0.4$ and $0.2$, respectively) and zero muon-lepton number, while S3 assumes neutrino-free matter at $s=2\\,k_{\\rm B}$."
+          ],
+          "limits": [],
+          "citation_leads": [
+            "I Introduction: “In this Letter we compute the $l=m=2$ $r$-mode of uniformly rotating stars in full GR”",
+            "III Results and Discussion: “decreases overall with spin, and falls below unity well before the mass-shedding limit.”",
+            "IV Conclusions: “Estimates of the $r$-mode instability of rapidly spinning stars should therefore compare the damping rate”",
+            "A.3 Frequency Coefficients: “We call $\\kappa_{4}$ determined if its uncertainty is at most 30% of its magnitude.”",
+            "A.6 Hot Newborn Stars: “In S1 and S2, electron and muon neutrinos are trapped, with a fixed lepton fraction $Y_{L}$”"
+          ],
+          "research_progress": "Establishes full-GR $l=m=2$ $r$-mode frequencies $f_{\\rm GW}$ and critical GW driving rates $D_{\\rm crit} = 1/\\tau_{\\rm GW} = 1/(F\\tau_{\\rm LOM98})$ across cold and hot newborn EOSs up to mass-shedding, showing that $r$-mode instability thresholds must be evaluated against $D_{\\rm crit}$ rather than the $\\Omega^6$ LOM98 estimate.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04111",
@@ -13921,10 +14470,91 @@
       {
         "arxiv_id": "2612.04153",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "281bf7dc2a32015fb38a47cf4508ffab735d0c62e2489d489f94d20bb16dec23",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04153v1",
+          "inspected_sections": [
+            "State-space modeling and Bayesian inference for pulsar timing data with CARMA processes",
+            "1 Introduction",
+            "2.1 Introduction to state-space model",
+            "2.2 Continuous-time autoregressive moving average models",
+            "2.3 Likelihood evaluation using the Kalman filter",
+            "3.1 Measurement noise",
+            "3.2 Timing model errors",
+            "3.3 Pulsar spin noise",
+            "3.7 The full state-space model",
+            "4 Bayesian inference with state-space models",
+            "4.2 Sampler",
+            "5.1 White noise recovery",
+            "5.2 CARMA process recovery",
+            "5.3 Powerlaw PSD recovery",
+            "6 Discussion",
+            "7 Conclusions",
+            "References",
+            "Appendix A Kalman recursion in the rotated basis",
+            "Appendix B Epoch-correlated noise in state-space model",
+            "Appendix C Smoothing",
+            "Introduction",
+            "2 Time series analysis with state-space model",
+            "3 Analysing pulsar timing noise with state-space model",
+            "3.4 Dispersion measure variations",
+            "3.5 Other chromatic processes",
+            "3.6 Deterministic signals",
+            "4.1 Parameterisation",
+            "5 Results",
+            "Data availability",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04153v1",
+              "locator": "State-space modeling and Bayesian inference for pulsar timing data with CARMA processes; 1 Introduction; 2.1 Introduction to state-space model; 2.2 Continuous-time autoregressive moving average models; 2.3 Likelihood evaluation using the Kalman filter; 3.1 Measurement noise; 3.2 Timing model errors; 3.3 Pulsar spin noise; 3.7 The full state-space model; 4 Bayesian inference with state-space models; 4.2 Sampler; 5.1 White noise recovery; 5.2 CARMA process recovery; 5.3 Powerlaw PSD recovery; 6 Discussion; 7 Conclusions; References; Appendix A Kalman recursion in the rotated basis; Appendix B Epoch-correlated noise in state-space model; Appendix C Smoothing; Introduction; 2 Time series analysis with state-space model; 3 Analysing pulsar timing noise with state-space model; 3.4 Dispersion measure variations; 3.5 Other chromatic processes; 3.6 Deterministic signals; 4.1 Parameterisation; 5 Results; Data availability; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "26049684ff913d98c165f6ead68b45b3d95bcb363efaf8c390883991fa45074c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:08:38.925Z",
+          "reason": "This paper develops a statistical time-series methodology using CARMA state-space models and Kalman filtering for radio pulsar timing array (PTA) noise analysis in nanohertz gravitational-wave searches, which lies outside high-energy transient astrophysics and the group's core/own-direction research themes.",
+          "result": "The `treziad` implementation achieves likelihood evaluation scaling linearly with the number of observations $n$ (measured slope $0.97$--$0.99$) and quadratically with total state dimension $p_{\\mathrm{tot}} = p + n_{\\mathrm{TM}}$ for $p_{\\mathrm{tot}} \\ge 20$ (slope $1.98$). Simulation-based calibration on $N_{\\mathrm{sim}} = 500$ white-noise datasets yields KS $p$-values of $0.475$ (EFAC) and $0.091$ (ECORR), or $0.414$ and $0.076$ with diffuse timing-model marginalization; it also recovers injected $\\mathrm{CARMA}$ processes, power-law spectra with $\\gamma = 2, 3, 13/3$, and separates intrinsic red noise from DM variations via smoothing.",
+          "reading_entry": "7 Conclusions",
+          "problem": "Millisecond pulsar timing residuals for nanohertz gravitational-wave searches suffer from uneven sampling, heteroscedasticity, and time-correlated spin noise and dispersion measure (DM) variations, while standard truncated Fourier-basis Gaussian process likelihoods scale at least as $T_{\\mathrm{obs}}^2$ and assume periodicity.",
+          "method": "Models time-correlated stochastic components as stationary Gaussian $\\mathrm{CARMA}(p,q)$ processes ($0 \\le q < p$) with single-sided PSD $S(f) = 2\\sigma^2 |P_{\\mathrm{M}}(2\\pi i f)|^2 / |P_{\\mathrm{A}}(2\\pi i f)|^2$ ($\\propto f^{-2(p-q)}$ at high frequencies) in a block-diagonal state-space form alongside linearized timing-model errors (diffuse initialization) and epoch-rotated ECORR white noise; evaluates exact likelihoods via a rotated-basis Kalman filter and jointly infers CARMA orders and parameters with a parallel-tempered product-space MCMC sampler in `treziad`.",
+          "assumptions": [],
+          "limits": [
+            "An arbitrary numerical cutoff in the diffuse Kalman initialization can yield inaccurate likelihood estimates for larger datasets or different timing-model design matrices."
+          ],
+          "citation_leads": [
+            "3.3 Pulsar spin noise: “imprinting red stochastic signals in timing residuals.”",
+            "2.3 Likelihood evaluation using the Kalman filter: “The per-step cost thus drops from cubic to quadratic in the state dimension.”",
+            "3.7 The full state-space model: “we construct a general state-space model by concatenating the state-space representations of each model component.”",
+            "4.2 Sampler: “the Bayesian inference pipeline presented in this section have been implemented in a Python package, treziad.”",
+            "7 Conclusions: “a Kalman filter with a computational cost that scales linearly with the number of observations”",
+            "Appendix C Smoothing: “the intrinsic red noise and DM variations can be reconstructed separately by the smoother”",
+            "Appendix A Kalman recursion in the rotated basis: “We consider the use of this arbitrary numerical cutoff to be the main limitation of our implementation”"
+          ],
+          "research_progress": "Extends PTA state-space noise modeling beyond Ornstein-Uhlenbeck processes to general $\\mathrm{CARMA}(p,q)$ models with timing-model marginalization and epoch-correlated white noise, achieving $\\mathcal{O}(n p_{\\mathrm{tot}}^2)$ likelihood scaling and joint Bayesian order selection.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04173",
@@ -13979,34 +14609,343 @@
       {
         "arxiv_id": "2612.04193",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "227682b4a45eb8093013de2c12fc7d8f7d913c33cccba5b3753263b9cb4eb6d7",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04193v1",
+          "inspected_sections": [
+            "Introduction",
+            "Gravitational-wave reconstruction of quark-matter equation of state",
+            "References",
+            "I Supplemental material",
+            "I.1 TOV results scaling and $Lambda$–$rhos$ independence",
+            "I.2 Importance of surface density jump matching conditions for quark stars",
+            "I.3 Incompressible matter solution",
+            "I.4 SR templates informed by the low-mass limit",
+            "I.5 Symbolic regression implementation setup",
+            "I.6 Parameter estimation of GW signals",
+            "I.7 Consistency check of the QM EOS for the SLy4 EOS events",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04193v1",
+              "locator": "Introduction; Gravitational-wave reconstruction of quark-matter equation of state; References; I Supplemental material; I.1 TOV results scaling and $Lambda$–$rhos$ independence; I.2 Importance of surface density jump matching conditions for quark stars; I.3 Incompressible matter solution; I.4 SR templates informed by the low-mass limit; I.5 Symbolic regression implementation setup; I.6 Parameter estimation of GW signals; I.7 Consistency check of the QM EOS for the SLy4 EOS events; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "434c1f61b67cae956b7acfa2d7a89db7c21d1a7024ecb22967b32c20988613c1"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:08:53.547Z",
+          "reason": "Out of scope for high-energy transients and multi-messenger/radiation mechanisms: the paper focuses purely on gravitational-wave parameter estimation to reconstruct the quark-matter equation of state $(a, \\rho_s)$ of self-bound quark stars without high-energy electromagnetic or neutrino observables.",
+          "result": "Using the linear quark-matter EOS $p = a(\\rho - \\rho_s)c^2$, exact scaling $M \\propto \\rho_s^{-1/2}$ and $R \\propto \\rho_s^{-1/2}$ with $\\rho_s$-independent $\\Lambda$ allows low-mass binaries to constrain $\\rho_s$ and high-mass binaries to constrain $a$. Joint ET-CE analysis of simulated $(0.5, 0.4)\\,M_\\odot$ and $(1.9, 1.8)\\,M_\\odot$ quark-star binaries at $z=0.05$ recovers $a = 0.335^{+0.008}_{-0.008}$ and $\\rho_s = 3.999 \\pm 0.04 \\times 10^{14}\\,\\mathrm{g/cm^3}$ (~2% and ~1% precision), while comparing independent low- and high-mass posteriors rejects a nuclear SLy4 EOS.",
+          "reading_entry": "Gravitational-wave reconstruction of quark-matter equation of state",
+          "problem": "Reconstructing the two-parameter linear quark-matter equation of state $p = a(\\rho - \\rho_s)c^2$ and testing the self-bound quark star hypothesis using binary gravitational-wave mass $M$ and tidal deformability $\\Lambda$ measurements across low- and high-mass events.",
+          "method": "Dimensionless TOV and static quadrupolar tidal perturbation equations with surface density-jump matching ($y(R^+) = y(R^-) - 4\\pi R^3 \\rho_s / M$), symbolic regression (SR) templates constrained by the low-mass incompressible limit, and Bayesian parameter estimation (`IMRPhenomPv2_NRTidalv2`, `bilby_pipe`, `dynesty`) for LVK O5 ($f_{\\rm low}=10\\,\\mathrm{Hz}$) and ET-CE ($f_{\\rm low}=5\\,\\mathrm{Hz}$) networks.",
+          "assumptions": [],
+          "limits": [
+            "Parameter estimation uses non-spinning injections with restricted chirp-mass priors at high SNR in ET-CE ($f_{\\rm low}=5\\,\\mathrm{Hz}$) and LVK ($f_{\\rm low}=10\\,\\mathrm{Hz}$)"
+          ],
+          "citation_leads": [
+            "Gravitational-wave reconstruction of quark-matter equation of state: “This scaling emphasises the distinct importance of the two EOS parameters in the EOS-GW inference.”",
+            "Gravitational-wave reconstruction of quark-matter equation of state: “The parameter $\\rho_{s}$ sets the overall mass scale of QSs, while $a$ controls the dimensionless structure of the sequence”",
+            "Gravitational-wave reconstruction of quark-matter equation of state: “comparing independent analyses of low-and high-mass events is essential to test the QS hypothesis itself.”",
+            "I.1 TOV results scaling and $Lambda$–$rhos$ independence: “To rewrite the TOV equations of the stellar structure in a dimensionless form, we introduce convenient units of length”",
+            "I.4 SR templates informed by the low-mass limit: “To ensure the correct low-mass limit, we impose the asymptotic behaviour on the SR templates.”",
+            "I.6 Parameter estimation of GW signals: “We set the lower frequency cutoff $f_{\\rm low}=5\\,{\\rm Hz}$ for ET-CE network and $f_{\\rm low}=10\\,{\\rm Hz}$”"
+          ],
+          "research_progress": "Demonstrates complementary constraints on $(a, \\rho_s)$ from subsolar-mass and high-mass GW binaries via $M \\propto \\rho_s^{-1/2}$ and $\\Lambda_{\\min}(a)$, and shows that independent low- and high-mass analyses are essential to test the quark-star hypothesis.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.04193/mass-lambda.png",
+              "caption": "Figure 1: Tidal deformability $\\Lambda$ as a function of mass $M$ for selected EOSs (Eq. 1 ). Solid curves denote the fiducial density $\\rho_{s}=4\\cdot 10^{14}\\,\\mathrm{g/cm^{3}}$ and dashed curves $\\rho_{s}=9\\cdot 10^{14}\\,\\mathrm{g/cm^{3}}$; curves with the same $a$ are related by rescaling the mass axis by $(\\rho_{s}/\\rho_{s}^{\\prime})^{1/2}$. Dotted lines connect the maximum-mass configurations $(M_{\\max},\\Lambda_{\\min})$, see Eqs. ( 6 ) and ( 7 ). Shaded regions show posterior densities within $3\\sigma$ for the simulated GW signals (see text) and, for comparison, for GW170817 [ 4 ] with low-spin priors; contour lines mark the $1\\sigma$ and $3\\sigma$ levels. Black dots mark the injected $M_{1,2}$ and $\\Lambda_{1,2}$.",
+              "label": "Fig. 1",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Displays the tidal deformability vs. mass relation $\\Lambda(M)$ for self-bound quark-star equations of state, illustrating the $(\\rho_s / \\rho_s')^{1/2}$ mass-rescaling symmetry, the maximum-mass stability boundary $(M_{\\max}, \\Lambda_{\\min})$, and comparisons against simulated GW posteriors and GW170817.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.04193/eos-posterior-quark.png",
+              "caption": "Figure 3: The lower triangle (top left and bottom panels) shows recovery of EOS parameters from low-mass CBC injection in the ET-CE and LVK detectors, and the upper triangle (bottom right and top panels) shows recovery from high-mass CBC injection. Filled-in density contours denote the low-mass and joint posterior, whereas dotted/dashed contours denote $1\\sigma,3\\sigma$ contours for the independent high-mass posterior. Dashed black horizontal and vertical lines mark the injected EOS parameters. Top left panel contains median values for the $a$ parameter, with $1\\sigma$ errors, for posteriors obtained from joint and independent analyses for the ET-CE (blue) and LVK (orange) networks. Bottom right panel contains the same for the $\\rho_{s}$ parameter.",
+              "label": "Fig. 3",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Shows the joint and independent Bayesian posterior recovery of the quark-matter EOS parameters ($a$ and $\\rho_s$) from low-mass and high-mass compact binary coalescences in the ET-CE and LVK networks, demonstrating how combining sub-solar-mass and near-maximum-mass events breaks parameter degeneracies.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04200",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "4cf33ddde086f865e8524f637cec9971af1621be01563d19ef2976f3c8fd0c1f",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": true,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04200v1",
+          "inspected_sections": [
+            "Introduction",
+            "The black hole impostor HD 96670 has a variable radio counterpart",
+            "1 Introduction",
+            "2 Observations",
+            "3 Results",
+            "4 Discussion",
+            "4.1 Is the radio emission of HD 96670 wind or shock driven?",
+            "4.2 The radio spectrum: free-free absorption or Razin suppression?",
+            "4.3 Implications for future observations and BH searches",
+            "Data availability",
+            "References",
+            "Appendix A Observation details",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04200v1",
+              "locator": "Introduction; The black hole impostor HD 96670 has a variable radio counterpart; 1 Introduction; 2 Observations; 3 Results; 4 Discussion; 4.1 Is the radio emission of HD 96670 wind or shock driven?; 4.2 The radio spectrum: free-free absorption or Razin suppression?; 4.3 Implications for future observations and BH searches; Data availability; References; Appendix A Observation details; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "9c995055fa7dc66b7c6bd3a416c4c7c14719026fbbf60d1915589c31f610a1fa"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:10:19.155Z",
+          "reason": "The paper investigates shock-accelerated synchrotron radiation and free-free absorption in the colliding-wind region of the black hole impostor HD 96670 (an O + stripped helium star binary), directly addressing astrophysical shock/wind radiation mechanisms and compact-object binary diagnostics, though it is not a genuine high-energy transient or compact-object source.",
+          "result": "Six consecutive daily ATCA observations (4.3–12 GHz) of HD 96670 detect a variable radio counterpart with full-band flux density $F_{\\nu}$ ranging from $65.3 \\pm 7.6\\ \\mu\\mathrm{Jy}$ (Epoch 6, orbital phase $0.129 \\pm 0.015$) to $123.9 \\pm 11.1\\ \\mu\\mathrm{Jy}$ (Epoch 5, phase $0.939 \\pm 0.015$) and sub-band fluxes of $45.3 \\pm 13.9$ to $125.1 \\pm 19.9\\ \\mu\\mathrm{Jy}$. The radio spectral index ($S_{\\nu} \\propto \\nu^{\\alpha}$) remains flat across all epochs ($\\alpha$ between $-0.24 \\pm 0.29$ and $0.28 \\pm 0.45$, uncorrelated with flux at Spearman $p = 0.96$), and the phase-locked radio variability ($P = 5.28388\\ \\mathrm{d}$) peaks roughly half an orbit away from the Swift X-ray peak. Single-star thermal wind emission is ruled out (requiring $\\dot{M}_{\\rm wind} \\approx 8.5 \\times 10^{-6}\\,(v_{\\infty}/2250\\ \\mathrm{km\\ s^{-1}})\\,M_{\\odot}\\ \\mathrm{yr}^{-1}$ and a $\\sim 3.8 \\times 10^3\\,R_{\\odot}$ photosphere with a $\\sim 14\\ \\mathrm{d}$ causal timescale), whereas an intrabinary colliding-wind shock synchrotron model ($\\alpha = -0.7$) with free-free absorption (FFA) fits the spectra with turnover frequencies $\\nu_{\\rm FFA} \\sim 3\\text{--}5\\ \\mathrm{GHz}$ ($\\log_{10}\\nu_{\\rm FFA} = 0.5\\text{--}0.7$, $F_0 = 344\\text{--}676\\ \\mu\\mathrm{Jy}$).",
+          "reading_entry": "3 Results and 4.2 The radio spectrum: free-free absorption or Razin suppression?",
+          "problem": "HD 96670 ($P = 5.28388\\ \\mathrm{d}$ O8.5 giant + stripped helium star inner binary) was previously misidentified as a quiescent black hole X-ray binary candidate and exhibits hard, phase-locked X-ray emission; the study tests whether its radio emission arises from a thermal stellar wind or shock-accelerated electrons in an intrabinary colliding-wind region, and whether radio spectra can constrain wind mass-loss rates and distinguish black hole impostors.",
+          "method": "Continuous 6-day ATCA (6D configuration, BIGCAT correlator) radio monitoring across 4.3–12 GHz in four 1920 MHz sub-bands (5.056–10.240 GHz centers; calibrated in CASA 6.7.3.21 after flagging RFI above 10.7 GHz and dropping the 77 m baseline), folded on $T_0 = 2460064.890\\ \\mathrm{JD}$ and $P = 5.28388\\ \\mathrm{d}$, combined with spectral fitting of FFA and Razin-suppression models for fixed shock intrinsic index $\\alpha = -0.7$ and analytical optical-depth integration ($\\tau_{\\rm FFA} = 1$) at semi-major axis $a = 43.4\\,R_{\\odot}$ yielding $(\\dot{M}_{\\rm wind}/M_{\\odot}\\ \\mathrm{yr}^{-1})(v_{\\infty}/\\mathrm{km\\ s^{-1}})^{-1} \\approx 10^{-11}(\\nu_{\\rm FFA}/10\\ \\mathrm{GHz})^{21/20}(T_e/10^4\\ \\mathrm{K})^{27/40}(a/43.4\\,R_{\\odot})^{3/2}$.",
+          "assumptions": [],
+          "limits": [],
+          "citation_leads": [
+            "The black hole impostor HD 96670 has a variable radio counterpart: “The radio spectral index remains consistent with being flat throughout the campaign.”",
+            "3 Results: “The apparent phase-locked radio variability peaks at a different orbital phase than the X-rays”",
+            "4.2 The radio spectrum: free-free absorption or Razin suppression?: “provide acceptable fits to the observed radio spectrum, with turnover frequencies of the order 3-5 GHz.”",
+            "Appendix A Observation details: “determined by imaging the entire bandwidth of the ATCA/BIGCAT observations.”"
+          ],
+          "research_progress": "Establishes variable, flat-spectrum ($\\alpha \\approx -0.24$ to $0.28$), phase-locked radio synchrotron emission from an intrabinary colliding-wind shock in an O + stripped helium star binary, deriving the FFA wind-density scaling $(\\dot{M}_{\\rm wind}/M_{\\odot}\\ \\mathrm{yr}^{-1})(v_{\\infty}/\\mathrm{km\\ s^{-1}})^{-1} \\approx 10^{-11}(\\nu_{\\rm FFA}/10\\ \\mathrm{GHz})^{21/20}(T_e/10^4\\ \\mathrm{K})^{27/40}(a/43.4\\,R_{\\odot})^{3/2}$ that yields $\\dot{M}_{\\rm wind} \\approx 2.25 \\times 10^{-8}\\,M_{\\odot}\\ \\mathrm{yr}^{-1}$ and wind kinetic power $P_{\\rm wind} \\approx 3.6 \\times 10^{34}\\ \\mathrm{erg\\ s^{-1}}$ for $\\nu_{\\rm FFA} \\sim 3\\text{--}5\\ \\mathrm{GHz}$.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04229",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "b5602123df7e75003e8640f0dcef56a3b56f5c59b1ad5ab930fa4c5dc4ea2529",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": true,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.04229v1",
+          "inspected_sections": [
+            "Introduction",
+            "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+            "I Introduction",
+            "II Peters’ cycles model for proton and helium spectra",
+            "III Peters’ cycles model for heavier primary CR nuclei",
+            "IV Secondary nuclei and the B/C ratio",
+            "V Secondary electrons, positrons and antiprotons",
+            "VI Discussion",
+            "Acknowledgements",
+            "Appendix A Age distribution and survival probability of c0 CRs",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04229v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "f35deb768ec9641e6c25fb420485eadc80db5ce7abc091f6477b7333066f5966"
+            }
+          ],
+          "source_sections": [
+            "Introduction",
+            "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+            "I Introduction",
+            "II Peters’ cycles model for proton and helium spectra",
+            "III Peters’ cycles model for heavier primary CR nuclei",
+            "IV Secondary nuclei and the B/C ratio",
+            "V Secondary electrons, positrons and antiprotons",
+            "VI Discussion",
+            "Acknowledgements",
+            "Appendix A Age distribution and survival probability of c0 CRs",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": false,
+            "limitations": true,
+            "appendices": "checked"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:11:56.961Z",
+          "reason": "This paper directly addresses cosmic-ray acceleration, propagation, and composition by testing a local-source Peters' cycles model with slow Galactic-disk diffusion against primary and secondary cosmic-ray spectra from $\\mathrm{GV}$ to $10\\,\\mathrm{PV}$. Based on full-body evidence, it quantitatively reproduces multiple spectral breaks, heavy-nuclei abundances, the $\\mathrm{B}/\\mathrm{C}$ ratio, and $e^++e^-$ constraints.",
+          "result": "Fitting proton, helium, and $\\langle \\ln A \\rangle$ spectra requires four Peters' cycles (c0--c3), with $\\chi^2$ decreasing successively across 1 to 4 cycles as $6314.8, 4979.4, 1196.1,$ and $313.3$ (d.o.f. reduced from $351$ to $330$). Six heavy primary elements (C, O, Ne, Mg, Si, Fe) from AMS-02 and DAMPE yield a total $\\chi^2 = 292.9$ ($423$ d.o.f.) for $\\delta = 1/3$ (with $\\delta \\in [0.3, 0.5]$ providing good fits); spallation significantly affects only c0 (associated with Sco-Cen star formation $15, 10, 6,$ and $2\\,\\mathrm{Myr}$ ago), while c1 and c2 exhibit heavy-element enrichment relative to solar abundances. The $\\mathrm{B}/\\mathrm{C}$ break at $\\simeq 0.1\\,\\mathrm{TeV/n}$ is explained as the transition from c0 to c1 dominance (with $X_{c0} \\propto (\\mathcal{R}/10\\,\\mathrm{GV})^{-\\delta}$ normalized near $15.5$). H.E.S.S. $10\\,\\mathrm{TeV}$ total $e^+ + e^-$ flux measurements constrain the ages of c2 and c3, consistent with c2 producing the $\\simeq 1\\,\\mathrm{TeV}$ bump, and the combined $\\mathrm{GV}$--$10\\,\\mathrm{PV}$ spectra support local-source origin in the Local Bubble / Sco-Cen and a nearby supernova at the knee.",
+          "reading_entry": "II Peters’ cycles model for proton and helium spectra",
+          "problem": "Standard fast isotropic halo diffusion models struggle to explain complex cosmic-ray spectral features up to the knee ($200\\text{--}300\\,\\mathrm{GV}$ break, $0.5\\text{--}1\\,\\mathrm{TV}$ hardening, $\\simeq 15\\,\\mathrm{TV}$ softening), the $\\sim 2\\times$ spectral difference between positrons and antiprotons, rigidity-dependent $p/\\mathrm{He}$ variations, the anisotropy amplitude plateau, and $\\gamma$-ray evidence for a $\\sim 2$ orders-of-magnitude suppression of the local diffusion coefficient.",
+          "method": "The authors apply a slow Galactic-disk diffusion model using a four-component Peters' cycles spectral template $C_i = C_{0,i}(\\mathcal{R}/\\mathcal{R}_{0,i})^{-\\Gamma_i}\\exp(-\\mathcal{R}/\\mathcal{R}_{\\mathrm{he},i} - \\mathcal{R}_{\\mathrm{le},i}/\\mathcal{R})$ combined with force-field solar modulation to fit primary p, He, and $\\langle \\ln A \\rangle$. Heavy nuclei (C, O, Ne, Mg, Si, Fe) are modeled by comparing interaction depth $X_{\\mathrm{int}} = m_p/\\sigma^{\\mathrm{inel}}$ ($\\sim 2.5\\,\\mathrm{g/cm^2}$ for Fe, $\\sim 8\\,\\mathrm{g/cm^2}$ for C) with traversed column density $X = A_{\\mathrm{ISM}} m_p n_{\\mathrm{ISM}} c t \\simeq 1 [t/1\\,\\mathrm{Myr}][n_{\\mathrm{ISM}}/(0.5\\,\\mathrm{cm^{-3}})]\\,\\mathrm{g/cm^2}$ and rigidity-dependent grammage $X \\propto \\mathcal{R}^{-\\delta}$. Non-steady c0 propagation uses diffusive dilution $n(\\mathcal{R}, t) \\propto (2Dt)^{-3/2} \\propto (\\mathcal{R}t^3)^{-1/2}$ and survival probability $P_{\\mathrm{surv}}(\\mathcal{R}) = (1 + X_{\\mathrm{esc}}/X_{\\mathrm{int}})^{-1}$.",
+          "assumptions": [],
+          "limits": [],
+          "citation_leads": [
+            "II Peters’ cycles model for proton and helium spectra: “values of 6314.8, 4979.4, 1196.1, and 313.3, respectively.”",
+            "VI Discussion: “shows that the model with slow diffusion of CRs in the Galactic disk is consistent with the observational data.”",
+            "VI Discussion: “Overall, a combined analysis of the spectra of all primary and secondary CR components over a broad rigidity range”"
+          ],
+          "research_progress": "Demonstrates that a unified local-source Peters' cycles model (c0--c3) with slow Galactic-disk diffusion ($X \\propto \\mathcal{R}^{-\\delta}$, $\\delta = 1/3$) simultaneously accounts for primary (p, He, C--Fe) and secondary (B/C, $e^+$, $e^-$, $\\bar{p}$) cosmic-ray spectra from $\\mathrm{GV}$ to $10\\,\\mathrm{PV}$, reinterpreting the $\\simeq 0.1\\,\\mathrm{TeV/n}$ B/C break and $\\simeq 1\\,\\mathrm{TeV}$ $e^+ + e^-$ bump as local-source transition signatures.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04242",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "a09d7ded61b55de9a4c139fb291cc39170bddc35f3fd24a46a76c7646c1edab2",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": true,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.04242v1",
+          "inspected_sections": [
+            "Introduction",
+            "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+            "References",
+            "Supplementary Material",
+            "CR propagation model with slow diffusion in the Galactic disk",
+            "Peters’ cycles in the slow-diffusion model",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04242v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "b37b12671e7980d10591b40d40ce3b5cfee69e5729ee473888a033a502d3d8c9"
+            }
+          ],
+          "source_sections": [
+            "Introduction",
+            "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+            "References",
+            "Supplementary Material",
+            "CR propagation model with slow diffusion in the Galactic disk",
+            "Peters’ cycles in the slow-diffusion model",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": false,
+            "limitations": false,
+            "appendices": "not_applicable"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:12:15.523Z",
+          "reason": "This paper directly addresses Galactic cosmic-ray origin and propagation, proposing a slow-diffusion model in the Galactic disk that links local supernovae and pulsar halos to observed CR spectral features with full-text analytical and phenomenological support.",
+          "result": "In the slow-diffusion disk model ($D_0 \\simeq 10^{26.5}\\,\\mathrm{cm}^2/\\mathrm{s}$), for $D_d \\sim 10^{-2} D_h$ and $h \\sim 0.1 H$, cosmic rays spend half of their residence time in the Galactic disk ($f_d = \\frac{\\tau_d}{\\tau_d+\\tau_h} \\simeq \\frac{2D_d hH + D_h h^2}{D_h h^2 + D_d H^2}$), yielding a mean disk CR density $\\sim 10$ times that in the halo. Observed CR spectral features are explained by at least four identifiable local injection events: Sco-Cen (~$2\\,\\mathrm{Myr}$ ago, $\\sim 100\\,\\mathrm{pc}$) produces a single-source ($N \\sim 1$) TV component traversing $X \\sim 1\\text{--}2\\,\\mathrm{g/cm}^2$ whose secondary $e^\\pm$ cooling timescale $t_c \\simeq 1 [E_e/(0.3\\,\\mathrm{TeV})]^{-1}[U/(1\\,\\mathrm{eV/cm}^3)]^{-1}\\,\\mathrm{Myr}$ accounts for the AMS-02 positron break at $E_e \\sim 0.3\\,\\mathrm{TeV}$, while Geminga and Monogem (within $\\sim 300\\,\\mathrm{kyr}$ and $\\sim 250\\,\\mathrm{pc}$) supply TeV electrons ($R_{\\mathrm{cool}} = \\sqrt{6Dt_c} \\simeq 10^2\\,\\mathrm{pc}$) and $10\\,\\mathrm{TV}\\text{--}10\\,\\mathrm{PV}$ nuclei.",
+          "reading_entry": "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+          "problem": "Traditional fast isotropic diffusion ($D = D_* [\\mathcal{R}/(10\\,\\mathrm{GV})]^\\delta$ with $D_* \\simeq 10^{28.5}\\,\\mathrm{cm}^2/\\mathrm{s}$, $\\delta \\simeq 0.3\\text{--}0.5$) creates a kpc-scale CR sea that blends thousands of sources and conflicts with test-particle simulations in synthetic turbulence ($D \\simeq 5\\times 10^{26}[B/(5\\,\\mu\\mathrm{G})]^{-1/3}[\\lambda_B/(10\\,\\mathrm{pc})]^{2/3}[\\mathcal{R}/(10\\,\\mathrm{GV})]^{1/3}\\,\\mathrm{cm}^2/\\mathrm{s}$, compatible only if $B \\lesssim 10^{-10}\\,\\mathrm{G}$) as well as $\\gamma$-ray observations of suppressed diffusion around SNRs and pulsar TeV halos.",
+          "method": "The authors construct a disk-halo CR propagation model with slow disk diffusion ($|z|<h$, $D_d$) and faster anisotropic halo diffusion ($h<|z|<H$, $D_h \\simeq D_\\parallel \\cos^2\\alpha$, $R_\\parallel/R_\\perp \\propto \\sqrt{D_\\parallel/D_\\perp} \\gtrsim 10$) with free escape at $|z|=H$ ($n(H)=0$). They solve the 1D steady-state diffusion equation $\\frac{\\partial n}{\\partial t} = \\frac{\\partial}{\\partial z}\\left(D_z(z)\\frac{\\partial n}{\\partial z}\\right)$ and derive separable analytical solutions $n = n_{xy}(t,x,y)n_z(t,z)$ for transient point-source injection ($\\alpha=0$, $D_\\perp=D_d$) with boundary reflection coefficient $R = \\frac{\\sqrt{D_d}-\\sqrt{D_h}}{\\sqrt{D_d}+\\sqrt{D_h}} \\simeq -1$, mapping local star-formation and SNR/pulsar events to observed CR spectra.",
+          "assumptions": [
+            "Effective slow diffusion coefficient in the Galactic disk of $D_0 \\simeq 10^{26.5}\\,\\mathrm{cm}^2/\\mathrm{s}$ (with $D_d \\sim 10^{-2} D_h$ and $h \\sim 0.1 H$)."
+          ],
+          "limits": [],
+          "citation_leads": [
+            "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk: “peculiarities of the spectra of individual sources can be visible in the observed CR spectrum.”",
+            "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk: “The observed CR spectral features can be explained by contributions from at least four identifiable”",
+            "CR propagation model with slow diffusion in the Galactic disk: “one can find that particles spend half of their residence time in the Galactic disk.”"
+          ],
+          "research_progress": "Replaces the standard fast-diffusion CR-sea paradigm with a disk slow-diffusion and anisotropic halo-escape framework ($t_d = h^2/(2D)$, $R \\simeq -1$ at the disk-halo boundary), enabling individual local sources (Sco-Cen, Geminga, Monogem) to imprint identifiable spectral breaks and Peters' cycles in observed CRs.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.04242/FindingChart.png",
+              "caption": "Figure 1: Map of solar neighborhood showing the position of the Sun (orange star), the region within 250 pc around the Sun (orange circle), the boundary of the Local Bubble [ 74 ] as blue shaded region, and regions with high star formation rate (black contours) [ 63 ]. Thin arrows show the direction of motion of Sco-Cen [ 74 ], a thick arrow the direction toward the Galactic center. Locations and extent of the three most recent nearby supernovae, Vela, Monogem and Geminga, are shown by blue, green and red circles with stars in their centers.",
+              "label": "Fig. 1",
+              "category": "theoretical",
+              "category_badge": "Physical Model Schematic",
+              "physical_core": "Spatial geometry of the solar neighborhood within 250 pc around the Sun, showing the Local Bubble boundary, high star formation rate regions and motion of the Sco-Cen association, and the locations and extents of the Vela, Monogem, and Geminga supernovae.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.04242/Diffusion_cycles.png",
+              "caption": "Figure 6: Model of local proton and helium spectra with Peters’ cycles represented by point sources of different ages at different distances, within the toy model considered in the text.",
+              "label": "Fig. 6",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Toy-model local proton and helium spectra incorporating Peters' cycles generated by superposed instantaneous point sources of different ages and distances.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04247",
@@ -14411,10 +15350,95 @@
       {
         "arxiv_id": "2612.04337",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "fa454b24bc97915d17d5e235c3d0caf11310f4de883b542ad5c619b9d1f039cf",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.04337v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Methodology",
+            "II.1 Ingredients",
+            "II.1.1 SNIa Source Template",
+            "II.1.2 Star Formation Rate",
+            "II.1.3 Delay Time Distribution",
+            "II.2 SN Ia Differential Flux",
+            "II.3 SN Ia Rate Normalization",
+            "III Results",
+            "III.1 Impact of DTD on Line Edges",
+            "III.2 Impact of 56Ni Mass on Line Edges",
+            "IV Edge features from COSI’s perspective",
+            "V Discussion and Conclusion",
+            "References",
+            "VI Appendix",
+            "Introduction",
+            "Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background",
+            "Acknowledgements",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.04337v1",
+              "locator": "I Introduction; II Methodology; II.1 Ingredients; II.1.1 SNIa Source Template; II.1.2 Star Formation Rate; II.1.3 Delay Time Distribution; II.2 SN Ia Differential Flux; II.3 SN Ia Rate Normalization; III Results; III.1 Impact of DTD on Line Edges; III.2 Impact of 56Ni Mass on Line Edges; IV Edge features from COSI’s perspective; V Discussion and Conclusion; References; VI Appendix; Introduction; Signatures of Nucleosynthesis from Type Ia Supernovae in the MeV Background; Acknowledgements; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "5d70ecedded2d78f85ea7148a42d549c6ad33918d96a5210dd101540cee5dca3"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-04T02:13:30.610Z",
+          "reason": "This paper investigates cosmological Type Ia supernova nucleosynthesis signatures in the diffuse extragalactic MeV gamma-ray background and their detectability with COSI, which lies outside the group's core focus on high-energy transients, supernova central engines, relativistic jets, cosmic rays, and high-energy neutrino sources.",
+          "result": "Increasing the $^{56}\\mathrm{Ni}$ mass only scales the overall normalization of the SN Ia MeV background spectrum without altering its line-edge features. Using 2-year COSI simulations around the $847\\,\\mathrm{keV}$ $^{56}\\mathrm{Co}$ edge, the Poisson likelihood ratio $\\Lambda(A_{\\mathrm{BG}})$ yields a detection significance of $2.6\\sigma$ without background uncertainty and $2.1\\sigma$ when including a $10\\%$ background normalization uncertainty ($A_{\\mathrm{BG}} = 1 \\pm 0.10$), indicating COSI is unlikely to detect these signatures.",
+          "reading_entry": "I Introduction",
+          "problem": "Probing the uncertain progenitor channel (single-degenerate vs. double-degenerate) and cosmic delay time distribution (DTD) of Type Ia supernovae using residual $^{56}\\mathrm{Ni}/^{56}\\mathrm{Co}$ nuclear-decay line edges in the diffuse MeV gamma-ray background.",
+          "method": "Convolves the W7 SN Ia source spectrum ($1.378\\,M_\\odot$ white dwarf, $0.58\\,M_\\odot$ $^{56}\\mathrm{Ni}$, $10^{51}\\,\\mathrm{erg}$) with the MD14 cosmic star formation rate density $\\dot{\\eta}_*(z)$ and power-law DTD $\\Phi(\\tau)$ to compute the comoving rate $R_{\\mathrm{Ia}}(z) = k_{\\mathrm{Ia}}\\int_{\\tau_{\\mathrm{min}}}^{\\tau_{\\mathrm{max}}}\\dot{\\eta}_*(z')\\Phi(\\tau)\\,d\\tau$ and differential flux $\\frac{d^2N_\\gamma}{dE_\\gamma d\\Omega} = \\frac{c}{4\\pi H_0}\\int_0^{z_{\\mathrm{max}}}\\frac{R_{\\mathrm{Ia}}(z)}{E(z)}S[E_{\\mathrm{obs}}(1+z)]\\,dz$ ($z_{\\mathrm{max}}=6$), then evaluates COSI detectability via MEGAlib/cosipy simulations and a Poisson likelihood ratio test.",
+          "assumptions": [],
+          "limits": [
+            "COSI detection significance is limited to $2.1\\sigma$ (with $10\\%$ background normalization uncertainty) over 2 years due to high instrumental background, making detection unlikely."
+          ],
+          "citation_leads": [
+            "I Introduction: “residual 56Ni/56Co line-structure can probe the cosmic SNIa population via DTD”",
+            "III.2 Impact of 56Ni Mass on Line Edges: “The increase in Ni56 mass only affects the normalization, not the edge features of the model SNIa background spectrum”",
+            "V Discussion and Conclusion: “it is unlikely that COSI will detect these nucleosynthesis signatures, given its high instrumental background”"
+          ],
+          "research_progress": "Demonstrates that $^{56}\\mathrm{Ni}$ mass variations affect only the SN Ia MeV background normalization rather than line-edge shapes, and quantifies COSI's 2-year $847\\,\\mathrm{keV}$ edge sensitivity at $2.6\\sigma$ ($2.1\\sigma$ with $10\\%$ background uncertainty).",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.04337/static_fig_pn1_taumax10Gyr.png",
+              "caption": "Figure 2: Static version of interactive figure demonstrating the effect of each factor in the SN Ia differential flux integration. SFRD(z) (top left) and DTD (bottom left) are convolved to obtain the delayed SFRD (bottom middle), i.e., for SN Ia. This is further convolved with the source spectrum (top middle) for $z=$ 0 to 6 to obtain the differential observed spectrum (right). The grey dashed lines in it represent $\\gamma$ -ray lines from 56 Ni decay chain. The interactive figure, available in HTML format, includes a bottom slider to show the effects of different ingredients. The slider will help visualize the variation in edge features in the output spectrum for different effects.",
+              "label": "Fig. 2",
+              "category": "theoretical",
+              "category_badge": "Physical Model Schematic",
+              "physical_core": "Illustrates the physical convolution pipeline of the SN Ia differential flux integration from z = 0 to 6: combining the star formation rate density SFRD(z) and the delay-time distribution (DTD) to form the delayed SN Ia SFRD, which is then convolved with the 56Ni decay-chain source spectrum to imprint edge-like features aligned with gamma-ray emission line energies in the observed spectrum.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.04337/MeV_EGB_tot_SNIa_lines.png",
+              "caption": "Figure 3: Diffuse MeV background and major source contributors, like Radio-Quiet AGN, FSRQs and SN Ia, for three $\\alpha$ cases with the source spectrum as the W7 model (0.58 $\\mathrm{M_{\\odot}}$ of $\\mathrm{{}^{56}Ni}$). The edge-like features are prominent in the $\\alpha=-$ 1.0 case, i.e., events dominated by longer delays.",
+              "label": "Fig. 3",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Compares the SN Ia diffuse MeV background contribution for three power-law DTD slopes (alpha) using the W7 model (0.58 M_sun of 56Ni) against major astrophysical background contributors (Radio-Quiet AGN and FSRQs), demonstrating that edge-like features are most prominent and retain higher spectral contrast when dominated by longer delays (alpha = -1.0).",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.04341",
@@ -14522,7 +15546,7 @@
     "opening_brief": {
       "status": "ready",
       "edition_fingerprint": "1066bc878faf6df24a73d978d3f21c7219a90f049c171fb8cc89709d3d351582",
-      "intro": "Featured reading: \"DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash\" and 14 other key developments.",
+      "intro": "Featured reading: \"DIFFLIRT: a real-time fast imaging pipeline for low-latency transient searches with LOFAR/EuroFlash\" and 22 other key developments.",
       "focus_paper": {
         "arxiv_id": "2612.02756",
         "revision": 1,
@@ -14565,6 +15589,24 @@
           "label": "The atypical radio-bright outburst of 4U 1630-47 as seen by MeerKAT",
           "text": "During the 2025 outburst, 4U 1630-47 exhibited an unprecedented $1.284\\,\\mathrm{GHz}$ radio flare rising from $0.71 \\pm 0.14\\,\\mathrm{mJy}$ (MJD $60777.132 \\pm 0.004$) to a peak flux density of $26.45 \\pm 0.10\\,\\mathrm{mJy}$ (MJD $60785.992 \\pm 0.004$) with an in-band spectral index $\\alpha = -0.31 \\pm 0.04$ ($S_{\\nu} \\propto \\nu^{\\alpha}$), followed by decay and spectral steepening (e.g., $\\alpha = -0.84 \\pm 0.17$).",
           "anchor": "radar-paper-2612-03594-v1"
+        },
+        {
+          "arxiv_id": "2612.04229",
+          "revision": 1,
+          "source_fingerprint": "b5602123df7e75003e8640f0dcef56a3b56f5c59b1ad5ab930fa4c5dc4ea2529",
+          "guide_fingerprint": "58533963ec1b21b1a37400c120c616b67d0a26b635a6ac81c4684f323581cb61",
+          "label": "Spectral signatures of local sources in the secondary cosmic ray fluxes",
+          "text": "Fitting proton, helium, and $\\langle \\ln A \\rangle$ spectra requires four Peters' cycles (c0--c3), with $\\chi^2$ decreasing successively across 1 to 4 cycles as $6314.8, 4979.4, 1196.1,$ and $313.3$ (d.o.f.",
+          "anchor": "radar-paper-2612-04229-v1"
+        },
+        {
+          "arxiv_id": "2612.04242",
+          "revision": 1,
+          "source_fingerprint": "a09d7ded61b55de9a4c139fb291cc39170bddc35f3fd24a46a76c7646c1edab2",
+          "guide_fingerprint": "9ef5cbb2bd30bf6888100643d8ab52372fe5c5b2857f759dddd74f4809c6ed5c",
+          "label": "The origin of Galactic cosmic rays in a model with slow diffusion in the Galactic disk",
+          "text": "In the slow-diffusion disk model ($D_0 \\simeq 10^{26.5}\\,\\mathrm{cm}^2/\\mathrm{s}$), for $D_d \\sim 10^{-2} D_h$ and $h \\sim 0.1 H$, cosmic rays spend half of their residence time in the Galactic disk ($f_d = \\frac{\\tau_d}{\\tau_d+\\tau_h} \\simeq \\frac{2D_d hH + D_h h^2}{D_h h^2 + D_d H^2}$), yielding a mean disk CR density $\\sim 10$ times that in the halo.",
+          "anchor": "radar-paper-2612-04242-v1"
         }
       ],
       "key_highlights": [
@@ -14656,6 +15698,42 @@
           "revision": 1,
           "source_fingerprint": "10ab70275d612cb2715ecd27e7fa172d1400703dadaeb791088f407c1bb61526",
           "guide_fingerprint": "12434e1028a2fc2ecdf147fadefb5d88d3b6c620c59246573b48f57fccd3fbcd"
+        },
+        {
+          "arxiv_id": "2612.03590",
+          "revision": 1,
+          "source_fingerprint": "fb3b66469c91f4a05f7b22e05b46c7a8a1a6ff67d9d3218a49eefc6d7f06f248",
+          "guide_fingerprint": "a43b52292128f078dd5ee9741da9e152d1ac2f48717b1d01bcff822781bee6e6"
+        },
+        {
+          "arxiv_id": "2612.03649",
+          "revision": 1,
+          "source_fingerprint": "82d58f154b56bfc36bb2e75e631657ddba30fbc7282d3e281bbac5617df4b012",
+          "guide_fingerprint": "32387c0b588e134f1e5ab89b5e4a3011db789249516baa96d95f1d148aff1058"
+        },
+        {
+          "arxiv_id": "2612.03688",
+          "revision": 1,
+          "source_fingerprint": "d3d5e2ae20ccff9be1ef6c61fc999b28219540f24c0f9847b203fa5850d84114",
+          "guide_fingerprint": "3282176e69e503279dcce8fe4a50baa32b8408cc17c97fdcb3a3db3c8e971893"
+        },
+        {
+          "arxiv_id": "2612.04041",
+          "revision": 1,
+          "source_fingerprint": "204127331aaf605b675997658b945cb21adfa1b4db5b5482ff77a209bd8284cb",
+          "guide_fingerprint": "5b3a2b8c2c7659d668dd3b331544de69cfd31b00478e52f7baea04d7d52573d2"
+        },
+        {
+          "arxiv_id": "2612.04092",
+          "revision": 1,
+          "source_fingerprint": "b2017425c35fccf6cc004a7a17764d829f37a1fb24a4f2198f14957c6847c669",
+          "guide_fingerprint": "f57204de3625ab8abe1c8161c8eaac60bdfa1f84d12342ba228589949d8fab2b"
+        },
+        {
+          "arxiv_id": "2612.04200",
+          "revision": 1,
+          "source_fingerprint": "4cf33ddde086f865e8524f637cec9971af1621be01563d19ef2976f3c8fd0c1f",
+          "guide_fingerprint": "01cc6c2c659f70e8f3d35f2ba1b232485e077e2e4e5df5beb78d2e0e2e17d3d8"
         }
       ],
       "skim_topics": [
@@ -15155,10 +16233,22 @@
           "guide_fingerprint": "db9ff0270acead654245b5436e8b56eb918d43a1f76ae7274ba1a2580a7a1a46"
         },
         {
+          "arxiv_id": "2612.04153",
+          "revision": 1,
+          "source_fingerprint": "281bf7dc2a32015fb38a47cf4508ffab735d0c62e2489d489f94d20bb16dec23",
+          "guide_fingerprint": "587ec4b2760b495cf9171c59889918b37c37001a9bd816861321b47e7a05aa55"
+        },
+        {
           "arxiv_id": "2612.04173",
           "revision": 1,
           "source_fingerprint": "598e1335eb69dcec348665dbbef5d3f6509407339693ee8ec6ecbad97f93bb8c",
           "guide_fingerprint": "2e044eb16265653c1d452fc1f337af83a2314032d5ddde1e862dbe7b65ad409c"
+        },
+        {
+          "arxiv_id": "2612.04193",
+          "revision": 1,
+          "source_fingerprint": "227682b4a45eb8093013de2c12fc7d8f7d913c33cccba5b3753263b9cb4eb6d7",
+          "guide_fingerprint": "45e076448a2d5804404fe5e4328c0e804549943462d7ae20afa7d5cbbe18c411"
         },
         {
           "arxiv_id": "2612.04247",
@@ -15207,6 +16297,12 @@
           "revision": 1,
           "source_fingerprint": "7078e74cb3826a22fa0d72070bd405a2d117612915cebe5cf1271892ca0e6880",
           "guide_fingerprint": "086c5db2f02d1651430272037deea7804beb09f8c286b9b3e3308f32ee05c03c"
+        },
+        {
+          "arxiv_id": "2612.04337",
+          "revision": 1,
+          "source_fingerprint": "fa454b24bc97915d17d5e235c3d0caf11310f4de883b542ad5c619b9d1f039cf",
+          "guide_fingerprint": "524b68f88759b1863ae6dd54d1f8e48da12febdffe4ab5cd266a96ed7967913f"
         },
         {
           "arxiv_id": "2612.04341",

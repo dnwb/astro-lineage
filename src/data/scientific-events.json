@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T18:35:13.599Z",
-  "total_events": 191,
+  "generated_at": "2026-12-04T02:16:01.378Z",
+  "total_events": 192,
   "events": [
     {
       "event_id": "GW170817",
@@ -1280,6 +1280,50 @@
       "gcn_status": "archived"
     },
     {
+      "event_id": "GRB 261113A",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 41.6,
+      "paper_count": 0,
+      "headline": "GRB 261113A 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 33 份。红移 z = 3.58 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-11-13 14:31:02 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-13",
+      "last_updated": "2026-12-01",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "SVOM/ECLAIRs",
+        "utc_iso": "2026-11-13T14:31:02.000Z",
+        "circular_id": 46270
+      },
+      "best_redshift": {
+        "z": 3.58,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "Optical Spectroscopy",
+        "circular_id": 46309,
+        "note": ""
+      },
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": "AT 6250a",
+      "canonical_t0_label": "2026-11-13 14:31:02 UTC (SVOM/ECLAIRs)",
+      "best_redshift_label": "z = 3.58 (spectroscopic · Optical Spectroscopy)",
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 33,
+      "gcn_figure_path": "/gcn-figures/grb-261113a.png",
+      "gcn_aliases": [
+        "AT 6250a"
+      ],
+      "gcn_slug": "grb-261113a",
+      "gcn_status": "active"
+    },
+    {
       "event_id": "SN 2018BSZ",
       "event_type": "SN",
       "tags": [
@@ -1932,6 +1976,72 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
+    },
+    {
+      "event_id": "GRB 261126A",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 32.2,
+      "paper_count": 0,
+      "headline": "GRB 261126A 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 7 份。红移 待确定，触发时刻 T0: 待校准。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-28",
+      "last_updated": "2026-11-28",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": null,
+      "best_redshift": null,
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": null,
+      "best_redshift_label": null,
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 7,
+      "gcn_figure_path": null,
+      "gcn_aliases": [],
+      "gcn_slug": "grb-261126a",
+      "gcn_status": "active"
+    },
+    {
+      "event_id": "GRB 261122B",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 29,
+      "paper_count": 0,
+      "headline": "GRB 261122B 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 13 份。红移 待确定，触发时刻 T0: 2026-11-22 22:46:55 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-22",
+      "last_updated": "2026-11-27",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "SVOM/ECLAIRs",
+        "utc_iso": "2026-11-22T22:46:55.000Z",
+        "circular_id": 46365
+      },
+      "best_redshift": null,
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": "2026-11-22 22:46:55 UTC (SVOM/ECLAIRs)",
+      "best_redshift_label": null,
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 13,
+      "gcn_figure_path": null,
+      "gcn_aliases": [],
+      "gcn_slug": "grb-261122b",
+      "gcn_status": "active"
     },
     {
       "event_id": "EP260321A",
@@ -3137,41 +3247,6 @@
       "gcn_status": null
     },
     {
-      "event_id": "GRB 261122B",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 18.7,
-      "paper_count": 0,
-      "headline": "GRB 261122B 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 5 份。红移 待确定，触发时刻 T0: 2026-11-22 23:08:10 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-22",
-      "last_updated": "2026-11-23",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "SVOM/ECLAIRs",
-        "utc_iso": "2026-11-22T23:08:10.000Z",
-        "circular_id": 46340
-      },
-      "best_redshift": null,
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": null,
-      "canonical_t0_label": "2026-11-22 23:08:10 UTC (SVOM/ECLAIRs)",
-      "best_redshift_label": null,
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 5,
-      "gcn_figure_path": null,
-      "gcn_aliases": [],
-      "gcn_slug": "grb-261122b",
-      "gcn_status": "active"
-    },
-    {
       "event_id": "GW190814",
       "event_type": "GW",
       "tags": [
@@ -3880,86 +3955,6 @@
       "gcn_status": null
     },
     {
-      "event_id": "GRB 261113B",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 12.3,
-      "paper_count": 0,
-      "headline": "GRB 261113B 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 5 份。红移 待确定，触发时刻 T0: 2026-11-13 19:45:55 UTC (Fermi/GBM)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-13",
-      "last_updated": "2026-11-18",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "Fermi/GBM",
-        "utc_iso": "2026-11-13T19:45:55.100Z",
-        "circular_id": 46320
-      },
-      "best_redshift": null,
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": null,
-      "canonical_t0_label": "2026-11-13 19:45:55 UTC (Fermi/GBM)",
-      "best_redshift_label": null,
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 5,
-      "gcn_figure_path": null,
-      "gcn_aliases": [],
-      "gcn_slug": "grb-261113b",
-      "gcn_status": "active"
-    },
-    {
-      "event_id": "GRB 261029A",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 11.9,
-      "paper_count": 0,
-      "headline": "GRB 261029A 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 38 份。红移 z = 3.27 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-10-29 01:27:03 UTC (Fermi/GBM)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-10-29",
-      "last_updated": "2026-11-18",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "Fermi/GBM",
-        "utc_iso": "2026-10-29T01:27:03.000Z",
-        "circular_id": 46113
-      },
-      "best_redshift": {
-        "z": 3.27,
-        "z_err": null,
-        "type": "spectroscopic",
-        "instrument": "Optical Spectroscopy",
-        "circular_id": 46103,
-        "note": ""
-      },
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": "AT 2026ahaw / GOTO26LLT",
-      "canonical_t0_label": "2026-10-29 01:27:03 UTC (Fermi/GBM)",
-      "best_redshift_label": "z = 3.27 (spectroscopic · Optical Spectroscopy)",
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 38,
-      "gcn_figure_path": "/gcn-figures/grb-261029a.png",
-      "gcn_aliases": [
-        "AT 2026ahaw",
-        "GOTO26LLT"
-      ],
-      "gcn_slug": "grb-261029a",
-      "gcn_status": "active"
-    },
-    {
       "event_id": "AT 2017GFO",
       "event_type": "AT",
       "tags": [
@@ -4092,83 +4087,6 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
-    },
-    {
-      "event_id": "GRB 261108D",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 10.9,
-      "paper_count": 0,
-      "headline": "GRB 261108D 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 4 份。红移 z = 0.6 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-11-08 23:52:36 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-08",
-      "last_updated": "2026-11-17",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "SVOM/ECLAIRs",
-        "utc_iso": "2026-11-08T23:52:36.000Z",
-        "circular_id": 46313
-      },
-      "best_redshift": {
-        "z": 0.6,
-        "z_err": null,
-        "type": "spectroscopic",
-        "instrument": "Optical Spectroscopy",
-        "circular_id": 46313,
-        "note": ""
-      },
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": null,
-      "canonical_t0_label": "2026-11-08 23:52:36 UTC (SVOM/ECLAIRs)",
-      "best_redshift_label": "z = 0.6 (spectroscopic · Optical Spectroscopy)",
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 4,
-      "gcn_figure_path": "/gcn-figures/grb-261108d.png",
-      "gcn_aliases": [],
-      "gcn_slug": "grb-261108d",
-      "gcn_status": "active"
-    },
-    {
-      "event_id": "GRB 261108C",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 10.9,
-      "paper_count": 0,
-      "headline": "GRB 261108C 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 6 份。红移 待确定，触发时刻 T0: 2026-11-08 21:18:34 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-08",
-      "last_updated": "2026-11-17",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "SVOM/ECLAIRs",
-        "utc_iso": "2026-11-08T21:18:34.000Z",
-        "circular_id": 46198
-      },
-      "best_redshift": null,
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": null,
-      "canonical_t0_label": "2026-11-08 21:18:34 UTC (SVOM/ECLAIRs)",
-      "best_redshift_label": null,
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 6,
-      "gcn_figure_path": null,
-      "gcn_aliases": [],
-      "gcn_slug": "grb-261108c",
-      "gcn_status": "active"
     },
     {
       "event_id": "FRB 20220310A",
@@ -4330,94 +4248,6 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
-    },
-    {
-      "event_id": "GRB 261114A",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 10.3,
-      "paper_count": 0,
-      "headline": "GRB 261114A 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 10 份。红移 z = 3.716 (spectroscopic · NOT/ALFOSC)，触发时刻 T0: 2026-11-14 09:33:13 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-14",
-      "last_updated": "2026-11-17",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "SVOM/ECLAIRs",
-        "utc_iso": "2026-11-14T09:33:13.000Z",
-        "circular_id": 46306
-      },
-      "best_redshift": {
-        "z": 3.716,
-        "z_err": null,
-        "type": "spectroscopic",
-        "instrument": "NOT/ALFOSC",
-        "circular_id": 46290,
-        "note": "Absorption features Lyman series, Si II, C IV"
-      },
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": "AT 5734a",
-      "canonical_t0_label": "2026-11-14 09:33:13 UTC (SVOM/ECLAIRs)",
-      "best_redshift_label": "z = 3.716 (spectroscopic · NOT/ALFOSC)",
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 10,
-      "gcn_figure_path": null,
-      "gcn_aliases": [
-        "AT 5734a"
-      ],
-      "gcn_slug": "grb-261114a",
-      "gcn_status": "active"
-    },
-    {
-      "event_id": "GRB 261113A",
-      "event_type": "GRB",
-      "tags": [
-        "Transient Surveillance",
-        "GCN Circulars",
-        "GRB"
-      ],
-      "heat_score": 10.1,
-      "paper_count": 0,
-      "headline": "GRB 261113A 空间与地面望远镜全波段应急协同追踪",
-      "narrative": "已汇聚 NASA GCN Circulars 快速通报 32 份。红移 z = 3.58 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-11-13 14:31:02 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
-      "first_seen": "2026-11-13",
-      "last_updated": "2026-11-16",
-      "papers": [],
-      "lead_figure": null,
-      "lead_figure_arxiv_id": null,
-      "canonical_t0": {
-        "instrument": "SVOM/ECLAIRs",
-        "utc_iso": "2026-11-13T14:31:02.000Z",
-        "circular_id": 46270
-      },
-      "best_redshift": {
-        "z": 3.58,
-        "z_err": null,
-        "type": "spectroscopic",
-        "instrument": "Optical Spectroscopy",
-        "circular_id": 46309,
-        "note": ""
-      },
-      "has_redshift_conflict": false,
-      "multi_messenger": [],
-      "gcn_aliases_label": "AT 6250a",
-      "canonical_t0_label": "2026-11-13 14:31:02 UTC (SVOM/ECLAIRs)",
-      "best_redshift_label": "z = 3.58 (spectroscopic · Optical Spectroscopy)",
-      "multi_messenger_badges": [],
-      "gcn_circular_count": 32,
-      "gcn_figure_path": "/gcn-figures/grb-261113a.png",
-      "gcn_aliases": [
-        "AT 6250a"
-      ],
-      "gcn_slug": "grb-261113a",
-      "gcn_status": "active"
     },
     {
       "event_id": "SN 2025WIU",
@@ -5370,6 +5200,41 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
+    },
+    {
+      "event_id": "GRB 261108C",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 7.1,
+      "paper_count": 0,
+      "headline": "GRB 261108C 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 7 份。红移 待确定，触发时刻 T0: 2026-11-08 21:18:34 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-08",
+      "last_updated": "2026-11-24",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "SVOM/ECLAIRs",
+        "utc_iso": "2026-11-08T21:18:34.000Z",
+        "circular_id": 46198
+      },
+      "best_redshift": null,
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": "2026-11-08 21:18:34 UTC (SVOM/ECLAIRs)",
+      "best_redshift_label": null,
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 7,
+      "gcn_figure_path": null,
+      "gcn_aliases": [],
+      "gcn_slug": "grb-261108c",
+      "gcn_status": "archived"
     },
     {
       "event_id": "GRB 080319C",
@@ -7464,6 +7329,86 @@
       "gcn_status": null
     },
     {
+      "event_id": "GRB 261113B",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 4.1,
+      "paper_count": 0,
+      "headline": "GRB 261113B 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 5 份。红移 待确定，触发时刻 T0: 2026-11-13 19:45:55 UTC (Fermi/GBM)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-13",
+      "last_updated": "2026-11-18",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-11-13T19:45:55.100Z",
+        "circular_id": 46320
+      },
+      "best_redshift": null,
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": "2026-11-13 19:45:55 UTC (Fermi/GBM)",
+      "best_redshift_label": null,
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 5,
+      "gcn_figure_path": null,
+      "gcn_aliases": [],
+      "gcn_slug": "grb-261113b",
+      "gcn_status": "archived"
+    },
+    {
+      "event_id": "GRB 261029A",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 4,
+      "paper_count": 0,
+      "headline": "GRB 261029A 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 38 份。红移 z = 3.27 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-10-29 01:27:03 UTC (Fermi/GBM)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-10-29",
+      "last_updated": "2026-11-18",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-10-29T01:27:03.000Z",
+        "circular_id": 46113
+      },
+      "best_redshift": {
+        "z": 3.27,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "Optical Spectroscopy",
+        "circular_id": 46103,
+        "note": ""
+      },
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": "AT 2026ahaw / GOTO26LLT",
+      "canonical_t0_label": "2026-10-29 01:27:03 UTC (Fermi/GBM)",
+      "best_redshift_label": "z = 3.27 (spectroscopic · Optical Spectroscopy)",
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 38,
+      "gcn_figure_path": "/gcn-figures/grb-261029a.png",
+      "gcn_aliases": [
+        "AT 2026ahaw",
+        "GOTO26LLT"
+      ],
+      "gcn_slug": "grb-261029a",
+      "gcn_status": "archived"
+    },
+    {
       "event_id": "AT2021AESS",
       "event_type": "AT",
       "tags": [
@@ -7668,6 +7613,48 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
+    },
+    {
+      "event_id": "GRB 261108D",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 3.6,
+      "paper_count": 0,
+      "headline": "GRB 261108D 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 4 份。红移 z = 0.6 (spectroscopic · Optical Spectroscopy)，触发时刻 T0: 2026-11-08 23:52:36 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-08",
+      "last_updated": "2026-11-17",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "SVOM/ECLAIRs",
+        "utc_iso": "2026-11-08T23:52:36.000Z",
+        "circular_id": 46313
+      },
+      "best_redshift": {
+        "z": 0.6,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "Optical Spectroscopy",
+        "circular_id": 46313,
+        "note": ""
+      },
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": "2026-11-08 23:52:36 UTC (SVOM/ECLAIRs)",
+      "best_redshift_label": "z = 0.6 (spectroscopic · Optical Spectroscopy)",
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 4,
+      "gcn_figure_path": "/gcn-figures/grb-261108d.png",
+      "gcn_aliases": [],
+      "gcn_slug": "grb-261108d",
+      "gcn_status": "archived"
     },
     {
       "event_id": "GRB 080916C",
@@ -8258,6 +8245,50 @@
       "gcn_aliases": [],
       "gcn_slug": null,
       "gcn_status": null
+    },
+    {
+      "event_id": "GRB 261114A",
+      "event_type": "GRB",
+      "tags": [
+        "Transient Surveillance",
+        "GCN Circulars",
+        "GRB"
+      ],
+      "heat_score": 3.4,
+      "paper_count": 0,
+      "headline": "GRB 261114A 空间与地面望远镜全波段应急协同追踪",
+      "narrative": "已汇聚 NASA GCN Circulars 快速通报 10 份。红移 z = 3.716 (spectroscopic · NOT/ALFOSC)，触发时刻 T0: 2026-11-14 09:33:13 UTC (SVOM/ECLAIRs)。多波段光变曲线与早期测光点已完成零同质化聚合。",
+      "first_seen": "2026-11-14",
+      "last_updated": "2026-11-17",
+      "papers": [],
+      "lead_figure": null,
+      "lead_figure_arxiv_id": null,
+      "canonical_t0": {
+        "instrument": "SVOM/ECLAIRs",
+        "utc_iso": "2026-11-14T09:33:13.000Z",
+        "circular_id": 46306
+      },
+      "best_redshift": {
+        "z": 3.716,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "NOT/ALFOSC",
+        "circular_id": 46290,
+        "note": "Absorption features Lyman series, Si II, C IV"
+      },
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": "AT 5734a",
+      "canonical_t0_label": "2026-11-14 09:33:13 UTC (SVOM/ECLAIRs)",
+      "best_redshift_label": "z = 3.716 (spectroscopic · NOT/ALFOSC)",
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 10,
+      "gcn_figure_path": null,
+      "gcn_aliases": [
+        "AT 5734a"
+      ],
+      "gcn_slug": "grb-261114a",
+      "gcn_status": "archived"
     },
     {
       "event_id": "GRB 241030A",

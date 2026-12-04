@@ -1,25 +1,96 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-04T02:15:30.425Z",
+  "updated_at": "2026-12-04T18:30:42.007Z",
   "total_weeks": 13,
-  "total_daily_editions": 61,
+  "total_daily_editions": 62,
   "latest_week_id": "2026-W49",
-  "latest_daily_date": "2026-12-02",
+  "latest_daily_date": "2026-12-03",
   "weeks": [
     {
       "week_id": "2026-W49",
       "title": "Weekly Scientific Lineage · 2026-W49",
       "date_range": "2026-11-30 ~ 2026-12-06",
       "has_weekly_summary": true,
-      "executive_summary": "This week's literature advances the causal chain of high-energy transients from compact-object central engines and magnetorotational collapses to relativistic jet dissipation, circumstellar/nuclear-cluster shock interactions, and multi-messenger observational constraints.\n- **Central Engines & Post-Merger Remnants (R1)**: arXiv:2611.38684 closes the global GW170817/GRB 170817A energy partition against the effective ADM energy $E_{\\mathrm{ADM}}^{\\mathrm{eff}} = (4.89\\text{–}4.94)\\times 10^{54}\\ \\mathrm{erg}$, showing gravitational waves carry $\\sim 1.6\\%$ and prompt $\\gamma$-rays $\\lesssim 0.012\\%$ while constraining viewing inclinations to $\\theta_v \\gtrsim 16^\\circ\\text{–}80^\\circ$ for power-law jet wings ($k=4\\text{–}6$). arXiv:2611.39258 bounds the differential-rotation braking energy in non-collapsing BNS remnants to $E_{\\mathrm{brake}}^{\\mathrm{D}} \\sim (2.89\\text{–}7.22)\\times 10^{52}\\ \\mathrm{erg}$, capping the volume-averaged magnetic field at $\\bar{B}_{\\max} \\sim (2.01\\text{–}4.13)\\times 10^{17}\\ \\mathrm{G}$ while uniform rotation supplies up to $E_{\\mathrm{brake}}^{\\mathrm{U}} = (12.26\\pm 1.32)\\times 10^{52}\\ \\mathrm{erg}$. arXiv:2611.41333 demonstrates in 3D magnetorotational core-collapse simulations of a $20\\,M_\\odot$ progenitor that convective magnetic growth ($\\tau \\sim 10\\ \\mathrm{ms}$) and early kink disruption yield $E_{\\mathrm{expl}} \\approx 1.2\\times 10^{51}\\ \\mathrm{erg}$ by $t_{\\mathrm{pb}} = 1100\\ \\mathrm{ms}$ in weak/medium-field models, whereas arXiv:2612.02189 models GRB 230307A's LEIA soft X-ray and Fermi-GBM emission with a single fallback-accreting magnetar ($B = (0.65\\pm 0.28)\\times 10^{15}\\ \\mathrm{G}$, $P_0 = 1.11\\pm 0.39\\ \\mathrm{ms}$).\n- **Relativistic Jets, Reconnection & GRB/FXT Dissipation (R2)**: arXiv:2612.01866 resolves the energy-budget tension in Einstein Probe FXT EP250302a by showing that adiabatic compression ($C_{\\mathrm{RH}} \\simeq 4$) of previously shocked electrons in a refreshed forward shock boosts electron energies by $\\simeq 59\\%$ and amplifies $B$ by $\\sim 3.3$, reproducing the $\\sim 2.5\\ \\mathrm{ks}$ optical rebrightening with radiative efficiencies $\\eta_1 \\approx 0.062$ and $\\eta_{\\mathrm{X},2} \\approx 0.053$. arXiv:2612.00755 explains the $>10^4\\ \\mathrm{s}$ lengthening quiescent gaps ($\\sim 2728\\ \\mathrm{s}$ and $\\sim 8667\\ \\mathrm{s}$) of ultra-long GRB 250702B via Lense–Thirring jet precession as the critical radius expands from $\\bar{r}_{\\mathrm{p}} \\sim 255$ to $\\sim 514$. arXiv:2611.39361 derives the comoving photospheric cooling scaling $\\epsilon'_{\\mathrm{r}} \\propto r^{-(2+\\delta)/3}$ for accelerating/decelerating jets ($\\Gamma \\propto r^\\delta$), while arXiv:2611.41254 proves that $\\mathbf{E}\\times\\mathbf{B}$ drift in a split-monopole Blandford–Znajek magnetosphere enables negative-Killing-energy plasmoid extraction at arbitrarily small Kerr spin $a \\ll 1$.\n- **CSM Interaction & Supernova Remnant Evolution (R3)**: arXiv:2611.40495 detects H-poor SLSN 2018bsz in multi-epoch Chandra observations ($L_{\\mathrm{x}} \\approx 2\\times 10^{40}\\ \\mathrm{erg\\,s^{-1}}$), demonstrating that reverse-shock bremsstrahlung in a radially varying or clumpy CSM ($\\dot{M} = 10^{-3}\\text{–}10^{-2}\\,M_\\odot\\,\\mathrm{yr^{-1}}$) drives the $\\sim 87\\text{–}150\\ \\mathrm{d}$ X-ray rise and decline. arXiv:2611.40507 shows via 3D hydro/NEI simulations that short-delay ($1200\\ \\mathrm{yr}$) planetary-nebula CSM around Type Ia SNe drives early reverse-shock Fe ionization followed by adiabatic cooling ($T_e < T_{\\mathrm{Z,Fe}}$), producing recombining plasma signatures akin to W49B.\n- **Pulsar Winds & Cosmic-Ray Propagation (R4)**: arXiv:2611.40780 reproduces both the compact PWN HESS J1813-178A ($r \\le 0.06^\\circ$) and extended TeV halo HESS J1813-178B ($r \\le 0.7^\\circ$) using a single continuously evolving electron population from PSR J1813-1749. arXiv:2611.41198 synthesizes LHAASO's resolution of the proton knee at $\\sim 3.3\\ \\mathrm{PeV}$ and helium knee at $\\sim 7\\ \\mathrm{PeV}$ (pointing toward microquasar PeVatrons like Cygnus X-3), complemented by arXiv:2612.04229 and arXiv:2612.04242, which fit GV–$10\\ \\mathrm{PV}$ spectra via slow Galactic-disk diffusion ($D_0 \\simeq 10^{26.5}\\ \\mathrm{cm^2\\,s^{-1}}$) from four local Peters' cycles.\n- **FRB Demographics & Wide-Field Radio Transient Surveys (R5)**: arXiv:2612.01834 applies 2D $M_\\star$–$\\mathrm{SFR}$ forward modeling to 69 FRB hosts and favors a finite-delay star-formation channel ($\\tau_{\\mathrm{d}} = 300\\ \\mathrm{Myr}$, $p_{\\mathrm{perm,med}} = 0.091$) while ruling out pure stellar-mass tracing ($p_{\\mathrm{perm,med}} = 0.002$). arXiv:2612.03079 breaks the $H_0$–$\\omega_{\\mathrm{b}}f_d$ degeneracy using 1893 unlocalized CHIME/FRB bursts and 125 localized FRBs to obtain $\\mathcal{D} = 0.038\\pm 0.004$ and $H_0 = 68^{+9}_{-8}\\ \\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ (for $\\lg E_* = 41.0$), while arXiv:2611.38275 and arXiv:2612.02756 establish confusion-limited slow-transient forecasts for CHORD ($>100\\text{–}600\\ \\mu\\mathrm{Jy}$) and real-time $1\\ \\mathrm{s}$ LOFAR/EuroFlash imaging ($75\\ \\mathrm{deg}^2$).\n- **Dense Environments & Multi-Messenger Transients (R6)**: arXiv:2611.40309 models relativistic stellar collisions ($v_{\\mathrm{rel}} = 0.2c$) near $10^6\\text{–}10^8\\,M_\\odot$ black holes, predicting hour-scale $0.5\\text{–}10\\ \\mathrm{keV}$ bursts at $L_X \\sim 10^{45}\\text{–}10^{48}\\ \\mathrm{erg\\,s^{-1}}$ dominated ($92.4\\%$) by mass-segregated $8\\text{–}100\\,M_\\odot$ stars, while arXiv:2611.35369 attributes Swift J0230+28's $10\\ \\mathrm{GHz}$ evolution ($93\\pm 7\\ \\mu\\mathrm{Jy}$) to star-disk collision ejecta shocking an accretion-disk wind. Near-horizon flare studies (arXiv:2611.38761, arXiv:2612.00168, arXiv:2612.00169) connect Kerr plunging-region reconnection, intermittent trans-relativistic turbulence, and guide-field suppression ($B_g/B_0 \\sim 1$) to M87* and Sgr A* IR/X-ray flares, while arXiv:2611.41349 sets sub-TeV neutrino fluence limits ($1\\text{–}10\\ \\mathrm{GeV\\,cm^{-2}}$) on 103 sub-threshold LVK O3 GW events.\n- **Compact Object X-Ray Timing & Accretion (R7)**: arXiv:2611.39437 decomposes NICER MAXI J1820+070 variability via a linear Gaussian state-space model, inferring a truncated disk at $r \\sim 100\\,r_{\\mathrm{g}}$ with a $\\sim 0.1\\ \\mathrm{s}$ causal lag from disk to Comptonization. arXiv:2612.02837 constrains NGC 5907 ULX-1's super-orbital period to $P = 78.06\\pm 0.05\\ \\mathrm{d}$ across a $\\sim 1000\\ \\mathrm{d}$ propeller gap (ruling out linear spin-tracking), arXiv:2612.03594 measures a shallow $L_{\\mathrm{radio}} \\propto L_X^{0.50\\pm 0.02}$ correlation during 4U 1630-47's $26.45\\ \\mathrm{mJy}$ hard-state flare, and arXiv:2611.35953 quantifies super-Eddington magnetospheric truncation ($R_{\\mathrm{m}} \\approx 0.5\\,R_{\\mathrm{A}}$) and $0.35\\text{–}0.40\\,c$ winds.",
+      "executive_summary": "This week's literature traces the complete causal chain of high-energy transients from compact-object energy reservoirs and magnetized central engines, through relativistic jet propagation, refreshed and circumstellar shocks, and pulsar-wind transport, to multi-messenger observables across radio, X-ray, gamma-ray, and neutrino bands.\n- **Central Engines & Compact Remnant Reservoirs**: arXiv:2611.38684 closes the global energy budget of GW170817/GRB 170817A relative to $E_{\\mathrm{ADM}}^{\\mathrm{eff}} = (4.89\\text{--}4.94)\\times 10^{54}\\,\\mathrm{erg}$, finding $\\sim 1.6\\%$ in GWs, $\\lesssim 0.012\\%$ in prompt $\\gamma$-rays, and $\\sim 5\\text{--}10\\%$ in the disk and ejecta while bounding $\\theta_v \\gtrsim 16^\\circ\\text{--}80^\\circ$ for power-law jet wings ($k=4\\text{--}6$); arXiv:2611.39258 quantifies the differential-rotation braking energy $E^{\\mathrm{D}}_{\\mathrm{brake}} \\sim (2.89\\text{--}7.22)\\times 10^{52}\\,\\mathrm{erg}$ in long-lived BNS remnants, capping volume-averaged magnetic fields at $\\bar{B}_{\\max} \\sim (2.01\\text{--}4.13)\\times 10^{17}\\,\\mathrm{G}$; arXiv:2612.06119 couples collapsar fallback accretion to MAD jet launching against Swift/BAT data, constraining $\\log_{10}(B_{\\mathrm{H,MAD}}/\\mathrm{G}) = 13.36^{+0.29}_{-0.41}$ and disk outflow index $\\xi = 0.36^{+0.26}_{-0.18}$; arXiv:2612.02189 models GRB 230307A's LEIA soft X-ray peak ($\\sim 13\\,\\mathrm{s}$) and two-episode GBM emission via a fallback-accreting magnetar ($B = 0.65\\times 10^{15}\\,\\mathrm{G}$, $P_0 = 1.11\\,\\mathrm{ms}$); arXiv:2611.41333 demonstrates in 3D CCSN simulations that convective dynamos ($\\tau \\sim 10\\,\\mathrm{ms}$) and kink instabilities yield $E_{\\mathrm{expl}} \\approx 1.2\\times 10^{51}\\,\\mathrm{erg}$; and arXiv:2612.04509 favors a $^{56}\\mathrm{Ni}$+magnetar engine ($P_0 = 14.9\\,\\mathrm{ms}$, $B = 3.4\\times 10^{14}\\,\\mathrm{G}$) for the luminous Type Ib SN 2025few.\n- **Relativistic Jets, Shocks & Horizon-Scale Dissipation**: arXiv:2611.39361 derives and confirms via MCRaT that photospheric comoving photon energy scales as $\\epsilon'_{\\mathrm{r}} \\propto r^{-(2+\\delta)/3}$ for $\\Gamma \\propto r^\\delta$, with decelerating jets ($\\delta < 0$) producing broader spectra; arXiv:2612.01866 shows that adiabatic compression ($C_{\\mathrm{RH}}^{1/3} \\simeq 1.59$) of previously shocked electrons and $3.3\\times$ field amplification power EP250302a's optical rebrightening without requiring excessive late-shell kinetic energy; arXiv:2612.00755 explains GRB 250702B's lengthening quiescent gaps ($\\sim 2728\\,\\mathrm{s}$ and $\\sim 8667\\,\\mathrm{s}$) via Lense-Thirring precession; arXiv:2612.06027 links GRB 110213A's two prompt pulses and double optical bumps to a two-jet forward shock; arXiv:2611.41254 proves that $\\mathbf{E}\\times\\mathbf{B}$ drift in a split-monopole BZ magnetosphere enables negative-energy reconnection plasmoids at arbitrarily small BH spin $a \\ll 1$; and arXiv:2611.41623 reproduces IXPE's $\\sim 60\\%$ parallel X-ray polarization in SS 433 using a poloidal-dominated ($0.8/0.2$) 3D RMHD jet.\n- **CSM Interaction & Shock Breakout**: arXiv:2612.05918 unifies EP260321a's $\\sim 10^3\\,\\mathrm{s}$ thermal X-ray outburst and SN 2026gzf's day-1 blue excess via shock breakout and cooling in a compact CSM ($M_{\\mathrm{csm}} \\sim 4\\times 10^{-5}\\,M_\\odot$, $R_{\\mathrm{csm}} \\sim 100\\,R_\\odot$); arXiv:2611.40495 attributes SN 2018bsz's variable Chandra X-rays ($L_{\\mathrm{x}} \\approx 2\\times 10^{40}\\,\\mathrm{erg\\,s^{-1}}$) to reverse-shock emission in a clumpy or radially varying CSM ($\\dot{M} \\sim 10^{-3}\\text{--}10^{-2}\\,M_\\odot\\,\\mathrm{yr}^{-1}$); arXiv:2611.40507 shows that short-delay ($1200\\,\\mathrm{yr}$) planetary-nebula CSM rings drive bipolar adiabatic cooling and Fe RRC recombining plasma in Type Ia SNRs; and arXiv:2611.35369 explains Swift J0230+28's $10\\,\\mathrm{GHz}$ radio evolution ($93\\,\\mu\\mathrm{Jy}$ at $+30\\,\\mathrm{d}$) via star-disk collision ejecta shocking an accretion disk wind.\n- **Pulsar Wind Nebulae, TeV Halos & Cosmic-Ray Transport**: arXiv:2611.40780 unifies HESS J1813$-$178A and B with a single evolving electron population from PSR J1813$-$1749; arXiv:2612.05895 identifies 1LHAASO J2005+3050 as a pulsar halo candidate around PSR J2006+3102 with $D_0 = (2.0^{+1.8}_{-0.9})\\times 10^{28}\\,\\mathrm{cm^2\\,s^{-1}}$; and arXiv:2611.41198, arXiv:2612.04229, and arXiv:2612.04242 synthesize LHAASO's resolved PeV proton/He knees with slow Galactic-disk diffusion ($D_0 \\simeq 10^{26.5}\\,\\mathrm{cm^2\\,s^{-1}}$) and four local Peters' cycles.\n- **FRB Demographics, Cosmology & Radio Transient Surveys**: arXiv:2612.01834 tests 69 FRB hosts in 2D $(M_\\star, \\mathrm{SFR})$ space, favoring a delayed star-formation model ($\\tau_{\\mathrm{d}} = 300\\,\\mathrm{Myr}$, $p_{\\mathrm{perm,med}} = 0.091$) while ruling out pure stellar-mass models; arXiv:2612.03079 breaks the $H_0$--$\\omega_{\\mathrm{b}} f_d$ degeneracy using CHIME Catalog II and 125 localized FRBs ($H_0 = 68^{+9}_{-8}\\,\\mathrm{km\\,s^{-1}\\,Mpc^{-1}}$ for $\\lg E_* = 41.0$); and arXiv:2611.38275 and arXiv:2612.02756 benchmark CHORD slow-transient confusion ($>600\\,\\mu\\mathrm{Jy}$ unsubtracted) and LOFAR/DIFFLIRT $1\\,\\mathrm{s}$ fast-imaging searches.\n- **Dense Environments, Multi-Messenger & Compact Binary Support**: arXiv:2611.40309 predicts that $0.2c$ stellar collisions near $10^6\\text{--}10^8\\,M_\\odot$ MBHs power $L_X \\sim 10^{45}\\text{--}10^{48}\\,\\mathrm{erg\\,s^{-1}}$ bursts dominated by $8\\text{--}100\\,M_\\odot$ stars; arXiv:2612.00166 proposes an AGN-corona neutrino distance ladder ($\\sigma_{\\mathrm{int}} \\sim 0.3\\,\\mathrm{dex}$); arXiv:2611.41349 sets $1\\text{--}10\\,\\mathrm{GeV\\,cm^{-2}}$ sub-TeV neutrino limits on 103 LVK O3 sub-threshold GWs; and arXiv:2611.39437, arXiv:2612.02837, arXiv:2612.03594, and arXiv:2611.35953 advance X-ray state-space decomposition, ULX super-orbital clocks ($78.06\\pm 0.05\\,\\mathrm{d}$), jet-accretion coupling in 4U 1630-47 ($\\beta = 0.50\\pm 0.02$), and super-Eddington GRRMHD outflows.",
       "statistics": {
-        "total_analyzed": 496,
-        "must_read_count": 33,
-        "worth_knowing_count": 60,
-        "skip_count": 403
+        "total_analyzed": 578,
+        "must_read_count": 42,
+        "worth_knowing_count": 65,
+        "skip_count": 471
       },
-      "top_picks_count": 12,
+      "top_picks_count": 10,
       "days": [
+        {
+          "date": "2026-12-03",
+          "weekday": "Thu",
+          "week_id": "2026-W49",
+          "batch_id": "announcement-2026-12-03",
+          "total_papers": 93,
+          "analyzed_count": 82,
+          "must_read_count": 9,
+          "worth_knowing_count": 5,
+          "skip_count": 68,
+          "pending_count": 11,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae\" and 13 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.04490",
+              "priority": "must_read",
+              "title": "Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae",
+              "reason": "Core-collapse supernova neutrino flavor instabilities fall within the core high-energy transient and compact-object neutrino domain, and the full TeX body establishes that nonlocal $W$-boson matter refraction can exceed vacuum splitting and drive slow flavor instabilities near and below the neutrinosphere."
+            },
+            {
+              "arxiv_id": "2612.04509",
+              "priority": "must_read",
+              "title": "Among the few: Shock cooling and indications of central-engine power in the Type Ib supernova 2025few",
+              "reason": "Full-text observations and Bayesian bolometric modeling of the luminous, slowly evolving Type Ib SN 2025few resolve an early shock-cooling peak and provide strong evidence for a magnetar central engine ($\\Delta\\ln Z \\simeq 7.4$ over pure $^{56}\\mathrm{Ni}$), directly advancing core high-energy transient studies of supernova central engines and shock-cooling/CSM progenitors."
+            },
+            {
+              "arxiv_id": "2612.05895",
+              "priority": "must_read",
+              "title": "A Pulsar Halo Candidate around PSR J2006+3102 Observed with LHAASO",
+              "reason": "The paper presents LHAASO WCDA and KM2A observations (>10\\sigma) of 1LHAASO J2005+3050 around PSR J2006+3102, constraining the cosmic-ray diffusion coefficient D_0 and energy-dependence index \\delta while testing leptonic pulsar halo versus hadronic scenarios."
+            },
+            {
+              "arxiv_id": "2612.05918",
+              "priority": "must_read",
+              "title": "Shock Breakout from Compact Circumstellar Material in EP260321a/SN 2026gzf: A Unified Modeling of the X-ray and Early Optical Emission",
+              "reason": "This paper directly investigates shock breakout (SBO) and shock cooling emission from compact circumstellar material (CSM) in EP260321a/SN 2026gzf, and is supported by complete full-text sections and verbatim excerpts."
+            },
+            {
+              "arxiv_id": "2612.06027",
+              "priority": "must_read",
+              "title": "GRB 110213A: Connecting Prompt Pulses and Chromatic Afterglow Evolution through the Two-Jet Model",
+              "reason": "This paper directly investigates relativistic jet structure and forward-shock synchrotron emission in GRB 110213A, demonstrating with full-text multi-wavelength modeling that a two-jet model explains its prompt pulses and chromatic afterglow while ruling out a late shell-interaction scenario."
+            },
+            {
+              "arxiv_id": "2612.06119",
+              "priority": "must_read",
+              "title": "Are Long Gamma-Ray Burst Jets Launched by MADs?",
+              "reason": "This paper directly investigates long gamma-ray burst (lGRB) relativistic jet launching in collapsars via magnetically arrested disks (MADs) and the Blandford-Znajek mechanism, passing the full-text evidence gate with quantitative MCMC constraints on $\\Phi_{\\mathrm{BH},0}$, $B_{\\mathrm{H,MAD}}$, $\\xi$, and $a_*$ against Swift/BAT observations."
+            },
+            {
+              "arxiv_id": "2612.06140",
+              "priority": "must_read",
+              "title": "Polarimetric VLBI constraints on the magnetic field in the inner jet of the Seyfert galaxy 3C 120",
+              "reason": "This paper investigates relativistic jet magnetic fields, synchrotron self-absorption opacity, and Faraday rotation in the Seyfert 1 galaxy 3C 120, directly falling within the core direction of relativistic jets and astrophysical radiation mechanisms, and passes the body-text evidence gate with quantitative multi-frequency polarimetric VLBI constraints."
+            },
+            {
+              "arxiv_id": "2612.06150",
+              "priority": "must_read",
+              "title": "Do the Hardest Fermi-LAT Photons from Flat Spectrum Radio Quasars Follow Their GeV Flares?",
+              "reason": "This full-text study directly investigates relativistic jet radiation and $\\gamma\\gamma$ pair-production absorption in 27 4FHL flat spectrum radio quasars (FSRQs) plus 8 non-4FHL FSRQs over 2008--2026, quantitatively testing whether $>20\\,\\mathrm{GeV}$ photons follow $0.1$--$100\\,\\mathrm{GeV}$ flares and constraining the emission-region location relative to the broad-line region (BLR)."
+            },
+            {
+              "arxiv_id": "2612.06282",
+              "priority": "must_read",
+              "title": "Tracing baryons with kinematic Sunyaev-Zel'dovich effect and Fast Radio Bursts",
+              "reason": "Belongs to the FRB dispersion measure (DM) core direction, is evaluated from the full body text, and provides a quantitative Fourier- and real-space forecast comparing kSZ and FRB DM cross-correlations with galaxies to trace ionized baryons."
+            }
+          ],
+          "data_file": "daily/2026-12-03.json"
+        },
         {
           "date": "2026-12-02",
           "weekday": "Wed",

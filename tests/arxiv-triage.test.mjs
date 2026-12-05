@@ -239,6 +239,7 @@ test("triageBatch processes mixed entries with deterministic shortcuts and micro
         {
           arxiv_id: "2609.00013",
           priority: "worth_knowing",
+          must_read_candidate: true,
           reason: "激波破越数值模拟重要工作",
           quote: "Numerical simulations of shock breakout radiation in dense circumstellar matter.",
         },
@@ -255,7 +256,9 @@ test("triageBatch processes mixed entries with deterministic shortcuts and micro
   assert.equal(res1.filter_source, "deterministic_rule");
 
   const res2 = results.get("2609.00012");
-  assert.equal(res2.priority, "must_read");
+  // Abstract-only triage cannot finalize Must Read: capped to Follow + explicit candidate flag
+  assert.equal(res2.priority, "worth_knowing");
+  assert.equal(res2.must_read_candidate, true);
   assert.ok(res2.reason.includes("FRB"));
   assert.equal(
     res2.evidence[0].quote,
@@ -264,6 +267,7 @@ test("triageBatch processes mixed entries with deterministic shortcuts and micro
 
   const res3 = results.get("2609.00013");
   assert.equal(res3.priority, "worth_knowing");
+  assert.equal(res3.must_read_candidate, true);
   assert.ok(res3.reason.includes("激波破越"));
 });
 
@@ -282,7 +286,7 @@ test("safeParseTriageJson parses JSON with unescaped TeX commands without throwi
   assert.ok(parsed2.reason.includes("粒子"));
 });
 
-test("buildTriagePrompt and buildBatchTriagePrompt use SSOT Must Read OR criteria, 本方向 scope, and non-privileged causal wording", () => {
+test("buildTriagePrompt and buildBatchTriagePrompt use SSOT utility grading, 本方向 scope, abstract-stage cap, and reference-only causal wording", () => {
   const entry = {
     arxiv_id: "2611.33324",
     revision: 1,
@@ -303,16 +307,108 @@ test("buildTriagePrompt and buildBatchTriagePrompt use SSOT Must Read OR criteri
     assert.ok(prompt.includes("高能中微子源"));
     assert.ok(prompt.includes("天体物理辐射机制"));
     assert.ok(prompt.includes("多信使对应体"));
-    assert.ok(prompt.includes("新观测或新样本会改变或显著收紧现有图景"));
-    assert.ok(prompt.includes("提出可被采用或检验的新机制、模型或标度律"));
-    assert.ok(prompt.includes("方法或工具实质改变本领域的分析方式，而不只是复现或封装"));
-    assert.ok(prompt.includes("强约束或未探测结果排除了核心方向里原先仍成立的情景"));
-    assert.ok(prompt.includes("对已有因果链条节点有实质性推进"));
-    assert.ok(prompt.includes("领域内值得了解、但还不够决定性的增量工作"));
+    assert.ok(prompt.includes("研究效用"));
+    assert.ok(prompt.includes("不以“是否突破”作为唯一标准"));
     assert.ok(prompt.includes("与高能瞬变及本方向无实质联系"));
     assert.ok(prompt.includes("own_direction"));
     assert.doesNotMatch(prompt, /优先评为\s*must_read/u);
-    assert.match(prompt, /并非前置门槛|不是前置门槛/u);
+    assert.doesNotMatch(prompt, /不够决定性的增量工作/u);
+    assert.doesNotMatch(prompt, /满足(?:以下)?(?:五条)?.{0,6}其一|OR 关系|五条并列/u);
+    assert.match(prompt, /不是前置门槛/u);
+    // Abstract stage cannot finalize Must Read; schema offers candidate flag, not must_read priority
+    assert.match(prompt, /摘要阶段.*不得.*must_read/su);
+    assert.ok(prompt.includes("must_read_candidate"));
+    assert.doesNotMatch(prompt, /"priority":\s*"must_read"/u);
+    assert.doesNotMatch(prompt, /"must_read"\s*\|\s*"worth_knowing"/u);
+  }
+});
+
+test("normalizeTriageOutput caps abstract-level must_read to worth_knowing candidate and keeps own_direction", () => {
+  const entry = {
+    arxiv_id: "2611.33324",
+    revision: 1,
+    title: "NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches",
+    categories: ["astro-ph.HE"],
+    abstract: "We present an AI agent for high-energy neutrino source searches on IceCube data.",
+  };
+  const capped = normalizeTriageOutput(
+    { priority: "must_read", own_direction: true, reason: "Strong IceCube method", result: "r" },
+    entry
+  );
+  assert.equal(capped.priority, "worth_knowing");
+  assert.equal(capped.must_read_candidate, true);
+  assert.equal(capped.own_direction, true);
+  assert.deepEqual(capped.inspected_sections, ["Abstract"]);
+
+  // Plain worth_knowing is not flagged as a candidate
+  const plain = normalizeTriageOutput(
+    { priority: "worth_knowing", own_direction: false, reason: "FRB DM catalog" },
+    entry
+  );
+  assert.equal(plain.priority, "worth_knowing");
+  assert.notEqual(plain.must_read_candidate, true);
+
+  // Model-emitted candidate flag is honored only for non-skip and stays boolean
+  const flagged = normalizeTriageOutput(
+    { priority: "worth_knowing", must_read_candidate: true, reason: "candidate" },
+    entry
+  );
+  assert.equal(flagged.must_read_candidate, true);
+
+  // skip never carries a candidate flag and still forces own_direction false
+  const skip = normalizeTriageOutput(
+    { priority: "skip", own_direction: true, must_read_candidate: true, reason: "off-domain" },
+    entry
+  );
+  assert.equal(skip.priority, "skip");
+  assert.equal(skip.own_direction, false);
+  assert.equal(Object.hasOwn(skip, "must_read_candidate"), false);
+});
+
+test("triageBatch caps must_read from both the single-paper and micro-batch model paths", async () => {
+  const frb = {
+    arxiv_id: "2609.10001",
+    revision: 1,
+    title: "Repeating FRB in a magnetar nebula",
+    categories: ["astro-ph.HE"],
+    abstract: "We report radio observations of a repeating Fast Radio Burst in a magnetar nebula.",
+  };
+  const sn = {
+    arxiv_id: "2609.10002",
+    revision: 1,
+    title: "Shock breakout in dense CSM",
+    categories: ["astro-ph.HE"],
+    abstract: "Numerical simulations of shock breakout radiation in dense circumstellar matter.",
+  };
+
+  // Single-paper path (batchSize 1)
+  const single = await triageBatch([frb], {
+    batchSize: 1,
+    modelCall: async () =>
+      JSON.stringify({
+        priority: "must_read",
+        own_direction: false,
+        reason: "key FRB result",
+        result: "x",
+        problem: "y",
+        method: "z",
+        evidence: [{ section: "Abstract", quote: frb.abstract, supports: ["reason"] }],
+      }),
+  });
+  assert.equal(single.get(frb.arxiv_id).priority, "worth_knowing");
+  assert.equal(single.get(frb.arxiv_id).must_read_candidate, true);
+
+  // Micro-batch fallback to per-paper calls when the batch output is malformed
+  const fallback = await triageBatch([frb, sn], {
+    batchSize: 2,
+    modelCall: async ({ prompt }) =>
+      prompt.includes("批量摘要初筛")
+        ? "not json"
+        : JSON.stringify({ priority: "must_read", reason: "key result", result: "x" }),
+  });
+  for (const id of [frb.arxiv_id, sn.arxiv_id]) {
+    assert.equal(fallback.get(id).priority, "worth_knowing");
+    assert.equal(fallback.get(id).must_read_candidate, true);
   }
 });
 

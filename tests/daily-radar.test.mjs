@@ -1100,3 +1100,44 @@ test("buildDailyRadarModel accepts optional boolean own_direction and rejects in
   assert.equal(model.groups.worth_knowing[0].analysis.own_direction, true);
   assert.deepEqual(model.pending.map((item) => item.arxiv_id).sort(), ["2611.99901", "2611.99902"]);
 });
+
+test("reconcileDailyRadarEdition bounds historical_analyses to two editions strictly before nextFeed", () => {
+  const e24 = feedEntry("2611.00024");
+  const e25 = feedEntry("2611.00025");
+  const e29 = feedEntry("2611.00029");
+  const e30 = feedEntry("2611.00030");
+  const previousFeed = {
+    generated_at: "2026-11-29T20:00:00Z",
+    window: {
+      kind: "announcement_batch",
+      batch_id: "announcement-2026-11-29",
+      announcement_date: "2026-11-29",
+    },
+    entries: [e29],
+  };
+  const nextFeed = {
+    generated_at: "2026-11-30T20:00:00Z",
+    window: {
+      kind: "announcement_batch",
+      batch_id: "announcement-2026-11-30",
+      announcement_date: "2026-11-30",
+    },
+    entries: [e30],
+  };
+  const reconciled = reconcileDailyRadarEdition(
+    previousFeed,
+    {
+      analyses: [validAnalysis(e29)],
+      historical_analyses: [
+        { ...validAnalysis(e24), historical_edition: "announcement-2026-11-24" },
+        { ...validAnalysis(e25), historical_edition: "announcement-2026-11-25" },
+        { ...validAnalysis(e30), historical_edition: "announcement-2026-11-30" },
+      ],
+    },
+    nextFeed
+  );
+  assert.deepEqual(reconciled.historical_analyses.map((r) => r.historical_edition).sort(), [
+    "announcement-2026-11-25",
+    "announcement-2026-11-29",
+  ]);
+});

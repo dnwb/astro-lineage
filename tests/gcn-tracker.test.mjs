@@ -9,6 +9,8 @@ import { createTemporaryWorkspace } from "./helpers/temporary-workspace.mjs";
 
 import {
   canonicalizeTransientId,
+  extractEventIdentifierCandidates,
+  isSameEventAlias,
   unifyEventAliases,
   resolveCanonicalT0,
   selectBestRedshift,
@@ -51,26 +53,131 @@ test("Slice 1: canonicalizeTransientId standardizes casing and spacing across tr
   assert.equal(canonicalizeTransientId("EP240414a"), "EP 240414a");
   assert.equal(canonicalizeTransientId("GW170817"), "GW170817");
   assert.equal(canonicalizeTransientId("GOTO26LLT"), "GOTO26LLT");
+  assert.equal(canonicalizeTransientId("SWIFT J1913.1+1946"), "Swift J1913.1+1946");
+  assert.equal(canonicalizeTransientId("Swift J1913.1+1946"), "Swift J1913.1+1946");
 });
 
-test("Slice 1: unifyEventAliases eliminates duplicate/noisy variants and normalizes primary + aliases", () => {
+test("Slice 1: unifyEventAliases separates candidate extraction from same-event judgment", () => {
   const subject = "GRB 261029A: Optical observations of afterglow";
   const body = `
     We report follow-up observations of GRB261029A detected by Fermi and SVOM.
     The optical counterpart was first identified as AT 2026AHAW (AT2026ahaw)
     and GOTO candidate GOTO26LLT.
+    The light curve is brighter than GRB 130427A at a similar epoch.
   `;
+
+  // Stage 1: extraction finds all normalized unique candidate IDs including comparisons
+  const candidates = extractEventIdentifierCandidates(subject, body, "GRB 261029A");
+  assert.ok(candidates.includes("GRB 261029A"));
+  assert.ok(candidates.includes("AT 2026ahaw"));
+  assert.ok(candidates.includes("GOTO26LLT"));
+  assert.ok(candidates.includes("GRB 130427A"));
+
+  // Stage 2: same-event judgment keeps counterparts and rejects historical comparisons
+  assert.equal(isSameEventAlias("GRB 261029A", "AT 2026ahaw", { subject, body }), true);
+  assert.equal(isSameEventAlias("GRB 261029A", "GOTO26LLT", { subject, body }), true);
+  assert.equal(isSameEventAlias("GRB 261029A", "GRB 130427A", { subject, body }), false);
 
   const unified = unifyEventAliases(subject, body, "GRB 261029A");
 
   assert.equal(unified.primary_id, "GRB 261029A");
-  // Spaceless duplicates like GRB261029A and casing duplicate AT2026AHAW must be eliminated
   assert.deepEqual(unified.aliases, ["AT 2026ahaw", "GOTO26LLT"]);
   assert.deepEqual(unified.all_ids, ["GRB 261029A", "AT 2026ahaw", "GOTO26LLT"]);
 
   // Title formatting preview check:
   const title = `${unified.primary_id}${unified.aliases.length ? " / " + unified.aliases.join(" / ") : ""}`;
   assert.equal(title, "GRB 261029A / AT 2026ahaw / GOTO26LLT");
+});
+
+test("Slice 1: GCN 32748 regression - historical comparison GRB 130427A is NOT an alias of GRB 221009A", () => {
+  const subject = "GRB 221009A: a 397.7 GeV photon observed by Fermi-LAT at 0.4 day after the GBM trigger";
+  const body = `Zi-Qing Xia, Yun Wang, Qiang Yuan and Yi-Zhong Fan (Purple Mountain Observatory) report:
+
+We have analyzed the long-term (MET: 687014224, 687139205) Fermi-LAT gamma-ray observations above 100 MeV of GRB 221009A, a burst characterized by its huge power, a low redshift as well as the highest energy photons (Kennea et al. GCN #32635, Veres et al. GCN #32636, Lesage et al. GCN #32642, Bissaldi et al. GCN #32637, Svinkin et al. GCN #32641, Huang et al. GCN #32677).
+
+We find a 397.7 GeV photon at 0.27 degree from the LAT localization of GRB 221009A (RA = 288.282, Dec = 19.495, from Pillera et al. GCN #32658), arriving at 33554 seconds after the Fermi-GBM trigger. The location of this event is RA = 288.252, Dec = 19.763, which is close to the LHAASO localization of GRB 221009A (RA = 288.3, Dec = 19.7, from Huang et al. GCN #32677).
+
+From a preliminary analysis, the 397.7 GeV event is found to be associated with GRB 221009A at a significance level of >3 sigma, which would be the most energetic GRB photon detected by Fermi-LAT so far (The previous records are a 99.3 GeV photon from GRB 221009A at an early time and a 95 GeV photon from GRB 130427A). Pre-GRB 221009A, just two photon events around 100 GeV had been observed by Fermi-LAT within 0.5 degree of GRB 221009A, suggesting a rather low chance coincidence probability of being a background. Furthermore, the GeV emission of GRB 221009A lasted more than one day.`;
+
+  const candidates = extractEventIdentifierCandidates(subject, body, "GRB 221009A");
+  assert.ok(candidates.includes("GRB 130427A"));
+
+  const unified = unifyEventAliases(subject, body, "GRB 221009A");
+  assert.equal(unified.primary_id, "GRB 221009A");
+  assert.ok(!unified.aliases.includes("GRB 130427A"));
+  assert.deepEqual(unified.aliases, []);
+});
+
+test("Slice 1: GCN 32800 regression - spectral comparison SN 1998bw is NOT an alias of GRB 221009A", () => {
+  const subject = "GRB 221009A: Spectroscopic detection of emerging SN features";
+  const body = `A. de Ugarte Postigo (OCA), L. Izzo (DARK/NBI), C. C. Thoene
+ (ASU-CAS), J. P. U. Fynbo (DAWN/NBI), D. A. Kann (Goethe Univ.), 
+J. F. Agui Fernandez (IAA-CSIC), N. R. Tanvir (Leicester Univ.) report:
+
+We have been spectroscopically monitoring the evolution of the 
+extremely bright GRB 221009A (Swift detection: Dichiara et al., 
+GCN 32632; Fermi GBM detection: Veres et al., GCN 32636) using 
+OSIRIS at the 10.4m GTC telescope. In a spectrum combining data 
+taken on 16 and 17 October (at an average time of ~8 days after the 
+burst), covering the spectral range between 3700 and 10000 AA, the 
+emission is still clearly dominated by the afterglow. However, after 
+subtracting a model of the continuum, the spectrum shows undulations 
+characteristic of a GRB-SN. In particular we identify broad features at 
+similar wavelengths (after correcting for the redshift difference) as 
+those present in SN 1998bw, with somewhat larger velocities. This is 
+indicative of the emergence of the associated supernova. Further 
+follow-up observations are planned.`;
+
+  const candidates = extractEventIdentifierCandidates(subject, body, "GRB 221009A");
+  assert.ok(candidates.includes("SN 1998bw"));
+
+  const unified = unifyEventAliases(subject, body, "GRB 221009A");
+  assert.equal(unified.primary_id, "GRB 221009A");
+  assert.ok(!unified.aliases.includes("SN 1998bw"));
+  assert.deepEqual(unified.aliases, []);
+});
+
+test("Slice 1: GCN 32637 regression - Swift J1913.1+1946 IS recognized as a true alias of GRB 221009A", () => {
+  const subject = "GRB 221009A or Swift J1913.1+1946: Fermi-LAT detection";
+  const body = `E Bissaldi (Politecnico and INFN Bari), N. Omodei (Stanford Univ.),
+M. Kerr (NRL), report on behalf of the Fermi-LAT team:
+
+
+At 14:17:05.99 on October, 09, 2022 Fermi-LAT detected high-energy emission
+from Swift J1913.1+1946 or GRB 221009A, which was reported by
+Swift (Dichiara et al. GCN #32632) and by GBM (Veres et al. GCN #32636).
+The best LAT on-ground location is found to be
+
+RA, Dec = 288.21, 19.73 (J2000)
+
+with an error radius of 0.09 deg (90 % containment, statistical error only).
+This was 94 deg from the LAT boresight at the time of the trigger.`;
+
+  const candidates = extractEventIdentifierCandidates(subject, body, "GRB 221009A");
+  assert.ok(candidates.includes("Swift J1913.1+1946"));
+
+  const unified = unifyEventAliases(subject, body, "GRB 221009A");
+  assert.equal(unified.primary_id, "GRB 221009A");
+  assert.ok(unified.aliases.includes("Swift J1913.1+1946"));
+  assert.deepEqual(unified.aliases, ["Swift J1913.1+1946"]);
+});
+
+test("Slice 1: associated supernova SN 2022xiw and same-day cross-facility EP 241030a are accepted while distinct GRBs are rejected", () => {
+  const snUnified = unifyEventAliases(
+    "GRB 221009A: photometric detection of SN 2022xiw",
+    "We report observations of the associated supernova SN 2022xiw of GRB 221009A.",
+    "GRB 221009A"
+  );
+  assert.equal(snUnified.primary_id, "GRB 221009A");
+  assert.deepEqual(snUnified.aliases, ["SN 2022xiw"]);
+
+  const epUnified = unifyEventAliases(
+    "EP 241030a / GRB 241030A: X-ray and gamma-ray trigger",
+    "This burst was also compared with GRB 241026A.",
+    "GRB 241030A"
+  );
+  assert.equal(epUnified.primary_id, "GRB 241030A");
+  assert.deepEqual(epUnified.aliases, ["EP 241030a"]);
 });
 
 test("Slice 1: resolveCanonicalT0 enforces strict instrument priority hierarchy (GW > Fermi/GBM > Swift/BAT > SVOM/ECLAIRs)", () => {

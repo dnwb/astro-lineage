@@ -93,10 +93,12 @@ export const TRANSIENT_IDENTIFIER_PATTERNS = [
   { type: "GRB", regex: /\b(GRB\s*\d{6}[A-Z]?)\b/gi },
   // Einstein Probe: e.g. EP 240315a, EP260119a, EP J223759.5+531421
   { type: "EP", regex: /\b(EP\s*(?:\d{6}[a-z]?|J\d{6}(?:\.\d)?[+-]\d{4,6}))\b/gi },
-  // Supernovae: e.g. SN 2024ggi, SN 1987A, SN 2023ixf
-  { type: "SN", regex: /\b(SN\s*\d{4}[a-z]{1,4})\b/gi },
-  // Astronomical Transients: e.g. AT 2024ggi, AT2018hyz, AT 2020mrf
-  { type: "AT", regex: /\b(AT\s*\d{4}[a-z]{1,4})\b/gi },
+  // Swift coordinate transients: e.g. Swift J1913.1+1946, Swift J164449.3+573451
+  { type: "SWIFT", regex: /\b(Swift\s*J\d{4,6}(?:\.\d+)?[+-]\d{4,6})\b/gi },
+  // Supernovae: e.g. SN 2024ggi, SN 1987A, SN 2023ixf (require uppercase SN and 19xx/20xx year)
+  { type: "SN", regex: /\b(SN\s*(?:19|20)\d{2}[A-Za-z]{1,4})\b/g },
+  // Astronomical Transients: e.g. AT 2024ggi, AT2018hyz, AT 2020mrf (require uppercase AT and 19xx/20xx year)
+  { type: "AT", regex: /\b(AT\s*(?:19|20)\d{2}[A-Za-z]{1,4})\b/g },
   // Fast Radio Bursts: e.g. FRB 20240114A, FRB 20121102A, FRB 20190520B, FRB 20180916B
   { type: "FRB", regex: /\b(FRB\s*\d{6,8}[A-Z]?)\b/gi },
   // Gravitational Waves: e.g. GW170817, GW190425, GW230529

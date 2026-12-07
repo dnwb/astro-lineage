@@ -6,7 +6,7 @@
  * Domain Glossary: CONTEXT.md (§ Transient Event Tracking & GCN Surveillance)
  */
 
-import { extractTransientIdentifiers } from "./academic-domain.mjs";
+import { extractTransientIdentifiers, parseTransientEpoch } from "./academic-domain.mjs";
 
 /**
  * Normalizes a transient primary identifier into a canonical URL- and filesystem-safe slug.
@@ -98,6 +98,7 @@ const TYPE_PRIORITY = {
   AT: 60,
   FRB: 50,
   SGR: 40,
+  SWIFT: 30,
 };
 
 function getIdentifierType(id) {
@@ -109,6 +110,7 @@ function getIdentifierType(id) {
   if (upper.startsWith("AT")) return "AT";
   if (upper.startsWith("FRB")) return "FRB";
   if (upper.startsWith("SGR")) return "SGR";
+  if (upper.startsWith("SWIFT")) return "SWIFT";
   return "OTHER";
 }
 
@@ -148,10 +150,14 @@ export function canonicalizeTransientId(rawId) {
     return `SN ${snMatch[1]}${snMatch[2].toLowerCase()}`;
   }
 
-  // 4. EP: EP 240414a or EP240414a
+  // 4. EP: EP 240414a or EP240414a or EP J223759.5+531421
   const epMatch = trimmed.match(/^EP\s*(\d{6}[A-Za-z]?)$/i);
   if (epMatch) {
     return `EP ${epMatch[1].toLowerCase()}`;
+  }
+  const epCoordMatch = trimmed.match(/^EP\s*(J\d{6}(?:\.\d)?[+-]\d{4,6})$/i);
+  if (epCoordMatch) {
+    return `EP ${epCoordMatch[1].toUpperCase()}`;
   }
 
   // 5. GW: GW 170817 or GW170817
@@ -172,6 +178,12 @@ export function canonicalizeTransientId(rawId) {
     return `GOTO${gotoMatch[1].toUpperCase()}`;
   }
 
+  // 8. Swift J-coordinate: Swift J1913.1+1946
+  const swiftMatch = trimmed.match(/^Swift\s*(J\d{4,6}(?:\.\d+)?[+-]\d{4,6})$/i);
+  if (swiftMatch) {
+    return `Swift ${swiftMatch[1].toUpperCase()}`;
+  }
+
   return trimmed.replace(/\s+/g, " ");
 }
 
@@ -188,24 +200,158 @@ export function getTransientDedupeKey(id) {
   return id.replace(/[^a-zA-Z0-9]/g, "").toUpperCase();
 }
 
+function escapeRegExp(str) {
+  return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+function buildIdMatchPattern(canonicalId) {
+  const escaped = escapeRegExp(canonicalId.trim());
+  // Allow optional/flexible whitespace where canonical ID has spaces or between prefix and digits
+  return escaped
+    .replace(/\\ /g, "\\s*")
+    .replace(/^(GRB|EP|SN|AT|FRB|GW|SGR|GOTO|Swift)/i, "$1\\s*");
+}
+
+function extractYearFromId(id) {
+  const epoch = parseTransientEpoch(id);
+  if (epoch) {
+    const yearMatch = epoch.match(/^(\d{4})/);
+    if (yearMatch) return Number(yearMatch[1]);
+  }
+  const gotoMatch = id.match(/^GOTO\s*(\d{2})/i);
+  if (gotoMatch) {
+    const yy = Number(gotoMatch[1]);
+    return (yy > 50 ? 1900 : 2000) + yy;
+  }
+  return null;
+}
+
+function extractYymmddFromId(id) {
+  const epoch = parseTransientEpoch(id);
+  if (epoch && /^\d{4}-\d{2}-\d{2}$/.test(epoch)) {
+    return epoch.slice(2).replace(/-/g, "");
+  }
+  return null;
+}
+
+const EXCLUSIVE_EVENT_TYPES = new Set(["GRB", "GW", "FRB", "SGR"]);
+const CROSS_FACILITY_TYPES = new Set(["GRB", "GW", "EP", "SWIFT"]);
+
 /**
- * Unifies transient aliases and extracts primary transient event identifier from circular text.
- * Determines primary_id (preferring GW > GRB > EP > SN > AT > FRB, or preferredPrimaryId if provided) and aliases.
- *
- * @param {string} subject
- * @param {string} body
- * @param {string} [preferredPrimaryId]
- * @returns {{ primary_id: string, aliases: string[], all_ids: string[] }}
+ * Checks physical/class/epoch compatibility between primaryId and candidateId.
  */
-export function unifyEventAliases(subject = "", body = "", preferredPrimaryId = null) {
+function isEpochAndClassCompatible(primaryId, candidateId) {
+  const primType = getIdentifierType(primaryId);
+  const candType = getIdentifierType(candidateId);
+
+  // Two distinct GRBs, GWs, FRBs, or SGRs are different astrophysical events
+  if (primType === candType && EXCLUSIVE_EVENT_TYPES.has(primType)) {
+    return false;
+  }
+
+  // Optical SN/AT/GOTO counterparts must be within ±1 year of the primary trigger
+  if (candType === "SN" || candType === "AT" || candType === "OTHER") {
+    const primYear = extractYearFromId(primaryId);
+    const candYear = extractYearFromId(candidateId);
+    if (primYear && candYear && Math.abs(candYear - primYear) > 1) {
+      return false;
+    }
+  }
+
+  return true;
+}
+
+const COMPARISON_CONTEXT_PATTERNS = [
+  /\bprevious\s+records?\b/i,
+  /\brecord\s+(?:was|is|from|of)\b/i,
+  /\bcompar(?:ed|ing|ison)\s+(?:to|with)\b/i,
+  /\bsimilar\b[^.\n]{0,80}\bas\b/i,
+  /\b(?:as|like)\s+(?:those\s+)?(?:present|seen|observed)\s+in\b/i,
+  /\banalog(?:ous|ue)?\s+(?:to|of|with)\b/i,
+  /\breminiscent\s+of\b/i,
+  /\b(?:prototype|template)\b/i,
+  /\b(?:brighter|fainter|luminous|energetic|closer|more\s+distant)\s+than\b/i,
+  /\bpreviously\s+observed\s+in\b/i,
+  /\bother\s+(?:GRBs?|bursts?|events?|supernovae|SNe|transients?)\s+(?:such\s+as|like|including)\b/i,
+];
+
+function hasComparisonContext(windowText, candPattern) {
+  if (COMPARISON_CONTEXT_PATTERNS.some((re) => re.test(windowText))) {
+    return true;
+  }
+  const likeRe = new RegExp(`\\b(?:like|unlike|than|as\\s+in)\\s+${candPattern}\\b`, "i");
+  return likeRe.test(windowText);
+}
+
+function hasPositiveSameEventEvidence(windowText, primPattern, candPattern) {
+  const coDesignationPatterns = [
+    new RegExp(`\\b${primPattern}\\s*(?:or|\\/|\\=|aka|,?\\s*also\\s+known\\s+as)\\s*${candPattern}\\b`, "i"),
+    new RegExp(`\\b${candPattern}\\s*(?:or|\\/|\\=|aka|,?\\s*also\\s+known\\s+as)\\s*${primPattern}\\b`, "i"),
+    new RegExp(`\\b${primPattern}\\s*\\(\\s*${candPattern}\\s*\\)`, "i"),
+    new RegExp(`\\b${candPattern}\\s*\\(\\s*${primPattern}\\s*\\)`, "i"),
+    new RegExp(
+      `\\b(?:also\\s+(?:known|designated|named|cataloged|catalogued|reported)|(?:initially|originally|previously|first)\\s+(?:designated|named|reported|identified|cataloged|discovered)|aka)\\s+(?:as\\s+)?${candPattern}\\b`,
+      "i"
+    ),
+    new RegExp(`\\bsame\\s+(?:event|source|burst|transient|object)\\s+(?:as\\s+)?${candPattern}\\b`, "i"),
+  ];
+  if (coDesignationPatterns.some((re) => re.test(windowText))) {
+    return true;
+  }
+
+  const counterpartPatterns = [
+    new RegExp(
+      `\\b(?:optical|x-?ray|radio|nir|ir|uv|afterglow|transient|host)?\\s*counterpart\\b[^.\\n]{0,120}\\b${candPattern}\\b`,
+      "i"
+    ),
+    new RegExp(
+      `\\b${candPattern}\\b[^.\\n]{0,60}\\b(?:is|was)\\s+(?:the\\s+)?(?:optical|x-?ray|radio|afterglow)?\\s*counterpart\\b`,
+      "i"
+    ),
+    new RegExp(
+      `\\b(?:associated|host|underlying)\\s+(?:supernova|sn|kilonova|kn|transient|afterglow|grb|event)\\b[^.\\n]{0,80}\\b${candPattern}\\b`,
+      "i"
+    ),
+    new RegExp(`\\b${candPattern}\\b[^.\\n]{0,60}\\bassociated\\s+with\\s+${primPattern}\\b`, "i"),
+    new RegExp(
+      `\\b(?:GOTO|ZTF|ATLAS|Pan-STARRS|MASTER|MeerLICHT|Swift|EP)\\s+(?:candidate|trigger|source|transient)\\s+${candPattern}\\b`,
+      "i"
+    ),
+  ];
+  return counterpartPatterns.some((re) => re.test(windowText));
+}
+
+function getLocalSentenceWindow(text, matchIndex, matchLength) {
+  // Walk backward to nearest sentence/paragraph boundary within 220 chars
+  const minStart = Math.max(0, matchIndex - 220);
+  const before = text.slice(minStart, matchIndex);
+  const prevBreak = before.search(/(?:\n\s*\n|(?<!\d)\.(?!\d)\s+)[^.]*$/);
+  const start = prevBreak >= 0 ? minStart + prevBreak : minStart;
+
+  const maxEnd = Math.min(text.length, matchIndex + matchLength + 160);
+  const after = text.slice(matchIndex + matchLength, maxEnd);
+  const nextBreak = after.search(/(?:\n\s*\n|(?<!\d)\.(?!\d)\s+)/);
+  const end = nextBreak >= 0 ? matchIndex + matchLength + nextBreak + 1 : maxEnd;
+
+  return text.slice(start, end);
+}
+
+/**
+ * Stage 1: Extracts, canonicalizes, and deduplicates all candidate transient identifiers
+ * from circular subject and body text without judging same-event identity.
+ *
+ * @param {string} [subject]
+ * @param {string} [body]
+ * @param {string|null} [preferredPrimaryId]
+ * @returns {string[]}
+ */
+export function extractEventIdentifierCandidates(
+  subject = "",
+  body = "",
+  preferredPrimaryId = null
+) {
   const combined = `${subject || ""}\n${body || ""}`;
   const rawFound = extractTransientIdentifiers(combined);
-
-  // Also check for specific AT candidates formatted like AT 2026ahaw or AT2026ahaw
-  const atMatches = combined.matchAll(/\b(AT\s*\d{4}\s*[a-z]{1,4})\b/gi);
-  for (const m of atMatches) {
-    rawFound.push(m[1]);
-  }
 
   // Also check for GOTO candidates if mentioned as transient counterpart
   const gotoMatches = combined.matchAll(/\b(GOTO\s*\d{2}[a-z]+)\b/gi);
@@ -229,9 +375,7 @@ export function unifyEventAliases(subject = "", body = "", preferredPrimaryId = 
   }
 
   const found = Array.from(idMap.values());
-  if (found.length === 0) {
-    return { primary_id: "", aliases: [], all_ids: [] };
-  }
+  if (found.length === 0) return [];
 
   const subjectIds = extractTransientIdentifiers(subject).map(canonicalizeTransientId);
   const preferredKey = preferredPrimaryId ? getTransientDedupeKey(preferredPrimaryId) : null;
@@ -258,9 +402,113 @@ export function unifyEventAliases(subject = "", body = "", preferredPrimaryId = 
     return a.localeCompare(b);
   });
 
-  const primary_id = found[0];
-  const primaryKey = getTransientDedupeKey(primary_id);
-  const aliases = found.slice(1).filter((id) => getTransientDedupeKey(id) !== primaryKey);
+  return found;
+}
+
+/**
+ * Stage 2: Judges whether a candidate identifier is an alias/counterpart of primaryId
+ * in the given circular context, rejecting historical comparisons and unrelated mentions.
+ *
+ * @param {string} primaryId
+ * @param {string} candidateId
+ * @param {{ subject?: string, body?: string }} [context]
+ * @returns {boolean}
+ */
+export function isSameEventAlias(primaryId, candidateId, { subject = "", body = "" } = {}) {
+  if (!primaryId || !candidateId) return false;
+
+  const primaryKey = getTransientDedupeKey(primaryId);
+  const candKey = getTransientDedupeKey(candidateId);
+  if (!primaryKey || !candKey || primaryKey === candKey) return false;
+
+  if (!isEpochAndClassCompatible(primaryId, candidateId)) {
+    return false;
+  }
+
+  const primPattern = buildIdMatchPattern(primaryId);
+  const candPattern = buildIdMatchPattern(candidateId);
+  const primRe = new RegExp(`\\b${primPattern}\\b`, "i");
+  const candRe = new RegExp(`\\b${candPattern}\\b`, "i");
+
+  // 1. Check subject lines individually for co-designation
+  for (const line of String(subject || "").split(/\r?\n/)) {
+    if (!candRe.test(line)) continue;
+    if (hasComparisonContext(line, candPattern)) continue;
+    if (hasPositiveSameEventEvidence(line, primPattern, candPattern)) {
+      return true;
+    }
+    // Both primary and counterpart/cross-facility ID in the same subject line without comparison phrasing
+    if (primRe.test(line)) {
+      return true;
+    }
+  }
+
+  // 2. Check body occurrences in local sentence windows
+  const bodyStr = String(body || "");
+  const candGlobalRe = new RegExp(`\\b${candPattern}\\b`, "gi");
+  const primYymmdd = extractYymmddFromId(primaryId);
+  const candYymmdd = extractYymmddFromId(candidateId);
+  const primType = getIdentifierType(primaryId);
+  const candType = getIdentifierType(candidateId);
+  const isSameDayCrossFacility =
+    primYymmdd &&
+    candYymmdd &&
+    primYymmdd === candYymmdd &&
+    primType !== candType &&
+    CROSS_FACILITY_TYPES.has(primType) &&
+    CROSS_FACILITY_TYPES.has(candType);
+
+  let match;
+  while ((match = candGlobalRe.exec(bodyStr)) !== null) {
+    const windowText = getLocalSentenceWindow(bodyStr, match.index, match[0].length);
+    if (hasComparisonContext(windowText, candPattern)) {
+      continue;
+    }
+    if (hasPositiveSameEventEvidence(windowText, primPattern, candPattern)) {
+      return true;
+    }
+    if (isSameDayCrossFacility) {
+      return true;
+    }
+  }
+
+  return false;
+}
+
+/**
+ * Filters candidate identifiers down to verified same-event aliases of primaryId.
+ *
+ * @param {string} primaryId
+ * @param {string[]} candidates
+ * @param {{ subject?: string, body?: string }} [context]
+ * @returns {string[]}
+ */
+export function filterSameEventAliases(primaryId, candidates = [], context = {}) {
+  const primaryKey = getTransientDedupeKey(primaryId);
+  return candidates.filter(
+    (id) =>
+      getTransientDedupeKey(id) !== primaryKey &&
+      isSameEventAlias(primaryId, id, context)
+  );
+}
+
+/**
+ * Unifies transient aliases and extracts primary transient event identifier from circular text.
+ * Splits candidate extraction from same-event judgment so comparisons/analogues are excluded.
+ *
+ * @param {string} subject
+ * @param {string} body
+ * @param {string} [preferredPrimaryId]
+ * @returns {{ primary_id: string, aliases: string[], all_ids: string[] }}
+ */
+export function unifyEventAliases(subject = "", body = "", preferredPrimaryId = null) {
+  const candidates = extractEventIdentifierCandidates(subject, body, preferredPrimaryId);
+  if (candidates.length === 0) {
+    return { primary_id: "", aliases: [], all_ids: [] };
+  }
+
+  const primary_id = candidates[0];
+  const aliases = filterSameEventAliases(primary_id, candidates.slice(1), { subject, body });
 
   return {
     primary_id,

@@ -33,7 +33,7 @@ test("academic-domain: extractTransientIdentifiers parses standard transient nam
   assert.ok(SCIENTIFIC_TAGS.length > 5);
   assert.ok(TRANSIENT_IDENTIFIER_PATTERNS.length > 3);
   const sample =
-    "Follow-up of GRB 250419A and early optical observation of SN 2024ggi with AT2018hyz and FRB 20240114A. Also GW170817 and SGR 1935+2154.";
+    "Follow-up of GRB 250419A and early optical observation of SN 2024ggi with AT2018hyz and FRB 20240114A. Also GW170817, SGR 1935+2154, and Swift J1913.1+1946 at 4000 AA and at 1280 MHz.";
   const identifiers = extractTransientIdentifiers(sample);
 
   assert.ok(identifiers.includes("GRB 250419A"));
@@ -42,6 +42,8 @@ test("academic-domain: extractTransientIdentifiers parses standard transient nam
   assert.ok(identifiers.includes("FRB 20240114A"));
   assert.ok(identifiers.includes("GW170817"));
   assert.ok(identifiers.includes("SGR 1935+2154"));
+  assert.ok(identifiers.includes("SWIFT J1913.1+1946"));
+  assert.ok(!identifiers.some((id) => /4000|1280/i.test(id)));
 });
 
 test("academic-domain: matchScientificTags matches relevant high-energy tags", () => {

@@ -1,0 +1,61 @@
+{
+  "primary_id": "GRB 261201A",
+  "slug": "grb-261201a",
+  "aliases": [
+    "SN 2026alij",
+    "AT 2026alij",
+    "SN 2016hgs",
+    "AT 2026alhu",
+    "GOTO26NCA",
+    "GOTO26NCG"
+  ],
+  "event_type": "GRB",
+  "canonical_t0": {
+    "instrument": "Fermi/GBM",
+    "utc_iso": "2026-12-01T03:00:07.000Z",
+    "circular_id": 46395
+  },
+  "best_redshift": null,
+  "has_redshift_conflict": false,
+  "redshifts": [],
+  "photometry_points": [
+    {
+      "circular_id": 46404,
+      "dt_hours": 7.71,
+      "band": "Clear/L",
+      "mag": 19.71,
+      "mag_err": 0.11,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "GOTO",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46404,
+      "dt_hours": 9.71,
+      "band": "Clear/L",
+      "mag": 19.58,
+      "mag_err": 0.08,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "GOTO",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    }
+  ],
+  "xray_points": [],
+  "radio_points": [],
+  "multi_messenger": [],
+  "feature_zoom": {
+    "enabled": false
+  },
+  "circular_count": 6,
+  "last_circular_id": 46410,
+  "last_updated_utc": "2026-12-05T17:14:26.760Z",
+  "status": "active"
+}

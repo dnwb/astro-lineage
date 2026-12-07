@@ -1016,10 +1016,127 @@
     {
       "arxiv_id": "2612.04562",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "ad80f04c917567f25036ead4d62b763fd30e0f1ddf9c2f084afdf36e58242d00",
-      "status": "failed",
-      "failure_reason": "The operation was aborted due to timeout",
-      "priority": "worth_knowing"
+      "priority": "must_read",
+      "own_direction": false,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.04562v1",
+        "inspected_sections": [
+          "Introduction",
+          "Numerical Model",
+          "Binary Gridlabelsubsec:binarygrid",
+          "Supergiant Radiuslabelsubsec:models",
+          "Stellar Windlabelsubsec:Wind",
+          "Accretion Disklabelsubsec:Disk",
+          "Wind Structure",
+          "Accretion Dynamics",
+          "Bondi-Hoyle-Lyttleton Accretionlabelsubsec:BHL",
+          "Wind-Captured Disk Accretion",
+          "Stream-Fed Disk Accretionlabelsubsec:RLO",
+          "Discussion",
+          "Conclusion",
+          "Euler Equations on the Binary yin-yang Grid"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.04562v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "c7a3d16017a1534950fe816ae180e77a070f9c5282c4ae9ce2382b77bbc652c6"
+          }
+        ],
+        "source_sections": [
+          "Introduction",
+          "Numerical Model",
+          "Binary Gridlabelsubsec:binarygrid",
+          "Supergiant Radiuslabelsubsec:models",
+          "Stellar Windlabelsubsec:Wind",
+          "Accretion Disklabelsubsec:Disk",
+          "Wind Structure",
+          "Accretion Dynamics",
+          "Bondi-Hoyle-Lyttleton Accretionlabelsubsec:BHL",
+          "Wind-Captured Disk Accretion",
+          "Stream-Fed Disk Accretionlabelsubsec:RLO",
+          "Discussion",
+          "Conclusion",
+          "Euler Equations on the Binary yin-yang Grid"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": true,
+          "method": true,
+          "results": false,
+          "limitations": true,
+          "appendices": "not_applicable"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:05:31.327Z",
+        "reason": "This paper falls within compact-object high-energy astrophysics (HMXB Vela X-1) and passes the full-text evidence gate, using 3D hydrodynamic simulations to resolve three distinct mass-transfer and disk-formation regimes in supergiant wind accretion.",
+        "result": "Six models spanning three geometries (Spherical, Intermediate, Roche Lobe) and fast/slow winds ($V_\\infty \\approx 1410\\text{--}1500$ vs. $700\\text{--}820\\,\\mathrm{km\\,s^{-1}}$, $\\dot{M}_w \\sim 0.298\\text{--}1.40 \\times 10^{19}\\,\\mathrm{g\\,s^{-1}}$) yield three accretion regimes: (1) fast-wind BHL without a disk ($\\dot{M}_{\\mathrm{acc}} = 0.032\\text{--}0.14 \\times 10^{16}\\,\\mathrm{g\\,s^{-1}}$, or $0.12\\text{--}0.36\\,\\dot{M}_{\\mathrm{HL}}$); (2) slow-wind thin Keplerian wind-captured disks ($\\dot{M}_{\\mathrm{acc}} = 1.6\\text{--}4.0 \\times 10^{16}\\,\\mathrm{g\\,s^{-1}}$, disk radius $\\sim 0.07\\,R_{\\mathrm{acc}}$ in SpS and $\\sim 0.2\\,R_a$ in InS, disk mass $\\sim 10^{21}\\text{--}2 \\times 10^{23}\\,\\mathrm{g}$) fed by shocked wind falling onto the disk face; and (3) stream-fed RLO disks where the stellar wind sweeps away roughly half of the $\\sim 7 \\times 10^{17}\\,\\mathrm{g\\,s^{-1}}$ $L_1$ tidal stream, leaving $\\sim 3 \\times 10^{17}\\,\\mathrm{g\\,s^{-1}}$ to enter the disk.",
+        "reading_entry": "Accretion Dynamics",
+        "problem": "Idealized Bondi-Hoyle-Lyttleton (BHL) theory and previous spherical-star 3D simulations fail to capture tidal/rotational distortion of the blue supergiant HD 77581 ($R \\sim 30\\,R_\\odot$ near its $\\sim 31\\,R_\\odot$ Roche lobe, $8.964\\,\\mathrm{d}$ orbit), wind divergence, Coriolis deflection, and radiative cooling in Vela X-1.",
+        "method": "3D ideal inviscid Euler hydrodynamics ($\\gamma = 5/3$) using the VH-1 Lagrange-Remap PPM code in a corotating frame on nested Yin-Yang spherical grids ($96 \\times 288$ angular zones, 384 radial zones) around both the supergiant ($M_{\\mathrm{sg}} = 23.0\\,M_\\odot$) and neutron star ($M_{\\mathrm{ns}} = 1.8\\,M_\\odot$, $D = 3.69 \\times 10^{12}\\,\\mathrm{cm}$), incorporating CAK wind driving, a $T_{\\mathrm{eff}} = 40\\,\\mathrm{kK}$ temperature floor, and optically thin thermal bremsstrahlung cooling ($\\dot{e}_i \\propto \\rho T^{1/2}$).",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Introduction: “Vela X-1 is a close binary system composed of a blue supergiant (HD 77581) in an 8.964-day orbit with a neutron star.”",
+          "Numerical Model: “The radial dimension uses 384 non-uniform zones, although not all of these zones are used in a given simulation.”",
+          "Numerical Model: “allowing the orbiting shock-heated gas to collapse into a thin disk.”",
+          "Accretion Dynamics: “These models are characterized by quasi-steady accretion bowshocks, relatively constant mass accretion rates”",
+          "Accretion Dynamics: “The disk is nearly circular and has a radius of roughly $0.2\\,R_a$ in the InS model.”",
+          "Conclusion: “This thin wind-captured disk is fed by shocked wind falling onto the face of the accretion disk”"
+        ],
+        "research_progress": "Demonstrates that including radiative cooling enables thin Keplerian disk formation in wind-captured regimes (where $\\dot{M}_{\\mathrm{acc}} \\sim 1\\text{--}2\\,\\dot{M}_{\\mathrm{HL}}$ and disk radius can exceed the nominal BHL bowshock standoff $0.15\\,R_a$ when wind asymmetry $\\epsilon \\sim 0.26$), and shows that wind-stream interaction halves the effective RLO mass-transfer rate onto the neutron star.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.04562/WindTrajectory.png",
+            "caption": "Figure 4: Streamlines in the equatorial plane showing the global wind dynamics of each simulation. The effects of orbital motion are more pronounced in the Slow wind models. In the extreme case of the RLS model much of the wind in the equatorial plane does not escape the system. Each model is shown at the same physical scale, with the differences in radial extent of the computational grids arising from slight variations in the radial grid spacing tailored for each model. The gas density is shown with a gray scale (high density is dark) and the wind streamlines are colored by wind speed.",
+            "label": "Fig. 4",
+            "category": "theoretical",
+            "category_badge": "Physical Model Schematic",
+            "physical_core": "Global equatorial-plane wind streamlines and gas density across all simulations, illustrating how stellar wind speed and supergiant radius control orbital-motion distortion and whether the wind escapes the binary system (e.g., wind trapping in the RLS model).",
+            "is_schematic": true
+          },
+          {
+            "url": "/arxiv-figures/2612.04562/DFmach.png",
+            "caption": "Figure 7: Wind accretion bowshock in the SpF model in the equatorial plane (left) and in the perpendicular plane through the line of centers of the binary (right). The post shock gas is colored by the local Mach number to illustrate the turbulent, subsonic accretion behind the bowshock. The inner accreting surface is marked by a red sphere. Velocity vectors are shown upstream of the shock to illustrate the direction of the accreting flow.",
+            "label": "Fig. 7",
+            "category": "theoretical",
+            "category_badge": "Physical Model Schematic",
+            "physical_core": "3D Bondi-Hoyle-Lyttleton (BHL) wind accretion bowshock in the SpF model shown in equatorial and perpendicular planes, with post-shock gas colored by local Mach number to reveal turbulent, subsonic accretion behind the shock.",
+            "is_schematic": true
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      },
+      "causal_anchor": {
+        "primary_axis": "dynamics",
+        "anchored_stages": [
+          {
+            "stage_id": "stage:du-bu-vela-x1-stellar-wind-accretion",
+            "work_slug": "du-bu-vela-x1-2026",
+            "relation": "extends",
+            "reason": "Models 3D wind capture, disk formation, and RLO mass transfer in Vela X-1."
+          }
+        ],
+        "review_state": "unreviewed_machine_inference"
+      }
     },
     {
       "arxiv_id": "2612.04582",
@@ -1571,18 +1688,358 @@
     {
       "arxiv_id": "2612.04732",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "95a56ab811ca0193ab71674f1a972e53fa14cef6258087dade435ae642bf64fc",
-      "status": "failed",
-      "failure_reason": "The operation was aborted due to timeout",
-      "priority": "worth_knowing"
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.04732v1",
+        "inspected_sections": [
+          "Introduction",
+          "A Fokker--Planck model for density-gradient NoCaseChangePDFs",
+          "Results",
+          "Implications for interstellar gradients and laboratory diagnostics",
+          "Summary and Conclusions",
+          "Gradient evolution and effective stochastic model",
+          "Stationary component PDF",
+          "Magnitude PDF",
+          "Moments",
+          "Numerical simulations and diagnostics",
+          "Equations and numerical method",
+          "Control parameters and sampling",
+          "Fitting the component PDFs",
+          "Predicting the magnitude PDF",
+          "Predicting the magnitude variance",
+          "Morphology and alignment of $gradrho$",
+          "Component PDFs of $partial_irho$",
+          "Component-averaged parameters across the plasma controls",
+          "Magnitude PDFs of $|grad rho|$",
+          "Mach-number dependence of $mathrmVar",
+          "Interstellar column-gradient thresholds",
+          "Shadowgraphy",
+          "Tabulated simulation and fit parameters",
+          "Coarse-graining the gradient evolution",
+          "Conditional increments",
+          "Component rate estimates",
+          "Supplementary figures"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.04732v1",
+            "locator": "Introduction; A Fokker--Planck model for density-gradient NoCaseChangePDFs; Results; Implications for interstellar gradients and laboratory diagnostics; Summary and Conclusions; Gradient evolution and effective stochastic model; Stationary component PDF; Magnitude PDF; Moments; Numerical simulations and diagnostics; Equations and numerical method; Control parameters and sampling; Fitting the component PDFs; Predicting the magnitude PDF; Predicting the magnitude variance; Morphology and alignment of $gradrho$; Component PDFs of $partial_irho$; Component-averaged parameters across the plasma controls; Magnitude PDFs of $|grad rho|$; Mach-number dependence of $mathrmVar; Interstellar column-gradient thresholds; Shadowgraphy; Tabulated simulation and fit parameters; Coarse-graining the gradient evolution; Conditional increments; Component rate estimates; Supplementary figures",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "94cd2d46efec9c146b04986750235434bf6e3293ccb7ef9347d5ad8f536c9b25"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:06:35.627Z",
+        "reason": "This paper investigates mass-density-gradient statistics in compressible MHD turbulence and their implications for refractive scattering in the interstellar medium (WIM/CNM) and laboratory shadowgraphy, which lies outside high-energy transients, cosmic rays, high-energy neutrino sources, and astrophysical radiation mechanisms.",
+        "result": "The measured gradient magnitude variance $\\mathrm{Var}(|\\nabla\\rho|)$ increases by approximately four orders of magnitude from sonic Mach number $\\mathcal{M}=0.5$ to $10$. The component-averaged scale parameter $a_{\\mathrm{mag}}$ rises by factors of $12$--$33$ across the same $\\mathcal{M}$ range, while magnetic fields and currents preferentially lie tangent to density isosurfaces ($\\mu\\approx 0$). Isotropic predictions built from component fits reproduce the mode and bulk of the magnitude PDF for $\\mathcal{M}_{A0}\\ge 2$, but overestimate $\\mathrm{Var}(|\\nabla\\rho|)$ by roughly a factor of $2$ at $\\mathcal{M}=4,10$. For $\\ell_{\\mathrm{cor}}/L=0.05$ and $G_{N,\\mathrm{crit}}=10^4\\,\\mathrm{cm}^{-3}$, the maximum exceedance probability increases from $5.6\\times 10^{-12}$ ($\\mathcal{M}=2$ WIM) to $6.8\\times 10^{-9}$ ($\\mathcal{M}=10$ CNM).",
+        "reading_entry": "Introduction",
+        "problem": "Characterizing the statistical distribution and moments (especially the second moment needed to parameterize light-ray random walks through varying refractive indices) of mass-density gradients $\\nabla\\rho$ in compressible MHD turbulence for interstellar extreme scattering events and laboratory plasma diagnostics.",
+        "method": "A three-parameter Fokker--Planck model ($a, m, \\sigma_s$) is derived from the stochastic evolution of $\\partial_i s$ ($s=\\ln(\\rho/\\rho_0)$) with linear drift and quadratic diffusion, yielding conditional Pearson VII component PDFs $p(\\partial_i s\\mid s)\\propto [1+(\\partial_i s)^2/a_i^2(s)]^{-m_i(s)}$ marginalized over a Gaussian $p_s(s)$, tested against 32 driven isothermal ideal MHD ILES runs ($576^3$ grid, $0.5\\le\\mathcal{M}\\le 10$, $0.1\\le\\mathcal{M}_{A0}\\le 10$) with posterior fitting in $(a_i,m_i,\\sigma_{s,i})$.",
+        "assumptions": [
+          "Gaussian log-density distribution $p_s(s)$ and $s$-independent parameters $(a,m)$ when marginalizing to obtain component/magnitude PDFs and moments"
+        ],
+        "limits": [],
+        "citation_leads": [
+          "A Fokker--Planck model for density-gradient NoCaseChangePDFs: “physically we need to have a second moment to parameterize a light ray's random walk”",
+          "A Fokker--Planck model for density-gradient NoCaseChangePDFs: “Hence, an increase in gradient variance need not reflect a change in any single parameter alone.”",
+          "Results: “magnetic fields and currents preferentially lie on density isosurfaces.”",
+          "Implications for interstellar gradients and laboratory diagnostics: “the maximum exceedance probability increases from $5.6\\times10^{-12}$ for the $\\mathcal{M}=2$ WIM”",
+          "Summary and Conclusions: “increases by approximately four orders of magnitude between $\\mathcal{M}=0.5$ and $10$.”",
+          "Introduction: “Roles of the component-PDF parameters, assumed independent of $s$.”"
+        ],
+        "research_progress": "Demonstrates that a three-parameter Pearson VII--Gaussian mixture captures component density-gradient PDFs across $0.5\\le\\mathcal{M}\\le 10$ and $0.1\\le\\mathcal{M}_{A0}\\le 10$, maps component fits to magnitude PDFs without independent magnitude fitting, and quantifies how $\\mathrm{Var}(|\\nabla\\rho|)$ spans $\\sim 4$ orders of magnitude while showing that gradient variance increases need not stem from a single parameter alone.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.04732/atlas_raw_pdf_gradrho_magnitude.png",
+            "caption": "Figure 6: Panels show PDFs of $y\\equiv\\ln(L|\\grad\\rho|/\\rho_0)$ for the 20-simulation subset, with $L=1$. Columns run from lower to higher nominal $\\mathcal{M}$, and rows run from lower to higher nominal $\\mathcal{M}_{A0}$. Black curves show the pointwise temporal median of 51 snapshot PDFs, and dark-grey bands span their 16 th –84 th percentiles. Blue dotted curves show the radial prediction, which is not fitted to these data. Light-grey bands span the 16 th –84 th propagated percentiles and include within-fit posterior uncertainty and directional-resampling spread. Annotations report $(a_{3}L,m_{3},\\sigma_{s})$. The model works very well across all of the $\\mathcal{M}$ and $\\mathcal{M}_{A0}$, with the largest deviation shown in the high-magnetization, low- $|\\gradient\\rho|$ tails.",
+            "label": "Fig. 6",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Compares the measured PDFs of the normalized density-gradient magnitude $y \\equiv \\ln(L|\\nabla\\rho|/\\rho_0)$ from driven MHD turbulence simulations against the analytical radial prediction of the isotropic joint Fokker--Planck model across $0.5 \\leq \\mathcal{M} \\leq 10$ and $0.1 \\leq \\mathcal{M}_{A0} \\leq 10$, without independent fitting to the magnitude data.",
+            "is_schematic": false
+          },
+          {
+            "url": "/arxiv-figures/2612.04732/atlas_pdf_cos_B_and_J_gradrho.png",
+            "caption": "Figure 3: The alignment of the Lorentz force with the density gradients. Blue and red curves show the volume-weighted PDFs of $\\mu_{B}$ and $\\mu_{J}$ ( Equation 55 ), respectively, for the 20-simulation subset. Columns run from lower to higher nominal $\\mathcal{M}$, and rows run from lower to higher nominal $\\mathcal{M}_{A0}$. The dotted line at $\\mu=0$ marks perpendicularity, while isotropic orientations give $p(\\mu)=1/2$. Both PDFs peak near zero, showing that magnetic fields and currents preferentially lie within density isosurfaces, suggesting that the mean population of $\\gradient\\rho$ structures exists in force balance, $\\gradient\\rho\\propto\\bm{J}\\times\\bm{B}$.",
+            "label": "Fig. 3",
+            "category": "theoretical",
+            "category_badge": "Physical Evolution",
+            "physical_core": "Volume-weighted PDFs of the alignment cosines $\\mu_B$ and $\\mu_J$ across $\\mathcal{M}$ and $\\mathcal{M}_{A0}$ peak near $\\mu = 0$ relative to the isotropic expectation $p(\\mu) = 1/2$, showing that magnetic fields and electric currents preferentially lie tangent to density isosurfaces in force balance, $\\nabla\\rho \\propto \\bm{J} \\times \\bm{B}$.",
+            "is_schematic": true
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.04749",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "f5a41e7464d749f86c120c3269850af01216540c22c5c4eba9f13c4032316dcb",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "must_read",
+      "own_direction": false,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.04749v1",
+        "inspected_sections": [
+          "Introduction",
+          "The QCD-magnetar engine",
+          "A strong field made long after the supernova",
+          "Structure, field and energy",
+          "Spin evolution and birth rate",
+          "Magnetic bubbles and their emergence",
+          "The surface of the core: the hadron--quark interface",
+          "Avalanches and groups",
+          "The rise through the envelope",
+          "The polar cap and the polar valve",
+          "Radio emission from bubble groups",
+          "The frequency",
+          "The energy",
+          "The beam",
+          "The largest burst",
+          "The duration",
+          "Who sees the burst",
+          "Comparison with observations",
+          "An energy ceiling, not a luminosity ceiling",
+          "The CHIME/FRB population",
+          "The two beam models",
+          "The most active repeaters",
+          "Activity windows",
+          "Discussion",
+          "Requirements on the source",
+          "X-rays and the Galactic magnetars",
+          "Further theoretical work",
+          "Predictions",
+          "Conclusions",
+          "The QCD magnetar: structure, formation and spin",
+          "Structure and magnetic field",
+          "Formation and delay",
+          "The crust and the polar valve",
+          "Why the bubbles go to the pole",
+          "Spin, inclination and precession",
+          "The parameters of the model",
+          "Magnetic bubbles and the emission of a burst",
+          "Timescales",
+          "The interface and its three energies",
+          "The rise to the surface",
+          "The polar cap",
+          "What a survey can detect",
+          "Brightness temperature and the escape of the radio waves",
+          "Rotation and the visibility of the cap",
+          "The duration of a burst",
+          "Polarization and the position angle",
+          "Population synthesis and comparisons with the surveys",
+          "The population",
+          "Groups",
+          "Bubble sizes and the observing band",
+          "From emitting groups to detected bursts",
+          "The largest burst energies",
+          "What sets the share of repeaters",
+          "Stars seen on every turn and the hyperactive repeaters",
+          "The periodic repeaters: a cycle of the interface",
+          "Polarization",
+          "The array beam",
+          "Why the bubbles would form an array",
+          "The population with an array beam",
+          "What the array costs, and what comes next",
+          "Energy budget, X-rays, predictions and open questions",
+          "The energy budget of the hyperactive repeaters",
+          "X-rays, SGR~1935+2154 and the Galactic magnetars",
+          "Testable predictions",
+          "Survey samples: CHIME/FRB, ASKAP, FAST and LOFAR",
+          "Single active repeaters: FAST and other sensitive telescopes",
+          "Several bands and wideband receivers",
+          "X-rays and the surroundings of the sources",
+          "Open questions"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.04749v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "14a894f52870227a37614880856738d643302c74e3eb2896c5c28a239bde9aa9"
+          }
+        ],
+        "source_sections": [
+          "Introduction",
+          "The QCD-magnetar engine",
+          "A strong field made long after the supernova",
+          "Structure, field and energy",
+          "Spin evolution and birth rate",
+          "Magnetic bubbles and their emergence",
+          "The surface of the core: the hadron--quark interface",
+          "Avalanches and groups",
+          "The rise through the envelope",
+          "The polar cap and the polar valve",
+          "Radio emission from bubble groups",
+          "The frequency",
+          "The energy",
+          "The beam",
+          "The largest burst",
+          "The duration",
+          "Who sees the burst",
+          "Comparison with observations",
+          "An energy ceiling, not a luminosity ceiling",
+          "The CHIME/FRB population",
+          "The two beam models",
+          "The most active repeaters",
+          "Activity windows",
+          "Discussion",
+          "Requirements on the source",
+          "X-rays and the Galactic magnetars",
+          "Further theoretical work",
+          "Predictions",
+          "Conclusions",
+          "The QCD magnetar: structure, formation and spin",
+          "Structure and magnetic field",
+          "Formation and delay",
+          "The crust and the polar valve",
+          "Why the bubbles go to the pole",
+          "Spin, inclination and precession",
+          "The parameters of the model",
+          "Magnetic bubbles and the emission of a burst",
+          "Timescales",
+          "The interface and its three energies",
+          "The rise to the surface",
+          "The polar cap",
+          "What a survey can detect",
+          "Brightness temperature and the escape of the radio waves",
+          "Rotation and the visibility of the cap",
+          "The duration of a burst",
+          "Polarization and the position angle",
+          "Population synthesis and comparisons with the surveys",
+          "The population",
+          "Groups",
+          "Bubble sizes and the observing band",
+          "From emitting groups to detected bursts",
+          "The largest burst energies",
+          "What sets the share of repeaters",
+          "Stars seen on every turn and the hyperactive repeaters",
+          "The periodic repeaters: a cycle of the interface",
+          "Polarization",
+          "The array beam",
+          "Why the bubbles would form an array",
+          "The population with an array beam",
+          "What the array costs, and what comes next",
+          "Energy budget, X-rays, predictions and open questions",
+          "The energy budget of the hyperactive repeaters",
+          "X-rays, SGR~1935+2154 and the Galactic magnetars",
+          "Testable predictions",
+          "Survey samples: CHIME/FRB, ASKAP, FAST and LOFAR",
+          "Single active repeaters: FAST and other sensitive telescopes",
+          "Several bands and wideband receivers",
+          "X-rays and the surroundings of the sources",
+          "Open questions"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": true,
+          "method": true,
+          "results": false,
+          "limitations": true,
+          "appendices": "not_applicable"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:07:34.081Z",
+        "reason": "This paper directly addresses FRB central engines and radiation/population physics by developing a quantitative QCD-magnetar (ferromagnetic quark-core hybrid star) model and confronting its 5-parameter population synthesis with CHIME/FRB Catalog 2 and FAST observations, supported by full-body derivations and explicit falsifiable predictions.",
+        "result": "The model explains FRB energies, durations, lack of spin periodicity in hyperactive repeaters, and off-star-forming-region offsets using a $2\\,M_\\odot$, $R_{\\rm HS}=12\\,\\mathrm{km}$ hybrid star with a $R_{\\rm c}=2\\,\\mathrm{km}$ ferromagnetic quark core ($B_{\\rm c}\\sim 10^{17}\\,\\mathrm{G}$, $E_{\\rm c}\\simeq 1.3\\times 10^{49}\\,\\mathrm{erg}$) formed after a spin-down delay $t_{\\rm conv}\\sim 10^6\\,\\mathrm{yr}\\,(P_{\\rm NS}/0.3\\,\\mathrm{s})^2(10^{12}\\,\\mathrm{G}/B_{\\rm NS})^2$. Surface dipole field $B_{\\rm HS}=B_{\\rm c}(R_{\\rm c}/R_{\\rm HS})^3\\simeq 4.6\\times 10^{14}\\,\\mathrm{G}$ drives spin-down over $t_{\\rm FRB}=300\\,\\mathrm{yr}$ ($P=0.43$–$2.1\\,\\mathrm{s}$, $P\\dot{P}\\simeq 2.3\\times 10^{-10}\\,\\mathrm{s}\\,(B_{\\rm HS}/4.6\\times 10^{14}\\,\\mathrm{G})^2$). Centimetre-scale magnetic bubbles ($\\ell_{\\rm int}\\simeq 1\\,\\mathrm{cm}$, surface radius $R_{\\rm b,HS}\\simeq 14.7$–$15\\,\\mathrm{cm}$) shed at the hadron--quark interface oscillate at $\\nu_{\\rm b}=\\frac{\\chi c}{2\\pi R_{\\rm b,HS}}\\simeq 0.9\\,\\mathrm{GHz}\\,(\\chi/2.74)(R_{\\rm b,HS}/15\\,\\mathrm{cm})^{-1}$. Confronted with CHIME/FRB Catalog 2 (3357 sources, 3843 bursts), the observed ceiling $10^{41.7}$–$10^{41.9}\\,\\mathrm{erg}$ scales with pulse width as $w_{\\rm cat}^{0.08\\pm 0.12}$ (confirming an energy ceiling rather than a luminosity ceiling, matching the fixed-beam prediction $E_{\\max}=4.5\\times 10^{41}\\,\\mathrm{erg}$ and $E_{\\max}\\nu\\simeq 4\\times 10^{50}\\,\\mathrm{erg\\,Hz}$). The fixed-beam population yields $10.0\\%$ repeaters (vs $2.3\\%$ observed) and median width $0.53\\,\\mathrm{ms}$ (vs $0.72\\,\\mathrm{ms}$, $D_{\\rm KS}=0.18$); switching to a phased-array beam ($E_{\\rm G,iso}=9.6\\eta_{\\rm rad}E_{\\rm b,HS}N_{\\rm G}^{3/2}$) lowers the repeater fraction to $5.6\\pm 0.7\\%$, reaches $10^{32}$–$10^{33}\\,\\mathrm{erg}$ faint bursts, and gives width scaling $E^{1/3}$ closer to FAST FRB 20240114A ($E^{0.19}$–$E^{0.25}$). Near-aligned rotators ($f_{\\rm rot}\\gtrsim 0.86$, fraction $\\sim 3.2\\times 10^{-6}$) hide spin periodicity in hyperactive repeaters, while polar-cap bursts carry $E_X/E_{\\rm radio}\\lesssim 10^{-3}$ (with FRB 200428 attributed to an older magnetar whose polar valve has permanently closed).",
+        "reading_entry": "The QCD-magnetar engine",
+        "problem": "Explaining how a single physical engine simultaneously accounts for the $\\sim 10^{42}\\,\\mathrm{erg}$ FRB energy ceiling, the absence of spin periodicity in hyperactive repeaters, the offset of some FRBs from star-forming regions, the CHIME/FRB Catalog 2 population distributions, and the $\\sim 10^5$ X-ray-to-radio contrast between Galactic magnetar FRB 200428 and extragalactic FRBs.",
+        "method": "Constructs an analytical and semi-analytical model of a $2\\,M_\\odot$ neutron star undergoing delayed core conversion to ferromagnetic quark matter, magnetic bubble shedding at a $\\sim 1\\,\\mathrm{cm}$ hadron--quark interface, magnetic-gradient transport to the magnetic poles ($F_{\\rm mag}/F_{\\rm buoy}\\simeq 3R_{\\rm c}c^2/(GM_{\\rm c})\\approx 130$–$400$), and coherent radio emission via either a fixed polar-cap beam or a phased-array beam ($4\\pi A/\\lambda^2\\simeq 9.6\\,N_{\\rm G}^{1/2}$). Performs 5-parameter Monte Carlo population synthesis (simulating $2.4\\times 10^8$ stars for fixed beam and $8\\times 10^7$ stars for array beam) with CHIME/FRB selection functions ($r_{\\rm det}=r_{\\rm G}\\frac{f_{\\rm pc}f_{\\rm rot}f_{F_{\\min}}f_{\\rm transit}}{1+z}$) and compares against CHIME/FRB Catalog 2 (using $D_{\\rm KS}$ tests) and FAST observations of FRB 20240114A, FRB 20201124A, and FRB 20220912A.",
+        "assumptions": [
+          "The $u/d$ two-flavour quark core of a $\\sim 2\\,M_\\odot$ hybrid star forms a single-domain ferromagnet with $B_{\\rm c}\\sim 10^{17}\\,\\mathrm{G}$ and a $\\sim 1\\,\\mathrm{cm}$ hadron--quark interface.",
+          "The active FRB lifetime $t_{\\rm FRB}=300\\,\\mathrm{yr}$ is calibrated to CHIME/FRB source counts rather than derived from first principles, and each burst is assigned an empirical bandwidth of $0.27\\nu$.",
+          "Coherent radio waves generated near the polar cap can escape along open magnetic field lines without being damped in the magnetosphere or stellar wind."
+        ],
+        "limits": [
+          "A single log-normal bubble-size distribution with $27\\%$ instantaneous bandwidth cannot reproduce wideband emission from individual repeaters.",
+          "The model does not include propagation scattering or multi-component sub-burst structure, and strong-wave escape through the stellar wind remains an open issue."
+        ],
+        "citation_leads": [
+          "Introduction: “when the core of a neutron star (NS) of about $2\\,M_\\odot$ converts to quark matter”",
+          "The QCD-magnetar engine: “In a QCD magnetar the energy is concentrated in a core a few kilometres in size”",
+          "Magnetic bubbles and their emergence: “In this picture the FRB phase ends when the valve closes for good, not when the core stops shedding bubbles.”",
+          "Radio emission from bubble groups: “Repeaters and sources recorded once (one-offs) are therefore not two kinds of star.”",
+          "Comparison with observations: “The array beam therefore brings the share of repeaters, the distances, the faintest bursts and the durations”",
+          "The largest burst: “The independence of the ceiling from the spin period and its decline as $1/\\nu$ are therefore properties of a group”",
+          "Magnetic bubbles and the emission of a burst: “The wind is an open issue for this model, as for any in which the burst is made near the star.”",
+          "Population synthesis and comparisons with the surveys: “The model does not predict the bandwidth. A bubble that rings for about four cycles has a band of this width.”",
+          "The CHIME/FRB population: “The catalog width is that of one component, from a fit that includes scattering”",
+          "Energy budget, X-rays, predictions and open questions: “Bursts from the polar cap carry X-rays of order $10^{-3}$ of their radio energy or less”"
+        ],
+        "research_progress": "Provides a unified, testable physical framework connecting FRB energy ceilings ($E_{\\max}\\nu\\simeq 4\\times 10^{50}\\,\\mathrm{erg\\,Hz}$), CHIME/FRB Catalog 2 population statistics, FAST repeater energetics and polarization-angle constraints, and Galactic magnetar X-ray bursts, while identifying specific observables ($P\\approx 0.4$–$2\\,\\mathrm{s}$, $P\\dot{P}\\simeq 2.3\\times 10^{-10}\\,\\mathrm{s}$, chromatic activity windows, and $E_X/E_{\\rm radio}\\lesssim 10^{-3}$) to falsify the model.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.04749/Figure7.png",
+            "caption": "Figure 7: The two beam models against the bursts of one source: equivalent width against isotropic-equivalent energy for the 11,553 bursts of FRB 20240114A recorded by FAST [ 137, grey;]. Circles: median in each half decade of energy. Squares: shortest 2%. Red: the array beam, from the full duration of a group (line) down to half of it, the range of an equivalent width. Blue dotted line: the fixed beam. Green: duration of the largest group that the polar cap can hold, for spin periods from 2.1 s (lower edge) to 0.43 s. Bursts to the left of the dash-dotted line are too faint at their peak for the catalog, and the dotted line marks its time resolution. The bubble size is set by the frequency at which FAST records the source; no parameter is adjusted. See Section V.3 and Appendix D.",
+            "label": "Fig. 7",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Compares the array beam and fixed beam models against 11,553 FAST bursts of FRB 20240114A in the equivalent width versus isotropic-equivalent energy plane, alongside the maximum group duration allowed by the polar cap for spin periods of 0.43-2.1 s, with bubble size fixed by the FAST observing frequency and no adjusted parameters.",
+            "is_schematic": false
+          },
+          {
+            "url": "/arxiv-figures/2612.04749/Figure14.png",
+            "caption": "Figure 14: As Fig. 4, for the run with the array beam ($8\\times 10^{7}$ stars, 1172 recorded bursts, all shown). The line is the largest burst energy of the fixed beam, kept for comparison: 0.26% of the model bursts and 0.25% of the catalog bursts lie beyond it. The one-off sources have a median excess dispersion measure of 549 pc cm -3 against 525 ($D_{\\rm KS}=0.07$). See Appendix D.2.",
+            "label": "Fig. 14",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Tests the array-beam population synthesis (1172 recorded bursts from 8e7 stars) against CHIME/FRB Catalog 2, showing that the model reproduces the burst energy ceiling (0.26% model vs. 0.25% catalog bursts beyond the fixed-beam maximum energy line) and matches the one-off source excess dispersion measure distribution (median 549 vs. 525 pc cm^-3, D_KS = 0.07).",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      },
+      "causal_anchor": {
+        "primary_axis": "central_object",
+        "anchored_stages": [
+          {
+            "stage_id": "stage:metzger-core-collapse-magnetar-birth",
+            "work_slug": "metzger-2017",
+            "relation": "challenges",
+            "reason": "Replaces prompt millisecond magnetar birth with delayed $10^6\\,\\mathrm{yr}$ quark-core conversion."
+          },
+          {
+            "stage_id": "stage:metzger-coherent-radio-burst-escape",
+            "work_slug": "metzger-2017",
+            "relation": "extends",
+            "reason": "Models coherent polar-cap bubble emission and tests escape against CHIME and FAST."
+          }
+        ],
+        "review_state": "unreviewed_machine_inference"
+      }
     },
     {
       "arxiv_id": "2612.04751",
@@ -1887,10 +2344,113 @@
     {
       "arxiv_id": "2612.04898",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "cd564b1f8241f75a1269f961cc6d914198bb269c6cd966f812b3a91db1cd5dad",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "must_read",
+      "own_direction": true,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.04898v1",
+        "inspected_sections": [
+          "Summary Paragraph",
+          "Introduction",
+          "Relativistic Electrons at the Jovian Bow Shock",
+          "From Planetary to Astrophysical Scales",
+          "Discussion",
+          "Conclusions",
+          "Methods",
+          "Tables"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.04898v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "54c8637d1d03e6b7c3f60e5d033b422c190a935f572a0e20448a0bee0990c21c"
+          }
+        ],
+        "source_sections": [
+          "Summary Paragraph",
+          "Introduction",
+          "Relativistic Electrons at the Jovian Bow Shock",
+          "From Planetary to Astrophysical Scales",
+          "Discussion",
+          "Conclusions",
+          "Methods",
+          "Tables"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": false,
+          "method": true,
+          "results": false,
+          "limitations": true,
+          "appendices": "not_applicable"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:07:14.108Z",
+        "reason": "The paper directly addresses cosmic-ray and shock particle acceleration mechanisms by providing the first in-situ Juno evidence of MeV electron acceleration in a Jovian foreshock transient and establishing a quantitative size-scaling law up to TeV energies in supernova remnants and protostellar jets.",
+        "result": "Juno observations on 2023-10-01 upstream of Jupiter's bow shock reveal a large-scale foreshock transient ($L = 2.86 \\times 10^5\\ \\mathrm{km}$, $\\Delta t \\approx 900\\ \\mathrm{s}$, $v_{\\mathrm{eff}} \\approx 318\\ \\mathrm{km/s}$) accelerating electrons to relativistic energies ($\\geq 1\\ \\mathrm{MeV}$), with peak electron energy an order of magnitude higher than at the main bow shock crossing and $> 10\\ \\mathrm{keV}$ flux exceeding the $3\\sigma$ solar-wind background. Extrapolating the empirical power-law scaling $L = k \\cdot S^m$ (from Earth at $M_A \\sim 4$ and Jupiter at $M_A \\sim 20$) to astrophysical shocks yields acceleration region sizes $L \\sim 10^8\\text{–}10^{10}\\ \\mathrm{km}$ and maximum electron energies $E_{\\mathrm{max}} \\gtrapprox 10\\ \\mathrm{TeV}$ for SN 1987A and $E_{\\mathrm{max}} \\lesssim 100\\ \\mathrm{TeV}$ for SN 1006 (consistent with $\\gtrsim 10\\ \\mathrm{TeV}$ $\\gamma$-ray observations), indicating that non-relativistic collisionless foreshock transients can contribute to the cosmic-ray electron spectral cutoff.",
+        "reading_entry": "Relativistic Electrons at the Jovian Bow Shock",
+        "problem": "Diffusive shock acceleration (DSA) faces the injection problem and lacks direct observational constraints on how the acceleration region size $L$ scales with global system size $S$ (shock standoff distance) to set the maximum particle energy $E_{\\mathrm{max}}$ via the Hillas criterion, leaving the universality and upper energy limit of foreshock-transient electron acceleration across planetary and astrophysical shocks unclear.",
+        "method": "Single-spacecraft analysis of Juno JADE ($30\\ \\mathrm{eV/q}\\text{–}32\\ \\mathrm{keV/q}$ electrons, $10\\ \\mathrm{eV/q}\\text{–}46.5\\ \\mathrm{keV/q}$ ions), JEDI ($\\sim 100\\ \\mathrm{keV}\\text{–}1\\ \\mathrm{MeV}$), and MAG ($1\\ \\mathrm{s}$) data using minimum variance analysis (MVA, $v_{\\mathrm{eff}} = \\mathbf{v}_{\\mathrm{sw}} \\cdot \\mathbf{n}_{\\mathrm{MVA}}$) and background-subtracted power-law spectral fitting ($\\propto E^P$ with bootstrap $95\\%$ confidence intervals, compared against non-relativistic $P = -1.5$ and relativistic $P = -2.0$ DSA limits). Multi-planet observations are fitted in log-space via OLS as $L = k \\cdot S^m$ for typical ($L_{\\mathrm{typ}}$) and extreme ($L_{\\mathrm{ext}}$) models, and combined with Bohm diffusion $D \\approx \\frac{1}{3} v r_{\\mathrm{g}}$ ($r_{\\mathrm{g}} = p/(qB)$) and $L \\approx D / V_{\\mathrm{sh}}$ to solve $E_{\\mathrm{total}}^2 - (3 q B L V_{\\mathrm{sh}}) E_{\\mathrm{total}} - (m c^2)^2 = 0$, giving $E_{\\mathrm{max, total}} = \\frac{1}{2}[A + \\sqrt{A^2 + 4(mc^2)^2}]$ ($A = 3 q B L V_{\\mathrm{sh}}$) and ultra-relativistic limit $E_{\\mathrm{max}} \\simeq 3 q B V_{\\mathrm{sh}} L$, propagated with $V_{\\mathrm{sh}}$, $B$, and the $95\\%$ upper prediction bound of $L_{\\mathrm{ext}}$ to HH 211, SN 1987A, and SN 1006.",
+        "assumptions": [],
+        "limits": [
+          "Upstream magnetic field values $B$ used in the model may be elevated by foreshock/precursor compression, whereas internal acceleration cores exhibit depressed $|B|$."
+        ],
+        "citation_leads": [
+          "Conclusions: “direct evidence of relativistic electrons upstream of Jupiter's bow shock, associated with a foreshock transient.”",
+          "From Planetary to Astrophysical Scales: “intrinsically linked to the global system size, scaling with the shock's standoff distance ($S$).”",
+          "Methods: “Solving this equation for the positive energy root provides the exact solution for the maximum total energy”",
+          "Methods: “upstream magnetic field values used in this study may be elevated by compression effects”",
+          "Methods: “the acceleration regions themselves are characterized by local magnetic depressions.”"
+        ],
+        "research_progress": "Establishes the first direct in-situ link between a Jovian foreshock transient ($L = 2.86 \\times 10^5\\ \\mathrm{km}$) and relativistic electron acceleration ($\\geq 1\\ \\mathrm{MeV}$), and formulates a unified Hillas/Bohm scaling framework ($L = k \\cdot S^m$, $E_{\\mathrm{max}} \\simeq 3 q B V_{\\mathrm{sh}} L$) bridging planetary bow shocks ($M_A \\sim 4\\text{–}20$) to multi-TeV astrophysical shocks ($E_{\\mathrm{max}} \\gtrapprox 10\\text{–}100\\ \\mathrm{TeV}$).",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.04898/fig_extended_2.png",
+            "caption": "Extended Data Fig. 2: Schematic representation of efficient particle acceleration within a foreshock transient. The illustration depicts the formation of a large-scale foreshock transient driven by a magnetic field discontinuity interacting with the planetary foreshock. The transient creates an extended region of turbulent interaction upstream of the main planetary bow shock. Note that for illustrative purposes, the transient scale length ($L$) is depicted as comparable to the global system scale ($S$), although as indicated by our analysis (See Figure 3 ) for giant planetary magnetospheres (e.g., Jupiter), $S\\gg L$. The inset displays a hypothetical spatial cut of observations transitioning from the unperturbed solar wind, through the foreshock and the transient structure, and finally crossing the planetary bow shock. Inset includes idealized observational profiles illustrate the evolution of the magnetic field ($|B|$) and energetic particle flux ($(F)$). The transient is characterized by a magnetic structure with a compressive edge and a depressed core, coincident with a localized burst of energetic particles. This peak flux in the upstream transient exceeds the intensities observed at the subsequent main bow shock crossing, illustrating the efficiency of the presented acceleration mechanism. Illustration by Ben C. Smith, Johns Hopkins Applied Physics Laboratory.",
+            "label": "Fig. 1",
+            "category": "theoretical",
+            "category_badge": "Physical Model Schematic",
+            "physical_core": "Schematic of particle acceleration in a large-scale foreshock transient formed by a magnetic field discontinuity interacting with a planetary foreshock upstream of the main bow shock. It contrasts the transient scale length ($L$) and global system scale ($S$, where $S \\gg L$ for giant planetary magnetospheres like Jupiter) and shows idealized spatial profiles of magnetic field magnitude ($|B|$) and energetic particle flux ($F$): a magnetic structure with a compressive edge and depressed core coincides with a localized energetic particle burst whose peak flux exceeds that at the subsequent main bow shock crossing.",
+            "is_schematic": true
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      },
+      "causal_anchor": {
+        "primary_axis": "energy_transfer",
+        "anchored_stages": [
+          {
+            "stage_id": "stage:chen-takata-binaries-electron-acceleration",
+            "work_slug": "chen-takata-binaries-2022",
+            "relation": "extends",
+            "reason": "Establishes $L \\propto S^m$ scaling for multi-TeV shock electron acceleration."
+          },
+          {
+            "stage_id": "stage:dubus-particle-acceleration",
+            "work_slug": "dubus-2013",
+            "relation": "extends",
+            "reason": "Demonstrates foreshock-transient DSA scaling from planetary to TeV shocks."
+          }
+        ],
+        "review_state": "unreviewed_machine_inference"
+      }
     },
     {
       "arxiv_id": "2612.04899",
@@ -2045,18 +2605,227 @@
     {
       "arxiv_id": "2612.05006",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "434a66480c318aca8f1ba9061b1b64f2f50f78a7840c57307da4aae3ba1adb4f",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.05006v1",
+        "inspected_sections": [
+          "Introduction",
+          "Observation and data reduction",
+          "Analysis and results",
+          "Conclusion",
+          "XAS Model",
+          "CXB, NXB, and Barycentric correction",
+          "Baseline Fit with Fixed Velocities",
+          "Revealing Velocity Structures in XASs",
+          "Simultaneous Fit with the XAS and Additional Diffuse Plasma Models",
+          "Discussion",
+          "Contribution of XASs to the GCXE",
+          "Physical properties of the additional diffuse plasma",
+          "Origin of the recombining plasma",
+          "Funding"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05006v1",
+            "locator": "Introduction; Observation and data reduction; Analysis and results; Conclusion; XAS Model; CXB, NXB, and Barycentric correction; Baseline Fit with Fixed Velocities; Revealing Velocity Structures in XASs; Simultaneous Fit with the XAS and Additional Diffuse Plasma Models; Discussion; Contribution of XASs to the GCXE; Physical properties of the additional diffuse plasma; Origin of the recombining plasma; Funding",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "e3b238bfdaede8fcd64d7016bc38b2628cbb595791526dcda59fd90b7248b081"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:08:32.025Z",
+        "reason": "This paper decomposes the Galactic Center X-ray Emission (GCXE) into unresolved X-ray active stars (mCVs, non-mCVs, ABs) and a diffuse recombining plasma using XRISM spectroscopy, which lies outside high-energy transients and the group's core research directions.",
+        "result": "Simultaneous Resolve and Xtend $2\\text{--}10~\\mathrm{keV}$ fitting yields $C/\\mathrm{d.o.f.} = 748.09/706$ when adding a diffuse recombining plasma (RP) to the velocity-structured XAS model ($\\Delta C = 23.46$ over XAS alone and $\\Delta C = 5.99$ over XAS+CIE). The XAS total absorbed surface brightness is $2.36^{+0.16}_{-0.14} \\times 10^{-13}~\\mathrm{erg~s^{-1}~cm^{-2}~arcmin^{-2}}$ (non-mCVs $\\sim 45\\%$, mCVs $\\sim 34\\%$, ABs $\\sim 11\\%$), while the RP has $kT_{\\mathrm{e}} = 1.7^{+0.4}_{-0.2}~\\mathrm{keV}$, $kT_{\\mathrm{init}} > 5~\\mathrm{keV}$, $Z > 1.5~Z_{\\odot}$, $\\tau = n_{\\mathrm{e}}t = 9^{+2}_{-5} \\times 10^{11}~\\mathrm{s~cm^{-3}}$, and $\\sigma_{\\mathrm{pl}} < 140~\\mathrm{km~s^{-1}}$.",
+        "reading_entry": "Conclusion",
+        "problem": "Whether the Galactic Center X-ray Emission ($|l| \\lesssim 1.0^\\circ$, $|b| \\lesssim 0.5^\\circ$, luminosity $\\sim 10^{37}~\\mathrm{erg~s^{-1}}$) arises purely from unresolved X-ray active stars or also contains a diffuse hot plasma component, which was previously degenerate at CCD energy resolution.",
+        "method": "Joint $2\\text{--}10~\\mathrm{keV}$ XSPEC $C$-statistic spectral fitting of $111.8~\\mathrm{ks}$ XRISM Resolve ($\\mathrm{FWHM} \\sim 4.5~\\mathrm{eV}$ at $6~\\mathrm{keV}$) and Xtend ($\\mathrm{FWHM} \\sim 170~\\mathrm{eV}$) observations $9.6'$ west of Sgr A$^{\\star}$, modeling mCVs, non-mCVs, and ABs with Doppler shifts/broadening and comparing additional CIE and RP diffuse plasma models.",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Introduction: “high-resolution X-ray spectroscopy can robustly distinguish point-source and diffuse contributions to the GCXE”",
+          "Analysis and results: “we additionally incorporated the velocity structure into the spectral model based on previous studies”",
+          "Analysis and results: “a CIE plasma component is insufficient to account for the residuals remaining from the fitting with the XAS model alone”",
+          "Analysis and results: “we applied the additional diffuse plasma model assuming the RP to the Resolve and Xtend spectra simultaneously”",
+          "Conclusion: “The RP model best represented the narrow residuals and provided a statistically significant improvement”"
+        ],
+        "research_progress": "High-resolution XRISM spectroscopy breaks the Fe line degeneracy in GCXE, constraining XAS velocity structures ($v_{\\mathrm{XAS}} = \\sigma_{\\mathrm{XAS}} > 400~\\mathrm{km~s^{-1}}$ for mCVs; $\\sigma_{\\mathrm{XAS}} = 280^{+40}_{-30}~\\mathrm{km~s^{-1}}$ for non-mCVs) and revealing a narrow diffuse recombining plasma component that CIE models fail to reproduce.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05006/specfit_gc3_joint_32_rsl_260828.png",
+            "caption": "Figure 5: Results of the joint fitting with XAS plus cold matter (CM) and recombining plasma (RP) models. Both show the best-fit models to the Resolve spectrum. The energy ranges of the left and right panels are 2 – 10 keV and 6.45 – 7.05 keV, respectively. The notations are the same as in figures 3, and the magenta line shows the component of the RP model. Alt text: Two line graphs showing the joint-fitting results using XAS, cold matter, and recombining plasma models.",
+            "label": "Fig. 5",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "XRISM Resolve spectral decomposition in the 2–10 keV band and 6.45–7.05 keV iron-line complex using the X-ray active star (XAS) model combined with cold matter (CM) and a recombining plasma (RP) component, isolating the RP contribution (~10% of the 2–10 keV surface brightness, electron temperature ~1.7 keV, ionizing temperature >5 keV, abundance >1.5 solar) alongside non-mCVs (~45%), mCVs (~34%), and ABs (~11%).",
+            "is_schematic": false
+          },
+          {
+            "url": "/arxiv-figures/2612.05006/specfit_gc3_joint_25-2_rsl_260612.png",
+            "caption": "Figure 3: Resolve spectrum (in crosses) of GCXE with the joint fitting applying the XAS model, taking into account the velocity structure (upper main panel) and fitting residuals (lower subpanel). Both show the same result in the energy band 2 – 10 keV (left panel) and the highly-ionized iron band (right panel). The black line shows the best-fitting. The green, orange, red, violet, and gray lines display the model components of mCVs, non-mCVs, ABs, CXB, and NXB models. Alt text: Two line graphs showing the best-fitting results from the XAS model including velocity structure.",
+            "label": "Fig. 3",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Joint spectral fit and residuals of the XRISM Resolve spectrum (2–10 keV and highly-ionized iron band) using the XAS model with velocity structure, separating mCVs (Doppler shift and broadening >400 km s^-1), non-mCVs (Doppler broadening ~300 km s^-1), and ABs while revealing the remaining residuals in the narrow Fe-Heα complex.",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05053",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "911db16360c1053dbc82ed711ff10335aa64ac55b91997201c01e5c00a8e3f92",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "must_read",
+      "own_direction": false,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.05053v1",
+        "inspected_sections": [
+          "Introduction",
+          "Simulation set-up",
+          "Light curves and noise models",
+          "Period search and test statistic",
+          "Null procedures",
+          "Results",
+          "False-alarm rates",
+          "Detection power",
+          "Stability",
+          "Application to Fermi-LAT light curves",
+          "Data and extensions to the method",
+          "False alarms of the full pipeline",
+          "Out-of-sample test of a published period",
+          "PG 1553+113",
+          "PKS 0521$-$36",
+          "A sample of LAT blazars",
+          "Discussion",
+          "Conclusions",
+          "Data and code availability",
+          "Code checks",
+          "False alarms with lognormal fluxes",
+          "Stability of the false-alarm rates",
+          "Detection rates",
+          "Chance passes of a predicted-maximum check",
+          "Calibration diagnostics"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05053v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "a6c0fd2bc1cc245bd37e35c55b6449c8d3dadcf6426bbf351e3163ff85b39f6b"
+          }
+        ],
+        "source_sections": [
+          "Introduction",
+          "Simulation set-up",
+          "Light curves and noise models",
+          "Period search and test statistic",
+          "Null procedures",
+          "Results",
+          "False-alarm rates",
+          "Detection power",
+          "Stability",
+          "Application to Fermi-LAT light curves",
+          "Data and extensions to the method",
+          "False alarms of the full pipeline",
+          "Out-of-sample test of a published period",
+          "PG 1553+113",
+          "PKS 0521$-$36",
+          "A sample of LAT blazars",
+          "Discussion",
+          "Conclusions",
+          "Data and code availability",
+          "Code checks",
+          "False alarms with lognormal fluxes",
+          "Stability of the false-alarm rates",
+          "Detection rates",
+          "Chance passes of a predicted-maximum check",
+          "Calibration diagnostics"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": true,
+          "method": true,
+          "results": true,
+          "limitations": true,
+          "appendices": "not_applicable"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:11:04.961Z",
+        "reason": "This paper directly addresses high-energy observations of relativistic-jet AGN (blazars) with Fermi-LAT and demonstrates that red-noise spectral model misspecification dominates the claimed statistical significance of gamma-ray QPOs, providing a calibrated methodology that overturns or weakens existing detections.",
+        "result": "When the true power spectral density (PSD) bends from slope $0$ to $2$ at $1\\text{--}3\\,\\mathrm{yr}$ (or $0.3 \\to 2.2$ at $1.7\\,\\mathrm{yr}$), fitting a single power-law null (PL-fit) inflates the $3\\sigma$ ($p < 0.0027$) false-alarm rate to $16.48\\%\\text{--}27.47\\%$ (and $50.8\\%\\text{--}90.3\\%$ for $7\\,\\mathrm{d}$ bins), whereas likelihood-weighted calibrated broken power-law averaging (BPL-avg) keeps it at $0.02\\%\\text{--}0.50\\%$. Across 65 Fermi-LAT blazars ($0.1\\text{--}100\\,\\mathrm{GeV}$, $30\\,\\mathrm{d}$ bins), PL-fit finds $12/2$ periods at $2\\sigma/3\\sigma$ versus $1/1$ under BPL-avg (consistent with $2.2\\text{--}5.8$ chance detections at $2\\sigma$), while 9 sources prefer a bent spectrum at $\\Delta\\ln L > 4.1$ ($1\\%$ level, vs. $0.65$ expected). For PG 1553+113 ($2.12\\,\\mathrm{yr}$ candidate), calibrated BPL-avg significance is $2.4\\text{--}3.0\\sigma$ (fixed index) and $1.7\\text{--}2.1\\sigma$ (free index), with out-of-sample Pearson $r = 0.32\\text{--}0.35$ ($2.1\\text{--}2.3\\sigma$ one-sided), not constituting a detection; PKS 0521$-$36 shows no confirmed period (max $1.6\\sigma$ one-sided).",
+        "reading_entry": "Application to Fermi-LAT light curves",
+        "problem": "Statistical significance tests for year-scale gamma-ray quasi-periodic oscillations (QPOs) in Fermi-LAT blazar light curves typically fit a single power-law red-noise null model to the same light curve being searched, without systematically quantifying false-alarm inflation when the underlying PSD has a spectral bend or non-Gaussian flux distribution.",
+        "method": "Construct 18-year (235 bins of $28\\,\\mathrm{d}$) signal-free simulated light curves via the Timmer & König algorithm and E13 lognormal flux generator ($\\sigma_{\\ln F} = 0.5, 1.0$, $30\\%$ white noise) using 12 noise models including a broken power-law PSD $P(f) \\propto \\frac{f^{-a_{\\mathrm{low}}}}{1 + (f/f_{\\mathrm{b}})^{a_{\\mathrm{high}}-a_{\\mathrm{low}}}}$. Compute Lomb-Scargle periodograms over 166 trial periods ($0.5\\text{--}6\\,\\mathrm{yr}$) with test statistic $T = \\max_j (P_j / \\mu_j)$ and Whittle likelihood fits across 151 spectral shapes (31 PL, 120 BPL), comparing 9 null procedures (including BPL-avg via double parametric bootstrap), then apply the calibrated pipeline and out-of-sample phase-prediction Pearson $r$ tests to Fermi-LAT light curves (2008 Aug to 2026 Nov).",
+        "assumptions": [],
+        "limits": [
+          "For PKS 0521$-$36, out-of-sample test power is low ($P(\\le r)_{\\mathrm{real}} = 0.41\\text{--}0.61$ in $\\ln\\,\\mathrm{flux}$), so subsequent data neither confirm nor rule out the previously reported periods."
+        ],
+        "citation_leads": [
+          "Discussion: “The main result is that the significance of a gamma-ray QPO is set as much by the red-noise model as by the data.”",
+          "Results: “When the noise is a single power law of index 1 or 1.5, PL-reg and PL-fit are close to nominal (0.12 to 0.48 per cent).”",
+          "Application to Fermi-LAT light curves: “We fix the period at the published value, fit only the phase to bins that end before the last date”",
+          "Application to Fermi-LAT light curves: “With the peak excluded, the best fit is a power law of index 1.0 to 1.1 in three versions”",
+          "Calibration diagnostics: “The failure of the power-law nulls on bending noise holds in every run; their exact rates do not.”",
+          "Calibration diagnostics: “The amplitude fitted before the claim is an upper estimate, since red noise alone gives some amplitude”"
+        ],
+        "research_progress": "Demonstrates that red-noise spectral shape (bent vs. single power-law PSD) and flux distribution matching (lognormal vs. Gaussian, where mismatching raises index-2 BPL-avg false alarms from $0.20\\%\\text{--}0.38\\%$ to $1.80\\%\\text{--}4.10\\%$) govern gamma-ray QPO significance as strongly as the data, reducing the 65-blazar LAT QPO yield from 12 to 1 at $2\\sigma$ and providing calibrated public code.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05053/pg1553_fixed_flux_emp.png",
+            "caption": "Figure 3: PG 1553+113, fixed-index flux. Top: monthly LAT light curve. Bottom: Lomb–Scargle periodogram (black), with the mean power of the E13 null simulations (dotted) and the uncalibrated global $3\\sigma$ threshold (dashed) for the best power law (red) and the best overall shape (green).",
+            "label": "Fig. 3",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Monthly Fermi-LAT fixed-index flux light curve and Lomb-Scargle periodogram of PG 1553+113, comparing the observed periodogram power against the mean power and uncalibrated global 3-sigma thresholds from E13 null simulations for the best power-law null and the best overall red-noise spectral shape (under which the 2.12-yr period reaches 2.4 to 3.0 sigma for a bending null versus ~3 sigma for a post-hoc power-law null).",
+            "is_schematic": false
+          },
+          {
+            "url": "/arxiv-figures/2612.05053/pred_pg1553_fixed_flux_emp.png",
+            "caption": "Figure 4: PG 1553+113 out-of-sample test, fixed-index flux. Top: standardised light curve; blue, bins before 19 July 2015 used to fit the phase of the 2.18-yr cycle (black line); red, later bins used for the test. Bottom: distributions of the correlation $r$ under E13 nulls of the best power law, the best shape and the most cautious shape; vertical line, observed $r$. The shapes are fitted with this test’s own simulations and can differ from Table 3 between neighbouring grid cells.",
+            "label": "Fig. 4",
+            "category": "observational",
+            "category_badge": "Key Observational Evidence",
+            "physical_core": "Out-of-sample test of PG 1553+113 using the standardized fixed-index Fermi-LAT light curve: bins before 19 July 2015 fit the phase of the 2.18-yr cycle, which is tested against later bins (matching the subsequent 11 yr at 2.1 to 2.3 sigma one-sided), alongside the observed correlation r compared to E13 null distributions for the best power law, best shape, and most cautious shape.",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05093",
@@ -2161,10 +2930,159 @@
     {
       "arxiv_id": "2612.05249",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "18eda49c3254736626cd70742ebf22ccd50556633194ab98d10550ed4cd8352c",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "must_read",
+      "own_direction": true,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.05249v1",
+        "inspected_sections": [
+          "Introduction",
+          "Synchrotron Emission from a Radially Structured Corona",
+          "Coronal Geometry and Radial Profiles",
+          "Electron Energy Distribution",
+          "Synchrotron Emission and Radiative Transfer",
+          "Properties of the Coronal Synchrotron Spectra",
+          "Dependence on the Radial Structure",
+          "Dependence on the Coronal Geometry",
+          "SSA-superposition Model of the Coronal Synchrotron Spectrum",
+          "SSA-based Spectral Representation",
+          "Connection to Physical Coronal Parameters",
+          "Accuracy of the SSA-superposition Model",
+          "Application to IC~4329A",
+          "Target Source and Model Setup",
+          "Fitting Results",
+          "Comparison between the Full and SSA-superposition Models",
+          "Discussion",
+          "What the Millimeter Spectrum Measures",
+          "Where the Millimeter Emission Originates",
+          "Magnetization and Heating of the Corona",
+          "Systematic Uncertainties and the Role of the SSA-superposition Model",
+          "Limitations and Future Prospects",
+          "Conclusions",
+          "Electron Distributions and Synchrotron Coefficients",
+          "Electron Energy Distributions",
+          "Synchrotron Emissivity and Absorption",
+          "Power-law Coefficients for the SSA-superposition Model",
+          "Derivation of the Physical Coronal Parameters",
+          "Index $a$",
+          "Outer Radius and Field Normalization",
+          "MCMC Priors, Convergence Diagnostics, and Posterior Distributions",
+          "Priors",
+          "Convergence Diagnostics",
+          "Posterior Distributions"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05249v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "d12359b79c27574eaa363bfe8964fb81a854aea29b0289395bea1b43ec1cc152"
+          }
+        ],
+        "source_sections": [
+          "Introduction",
+          "Synchrotron Emission from a Radially Structured Corona",
+          "Coronal Geometry and Radial Profiles",
+          "Electron Energy Distribution",
+          "Synchrotron Emission and Radiative Transfer",
+          "Properties of the Coronal Synchrotron Spectra",
+          "Dependence on the Radial Structure",
+          "Dependence on the Coronal Geometry",
+          "SSA-superposition Model of the Coronal Synchrotron Spectrum",
+          "SSA-based Spectral Representation",
+          "Connection to Physical Coronal Parameters",
+          "Accuracy of the SSA-superposition Model",
+          "Application to IC~4329A",
+          "Target Source and Model Setup",
+          "Fitting Results",
+          "Comparison between the Full and SSA-superposition Models",
+          "Discussion",
+          "What the Millimeter Spectrum Measures",
+          "Where the Millimeter Emission Originates",
+          "Magnetization and Heating of the Corona",
+          "Systematic Uncertainties and the Role of the SSA-superposition Model",
+          "Limitations and Future Prospects",
+          "Conclusions",
+          "Electron Distributions and Synchrotron Coefficients",
+          "Electron Energy Distributions",
+          "Synchrotron Emissivity and Absorption",
+          "Power-law Coefficients for the SSA-superposition Model",
+          "Derivation of the Physical Coronal Parameters",
+          "Index $a$",
+          "Outer Radius and Field Normalization",
+          "MCMC Priors, Convergence Diagnostics, and Posterior Distributions",
+          "Priors",
+          "Convergence Diagnostics",
+          "Posterior Distributions"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": true,
+          "method": true,
+          "results": true,
+          "limitations": true,
+          "appendices": "not_applicable"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:11:31.675Z",
+        "reason": "This paper directly investigates astrophysical synchrotron radiation and radiative transfer in radially structured AGN coronae, providing full-body evidence, an analytical SSA-superposition model with ~10^3x speedup, and physical constraints on the coronal magnetic-field profile and energetics of IC 4329A.",
+        "result": "Fitting VLA, ATCA, and ALMA radio-to-mm spectra of IC 4329A yields comparable goodness of fit across cylindrical, sandwich, and spherical coronal geometries ($\\chi^2_{\\mathrm{red}} = 0.75\\text{--}0.77$ for 16 dof), with $p \\approx 3.6$, $B_0 = 55\\text{--}67~\\mathrm{G}$ at $r_{\\mathrm{in}} = 6\\,R_g$, outflow index $s = 0.70\\text{--}1.15$, and outer radius $r_{\\mathrm{out}} = 215\\text{--}258\\,R_g$ ($\\simeq 260\\,R_g$, an order of magnitude larger than the X-ray corona at $\\lesssim 20\\text{--}30\\,R_g$). In the cylindrical model, $\\nu_{\\mathrm{ssa}}(r)$ decreases from $\\simeq 420~\\mathrm{GHz}$ at $r_{\\mathrm{in}}$ to $\\simeq 100~\\mathrm{GHz}$ at $70\\,R_g$ and $\\simeq 46~\\mathrm{GHz}$ at $r_{\\mathrm{out}}$, while $\\tau_{\\mathrm{T}}$ drops from $0.68$ to $\\simeq 0.18$ such that $\\sim 60\\%$ ($90\\%$) of the Comptonized X-ray luminosity arises within $20\\,R_g$ ($70\\,R_g$). The corona is gas-pressure dominated throughout with plasma $\\beta_p \\simeq 5 \\times 10^2$ (for virial ions $k_B T_i \\simeq G M_{\\mathrm{BH}} m_p / (6r)$), and the disk-supplied magnetic power $\\sim 10^{40}~\\mathrm{erg~s^{-1}}$ is four orders of magnitude below the X-ray luminosity. The SSA-superposition model reproduces the full spectrum within $3.5\\%$, runs $\\sim 10^3$ times faster, and agrees with full-model IC 4329A posteriors within $0.5\\sigma$ on $B(r_{\\mathrm{out}})$ and $1.3\\sigma$ on other coronal parameters.",
+        "reading_entry": "SSA-superposition Model of the Coronal Synchrotron Spectrum",
+        "problem": "Uniform one-zone synchrotron self-absorption (SSA) models for radio-quiet AGN millimeter emission face two major tensions: IXPE X-ray polarization disfavors spherical coronae in favor of disk-extended geometries, and one-zone fits infer large sizes ($\\sim 10^2\\,R_g$) and weak magnetic fields ($\\sim 10\\text{--}30~\\mathrm{G}$, $\\beta_p \\gg 1$) discordant with the compact X-ray corona ($\\sim 10\\,R_g$) while requiring extreme variations in the non-thermal electron index $p = 2\\alpha + 1$ to explain observed mm slopes $\\alpha \\in [-0.05, 0.88]$.",
+        "method": "The authors construct a radially extended ($r_{\\mathrm{in}} = 6\\,R_g$ to $r_{\\mathrm{out}}$) hybrid thermal/non-thermal coronal synchrotron and radiative transfer model comparing cylindrical, sandwich ($H_{\\mathrm{san}}(r) = h_{\\mathrm{san}}\\,r$), and spherical geometries over an opaque accretion disk, normalized by X-ray $\\tau_{\\mathrm{T}}$ and non-thermal energy fraction $\\eta$. For cylindrical geometry, they derive a fast SSA-superposition integral $F_{\\nu,\\mathrm{ana}} = \\int_{\\nu_{\\mathrm{out}}}^{\\nu_{\\mathrm{cutoff}}} F_0(\\nu_{\\mathrm{ssa}}) \\nu^{5/2} [1 - \\exp\\{-(\\nu/\\nu_{\\mathrm{ssa}})^{-(p+4)/2}\\}]\\,d\\ln\\nu_{\\mathrm{ssa}}$ with $F_0(\\nu_{\\mathrm{ssa}}) = F_{\\mathrm{out}}(\\nu_{\\mathrm{ssa}}/\\nu_{\\mathrm{out}})^a$ and $a = -(2 + w_B/2)/q$. They fit IC 4329A with `emcee` (9 free parameters) using a composite corona, power-law jet $F_{\\mathrm{jet}}(\\nu) = A_{\\mathrm{jet}}(\\nu/100~\\mathrm{GHz})^{-\\alpha_{\\mathrm{jet}}}$, and beam-diluted star-formation component, parameterizing radial indices via $\\dot{M} \\propto r^s$ with $w_B = 5/4 - s/2$ and $w_n = 3/2 - s$.",
+        "assumptions": [
+          "In the SSA-superposition model, only non-thermal electrons are retained and the relativistic correction factor $\\xi(\\theta_e)$ is evaluated at the inner temperature $\\theta_{e,0}$ (exact for $w_T = 0$)."
+        ],
+        "limits": [
+          "MCMC posterior ranges for $w$ and $r_{\\mathrm{out}}$ are truncated at the prior bounds $w \\ge 0$ and $r_{\\mathrm{out}} \\le 400\\,R_g$, and in the SSA-superposition fit $B_0$ and $r_{\\mathrm{out}}$ inherit non-uniform implicit priors from $(w, f_{\\mathrm{out}}, \\nu_{\\mathrm{out}})$."
+        ],
+        "citation_leads": [
+          "Synchrotron Emission from a Radially Structured Corona: “The SSA peak of each range shifts systematically toward lower frequencies with increasing radius”",
+          "SSA-superposition Model of the Coronal Synchrotron Spectrum: “First, only the non-thermal electrons are retained, since they dominate the mm emission.”",
+          "Discussion: “In a uniform one-zone corona, the mm slope above the turnover is set by the non-thermal electron index $p$ alone”",
+          "Discussion: “the mm emission of IC~4329A arises from a region that is an order of magnitude larger than the X-ray corona.”",
+          "Conclusions: “The mm-emitting region is thus an order of magnitude larger than the X-ray corona.”",
+          "MCMC Priors, Convergence Diagnostics, and Posterior Distributions: “The ranges of $w$ and $r_{\\rm out}$ end at the prior bounds, $w\\ge0$ and $r_{\\rm out}\\le400\\,R_g$”"
+        ],
+        "research_progress": "Unifies the compact X-ray corona and extended mm synchrotron emission within a single radially stratified corona, showing that the mm-to-X-ray luminosity correlation reflects shared inner-boundary conditions rather than co-spatial emission. Establishes the flat-spectrum condition $a > -(p+4)/2$ with asymptotic spectral index $\\alpha = \\min[-(5/2 + a), (p - 1)/2]$ and provides an analytical SSA-superposition representation ($\\sim 10^3\\times$ faster, $<3.5\\%$ error) that enables MCMC inference of coronal radial structure.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05249/analytic_model_spectrum.png",
+            "caption": "Figure 5: Decomposition of the analytical spectrum (Equation 17 ) into the contributions of ten logarithmically spaced sub-ranges of $\\nu_{\\rm ssa}$ (colored dashed lines; the color bar gives $\\nu_{\\rm ssa}$), which sum to the total spectrum (black). The illustrative parameters are $a=-2.5$, $\\nu_{\\rm out}=50$ GHz, $p=3$, and $\\nu_{\\rm cutoff}=100$ THz, with $f_{\\rm out}=1$ mJy.",
+            "label": "Fig. 5",
+            "category": "theoretical",
+            "category_badge": "Physical Model Schematic",
+            "physical_core": "Decomposes the analytical synchrotron self-absorbed (SSA) superposition spectrum (Equation 17) into ten logarithmically spaced sub-ranges of $\\nu_{\\rm ssa}$ (with $a=-2.5$, $\\nu_{\\rm out}=50$ GHz, $p=3$, $\\nu_{\\rm cutoff}=100$ THz, and $f_{\\rm out}=1$ mJy), illustrating how local SSA components across $\\nu_{\\rm ssa}$ sum to form the total spectrum.",
+            "is_schematic": true
+          },
+          {
+            "url": "/arxiv-figures/2612.05249/corner_slab_IC4329A.png",
+            "caption": "Figure 10: Posterior distributions for the cylindrical geometry. The blue lines and points mark the posterior medians, the dashed lines the 16th and 84th percentiles, and the contours the $1\\sigma$, $2\\sigma$, and $3\\sigma$ credible regions. All nine parameters have unimodal posteriors; the corresponding values are listed in Table 3.",
+            "label": "Fig. 10",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Shows the unimodal posterior distributions for all nine parameters of the cylindrical geometry model, marking the posterior medians, 16th and 84th percentiles, and $1\\sigma$, $2\\sigma$, and $3\\sigma$ credible regions.",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05281",
@@ -2369,10 +3287,70 @@
     {
       "arxiv_id": "2612.05376",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "bb12a3f804d13826b5e8a54f56f26302783bd98f565d6ba1644417011db5bd76",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "worth_knowing",
+      "own_direction": false,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.05376v1",
+        "inspected_sections": [
+          "Introduction",
+          "Event generation with Sscalebox0.8HERPAxspace",
+          "Validation with Hscalebox0.8ERAxspace data",
+          "Application to Iscalebox0.8CECscalebox0.8UBExspace",
+          "Simulation at different perturbative accuracies",
+          "Simulation using different pdf sets",
+          "Hadronic final state composition",
+          "Summary and conclusions",
+          "Matching and merging with parton showers",
+          "Neutrino spectra and nuclear targets",
+          "Hadronisation models",
+          "Acknowledgements",
+          "Declaration of generative AI and AI-assisted technologies in the manuscript preparation process"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05376v1",
+            "locator": "Introduction; Event generation with Sscalebox0.8HERPAxspace; Validation with Hscalebox0.8ERAxspace data; Application to Iscalebox0.8CECscalebox0.8UBExspace; Simulation at different perturbative accuracies; Simulation using different pdf sets; Hadronic final state composition; Summary and conclusions; Matching and merging with parton showers; Neutrino spectra and nuclear targets; Hadronisation models; Acknowledgements; Declaration of generative AI and AI-assisted technologies in the manuscript preparation process",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "a3e63728cee2c08f131df1dd11b2cbd5650812e931d02e8d7bf9a765fff221d9"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:10:23.104Z",
+        "reason": "This work quantifies perturbative QCD, nuclear PDF, and hadronisation uncertainties for charm production in atmospheric neutrino DIS at IceCube ($100~\\mathrm{GeV} < E_\\nu < 50~\\mathrm{TeV}$), which is useful for neutrino telescope event reconstruction and background systematics, though it focuses on atmospheric interactions rather than astrophysical neutrino sources or transients.",
+        "result": "For IceCube atmospheric neutrinos ($100~\\mathrm{GeV} < E_\\nu < 50~\\mathrm{TeV}$, $\\cos\\theta_z = -0.1$, $E_\\mu > 100~\\mathrm{GeV}$, $Q^2 > 2~\\mathrm{GeV}^2$), $\\mathrm{MEPS@NLO}$ corrections over $\\mathrm{MC@NLO}$ exceed $10\\%$ at $x < 10^{-2}$ while overall spectral ratios remain flat within $\\sim 10\\%$, indicating perturbative accuracy is not the dominant limitation. In contrast, inclusive production rates for different charm hadron species differ by up to a factor of $2$ between the SHERPA cluster and PYTHIA Lund string hadronisation models (which also differ by $>2\\times$ at high hadronic energy fractions $E_{\\rm had}$), and a significant suppression (enhancement) of events at small inelasticity $y_{\\rm inel}$ is observed for neutrinos (anti-neutrinos), with notable PDF sensitivity in the charm channel.",
+        "reading_entry": "Application to Iscalebox0.8CECscalebox0.8UBExspace",
+        "problem": "Reliable interpretation of high-energy neutrino telescope data (e.g. IceCube, KM3NeT) requires accurate deep-inelastic scattering (DIS) hadronic final-state modeling, particularly for charged-current charm production (which probes strange and small-$x$ gluon PDFs and produces muons affecting dimuon, cascade/track, and $\\nu_\\tau$-like double-cascade topologies), yet heavy-quark mass effects and hadronisation uncertainties in this energy regime lacked systematic evaluation.",
+        "method": "The authors interface `NUFLUX` with `SHERPA` 3.0 in a $n_f = 3$ flavour scheme (massless $u, d, s$; massive $m_c = 1.42~\\mathrm{GeV}$; diagonal CKM matrix), computing NLO matrix elements via `AMEGIC`/`COMIX` and `OPENLOOPS` matched to `CSSHOWER` (`MC@NLO`) and merged up to two partons (`MEPS@NLO`) with $\\mu_R^2 = \\mu_F^2 = \\mu^2 = Q^2$ and DIS merging cut $Q_{\\rm cut} = \\bar{Q}_{\\rm cut}/\\sqrt{1 + \\bar{Q}_{\\rm cut}^2/Q^2}$ ($\\bar{Q}_{\\rm cut} = 5~\\mathrm{GeV}$). After validating against HERA NC DIS $D^0, D^\\pm, D^{*\\pm}$ data, they simulate water/ice targets comparing free-nucleon (`NNPDF30_nnlo_as_0118`) and nuclear (`nCTEQ15HQ_16_8`, `EPPS21nlo_CT18Anlo_O16`) PDFs alongside SHERPA cluster and PYTHIA 8.307 Lund string hadronisation.",
+        "assumptions": [
+          "Charm and bottom quarks are treated as massive in a 3-flavour scheme with massless $u, d, s$ quarks and a diagonal CKM matrix."
+        ],
+        "limits": [],
+        "citation_leads": [
+          "Event generation with Sscalebox0.8HERPAxspace: “We treat charm (and bottom) quarks as massive particles and evaluate all matrix elements in a 3-flavour scheme”",
+          "Application to Iscalebox0.8CECscalebox0.8UBExspace: “We observe a significant suppression (enhancement) of events at small $y_{\\rm inel}$ for neutrinos (anti-neutrinos).”",
+          "Summary and conclusions: “We find that the inclusive production rates for different charm hadron species can differ by factors of up to 2.”"
+        ],
+        "research_progress": "Demonstrates that non-perturbative hadronisation modeling (up to a factor of $2$ difference in charm hadron yields and $>2\\times$ at high $E_{\\rm had}$ fractions) and nuclear/strange PDF choices in the charm channel ($y_{\\rm inel}$ spectrum) dominate over NLO/multijet merging uncertainties ($\\lesssim 10\\%$ overall, $>10\\%$ at $x < 10^{-2}$) for atmospheric neutrino DIS in IceCube.",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05383",
@@ -2427,10 +3405,88 @@
     {
       "arxiv_id": "2612.05387",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "18684d5a0103b497d773078e6869ace2a160b3fad3693e0102180c5a5a3c29dc",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "worth_knowing",
+      "own_direction": false,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.05387v1",
+        "inspected_sections": [
+          "Introduction",
+          "Evolution of Radio Pulsars with High-Energy Emission",
+          "Analysis of Distributions",
+          "Conclusions",
+          "Position of Radio Pulsars with High-Energy Emission in the $dotP"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05387v1",
+            "locator": "Introduction; Evolution of Radio Pulsars with High-Energy Emission; Analysis of Distributions; Conclusions; Position of Radio Pulsars with High-Energy Emission in the $dotP",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "7400fed07ac075535be85b0733e25fa4310225df0e027577f10e0aace9f0600b"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:11:21.450Z",
+        "reason": "This paper analyzes $N = 249$ high-energy radio pulsars from the ATNF catalogue (within the compact-object high-energy observations scope), showing that millisecond and long-period pulsars follow $\\dot{P} \\propto P$ rather than magnetic dipole braking. It is worth knowing for pulsar/magnetar spin-down demography, though it is an incremental statistical study rather than a high-energy transient breakthrough.",
+        "result": "Out of $N = 249$ high-energy radio pulsars, all except 7 peculiar objects (2 magnetars, 1 high-$B$ pulsar, 1 RRAT, 1 globular-cluster pulsar, and 2 young/runaway pulsars) lie above the outer-gap gamma-ray death line $\\lg \\dot{P} = \\max(-13.49 + 3.67 \\lg P, -14.15 + 2.83 \\lg P)$. Linear fits in three period regimes yield: (1) $P < 30\\,\\mathrm{ms}$ ($N = 144$): $\\lg \\dot{P} = (0.99 \\pm 0.20)\\lg P - 17.42 \\pm 0.51$ ($R = 0.38, p < 10^{-4}$, $\\dot{P} \\propto P$); (2) $30\\,\\mathrm{ms} < P < 100\\,\\mathrm{ms}$ ($N = 32$): $\\lg \\dot{P} = (-1.30 \\pm 0.84)\\lg P - 15.07 \\pm 1.01$ ($R = -0.27, p \\simeq 13\\%$, $\\dot{P} \\propto P^{-1}$); (3) $P > 100\\,\\mathrm{ms}$ ($N = 73$): $\\lg \\dot{P} = (1.33 \\pm 0.32)\\lg P - 12.69 \\pm 0.19$ ($R = 0.49, p < 10^{-5}$, $\\dot{P} \\propto P$). Under ohmic current braking ($k = 1\\,\\mathrm{s}^{-1}$), the implied mean fields are $\\langle B \\rangle = 1.7 \\times 10^9\\,\\mathrm{G}$ ($P < 30\\,\\mathrm{ms}$) and $4.5 \\times 10^{11}\\,\\mathrm{G}$ ($P > 100\\,\\mathrm{ms}$), while the intermediate group fits magnetic dipole braking with $\\langle B \\sin\\beta \\rangle = 5.6 \\times 10^{11}\\,\\mathrm{G}$. Kolmogorov--Smirnov ($D_{\\max} \\approx 0.30, \\lambda = 1.40$) and Anderson--Darling ($A^2 \\approx 26.68 > 1.96$) tests show the intermediate-period $B_s$ distribution is statistically distinct and shifted to weaker fields than long-period pulsars.",
+        "reading_entry": "Evolution of Radio Pulsars with High-Energy Emission",
+        "problem": "Determining the positions of radio pulsars with detected X-ray and gamma-ray emission on the $\\dot{P}$--$P$ diagram relative to the gamma-ray death line, and identifying which spin-down braking mechanisms govern different period populations.",
+        "method": "Statistical analysis of $N = 249$ high-energy radio pulsars with measured $P$ and $\\dot{P} > 0$ from the ATNF Pulsar Catalogue (dominated by the third Fermi-LAT catalogue), using linear regression in $\\lg \\dot{P}$--$\\lg P$ across three period intervals and Kolmogorov--Smirnov / Anderson--Darling tests on surface magnetic field $B_s$ distributions. Spin-down is compared against magnetic dipole braking $\\dot{P} = \\frac{8\\pi^2 R_*^6 B^2 \\sin^2\\beta}{3 I c^3 P}$ and magnetospheric ohmic current braking $I \\Omega \\dot{\\Omega} = -\\frac{k R_*^5 B^2 \\Omega^2}{c^2}$, giving $\\dot{P} = \\frac{k R_*^5 B^2 P}{I c^2}$.",
+        "assumptions": [
+          "Magnetospheric ohmic braking assumes a constant coefficient $k < 1$ (with $k = 1\\,\\mathrm{s}^{-1}$ adopted for numerical comparison), $R_* = 10^6\\,\\mathrm{cm}$, and $I = 10^{45}\\,\\mathrm{g\\,cm^2}$."
+        ],
+        "limits": [
+          "The analysis restricts itself to outer-gap emission near the light cylinder and does not test alternative emission sites."
+        ],
+        "citation_leads": [
+          "Introduction: “there has been an ongoing search for mechanisms of X-ray and gamma-ray emission from known radio pulsars”",
+          "Introduction: “In the present study, we use a sample of radio pulsars from the ATNF Pulsar Catalogue”",
+          "Introduction: “we restrict ourselves here to considering specifically this latter possibility.”",
+          "Position of Radio Pulsars with High-Energy Emission in the $dotP: “only six pulsars with periods $P > 1$~s and one object with $P = 0.5$~s lie below the death line”",
+          "Evolution of Radio Pulsars with High-Energy Emission: “Eqs.~(\\\\ref{eq2a}) and (\\\\ref{eq2c}) can be approximated by the relationship $\\\\dot{P} \\\\propto P$”",
+          "Evolution of Radio Pulsars with High-Energy Emission: “in the case of ohmic rotational braking by currents in the neutron star magnetosphere, Eq.~(\\\\ref{eq7}) must be used.”",
+          "Evolution of Radio Pulsars with High-Energy Emission: “the coefficient $k$ is assumed to be constant ($k < 1$).”",
+          "Analysis of Distributions: “the intermediate group is a statistically distinct sample shifted toward weaker fields relative to the main population”"
+        ],
+        "research_progress": "Demonstrates a three-branch division of high-energy radio pulsars in the $\\dot{P}$--$P$ diagram at boundaries $P = 30\\,\\mathrm{ms}$ and $P = 100\\,\\mathrm{ms}$, where the $\\dot{P}(P)$ slope reverses sign across $P \\approx 100\\,\\mathrm{ms}$ (from $\\dot{P} \\propto P^{-1}$ to $\\dot{P} \\propto P$), supporting ohmic magnetospheric current braking over standard dipole braking for both millisecond and long-period pulsars.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05387/fig1.png",
+            "caption": "Figure 1: Positions of radio pulsars with high-energy emission relative to the death line.",
+            "label": "Fig. 1",
+            "category": "observational",
+            "category_badge": "Key Observational Evidence",
+            "physical_core": "Displays the positions of radio pulsars with detected high-energy emission in the $\\dot{P}$--$P$ diagram relative to the death line calculated for gamma-ray pulsars, showing that all pulsars in the sample except seven objects with presumably anomalous evolutionary behavior lie above the death line.",
+            "is_schematic": false
+          },
+          {
+            "url": "/arxiv-figures/2612.05387/fig5abc.png",
+            "caption": "Figure 4: Cumulative distribution functions of surface magnetic fields for 3 groups of pulsars.",
+            "label": "Fig. 4",
+            "category": "observational",
+            "category_badge": "Key Observational Evidence",
+            "physical_core": "Compares the cumulative distribution functions of surface magnetic fields across the three period-separated pulsar groups (millisecond pulsars, intermediate-period pulsars with $30\\,\\mathrm{ms} < P < 100\\,\\mathrm{ms}$, and long-period pulsars with $P > 100\\,\\mathrm{ms}$).",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05433",
@@ -2485,10 +3541,93 @@
     {
       "arxiv_id": "2612.05560",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "047bb588f100bef8a7d88aee7631a558c7bd66713f95f0304f98dfe9fd540c27",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.05560v1",
+        "inspected_sections": [
+          "Introduction",
+          "Simulation setup and fiducial parameters",
+          "Results",
+          "Gas and magnetic field dynamics",
+          "Observed variability",
+          "Discussion",
+          "Accretion flow on horizon and non-horizon scales",
+          "Variability of mass accretion rate and magnetic fluxes at the horizon"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05560v1",
+            "locator": "Introduction; Simulation setup and fiducial parameters; Results; Gas and magnetic field dynamics; Observed variability; Discussion; Accretion flow on horizon and non-horizon scales; Variability of mass accretion rate and magnetic fluxes at the horizon",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "e771739db45d52ed4359e9d8f7147568ff443925e2428f30450dd06dd2f756d5"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:12:10.318Z",
+        "reason": "This paper models relativistic magnetized Bondi-Hoyle-Lyttleton (BHL) accretion, bipolar jet formation, magnetic flux eruptions, and 230 GHz thermal synchrotron radiative transfer around a spinning black hole ($a_* = 0.9375$). It is relevant to relativistic jet dynamics and astrophysical radiation modeling, though its primary application is Sgr A* sub-mm variability rather than high-energy transients.",
+        "result": "BHL-fed MADs exhibit significantly lower 230 GHz total-flux variability than torus-fed MADs: the fractional rms variability $(\\sigma/\\mu)_{530M}$ over $10{,}000\\text{--}40{,}000M$ ranges from $0.04\\pm 0.026$ (at $R_\\mathrm{high}=1, i=130^\\circ$) to $0.11\\pm 0.05$ (at $R_\\mathrm{high}=160$), up to a factor of $\\sim 4$ lower than analogous torus-MADs ($0.18\\text{--}0.27$). Variability increases with $R_\\mathrm{high}$ and is nearly independent of viewing angle ($i=90^\\circ\\text{--}170^\\circ$). During the MAD-like phase $\\phi_{\\rm B} \\sim 15\\text{--}20$, transitioning briefly around $t\\approx 30{,}000M$ to a SANE-like phase with $\\phi_{\\rm BH} \\sim 3$ and a factor of $2$ higher $\\dot{M}$ before recovering MAD with reversed magnetic polarity.",
+        "reading_entry": "Observed variability",
+        "problem": "Conventional torus-fed GRMHD MAD models overpredict the observed 230 GHz flux variability of Sgr A* by a factor of $2\\text{--}3$ (the variability excess/crisis), raising the question of whether alternative initial and boundary conditions such as magnetized BHL accretion produce lower emission variability.",
+        "method": "3D ideal GRMHD simulations of magnetized BHL accretion onto a Kerr black hole ($a_*=0.9375$) using \\texttt{AthenaK} on $[-1024M,1024M]^3$ (base $256^3$, 8 refinement levels, $32$ zones/$M$ near horizon) with $\\gamma_{\\rm ad}=5/3$, $R_{\\rm a}=200M$, $v_\\infty=0.1c$, $c_{s,\\infty}=0.05c$ (Mach $2.0$), $\\rho_\\infty=10^{-3}$, $\\beta_\\infty=10$, $\\theta_B=90^\\circ$, up to $t_{\\rm f}=40{,}000M$ ($20\\tau_{\\rm a}$). Post-processed with general relativistic ray-tracing code \\texttt{ipole} at $f=230\\ \\mathrm{GHz}$ ($r<100M$, $M=4.1\\times 10^6\\ M_\\odot$, $\\sim 2\\ \\mathrm{Jy}$ via $\\mathcal{M}_{\\rm unit}$) assuming thermal synchrotron emission with $R(\\beta) = R_{\\rm high}\\beta^2/(1+\\beta^2) + R_{\\rm low}/(1+\\beta^2)$ ($R_\\mathrm{low}=1$, $R_\\mathrm{high}=1,10,40,160$) and excluding $B^2/\\rho \\ge 1$.",
+        "assumptions": [
+          "Ideal GRMHD with an ideal gas equation of state ($P=(\\gamma_{\\rm ad}-1)e$, $\\gamma_{\\rm ad}=5/3$), initially uniform background density ($\\rho_\\infty=10^{-3}$), uniform sound speed ($c_{s,\\infty}=0.05c$), and horizontal magnetic field ($\\theta_B=90^\\circ$, $\\beta_\\infty=10$).",
+          "Thermal electron synchrotron emission limited to $r<100M$ with $R(\\beta)$ prescription ($R_\\mathrm{low}=1$), black hole mass $M=4.1\\times 10^6\\ M_\\odot$, and no radiation from highly magnetized regions where $B^2/\\rho \\ge 1$."
+        ],
+        "limits": [
+          "Physical parameters of the GRMHD simulation ($v_\\infty$, $c_{s,\\infty}$, magnetic field strength and orientation) are arbitrarily chosen without a full parameter survey, and the model may not fit all observed characteristics of Sgr A*."
+        ],
+        "citation_leads": [
+          "Introduction: “BHL-MAD exhibits significantly lower total flux variability in comparison”",
+          "Introduction: “variability crisis in Sgr A* may be related to the initial/boundary conditions”",
+          "Simulation setup and fiducial parameters: “We simulate the magnetized BHL accretion onto a spinning black hole using the”",
+          "Simulation setup and fiducial parameters: “To evaluate $T_{\\rm e}$, we assume $R_\\mathrm{low}=1$ and $R_\\mathrm{high}=(1,10,40,160)$”",
+          "Simulation setup and fiducial parameters: “assumes an initially uniform density,”",
+          "Simulation setup and fiducial parameters: “we assume that matter where $B^2/\\rho\\ge1$ does not”",
+          "Observed variability: “The variability of the models increases with $R_\\mathrm{high}$ and seems independent of”",
+          "Discussion: “our BHL-MAD model exhibits variability lower by up to a factor of a few than in the torus-MAD”",
+          "Discussion: “of the GRMHD simulation are arbitrarily chosen, and the model we have considered may not fit”"
+        ],
+        "research_progress": "Demonstrates that alternative initial and boundary conditions (BHL accretion continuously supplying high-$\\beta$ plasma and advecting erupted magnetic flux tubes downstream rather than mixing near the horizon) reduce 230 GHz MAD flux variability by $>2\\times$ (up to $\\sim 4\\times$) without invoking non-ideal GRMHD or two-temperature adiabatic index modifications.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05560/fig2a.png",
+            "caption": "Figure 2: The least variable (blue) and most variable (orange) light curves of the BHL-MAD model at a viewing angle of $i=170^{\\circ}$. The upper panels show snapshot images of the least and the most varying model ($R_{\\mathrm{high}}=1$ in the top and $R_{\\mathrm{high}}=160$ below) at four times marked with black vertical lines in the lower panel.",
+            "label": "Fig. 2",
+            "category": "theoretical",
+            "category_badge": "Physical Evolution",
+            "physical_core": "Compares the least variable ($R_{\\mathrm{high}}=1$) and most variable ($R_{\\mathrm{high}}=160$) synthetic light curves of the BHL-MAD model at viewing angle $i=170^{\\circ}$ alongside corresponding horizon-scale snapshot images at four epochs.",
+            "is_schematic": true
+          },
+          {
+            "url": "/arxiv-figures/2612.05560/afig2a.png",
+            "caption": "Figure 5: A sequence of density maps showing the evolution of a magnetic flux eruption, which causes turbulence in the flow around the black hole, and its subsequent removal from the black hole’s vicinity downstream.",
+            "label": "Fig. 5",
+            "category": "theoretical",
+            "category_badge": "Physical Evolution",
+            "physical_core": "Shows a time sequence of gas density maps tracking a magnetic flux eruption, the resulting turbulence near the black hole, and the subsequent downstream removal of the eruption from the black hole's vicinity.",
+            "is_schematic": true
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05577",
@@ -2543,10 +3682,109 @@
     {
       "arxiv_id": "2612.05612",
       "revision": 1,
+      "status": "ready",
       "source_fingerprint": "1029108e5585e2d29f1109984a5c2ad0f3fb239b39c95d8da96a91ba047c6089",
-      "status": "failed",
-      "failure_reason": "API error HTTP 503",
-      "priority": "worth_knowing"
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.05612v1",
+        "inspected_sections": [
+          "Introduction",
+          "The model",
+          "Radial perturbations",
+          "Tidal deformability",
+          "Results",
+          "Discussion and conclusions",
+          "Radial perturbation coefficients",
+          "Quadrupolar perturbation coefficients",
+          "Skyrme sector coupled to a fluid star",
+          "Scales and the coupling plane",
+          "Intrinsic anisotropy of the Skyrme sector",
+          "Energy conditions and causality",
+          "Structure equations",
+          "Equation of state",
+          "Reduction to the soliton units",
+          "Choice of parameters",
+          "Boundary expansions",
+          "Time-dependent hedgehog",
+          "Linearised system",
+          "Boundary conditions and the nature of the spectrum",
+          "Status of the turning-point criterion",
+          "Definitions and conventions",
+          "Metric perturbation",
+          "The texorpdfstring$ell=2$",
+          "Structure of the coupled system",
+          "Boundary conditions and extraction of texorpdfstring$k_2$",
+          "Numerical method",
+          "Soliton profiles and the anisotropy profile",
+          "Stellar sequences",
+          "Stability",
+          "Observational constraints",
+          "Parameters and priors",
+          "Hard constraints",
+          "Data",
+          "Emulators",
+          "Sampling",
+          "DATA AVAILABILITY"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.05612v1",
+            "locator": "Introduction; The model; Radial perturbations; Tidal deformability; Results; Discussion and conclusions; Radial perturbation coefficients; Quadrupolar perturbation coefficients; Skyrme sector coupled to a fluid star; Scales and the coupling plane; Intrinsic anisotropy of the Skyrme sector; Energy conditions and causality; Structure equations; Equation of state; Reduction to the soliton units; Choice of parameters; Boundary expansions; Time-dependent hedgehog; Linearised system; Boundary conditions and the nature of the spectrum; Status of the turning-point criterion; Definitions and conventions; Metric perturbation; The texorpdfstring$ell=2$; Structure of the coupled system; Boundary conditions and extraction of texorpdfstring$k_2$; Numerical method; Soliton profiles and the anisotropy profile; Stellar sequences; Stability; Observational constraints; Parameters and priors; Hard constraints; Data; Emulators; Sampling; DATA AVAILABILITY",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "dc50020f4461a8950bff905eb3f5cdd31e4572c1dcb843c743f59c44061f6080"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-07T02:16:50.921Z",
+        "reason": "Out of scope: the paper studies general-relativistic Skyrmion-admixed neutron star structure, radial stability, tidal deformability, and dense-matter/soliton constraints from NICER and GW170817, without substantive connection to high-energy transients, astrophysical radiation mechanisms, cosmic rays, or high-energy neutrino sources.",
+        "result": "A topological soliton reduces the neutron star tidal deformability $\\Lambda_{1.4}$ substantially (e.g., from $295, 248, 480$ to $152, 139, 283$ for SLy, APR4, and MPA1 at $M_{\\rm Sk}=0.118\\,M_\\odot$ and $\\alpha=3\\times 10^{-2}$), lowers the maximum mass, and yields a joint 90% credible upper limit $M_{\\rm Sk} < 0.165\\,M_\\odot$ consistent with PSR J0740+6620, PSR J0030+0451, and GW170817.",
+        "reading_entry": "Discussion and conclusions",
+        "problem": "Whether a gravitating $SU(2)_D$ Skyrmion ($B_D=1$ hedgehog) coupled to a barotropic neutron-star fluid solely through the metric can form radially stable, astrophysically viable neutron stars consistent with current observational constraints.",
+        "method": "Minimally coupled Einstein--Skyrme--perfect-fluid structure equations parametrized by $\\alpha\\equiv 4\\pi G f_D^2/c^2$ and $L_0=1/(e_D f_D)$, linearised radial perturbation eigenvalue analysis for fluid displacement $\\zeta$ and $\\delta F$, an $\\ell=2$ even-parity two-parameter boundary value problem for $k_2$ and $\\Lambda$, and Bayesian inference with NICER and GW170817 data.",
+        "assumptions": [
+          "The Skyrme field and the barotropic perfect fluid ($p=p(\\varepsilon)$) couple only through the spacetime metric."
+        ],
+        "limits": [
+          "The static existence bound $M_{\\rm Sk} \\lesssim 0.16\\,M_\\odot\\,(L_0/\\mathrm{km})$ and prior/EOS cuts dominate the $90\\%$ upper limit rather than observational data alone."
+        ],
+        "citation_leads": [
+          "The model: “The two sectors, the Skyrme field and the fluid, are coupled only through the metric”",
+          "Radial perturbations: “The soliton is therefore a dynamical field with its own restoring force, not a passive anisotropic background.”",
+          "Tidal deformability: “The tidal problem here is therefore a two-parameter boundary value problem.”",
+          "Tidal deformability: “A topological soliton reduces the tidal deformability substantially.”",
+          "Results: “This bound follows from the numerically determined endpoint of the vacuum branch”",
+          "Discussion and conclusions: “solitons with $M_{\\rm Sk}$ up to $0.13$--$0.17\\,M_\\odot$ remain consistent with the data”"
+        ],
+        "research_progress": "Establishes that Einstein--Skyrme solitons coupled to baryonic matter yield radially stable neutron stars (unlike Einstein--Yang--Mills solitons) and quantifies the substantial reduction in $\\Lambda_{1.4}$ alongside the $M_{\\rm Sk} < 0.165\\,M_\\odot$ constraint.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.05612/exclusion_base.png",
+            "caption": "Figure 7: Posterior samples in the $(L_{0},M_{\\rm Sk})$ plane for the reference configuration (grey), the $90\\%$ upper limit on $M_{\\rm Sk}$ in bins of $L_{0}$ from all data (circles) and from the conditioned baseline (squares), and the existence bound of the static soliton Eq. ( 71 ) (dashed). The existence bound is a property of the model, not a measurement.",
+            "label": "Fig. 7",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "Bayesian posterior samples and $90\\%$ upper limits on the Skyrmion flat-space mass $M_{\\rm Sk}$ in bins of soliton size $L_0$ from PSR J0740+6620, PSR J0030+0451, and GW170817 data (marginalised over the equation of state), compared against the theoretical static soliton existence bound (near $M_{\\rm Sk}\\simeq 0.16\\,M_\\odot\\,(L_0/\\mathrm{km})$).",
+            "is_schematic": false
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
     },
     {
       "arxiv_id": "2612.05617",
@@ -19050,7 +20288,7 @@
   "opening_brief": {
     "status": "ready",
     "edition_fingerprint": "a489a59a08f7f9474462fd6d9bc57c891ff73b4d7d1f8c75865e049f365bf969",
-    "intro": "Featured reading: \"Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae\" and 13 other key developments.",
+    "intro": "Featured reading: \"Nonlocal Matter Refraction Drives Slow Neutrino Flavor Instabilities in Supernovae\" and 21 other key developments.",
     "focus_paper": {
       "arxiv_id": "2612.04490",
       "revision": 1,
@@ -19075,6 +20313,51 @@
         "label": "Among the few: Shock cooling and indications of central-engine power in the Type Ib supernova 2025few",
         "text": "SN 2025few ($D_L = 112.7 \\pm 1.65\\,\\mathrm{Mpc}$) reaches $M_g = -18.67 \\pm 0.07\\,\\mathrm{mag}$, $M_V = -18.69 \\pm 0.06\\,\\mathrm{mag}$, and $M_r = -18.87 \\pm 0.06\\,\\mathrm{mag}$ ($\\sim 2\\,\\mathrm{mag}$ brighter than average CSP-I SE SNe) after a $\\simeq 50\\,\\mathrm{d}$ rise, preceded by an early cooling peak at $\\simeq +3.9\\,\\mathrm{d}$ and local minimum at $\\simeq +7.3\\,\\mathrm{d}$.",
         "anchor": "radar-paper-2612-04509-v1"
+      },
+      {
+        "arxiv_id": "2612.04562",
+        "revision": 1,
+        "source_fingerprint": "ad80f04c917567f25036ead4d62b763fd30e0f1ddf9c2f084afdf36e58242d00",
+        "guide_fingerprint": "6a52d687bfe84a2451293767906ca5c5b59051e4c06f328133bd39f6ea69914a",
+        "label": "Dynamics of Mass Transfer in Vela X-1",
+        "text": "Six models spanning three geometries (Spherical, Intermediate, Roche Lobe) and fast/slow winds ($V_\\infty \\approx 1410\\text{--}1500$ vs.",
+        "anchor": "radar-paper-2612-04562-v1"
+      },
+      {
+        "arxiv_id": "2612.04749",
+        "revision": 1,
+        "source_fingerprint": "f5a41e7464d749f86c120c3269850af01216540c22c5c4eba9f13c4032316dcb",
+        "guide_fingerprint": "ce2e52e8cd3379ff3627ccbca91544123206fb6f9296cc8f587c459bbd29d39a",
+        "label": "QCD Magnetars as the Engines of Fast Radio Bursts: A Confrontation with CHIME and FAST Data",
+        "text": "The model explains FRB energies, durations, lack of spin periodicity in hyperactive repeaters, and off-star-forming-region offsets using a $2\\,M_\\odot$, $R_{\\rm HS}=12\\,\\mathrm{km}$ hybrid star with a $R_{\\rm c}=2\\,\\mathrm{km}$ ferromagnetic quark core ($B_{\\rm c}\\sim 10^{17}\\,\\mathrm{G}$, $E_{\\rm c}\\simeq 1.3\\times 10^{49}\\,\\mathrm{erg}$) formed after a spin-down delay $t_{\\rm conv}\\sim 10^6\\,\\mathrm{yr}\\,(P_{\\rm NS}/0.3\\,\\mathrm{s})^2(10^{12}\\,\\mathrm{G}/B_{\\rm NS})^2$.",
+        "anchor": "radar-paper-2612-04749-v1"
+      },
+      {
+        "arxiv_id": "2612.04898",
+        "revision": 1,
+        "source_fingerprint": "cd564b1f8241f75a1269f961cc6d914198bb269c6cd966f812b3a91db1cd5dad",
+        "guide_fingerprint": "a3e58cc2f74027ff8cf320aae70a743c577534c65742a548f63640fde2392bc9",
+        "label": "Relativistic electron acceleration at the bow shock of Jupiter and beyond",
+        "text": "Juno observations on 2023-10-01 upstream of Jupiter's bow shock reveal a large-scale foreshock transient ($L = 2.86 \\times 10^5\\ \\mathrm{km}$, $\\Delta t \\approx 900\\ \\mathrm{s}$, $v_{\\mathrm{eff}} \\approx 318\\ \\mathrm{km/s}$) accelerating electrons to relativistic energies ($\\geq 1\\ \\mathrm{MeV}$), with peak electron energy an order of magnitude higher than at the main bow shock crossing and $> 10\\ \\mathrm{keV}$ flux exceeding the $3\\sigma$ solar-wind background.",
+        "anchor": "radar-paper-2612-04898-v1"
+      },
+      {
+        "arxiv_id": "2612.05053",
+        "revision": 1,
+        "source_fingerprint": "911db16360c1053dbc82ed711ff10335aa64ac55b91997201c01e5c00a8e3f92",
+        "guide_fingerprint": "af1f59bf1805b99dc60b509a3d6ad4aa7928a0b39a0f42e17e4561a356625642",
+        "label": "The red-noise model sets the significance of gamma-ray quasi-periodic oscillations in blazars",
+        "text": "When the true power spectral density (PSD) bends from slope $0$ to $2$ at $1\\text{--}3\\,\\mathrm{yr}$ (or $0.3 \\to 2.2$ at $1.7\\,\\mathrm{yr}$), fitting a single power-law null (PL-fit) inflates the $3\\sigma$ ($p < 0.0027$) false-alarm rate to $16.48\\%\\text{--}27.47\\%$ (and $50.8\\%\\text{--}90.3\\%$ for $7\\,\\mathrm{d}$ bins), whereas likelihood-weighted calibrated broken power-law averaging (BPL-avg) keeps it at $0.02\\%\\text{--}0.50\\%$.",
+        "anchor": "radar-paper-2612-05053-v1"
+      },
+      {
+        "arxiv_id": "2612.05249",
+        "revision": 1,
+        "source_fingerprint": "18eda49c3254736626cd70742ebf22ccd50556633194ab98d10550ed4cd8352c",
+        "guide_fingerprint": "3e29a6e27d22d3966af74dab7719609c6afd6e91362ae7d882cc6aeab0f32677",
+        "label": "Millimeter Synchrotron Emission from Radially Structured AGN Coronae: a Magnetic-Field Profile for IC 4329A",
+        "text": "Fitting VLA, ATCA, and ALMA radio-to-mm spectra of IC 4329A yields comparable goodness of fit across cylindrical, sandwich, and spherical coronal geometries ($\\chi^2_{\\mathrm{red}} = 0.75\\text{--}0.77$ for 16 dof), with $p \\approx 3.6$, $B_0 = 55\\text{--}67~\\mathrm{G}$ at $r_{\\mathrm{in}} = 6\\,R_g$, outflow index $s = 0.70\\text{--}1.15$, and outer radius $r_{\\mathrm{out}} = 215\\text{--}258\\,R_g$ ($\\simeq 260\\,R_g$, an order of magnitude larger than the X-ray corona at $\\lesssim 20\\text{--}30\\,R_g$).",
+        "anchor": "radar-paper-2612-05249-v1"
       },
       {
         "arxiv_id": "2612.05895",
@@ -19181,6 +20464,24 @@
         "revision": 1,
         "source_fingerprint": "13e877a9328b59ca6a1744082526fc132a144b7f4afb44c11dbb25f74e8e1e4e",
         "guide_fingerprint": "e35b08f80d0a3fe299c2d68b7268414fb20f11dacadf2aa2904f2a8ba5674100"
+      },
+      {
+        "arxiv_id": "2612.05376",
+        "revision": 1,
+        "source_fingerprint": "bb12a3f804d13826b5e8a54f56f26302783bd98f565d6ba1644417011db5bd76",
+        "guide_fingerprint": "61b16b719e13db4e7b248b92b30ecc1983504586b2531a19971b7f6c704c9b66"
+      },
+      {
+        "arxiv_id": "2612.05387",
+        "revision": 1,
+        "source_fingerprint": "18684d5a0103b497d773078e6869ace2a160b3fad3693e0102180c5a5a3c29dc",
+        "guide_fingerprint": "2e3bcb35e07a0d654247137bf3cbd3cee944ac61d91483e6727c5254c0549790"
+      },
+      {
+        "arxiv_id": "2612.05560",
+        "revision": 1,
+        "source_fingerprint": "047bb588f100bef8a7d88aee7631a558c7bd66713f95f0304f98dfe9fd540c27",
+        "guide_fingerprint": "7c77664ab44ceb780aa0ad11c6d86d1237937b52ec94254e875b05f7b60dba21"
       },
       {
         "arxiv_id": "2612.05690",
@@ -19350,6 +20651,12 @@
         "guide_fingerprint": "16e1f5ce93a0aade770938e8672c8f597a9ebaa0a8e189c984e05ae4b5763991"
       },
       {
+        "arxiv_id": "2612.04732",
+        "revision": 1,
+        "source_fingerprint": "95a56ab811ca0193ab71674f1a972e53fa14cef6258087dade435ae642bf64fc",
+        "guide_fingerprint": "d46a80a1a9859c8686c7f6f41e6c5257df476c8c1d628d8cb9d7171ee6134d2d"
+      },
+      {
         "arxiv_id": "2612.04751",
         "revision": 1,
         "source_fingerprint": "5a9b8efa2b8456fab145a757feced021654d68684cd36937e050e6e44cde2590",
@@ -19404,6 +20711,12 @@
         "guide_fingerprint": "4037a034416dfc8866b030f0e1bf577f47accb9ff70d429808ed6d3b28774553"
       },
       {
+        "arxiv_id": "2612.05006",
+        "revision": 1,
+        "source_fingerprint": "434a66480c318aca8f1ba9061b1b64f2f50f78a7840c57307da4aae3ba1adb4f",
+        "guide_fingerprint": "784abc50c277b535049b8d8e5d61c9118dbe0726ee89626673924488b1a03af8"
+      },
+      {
         "arxiv_id": "2612.05093",
         "revision": 1,
         "source_fingerprint": "22f8f50355e9e9ffc5c9d7548a8510613b1d36e9cd123f0ce4f2001e749951c1",
@@ -19456,6 +20769,12 @@
         "revision": 1,
         "source_fingerprint": "40cec42a60e044a91ba97ea5e87ebfd6801f235190dfc714fccc6ea7885d1000",
         "guide_fingerprint": "970dbd12ae8464531fdf40b3175b0ea0b855256b0929b2394d78405c1aeb9dd8"
+      },
+      {
+        "arxiv_id": "2612.05612",
+        "revision": 1,
+        "source_fingerprint": "1029108e5585e2d29f1109984a5c2ad0f3fb239b39c95d8da96a91ba047c6089",
+        "guide_fingerprint": "8b598e28c6552f059256305e7aeaeff1596ef66ec183504547ad3c2deb6116ac"
       },
       {
         "arxiv_id": "2612.05617",

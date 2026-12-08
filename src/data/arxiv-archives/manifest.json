@@ -1,10 +1,10 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-08T02:05:54.803Z",
+  "updated_at": "2026-12-08T18:29:55.718Z",
   "total_weeks": 14,
-  "total_daily_editions": 63,
+  "total_daily_editions": 64,
   "latest_week_id": "2026-W50",
-  "latest_daily_date": "2026-12-06",
+  "latest_daily_date": "2026-12-07",
   "weeks": [
     {
       "week_id": "2026-W50",
@@ -13,13 +13,84 @@
       "has_weekly_summary": false,
       "executive_summary": "本周暂未生成宏观脉络总结。",
       "statistics": {
-        "total_analyzed": 60,
-        "must_read_count": 7,
-        "worth_knowing_count": 5,
-        "skip_count": 48
+        "total_analyzed": 154,
+        "must_read_count": 16,
+        "worth_knowing_count": 14,
+        "skip_count": 124
       },
       "top_picks_count": 0,
       "days": [
+        {
+          "date": "2026-12-07",
+          "weekday": "Mon",
+          "week_id": "2026-W50",
+          "batch_id": "announcement-2026-12-07",
+          "total_papers": 106,
+          "analyzed_count": 94,
+          "must_read_count": 9,
+          "worth_knowing_count": 9,
+          "skip_count": 76,
+          "pending_count": 12,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Gravitational wave signatures from massive disks around spinning black holes\" and 17 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.08198",
+              "priority": "must_read",
+              "title": "Gravitational wave signatures from massive disks around spinning black holes",
+              "reason": "The paper falls within the core compact-object multimessenger direction (massive self-gravitating accretion disks around spinning black holes and their GW/EM signatures), passes the full-text evidence gate, and provides high research utility by identifying a novel Type III GW waveform from the $m=2$ PPI eigenmode and quantifying how disk mass ratio and angular momentum profile govern multimessenger detectability."
+            },
+            {
+              "arxiv_id": "2612.08244",
+              "priority": "must_read",
+              "title": "Same Mass, Different Explosions: Understanding the Progenitor-Supernova Connection through the Simulation of the Explosion of Four 25 Solar Mass Progenitors",
+              "reason": "This paper investigates core-collapse supernova central engine and explosion physics by simulating how Si-burning convective boundary mixing in $25\\,M_\\odot$ progenitors governs PNS mass, neutrino-driven shock revival at the Fe/Si boundary, and explosion energy in 2D, passing both the core-direction and full-text evidence gates; it is not in the four specific own_direction topics."
+            },
+            {
+              "arxiv_id": "2612.08246",
+              "priority": "must_read",
+              "title": "I Don't Think It's Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations Allow for Early Neutron Star Mergers",
+              "reason": "This paper directly addresses the short gamma-ray burst (sGRB) and binary neutron star (BNS) merger progenitor population, demonstrating with full-text Bayesian model comparison that the previously inferred sharp minimum delay time is conditional on the assumed truncated power-law form rather than required by host-galaxy observations."
+            },
+            {
+              "arxiv_id": "2612.08365",
+              "priority": "must_read",
+              "title": "Long-term Effects of Fast Flavor Conversion in a Black Hole-Torus System",
+              "reason": "This paper investigates the long-term ($t = 10\\,\\mathrm{s}$) impact of neutrino fast flavor conversion (FFC) on a post-merger black hole–torus system using axisymmetric general-relativistic neutrino-radiation viscous hydrodynamics with four-species Monte Carlo transport and a BGK subgrid model. It directly quantifies how FFC alters neutrino pair-annihilation energy deposition (suppressing it by up to a factor of $\\approx 2$) and ejecta electron fraction $Y_e$ relevant to short gamma-ray bursts and kilonova/r-process nucleosynthesis."
+            },
+            {
+              "arxiv_id": "2612.08498",
+              "priority": "must_read",
+              "title": "Illuminating the PATH: Exploring Biases in the PATH Host Galaxy Association Framework",
+              "reason": "Systematically quantifies PATH host-association biases, unseen-host priors, and posterior calibration across major FRB surveys (CHIME/FRB Outriggers, DSA-110, CRAFT ICS) using realistic wide-field optical catalogs, providing concrete mitigation strategies that directly improve FRB host population inference."
+            },
+            {
+              "arxiv_id": "2612.08679",
+              "priority": "must_read",
+              "title": "Do the Hardest Fermi-LAT Photons from BL Lac Objects Follow Their GeV Flares?",
+              "reason": "This study belongs to the core direction of relativistic jet gamma-ray observations and radiation mechanisms, and uses full-text pre-registered, bias-corrected Fermi-LAT analysis of 111 BL Lac objects to constrain whether $E \\ge 20\\,\\mathrm{GeV}$ and $>100\\,\\mathrm{GeV}$ photons follow GeV flares or require a separate quiescent VHE component."
+            },
+            {
+              "arxiv_id": "2612.08751",
+              "priority": "must_read",
+              "title": "A Detailed Spectral Study of the Black Hole X-ray Binary Candidate EP J182730.0-095633 with EP and NICER: The Additional Soft Component and Accretion Geometry",
+              "reason": "This paper provides a thorough X-ray spectral study of the black hole X-ray binary candidate EP J182730.0-095633 during a faint hard-only outburst using EP and NICER, directly advancing compact-object high-energy observations. Using full-body statistical tests and analytical accretion modelling, it constrains the origin of an additional soft component and proposes a finite re-condensed inner disc geometry to resolve spectral-timing tensions."
+            },
+            {
+              "arxiv_id": "2612.09452",
+              "priority": "must_read",
+              "title": "Lepton Loading and Radio Loudness of Active Galactic Nucleus Jets",
+              "reason": "This paper directly investigates astrophysical radiation mechanisms and lepton loading in relativistic AGN jets, providing verified full-text derivations and testable scaling laws for radio luminosity."
+            },
+            {
+              "arxiv_id": "2612.09729",
+              "priority": "must_read",
+              "title": "New constraints on hadronic Galactic sources using IceCube data",
+              "reason": "This paper directly investigates high-energy Galactic neutrino sources and cosmic-ray diffuse emission using IceCube data, identifying a ~35% underestimation in the public CRINGE unresolved source template and constraining the hadronic fraction of Galactic gamma-ray sources to $\\eta = 13\\%-15\\%$."
+            }
+          ],
+          "data_file": "daily/2026-12-07.json"
+        },
         {
           "date": "2026-12-06",
           "weekday": "Sun",

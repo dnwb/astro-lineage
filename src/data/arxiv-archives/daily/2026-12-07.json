@@ -7,16 +7,16 @@
   "generated_at": "2026-12-08T18:00:00.539Z",
   "counts": {
     "total": 106,
-    "analyzed": 94,
-    "must_read": 9,
-    "worth_knowing": 9,
-    "skip": 76,
-    "pending": 12
+    "analyzed": 106,
+    "must_read": 14,
+    "worth_knowing": 14,
+    "skip": 78,
+    "pending": 0
   },
   "opening_brief": {
     "status": "ready",
     "edition_fingerprint": "3077d8f61e721b09e288202fd1da0039c9d168e3435ac95c99d0ddef31e4c283",
-    "intro": "Featured reading: \"Gravitational wave signatures from massive disks around spinning black holes\" and 17 other key developments.",
+    "intro": "Featured reading: \"Gravitational wave signatures from massive disks around spinning black holes\" and 27 other key developments.",
     "focus_paper": {
       "arxiv_id": "2612.08198",
       "revision": 1,
@@ -104,6 +104,51 @@
         "label": "New constraints on hadronic Galactic sources using IceCube data",
         "text": "Correcting two inconsistencies in the CRINGE unresolved source template against the reconstructed V22 HEALPix template yields intensity ratios $\\varphi_{\\mathrm{CRINGE,unr}}/\\varphi_{\\mathrm{V22}}$ of $0.64$ ($|l|<20^{\\circ}, |b|<15^{\\circ}$), $0.67$ ($|l|<80^{\\circ}, |b|<8^{\\circ}$), $1.76$ ($|l|>80^{\\circ}, |b|<8^{\\circ}$), and $1.26$ ($|b|>8^{\\circ}$) at $\\Phi_{\\mathrm{th}} = 0.1\\,\\Phi_{\\mathrm{Crab}}$, showing CRINGE underestimates the signal by $\\sim 35\\%$ in the IceCube Galactic center region.",
         "anchor": "radar-paper-2612-09729-v1"
+      },
+      {
+        "arxiv_id": "2612.11293",
+        "revision": 1,
+        "source_fingerprint": "c987e8779ac3217bc6cf2cd648a5a1a0c2d293b850ff4be8742cd4b3b76e8c6b",
+        "guide_fingerprint": "099a6e5e873c1f15f52a13394de5edf30e17ebb538de17e7afdce3acaa3914b4",
+        "label": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+        "text": "A $387\\,\\mathrm{ks}$ IXPE observation of the SS 433 core yields a non-detection of $2\\text{--}8\\,\\mathrm{keV}$ polarisation, with upper limits of $3.9\\%\\text{--}8.9\\%$ across extraction radii ($40''\\text{--}100''$), observation halves, and pre-eclipse/eclipse intervals (peak $1.7\\sigma$ in $4\\text{--}6\\,\\mathrm{keV}$, below the $99\\%$ minimum detectable polarisation of $4.29\\sigma$).",
+        "anchor": "radar-paper-2612-11293-v1"
+      },
+      {
+        "arxiv_id": "2612.11485",
+        "revision": 1,
+        "source_fingerprint": "7b1b52734b1faef909c3b7f7297bde1ed50d3cf3a10125ffe09c6e4280aa320b",
+        "guide_fingerprint": "e82777f27fdc5639c412afc50b0281cc7c5d345bcc2abdb80c41d053dd47a98a",
+        "label": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+        "text": "For a single self-similar relativistic phase ($\\rho \\propto R^{-k}$, $0 \\le k \\le 2$), the effective energy exponent $e$ ($E \\propto t^e$) satisfies $e = (4-k)r - 1 \\ge 2r - 1 = 4h - 3$, requiring $h \\ge 5/8$ for $e \\ge 0$ and $H - g_C > 3/4$ when brightness-profile evolution $g_C = \\mathrm{d}\\ln C/\\mathrm{d}\\ln t$ is included (a uniform-disk to thin-ring transition increases $C$ by $\\sqrt{2}$, adding $0.151$ over a decade).",
+        "anchor": "radar-paper-2612-11485-v1"
+      },
+      {
+        "arxiv_id": "2612.11510",
+        "revision": 1,
+        "source_fingerprint": "67510ba6129bed2afa7e72a2c22c29d0e0d32a90fe39d006af4c9da828f05d7e",
+        "guide_fingerprint": "6cfbf8a2e27022c03bdd4d6f86915c4424a7f1ac1f5f8b6d2c4c59e7fce6f4cc",
+        "label": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+        "text": "EP/WXT detected the fast X-ray transient EP251021b with $T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$, shorter than all 105 extragalactic FXTs detected by EP up to 2025 August 31, alongside an untriggered weak Fermi/GBM burst GRB 251021A ($T_{90,\\gamma} = 6.2^{+1.7}_{-1.2}\\,\\mathrm{s}$, $\\tau_{\\mathrm{lag}} = 0.2 \\pm 0.3\\,\\mathrm{s}$).",
+        "anchor": "radar-paper-2612-11510-v1"
+      },
+      {
+        "arxiv_id": "2612.11600",
+        "revision": 1,
+        "source_fingerprint": "43672870aa970dacd926297c5571a0816adce41eafda36edfe847b1bbdbd3df6",
+        "guide_fingerprint": "bd4fac2b82d1d535f9c05f3ec03d51a518e31c5e18a091e83120db4c87a5a488",
+        "label": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+        "text": "Among five birth $(P_0, B_0)$ models, normalization-independent CDF comparisons against IACT ($36$ sources) and Full ($50$ sources) $1\\text{–}10\\,\\mathrm{TeV}$ pulsar-associated catalogs strongly favor the High Field model ($B_0 \\in [10^{12}, 10^{15}]\\,\\mathrm{G}$, $P_0 \\in [10, 100]\\,\\mathrm{ms}$ log-uniform; median $P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$), achieving an overall mean median KS distance $D_{\\rm KS} = 0.158$ ($16\\%\\text{–}84\\%$ quantile $0.118\\text{–}0.202$, median $p = 0.487$) compared to $0.392\\text{–}1.000$ for the other models.",
+        "anchor": "radar-paper-2612-11600-v1"
+      },
+      {
+        "arxiv_id": "2612.11665",
+        "revision": 1,
+        "source_fingerprint": "921a45932f5c3388f79df679b43c23cb59cb2f66cb261abd13e4682dad9e3ba4",
+        "guide_fingerprint": "df154725b657b6e93157c888ac3053b9316d69471c0efe0518f3458ca3b15b78",
+        "label": "Intrinsic Rates of Gamma-Ray Bursts",
+        "text": "Local intrinsic GRB rates (in $\\mathrm{Gpc^{-3}\\ yr^{-1}}$, for $1\\text{–}10{,}000\\ \\mathrm{keV}$ isotropic-equivalent peak luminosity $L$) are: (1) bright collapsars ($L > 5 \\times 10^{49}\\ \\mathrm{erg\\ s^{-1}}$) have an on-axis rate of $0.045\\text{–}0.56$ (best $0.053\\text{–}0.14$) and a beaming-corrected rate of $2.2\\text{–}27$ (best $2.6\\text{–}6.9$), while total collapsars span $1.9\\text{–}290$ (dominated by faint nearby bursts), with evolutionary parameter $\\delta \\in [0.5, 2.0]$ viable; (2) merger-origin long GRBs span $0.091\\text{–}15$; (3) bright short GRBs from BNS mergers span $0.34\\text{–}4.5$, with total rates bounded above by the GWTC-5 BNS limit ($187.5\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$) and faint-end constrained by GRB 170817A ($\\ge 1\\%$ detection probability).",
+        "anchor": "radar-paper-2612-11665-v1"
       }
     ],
     "key_highlights": [
@@ -183,6 +228,36 @@
         "revision": 1,
         "source_fingerprint": "a10c81b9d0beb63a555c95d2feeb4aca622eb6c056e6647ae347b2ffab98e2ba",
         "guide_fingerprint": "f3547e5bd46950c740cf71563ae94f3038960571110a6c6fedd94e8b5ca98146"
+      },
+      {
+        "arxiv_id": "2612.10659",
+        "revision": 1,
+        "source_fingerprint": "3fe0cffa31a1efdfe03c7dafdbe862f8848a64e0925ef3693720e97f676fcb72",
+        "guide_fingerprint": "38db31b5b917af5f89c35ff912670d8cfdbd13572936abc330713b4f0f35c026"
+      },
+      {
+        "arxiv_id": "2612.10806",
+        "revision": 1,
+        "source_fingerprint": "9dabcc194772358db5b721838bfa8d7e2dfde3f2c4486fcb55d37a2bbeac215e",
+        "guide_fingerprint": "c76df91b6392160e6554a660c7d9d392b97d5ff76fddb803a28aed0f1119bdac"
+      },
+      {
+        "arxiv_id": "2612.10916",
+        "revision": 1,
+        "source_fingerprint": "391094e81e4597a686facc23f75fd1a0a70507477259f1403df0b10ce8cce916",
+        "guide_fingerprint": "91991a4f7279e82fa03ee31e4c18a221e5a3281a57453c749a87c35baf5fc35e"
+      },
+      {
+        "arxiv_id": "2612.11083",
+        "revision": 1,
+        "source_fingerprint": "710ba55c826c67f6d8b3a27591178bbcdccb5e75a6ba87ac278482ef5b8ff6e3",
+        "guide_fingerprint": "7266e2f19ed35cfadf25df296b191622486e193dc23d07b98d6bd68100db0376"
+      },
+      {
+        "arxiv_id": "2612.11090",
+        "revision": 1,
+        "source_fingerprint": "1e614516de5af872b2ba8943cd2ee645f4314ab09a882f8d558340dba479adb6",
+        "guide_fingerprint": "3083b41b6281504d11d6f921ebd50a7a7e1b0c441f8d6c2b13ea720afaebd1f8"
       }
     ],
     "skim_topics": [
@@ -574,6 +649,12 @@
         "guide_fingerprint": "55b47e885d2eb42fe454883a1b42520c4d18862ee7237bb7c7db8783d960d04e"
       },
       {
+        "arxiv_id": "2612.10954",
+        "revision": 1,
+        "source_fingerprint": "c3ca1bfc3c71ad83ef6741b7021255eee47e88729dc467f7eea35b0863a20cc8",
+        "guide_fingerprint": "edf9b2638f2102c6c7c17a7df9a9b976a1ae43b638c96faf7d1f6f7405b8e880"
+      },
+      {
         "arxiv_id": "2612.10982",
         "revision": 1,
         "source_fingerprint": "d1bcbe35c647b85136823d536387500fe29ddfd91b424297d0035ead753a6568",
@@ -632,6 +713,12 @@
         "revision": 1,
         "source_fingerprint": "0a2a01698010f52d412970bc18ef8c02e1de5ebda0cef1a8c374fccbd6595798",
         "guide_fingerprint": "2e4e71ee15557c88ed217544f88d81d79a453b71f0f48bb3f01220f54dc0ca1b"
+      },
+      {
+        "arxiv_id": "2612.11407",
+        "revision": 1,
+        "source_fingerprint": "acb7309952b7d10ae8a6c1a10a9379420719d604eab94a8e4cefaeef5556b3b5",
+        "guide_fingerprint": "e62e7a6d1fac852e20af800abae28a3978281d9b1e44e619b1dd462c4f59daf6"
       },
       {
         "arxiv_id": "2612.11414",
@@ -729,6 +816,36 @@
       "reason": "This paper directly investigates high-energy Galactic neutrino sources and cosmic-ray diffuse emission using IceCube data, identifying a ~35% underestimation in the public CRINGE unresolved source template and constraining the hadronic fraction of Galactic gamma-ray sources to $\\eta = 13\\%-15\\%$."
     },
     {
+      "arxiv_id": "2612.11293",
+      "priority": "must_read",
+      "title": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+      "reason": "This paper directly investigates astrophysical radiation mechanisms and high-energy compact-object jets in the microquasar SS 433 using full-text IXPE, NuSTAR, and Swift/XRT observations. Its strong X-ray polarimetric upper limits rule out a dominant single-scattered polarised beam from a narrow wind funnel and establish that thermal emission from the precessing jets dominates the core."
+    },
+    {
+      "arxiv_id": "2612.11485",
+      "priority": "must_read",
+      "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+      "reason": "This paper directly addresses relativistic GRB forward-shock dynamics, circumburst density profiles, and synchrotron image evolution within the core direction, and passes the full-text evidence gate with exact multi-phase energy-growth bounds, archival VLBI re-analysis, and prospective ngVLA requirements."
+    },
+    {
+      "arxiv_id": "2612.11510",
+      "priority": "must_read",
+      "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+      "reason": "EP251021b/GRB 251021A provides the first observational candidate consistent with soft X-ray cocoon cooling emission from a neutron star merger, directly advancing relativistic jet/cocoon radiation physics and off-axis gravitational-wave electromagnetic counterpart searches."
+    },
+    {
+      "arxiv_id": "2612.11600",
+      "priority": "must_read",
+      "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+      "reason": "This paper falls within the core direction of high-energy compact object observations (Galactic VHE gamma-ray PWNe and pulsar halos), passes the full-text evidence gate across all body sections, and delivers strong statistical constraints on pulsar birth spin-down parameters alongside a fast population-synthesis pipeline and SWGO forecasts."
+    },
+    {
+      "arxiv_id": "2612.11665",
+      "priority": "must_read",
+      "title": "Intrinsic Rates of Gamma-Ray Bursts",
+      "reason": "This paper fits the core high-energy transient directions (relativistic jets, supernova/compact-object central engines, and multi-messenger BNS merger counterparts) and passes the full-text evidence threshold. Using a unified forward-modeling framework calibrated to Fermi-GBM, Swift-BAT, Konus-Wind, and GW/SN limits, it tightly constrains the intrinsic local rates of all GRB physical subclasses."
+    },
+    {
       "arxiv_id": "2612.08187",
       "priority": "worth_knowing",
       "title": "The Origin and Implications of Off-Nuclear Tidal Disruption Events",
@@ -781,6 +898,36 @@
       "priority": "worth_knowing",
       "title": "Enhanced Background Rejection and Direction Reconstruction for LHAASO-WCDA Using Physics-Guided Deep Learning",
       "reason": "This paper introduces a physics-guided deep learning framework (LHAASO-MoE) that improves gamma/hadron separation and direction reconstruction for LHAASO-WCDA, enhancing point-source and VHE transient sensitivity ($S \\propto Q_{\\mathrm{factor}}/\\phi_{68}$). It is rated worth_knowing rather than must_read because it is a detector reconstruction and machine-learning methodology study evaluated only on Monte Carlo simulations without real-data validation or direct astrophysical source modeling."
+    },
+    {
+      "arxiv_id": "2612.10659",
+      "priority": "worth_knowing",
+      "title": "Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion",
+      "reason": "This paper investigates electromagnetic (EM) counterparts and hydrodynamical minidisk survival during late gravitational-wave inspiral of binary black holes (BBHs), which is relevant to compact-object high-energy transients and GW-EM multi-messenger observations, though outside our core focus on FRBs, supernovae, relativistic jets, neutrinos, and cosmic rays."
+    },
+    {
+      "arxiv_id": "2612.10806",
+      "priority": "worth_knowing",
+      "title": "Optically dark or optically missed? Gaia DR4 constraints on infrared- and radio-selected nuclear transients",
+      "reason": "This Gaia DR4 archival study constrains the optical completeness and dust-obscuration vs. survey-bias origin of infrared- and radio-selected nuclear transients (including TDE candidates), which is useful context for compact-object transient populations, though it does not directly address the group's core mechanisms such as FRBs, supernovae, cosmic rays, neutrinos, or radiation physics."
+    },
+    {
+      "arxiv_id": "2612.10916",
+      "priority": "worth_knowing",
+      "title": "Testing the viability of Rotating Teo Wormholes as a Source of Astrophysical Flares under-various Multi-Source Observations",
+      "reason": "This [gr-qc] paper tests whether rotating Teo wormholes can power compact-object flares via magnetic reconnection and benchmarks the model against multi-source high-energy observations (Sgr A*, M87*, Cygnus X-1, PKS 2155-304, and 3C 279). It is relevant to compact-object high-energy observations and accretion/reconnection energetics, but its focus on exotic wormhole spacetime viability places it as worth_knowing rather than must_read."
+    },
+    {
+      "arxiv_id": "2612.11083",
+      "priority": "worth_knowing",
+      "title": "RockCube: A meter-scale natural observatory for ultra-high-energy neutrinos with billion-year exposure",
+      "reason": "This paper is in-scope as a detection-method study for ultra-high-energy cosmic electron antineutrinos via the Glashow resonance, proposing spatial correlation of long-range nuclear recoils in halite paleo-detectors. It is rated worth_knowing rather than must_read because it remains an exploratory simulation concept with unestablished readout volumes, track-formation thresholds ($Z_{\\min}$), shower-localization methods, and rare muon-shower background rates."
+    },
+    {
+      "arxiv_id": "2612.11090",
+      "priority": "worth_knowing",
+      "title": "A wideband pulse-broadening--dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
+      "reason": "This full-text wideband (704–4032 MHz) study of 39 southern pulsars constrains the interstellar $\\tau$–$\\mathrm{DM}$ scaling relation and demonstrates how survey scattering floors and profile-evolution cuts bias empirical scattering laws, making it a useful reference for dispersion and scattering propagation in transient astrophysics."
     }
   ],
   "feed": {
@@ -8317,10 +8464,109 @@
       {
         "arxiv_id": "2612.10659",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "3fe0cffa31a1efdfe03c7dafdbe862f8848a64e0925ef3693720e97f676fcb72",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.10659v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "2.1 Gravitational-wave-driven Inspiral",
+            "2.2 Viscous Decoupling",
+            "2.3 Estimating the Minidisks’ Masses",
+            "2.4 Survival of the Minidisks",
+            "3.1 Orbital Motion & Hydrodynamics",
+            "3.2 Initial Data",
+            "3.3 Simulations with Ballistic Particles",
+            "4.1 Fixed-Separation Binaries",
+            "4.2.1 Accretion of minidisk gas",
+            "4.2.2 Shedding of minidisk gas",
+            "4.2.3 Unbinding of minidisk gas",
+            "5 Electromagnetic Emission",
+            "5.1 Of the accreted gas",
+            "5.2 Of the ejected gas",
+            "5.3 Of the fallback disk",
+            "6 Conclusions",
+            "Appendix A Analytic expression for minidisks’ mass decay during inspiral",
+            "References",
+            "Introduction",
+            "Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion",
+            "2 Physical Picture",
+            "3 Numerical Setup",
+            "4 Simulation Results",
+            "4.2 The Fates of the Gas During Inspiral",
+            "Acknowledgements",
+            "Data Availability Statement",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.10659v1",
+              "locator": "1 Introduction; 2.1 Gravitational-wave-driven Inspiral; 2.2 Viscous Decoupling; 2.3 Estimating the Minidisks’ Masses; 2.4 Survival of the Minidisks; 3.1 Orbital Motion & Hydrodynamics; 3.2 Initial Data; 3.3 Simulations with Ballistic Particles; 4.1 Fixed-Separation Binaries; 4.2.1 Accretion of minidisk gas; 4.2.2 Shedding of minidisk gas; 4.2.3 Unbinding of minidisk gas; 5 Electromagnetic Emission; 5.1 Of the accreted gas; 5.2 Of the ejected gas; 5.3 Of the fallback disk; 6 Conclusions; Appendix A Analytic expression for minidisks’ mass decay during inspiral; References; Introduction; Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion; 2 Physical Picture; 3 Numerical Setup; 4 Simulation Results; 4.2 The Fates of the Gas During Inspiral; Acknowledgements; Data Availability Statement; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "8131713513b0fe595a25f30e4163e02c372e02ee5fd2cbea49a55090bae06b0c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-08T23:50:15.963Z",
+          "reason": "This paper investigates electromagnetic (EM) counterparts and hydrodynamical minidisk survival during late gravitational-wave inspiral of binary black holes (BBHs), which is relevant to compact-object high-energy transients and GW-EM multi-messenger observations, though outside our core focus on FRBs, supernovae, relativistic jets, neutrinos, and cosmic rays.",
+          "result": "Spiral density waves excited by the companion's tidal field drive accretion like an effective $\\alpha$-viscosity with exponential mass decay $\\dot{M}_{\\rm disk}(t) = -k_{\\rm drain} M_{\\rm disk}(t)$ and scaling $k_{\\rm drain} \\propto \\mathcal{M}^{-2}$, or $k_{\\rm drain} \\propto t_{\\rm visc}^{-1} = C(\\alpha_{\\rm eff}/\\mathcal{M}^2) P_{\\rm bin}^{-1}$ with $C = 200 \\pm 25$. Minidisk survival to merger depends on black hole spin (via $r_{\\rm sink}$) and Mach number $\\mathcal{M}$: slower-spinning black holes ($r_{\\rm sink} \\geq 1.0\\,R_{\\rm S}$) drain before merger, whereas cold ($\\mathcal{M}=10\\text{--}15$), near-equal-mass ($q=0.5, 1.0$) systems produce pre-merger accretion flares of $2\\text{--}30\\,L_{\\rm Edd}$ ($10^{45}\\text{--}10^{46}\\,\\mathrm{erg\\,s^{-1}}$ for $10^7\\,M_\\odot$ LISA binaries; $10^{40}\\text{--}10^{41}\\,\\mathrm{erg\\,s^{-1}}$ for $30\\,M_\\odot$ LVK binaries). Unbound ejecta ($f_{\\rm ej} \\sim 10^{-4}\\text{--}10^{-3}$, $\\beta \\sim 0.3$) and fallback accretion ($L_{\\rm FB}/L_{\\rm Edd} \\approx 2\\times 10^{-2}(f_{\\rm fb}/10^{-2})(r_{\\rm FB}/10\\,r_{\\rm g})^{-3/2}$) provide fainter secondary EM channels.",
+          "reading_entry": "5 Electromagnetic Emission",
+          "problem": "Determining whether and how minidisks around merging binary black holes survive viscous draining, spiral-wave-driven accretion, and tidal shedding after viscous decoupling from the circumbinary disk, and characterizing the resulting pre-merger and post-merger electromagnetic counterparts.",
+          "method": "High-resolution 2D grid hydrodynamics simulations (using Sailfish) and ballistic particle integrations of BBH minidisks in a gas-free cavity without external supply, combined with analytic quadrupole GW inspiral $a(t)=a_0(1-t/\\tau)^{1/4}$ and viscous decoupling scalings $a_{\\rm dec} \\approx 33\\,r_{\\rm g}\\,(4\\eta)^{2/5}(\\alpha/0.1)^{-2/5}(h/0.1)^{-4/5}$ and $M_{\\rm dec} \\approx 1.4\\times 10^{-2}(0.1/\\eta_{\\rm r})(M_{\\rm bin}/10^7 M_\\odot)^2(\\alpha/0.1)^{-8/5}(h/0.1)^{-16/5}\\,M_\\odot$, varying mass ratio $q$, Mach number $\\mathcal{M}$, viscosity $\\alpha$, and sink radius $r_{\\rm sink}$ as an ISCO/spin proxy.",
+          "assumptions": [
+            "No external gas supply enters the cavity after viscous decoupling from the circumbinary disk."
+          ],
+          "limits": [
+            "Simulations varying the mass ratio $q$ fix an extremal Kerr sink radius rather than exploring low-spin sinks across all $q$."
+          ],
+          "citation_leads": [
+            "Survival of Binary Black Hole Minidisks During Late Inspiral: Spiral Wave Driven Accretion and Tidal Expulsion: “We find that spiral waves launched by the tidal field of the companion act as an $\\alpha$-viscosity in the disks”",
+            "2.3 Estimating the Minidisks’ Masses: “After decoupling, the minidisks will continue to drain viscously, leading to a reduction in their mass”",
+            "4.1 Fixed-Separation Binaries: “accretion still occurs even without the inclusion of a viscous term and is driven by outward angular momentum transport”",
+            "4.2.2 Shedding of minidisk gas: “Throughout the inspiral, mass is shed from the minidisks, travels outwards with decreasing radial velocity”",
+            "5 Electromagnetic Emission: “For larger sink sizes (slower-spinning black holes), the minidisks do not survive until merger.”",
+            "6 Conclusions: “We have studied the dynamics of minidisks surrounding a merging black-hole binary and characterised the”"
+          ],
+          "research_progress": "Establishes the quantitative spiral-wave draining rate scaling $k_{\\rm drain} = C(\\alpha_{\\rm eff}/\\mathcal{M}^2) P_{\\rm bin}^{-1}$ ($C = 200 \\pm 25$) and maps out the spin- and Mach-number-dependent survival boundary, showing how pre-merger accretion spikes ($2\\text{--}30\\,L_{\\rm Edd}$), ejecta shocks ($\\sim 0.1\\,L_{\\rm Edd}$), and fallback luminosity $L_{\\rm FB}/L_{\\rm Edd} \\approx 2\\times 10^{-2}(f_{\\rm fb}/10^{-2})(r_{\\rm FB}/10\\,r_{\\rm g})^{-3/2}$ separate across timescales for LISA and LVK BBHs.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.10659/3x5_inspiral_snapshots.png",
+              "caption": "Figure 5: The surface density of gas in the $x$ - $y$ plane at five representative times during inspiral, for three different sink sizes. Smaller sink sizes (corresponding to faster-spinning black holes) cause the minidisks to persist longer, and for more gas to be expelled prior to, and by, the merger. All simulations are performed on a Cartesian mesh with $\\mathrm{d}x=0.05\\,r_{\\rm g}$ and total extent $[-100,+100]r_{\\rm g}\\times[-100,+100]r_{\\rm g}$, half of which is shown here.",
+              "label": "Fig. 5",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Surface density evolution of the binary black hole minidisks in the x-y plane across five representative inspiral times for three different sink sizes, demonstrating that smaller sink sizes (faster-spinning black holes) allow minidisks to persist longer and expel more gas prior to and during merger.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.10659/2x2_fixed_separation_snapshots.png",
+              "caption": "Figure 1: The surface density of gas around one of the black holes in a fixed-separation, equal-mass binary after one orbit, for four simulations each with a different sink size. Spiral density waves have formed, which are wound tightly at small radii.",
+              "label": "Fig. 1",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Surface density around one black hole in a fixed-separation, equal-mass binary after one orbit across four sink sizes, showing the formation of tidally launched spiral density waves that wind tightly at small radii and drive accretion like an effective alpha-viscosity.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.10755",
@@ -8375,10 +8621,88 @@
       {
         "arxiv_id": "2612.10806",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "9dabcc194772358db5b721838bfa8d7e2dfde3f2c4486fcb55d37a2bbeac215e",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.10806v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "2 Sample and data",
+            "3 Methods",
+            "3.1 Flare detection",
+            "3.2 Colours and temperatures",
+            "3.3 Astrometric offsets",
+            "4 Results",
+            "4.1 Optical counterparts",
+            "4.2 Luminosities and limits",
+            "4.4 Colours and temperatures",
+            "4.5 Astrometric offsets",
+            "5 Discussion and conclusions",
+            "References",
+            "Appendix A Light curves, spectra and astrometry of the individual flares",
+            "Introduction",
+            "Optically dark or optically missed?",
+            "3.4 Rise and decay times",
+            "4.3 Rise and decay times",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.10806v1",
+              "locator": "1 Introduction; 2 Sample and data; 3 Methods; 3.1 Flare detection; 3.2 Colours and temperatures; 3.3 Astrometric offsets; 4 Results; 4.1 Optical counterparts; 4.2 Luminosities and limits; 4.4 Colours and temperatures; 4.5 Astrometric offsets; 5 Discussion and conclusions; References; Appendix A Light curves, spectra and astrometry of the individual flares; Introduction; Optically dark or optically missed?; 3.4 Rise and decay times; 4.3 Rise and decay times; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "b1a8dc4aa7bd5c52d8fc8e6d0d8c89a1b08d1a093537695a0ef4348010cc205f"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-08T23:51:30.742Z",
+          "reason": "This Gaia DR4 archival study constrains the optical completeness and dust-obscuration vs. survey-bias origin of infrared- and radio-selected nuclear transients (including TDE candidates), which is useful context for compact-object transient populations, though it does not directly address the group's core mechanisms such as FRBs, supernovae, cosmic rays, neutrinos, or radiation physics.",
+          "result": "Gaia DR4 recovers 21 nuclear optical flares, including optical counterparts for $\\sim 1/5$ of infrared-selected nuclear transients with no previously reported optical counterpart (a lower limit due to detection thresholds and cadence gaps), with optical peaks preceding the infrared onset by a median of $50\\,\\mathrm{d}$. None were published by Gaia Science Alerts, and $\\sim 3/4$ peaked fainter than $G = 18.5$ prior to 2018. The 21 flares span peak absolute magnitudes $M_G = -16.5$ to $-21.3$ (median $-18.1$) and $G$-band luminosities $\\nu L_{\\nu} = 7.8 \\times 10^{41}$ to $7.4 \\times 10^{43}\\,\\mathrm{erg\\,s^{-1}}$ (median $3.5 \\times 10^{42}\\,\\mathrm{erg\\,s^{-1}}$), with decay timescales of 3 weeks to 6 months and redder colors consistent with moderate host extinction $E(B-V) \\approx 0.3\\text{--}0.9\\,\\mathrm{mag}$. Among 57 radio-selected transients without prior optical flare records, only VT J0640+2803 shows an optical flare ($G = 20.3 \\to 16.7$, $3\\,\\mathrm{GHz}$ luminosity $\\nu L_{\\nu} \\approx 4 \\times 10^{38}\\,\\mathrm{erg\\,s^{-1}}$, $S_{\\nu} \\propto \\nu^{-0.74 \\pm 0.07}$ above $3\\,\\mathrm{GHz}$). Astrometric offsets have a median uncertainty of $2.7\\,\\mathrm{mas}$ ($3.7\\,\\mathrm{pc}$, best $0.5\\,\\mathrm{mas}$); 12/21 are consistent with zero within $3\\sigma$, 8/9 others lie at $8\\text{--}23\\,\\mathrm{mas}$ ($2.8\\text{--}41\\,\\mathrm{pc}$), and J1647+3843 is at $59 \\pm 4\\,\\mathrm{mas}$ ($98 \\pm 7\\,\\mathrm{pc}$), with a distribution indistinguishable from known optical TDEs and nuclear transients (KS test $p = 0.60$).",
+          "reading_entry": "5 Discussion and conclusions",
+          "problem": "Whether 'optically dark' nuclear transients selected via mid-infrared dust echoes (WISE/NEOWISE-R) or radio brightening are genuinely dust-obscured or were missed by 2014–2020 optical surveys (such as ASAS-SN at $V \\approx 17$ and ATLAS at $c/o \\approx 19.5$) due to depth, cadence, and reporting gaps.",
+          "method": "Cross-matching 319 nuclear transient targets (177 IR-selected: 115 Flaires, 18 WTP, 44 MIRONG; 102 radio-selected; 40 ECLEs) against Gaia DR4 2014–2020 (MJD 56863–58868) epoch photometry ($G, G_{\\mathrm{BP}}, G_{\\mathrm{RP}}$), low-resolution BP/RP spectra, and along-scan (AL) epoch astrometry (293 within $3''$, 251 with $\\ge 5$ visits merging transits within $<4\\,\\mathrm{d}$). Flares are identified using median and normalized MAD of visit-averaged $G$ fluxes matched within $15^\\circ$ scan angles to suppress extended-host scan-angle effects, followed by historical searches in SIMBAD, NASA ADS, TNS, Gaia Alerts, and ZTF/ALeRCE. Luminosities are computed at the $G$-band pivot wavelength $\\lambda = 621.4\\,\\mathrm{nm}$ as $\\nu L_{\\nu} = 4\\pi d_{L}^{2}\\,\\nu f_{\\nu}$. Quiescent-subtracted excess fluxes ($\\pm 20^\\circ$ scan angle) and GaiaXPy v3.0.0 forward-modeled epoch spectra $S(\\lambda, t) = S_{\\mathrm{h}}(\\lambda) + a(t) S_{\\mathrm{f}}(\\lambda)$ over $400\\text{--}950\\,\\mathrm{nm}$ (masking $\\pm 20\\,\\mathrm{nm}$ around redshifted $\\mathrm{H}\\alpha$) are fit with reddened, redshifted blackbodies to derive $90\\%$ lower limits on temperature ($\\Delta\\chi^2 = 2.71$).",
+          "assumptions": [],
+          "limits": [
+            "The offset of J1315+0727 is constrained by only three transits because Gaia DR4 lacks epoch astrometry for its November 2016 visit."
+          ],
+          "citation_leads": [
+            "1 Introduction: “The absence of an optical counterpart may indicate that the flare was obscured”",
+            "3.3 Astrometric offsets: “the offset is constrained by all transits in which the flare contributes to the flux”",
+            "4.4 Colours and temperatures: “Because the host is a separate component of the model, the excess traces line emission that varied with the flare.”",
+            "5 Discussion and conclusions: “the label optically dark therefore reflects survey coverage and reporting rather than an intrinsic absence”",
+            "Appendix A Light curves, spectra and astrometry of the individual flares: “The offset of J1315+0727 is constrained by only three transits”"
+          ],
+          "research_progress": "Demonstrates via Gaia DR4 epoch photometry, BP/RP spectroscopy, and milliarcsecond AL astrometry that at least $\\sim 1/5$ of previously 'optically dark' IR-selected nuclear transients actually produced nuclear optical flares ($M_G \\approx -17$ to $-21$, $\\sim 3/4$ fainter than $G = 18.5$), establishing that the 'optically dark' label largely reflects pre-2018 survey depth, coverage, and TNS/alert reporting gaps rather than intrinsic optical absence.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.10806/wise_colour_magnitude.png",
+              "caption": "Figure 4: WISE colour-magnitude diagram of the nuclei of the optically dark flares before the flare (open circles) and at the peak of the WISE light curve (filled circles), connected by arrows. Blue diamonds are the optical TDEs of the control sample at their AllWISE colours, and grey points are AllWISE sources in a 0.8 deg 2 field in Boötes. Solid, dashed and dotted lines mark the R90, R75 and C75 AGN selection criteria of Assef et al. (2018).",
+              "label": "Fig. 4",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Shows the WISE mid-infrared colour-magnitude evolution of the nuclei of optically dark flares from before the flare (open circles) to the peak of the WISE light curve (filled circles), compared against an optical TDE control sample, AllWISE sources in a 0.8 deg^2 Boötes field, and the R90, R75, and C75 AGN selection criteria of Assef et al. (2018).",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.10813",
@@ -8433,18 +8757,195 @@
       {
         "arxiv_id": "2612.10916",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "391094e81e4597a686facc23f75fd1a0a70507477259f1403df0b10ce8cce916",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.10916v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II.1 Brief summary of TWH, the metric and its properties",
+            "II.2 Mass of WH as seen by the Observer at $infty$",
+            "II.3 Innermost Stable Circular Orbit",
+            "II.4 Thermal Emission and Disk Luminosity",
+            "III Magnetic reconnection",
+            "III.1 Reconnection in the circular orbit region",
+            "III.2 Reconnection in plunging plasma region",
+            "IV Efficiency of energy extraction",
+            "V Power Extraction",
+            "VI Observational Benchmarks and Constraints on the Wormhole Parameters",
+            "VI.1 Predicted luminosity in physical units",
+            "VI.2 Benchmark sources",
+            "VI.3 Which sources can probe the throat",
+            "VI.4 What the observations demand",
+            "VI.5 What the metric can supply",
+            "VI.6 Exotic-matter budgets and derived spin limits",
+            "VI.7 Observational constraints and parameter-space viability",
+            "VI.8 Parameter dependencies, model validity, and physical limits",
+            "VI.9 Plunging Region Observational Constraints",
+            "VII CONCLUSION",
+            "VIII Acknowledgement",
+            "Appendix A Hamilton–Jacobi Formalism and Geodesic Equations",
+            "References",
+            "Introduction",
+            "Testing the viability of Rotating Teo Wormholes as a Source of Astrophysical Flares under-various Multi-Source Observations",
+            "II Generalised Teo Wormhole",
+            "Sgr A∗.",
+            "M87∗.",
+            "Cygnus X-1.",
+            "Blazars.",
+            "Choice of exotic-matter measure and its significance.",
+            "Seven rows over budget.",
+            "One row survives.",
+            "One row sits on the boundary.",
+            "The grid does not exhaust the plane.",
+            "Surviving boundary geometry.",
+            "Undecided row boundary.",
+            "Non-monotonicity of the $30$ G contour.",
+            "Insensitivity to the flare-out exponent.",
+            "A rate, not a limit.",
+            "The field dominates everything.",
+            "Fixed-spin cut.",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.10916v1",
+              "locator": "I Introduction; II.1 Brief summary of TWH, the metric and its properties; II.2 Mass of WH as seen by the Observer at $infty$; II.3 Innermost Stable Circular Orbit; II.4 Thermal Emission and Disk Luminosity; III Magnetic reconnection; III.1 Reconnection in the circular orbit region; III.2 Reconnection in plunging plasma region; IV Efficiency of energy extraction; V Power Extraction; VI Observational Benchmarks and Constraints on the Wormhole Parameters; VI.1 Predicted luminosity in physical units; VI.2 Benchmark sources; VI.3 Which sources can probe the throat; VI.4 What the observations demand; VI.5 What the metric can supply; VI.6 Exotic-matter budgets and derived spin limits; VI.7 Observational constraints and parameter-space viability; VI.8 Parameter dependencies, model validity, and physical limits; VI.9 Plunging Region Observational Constraints; VII CONCLUSION; VIII Acknowledgement; Appendix A Hamilton–Jacobi Formalism and Geodesic Equations; References; Introduction; Testing the viability of Rotating Teo Wormholes as a Source of Astrophysical Flares under-various Multi-Source Observations; II Generalised Teo Wormhole; Sgr A∗.; M87∗.; Cygnus X-1.; Blazars.; Choice of exotic-matter measure and its significance.; Seven rows over budget.; One row survives.; One row sits on the boundary.; The grid does not exhaust the plane.; Surviving boundary geometry.; Undecided row boundary.; Non-monotonicity of the $30$ G contour.; Insensitivity to the flare-out exponent.; A rate, not a limit.; The field dominates everything.; Fixed-spin cut.; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "4b2210015b3d6111421ef69582a9581c53ba8ce2cf2a57a07d9662fcbb2f34c6"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-08T23:59:25.884Z",
+          "reason": "This [gr-qc] paper tests whether rotating Teo wormholes can power compact-object flares via magnetic reconnection and benchmarks the model against multi-source high-energy observations (Sgr A*, M87*, Cygnus X-1, PKS 2155-304, and 3C 279). It is relevant to compact-object high-energy observations and accretion/reconnection energetics, but its focus on exotic wormhole spacetime viability places it as worth_knowing rather than must_read.",
+          "result": "Imposing the exotic-matter budget $|E_{\\mathrm{exotic}}| \\le m_{\\mathrm{ADM}}$ bounds the dimensionless spin ($a_{\\max} \\le 1.974$) and caps the circular-orbit magnetic reconnection supply at $\\chi_{\\max} = 1.22 \\times 10^{-2}$ as $\\alpha_p \\to 0$. Under this bound with $B_0 = 100\\;\\mathrm{G}$ and $\\sigma_0 = 100$, $19$ of $20$ tested parameter sets satisfy the energy budget and can power typical Sgr A* flares ($0.22\\%\\text{--}1.35\\%$ of observed $L_{\\mathrm{bol}}$, exceeding $L_{\\max}$ by $1.5\\text{--}94\\times$), whereas $6$ of $8$ observational benchmarks exceed $\\chi_{\\max}$ by factors of $4.4$ to $4.7 \\times 10^4$ (requiring minimum upstream fields of $\\sim 210\\;\\mathrm{G}$ for the brightest Sgr A* X-ray flares and $\\sim 217\\;\\mathrm{G}$ for M87* VHE flares of $(1.27 \\pm 0.32) \\times 10^{42}\\;\\mathrm{erg\\,s^{-1}}$). Relativistic thin-disk modeling overpredicts the quiescent Sgr A* luminosity by $\\sim 3600\\times$, and in the plunging region $P_{\\mathrm{extr}} = \\mathcal{X}(r_X)\\dot{M}_0 c^2$ is mass-independent ($r_g$ cancels), with $5$ of $6$ tested shapes exceeding the quiescent Sgr A* limit and M87* VHE requiring $\\dot{M}_0 = 2.6 \\times 10^{-3}\\;M_\\odot\\;\\mathrm{yr}^{-1}$ (nearly $3\\times$ the observational upper limit $9.2 \\times 10^{-4}\\;M_\\odot\\;\\mathrm{yr}^{-1}$).",
+          "reading_entry": "VI Observational Benchmarks and Constraints on the Wormhole Parameters",
+          "problem": "The authors investigate whether rotating Teo wormholes (TWHs) can power astrophysical flares via magnetic reconnection in both circular-orbit and plunging accretion flows, and whether multi-source observations (spanning $8.5$ orders of magnitude in mass across Sgr A*, M87*, Cygnus X-1, PKS 2155-304, and 3C 279) can constrain or rule out wormhole parameter space once an independent exotic-matter spin ceiling is enforced.",
+          "method": "The study adopts a generalized rotating Teo wormhole metric with $\\mathcal{N} = \\exp[-r_0/r - \\alpha_p(r_0/r)^{\\delta_p}]$, $b(r) = r_0(r_0/r)^{\\gamma_p}$, and $\\omega^\\phi = 2J/r^3$, distinguishing $m_{\\mathrm{ADM}} = r_0/2$ ($\\gamma_p = 0$) from $M_\\infty$ via $\\lambda \\equiv M_\\infty/m_{\\mathrm{ADM}}$ (suppressing normalized spin by $1/\\lambda^2$). Thermal disk emission is computed using the relativistic Harko thin-disk formalism ($F(r) \\propto r^{-3}$ asymptotically, $L_{\\mathrm{bol}} = \\int L_\\nu\\,d\\nu$). Energy extraction is derived using the Comisso-Asenjo fast magnetic reconnection model in the ZAMO frame, yielding $v_{\\mathrm{out}} = \\sqrt{\\sigma_0/(1+\\sigma_0)}$ and asymptotic $\\epsilon_\\pm^\\infty \\propto \\sqrt{\\sigma_0}$ in the high-magnetization limit ($\\sigma_0 \\gg 1$). Observational viability is tested using Eddington ratios $L_{\\mathrm{obs}}/L_{\\mathrm{Edd}}$ and causality bounds $R \\le c\\,\\Delta t\\,\\delta_{\\mathrm{D}}/(1+z)$ alongside exotic-matter integrals $|E_{\\mathrm{exotic}}| = 3a^2 m_{\\mathrm{ADM}}^4 \\mathcal{I}$.",
+          "assumptions": [
+            "Magnetic reconnection occurs in the fast-reconnection regime with adiabatic incompressible plasmoid outflows and relativistic thermal plasma ($\\Gamma = 4/3$, $p/w_0 = 1/4$)."
+          ],
+          "limits": [
+            "Generalizing the flare-out exponent $\\gamma_p$ does not relax the exotic-matter spin ceiling; taking $\\gamma_p \\to 0^+$ introduces a discontinuity and collapses the spin ceiling to zero."
+          ],
+          "citation_leads": [
+            "I Introduction: “we assess whether such wormholes can reproduce the conditions needed for astrophysical flares”",
+            "II.2 Mass of WH as seen by the Observer at $infty$: “Two inequivalent masses can be assigned to this spacetime.”",
+            "III.1 Reconnection in the circular orbit region: “the decelerated branch carries negative energy to infinity if and only if $r\\omega>\\mathcal{N}$”",
+            "III.2 Reconnection in plunging plasma region: “The magnetic reconnection is assumed to occur in the fast-reconnection regime”",
+            "V Power Extraction: “the reconnection area as compared to KBH is smaller.”",
+            "Seven rows over budget.: “Seven of the eight rows require more negative energy than a budget of one ADM mass permits.”",
+            "VI.8 Parameter dependencies, model validity, and physical limits: “Generalizing the flare-out exponent does not relax the spin ceiling; it collapses it to zero.”",
+            "VI.9 Plunging Region Observational Constraints: “The plunging-region power depends on the shape, the spin and $(\\phi_{c},\\sigma_{0},U_{\\rm in})$, but not on the mass.”",
+            "VII CONCLUSION: “The adopted exotic-matter energy budget restricts the maximum dimensionless reconnection power”"
+          ],
+          "research_progress": "The paper establishes a quantitative multi-source falsification framework for rotating Teo wormhole flare engines by linking Comisso-Asenjo reconnection power ($\\mathcal{P}_{\\mathrm{extr}} \\propto a^2\\sqrt{\\sigma_0}$ in the circular-orbit regime and mass-independent $P_{\\mathrm{extr}} = \\mathcal{X}(r_X)\\dot{M}_0 c^2$ in the plunging regime) to an independent exotic-matter budget ($|E_{\\mathrm{exotic}}| \\propto a^2$), showing that $P_{\\mathrm{extr}}/|E_{\\mathrm{exotic}}|$ approaches a constant and ruling out $6$ of $8$ observational benchmarks across all $\\delta_p \\ge 1$.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.10916/fig-Xsupply-wide.png",
+              "caption": "Figure 13: Upper panel: the margin $\\log_{10}\\bigl[\\mathcal{X}_{\\max}(\\alpha_{p},\\delta_{p})/\\mathcal{X}_{\\rm req}\\bigr]$ for the one benchmark that survives, over the shape plane at $\\sigma_{0}=100$, $U_{\\rm inf}=0.1$, $K=1$, on the generic $\\delta_{p}>1$ branch; $\\mathcal{X}_{\\max}=\\mathcal{X}_{\\rm mod}\\bigl(a_{\\max};\\alpha_{p},\\delta_{p}\\bigr)$ is the largest value Eq. ( 92 ) attains at the ceiling Eq. ( 95 ). The ramp steps at each of the two demands, so the three named regions are those in which both benchmarks are reproduced at $\\kappa=1$, the $100$ G row alone is, and neither is. The heavy curves are those two level sets, dashed for $30$ G and solid for $100$ G; the thin curves are labeled in $\\mathcal{X}_{\\max}$ itself; the marker on the dashed curve is its widest point in $\\alpha_{p}$. The bar below the axis is the $\\alpha_{p}$ range the grid of Table 9 samples, and the three points are its optimal shapes. Lower panel: supply against demand on one $\\mathcal{X}$ axis. The colored block is what any shape can supply, in the same ramp as the map, ending at $\\sup\\mathcal{X}_{\\max}=1.22\\times 10^{-2}$; its left end fades because that edge is the plotted window and not an infimum. Triangles are the eight benchmark demands, each labeled with its ratio to that supremum. A ∗ is Sgr A ∗.",
+              "label": "Fig. 13",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Maps the viability margin $\\log_{10}[\\mathcal{X}_{\\max}(\\alpha_p,\\delta_p)/\\mathcal{X}_{\\rm req}]$ over the $(\\alpha_p,\\delta_p)$ wormhole shape plane at the finite spin ceiling $a_{\\max}$ imposed by the $m_{\\rm ADM}$ negative-energy condition, and directly compares the supremum supply $\\sup\\mathcal{X}_{\\max}=1.22\\times 10^{-2}$ against eight multi-source observational benchmark demands, showing that only Sgr A$^*$ survives.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.10916/fig-plunging-profile.png",
+              "caption": "Figure 14: Radial profile of the plunging-region supply, $\\mathcal{X}=P_{\\rm extr}/(\\dot{M}_{0}c^{2})$ of Eq. ( 99 ), for the six shapes of Table VII at $a=0.99$, $\\sigma_{0}=100$, $\\phi_{c}=50$, $U_{\\rm in}=0.1$. Each curve is pale below $r_{\\rm esc}$ and runs to $r_{\\rm up}$, where $\\epsilon_{-}^{\\infty}=0$. Open circles mark $r_{X}^{\\eta_{\\max}}$ and filled circles $r_{\\star}$. Horizontal lines are the Sgr A ∗ bright-flare demand (dotted), the M87 ∗ VHE demand and the thin-disk $L_{\\rm bol}$ of Table IV. The right axis gives $P_{\\rm extr}$ for M87 ∗; for Sgr A ∗ it is $10^{-4}$ times smaller.",
+              "label": "Fig. 14",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Shows the radial profile of the plunging-region extracted power supply $\\mathcal{X}=P_{\\rm extr}/(\\dot{M}_0 c^2)$ from $r_{\\rm esc}$ to $r_{\\rm up}$ (where $\\epsilon_-^{\\infty}=0$) for six wormhole shapes at $a=0.99$, explicitly marking the distinct radii of maximum reconnection efficiency ($r_X^{\\eta_{\\max}}$) and peak extracted power ($r_\\star$) alongside the Sgr A$^*$ bright-flare, M87$^*$ VHE, and thin-disk $L_{\\rm bol}$ demands.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.10954",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "c3ca1bfc3c71ad83ef6741b7021255eee47e88729dc467f7eea35b0863a20cc8",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.10954v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Theoretical Framework",
+            "III Tidal Deformability",
+            "IV Distinguishability of Different Equations of State",
+            "References",
+            "Introduction",
+            "Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors",
+            "V Discussion",
+            "ACKNOWLEDGEMENTS",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.10954v1",
+              "locator": "I Introduction; II Theoretical Framework; III Tidal Deformability; IV Distinguishability of Different Equations of State; References; Introduction; Distinguishability of Neutron Star Equations of State with Next-Generation Gravitational-Wave Detectors; V Discussion; ACKNOWLEDGEMENTS; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "2b464cc1bdb4c2f920f87a639c20d7e5f8ca7c04b41f024db83282fd7578cbb4"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:01:04.321Z",
+          "reason": "This paper studies the distinguishability of dense nuclear matter neutron star equations of state (Liu, QMC, NL3) via gravitational-wave tidal deformability with LIGO A$+$ and the Einstein Telescope. It does not address high-energy transients, relativistic jets, radiation mechanisms, cosmic rays, or high-energy neutrino/electromagnetic observations.",
+          "result": "For a GW170817-like binary neutron star merger ($M_c = 1.186\\,M_\\odot$, $\\eta = 0.2469$), the Fisher-matrix uncertainty on the combined tidal deformability $\\tilde{\\Lambda}$ reaches the equation-of-state distinguishability threshold at approximately $100~\\mathrm{Mpc}$ for LIGO A$+$ and $700~\\mathrm{Mpc}$ for the Einstein Telescope; among the tested models, NL3 produces the stiffest binding energy curve due to its small Dirac effective mass $m^{*}/m = 0.6$ at saturation.",
+          "reading_entry": "IV Distinguishability of Different Equations of State",
+          "problem": "Determining at what luminosity distances next-generation gravitational-wave detectors (LIGO A$+$ and the Einstein Telescope) can distinguish competing neutron star equations of state (Liu, QMC, NL3) using tidal deformability measurements.",
+          "method": "Constructs three relativistic mean field (RMF) equations of state (Liu, QMC, NL3) matched to a BPS crust via spline interpolation at $\\rho_T = (-3.75 \\times 10^{-4} L + 0.0963)~\\mathrm{fm}^{-3}$, solves the TOV equations for $\\Lambda = \\frac{2}{3}k_2 C^{-5}$ and $\\tilde{\\Lambda}$, and performs Fisher-matrix parameter estimation over $\\{M_c, \\eta, \\chi_{\\mathrm{eff}}, \\tilde{\\Lambda}, \\delta\\tilde{\\Lambda}, t_c, \\phi_c\\}$ using TaylorF2 waveforms (3.5 pN point-particle/spin, 7.5 pN tidal) with a Gaussian prior $P_{\\delta\\tilde{\\Lambda}} = 1000^2$.",
+          "assumptions": [
+            "$npe\\mu$ composition satisfying $\\beta$-equilibrium and charge neutrality for the RMF core equation of state"
+          ],
+          "limits": [
+            "Low-frequency detector cutoffs set to $10~\\mathrm{Hz}$ for LIGO A$+$ and $5~\\mathrm{Hz}$ for the Einstein Telescope"
+          ],
+          "citation_leads": [
+            "II Theoretical Framework: “The stiffest binding energy curve, obtained with NL3, reflects its small Dirac effective mass”",
+            "IV Distinguishability of Different Equations of State: “The uncertainty reaches this value at approximately 100 Mpc for LIGO A$+$”",
+            "IV Distinguishability of Different Equations of State: “the corresponding distance is approximately 700 Mpc for the Einstein Telescope.”"
+          ],
+          "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.10982",
@@ -8599,18 +9100,194 @@
       {
         "arxiv_id": "2612.11083",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "710ba55c826c67f6d8b3a27591178bbcdccb5e75a6ba87ac278482ef5b8ff6e3",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": true,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.11083v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Simulation",
+            "III Results and discussions",
+            "IV Summary and outlook"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11083v1",
+              "locator": "I Introduction; II Simulation; III Results and discussions; IV Summary and outlook",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "4dde2f502c0c03f6669caf91cfe9a8580e7603dffeb8a69f13704dc94775f715"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:02:02.256Z",
+          "reason": "This paper is in-scope as a detection-method study for ultra-high-energy cosmic electron antineutrinos via the Glashow resonance, proposing spatial correlation of long-range nuclear recoils in halite paleo-detectors. It is rated worth_knowing rather than must_read because it remains an exploratory simulation concept with unestablished readout volumes, track-formation thresholds ($Z_{\\min}$), shower-localization methods, and rare muon-shower background rates.",
+          "result": "For $10^{3}~\\mathrm{m^{3}}$ of halite, the expected hadronic Glashow resonance interaction count is $N_{\\mathrm{G}}=2.03$ over $10~\\mathrm{Myr}$ and $N_{\\mathrm{G}}=203$ over $1~\\mathrm{Gyr}$ (neglecting overburden attenuation). In 100 simulated $W^{-}\\to\\mathrm{hadrons}$ showers, recoils with $Z\\geq 3$ and estimated range $R\\geq 100~\\mu\\mathrm{m}$ concentrate along the shower axis: the mean yield per event per $10~\\mathrm{g}$ peaks at $30.94$ at $z=-5~\\mathrm{m}$ on axis ($22.54$ at $z=-6~\\mathrm{m}$, $4.13$ at $z=-2~\\mathrm{m}$) and drops to $0.12$ at $5~\\mathrm{cm}$ off axis. Nearly all long-range recoils have $3\\leq Z\\leq 7$; raising the threshold to $Z\\geq 6$ retains $F(6)=31\\text{--}53\\%$ and $Z\\geq 7$ retains $F(7)=9\\text{--}23\\%$ in the sampling volumes (zero entries for $Z\\geq 8$). Modeled radiogenic ($1~\\mathrm{ppb}$ $^{238}\\mathrm{U}$), underground muon ($3~\\mathrm{km}$ rock overburden), atmospheric neutrino, and single $10~\\mathrm{PeV}$ $\\mu^{+}$ benchmarks show no $Z\\geq 3$ recoils above $100~\\mu\\mathrm{m}$ in the plotted spectra.",
+          "reading_entry": "III Results and discussions",
+          "problem": "Detecting ultra-high-energy cosmic neutrinos near the $6.3~\\mathrm{PeV}$ Glashow resonance is limited by low astrophysical fluxes, motivating whether meter-scale ancient rocks with geological exposures can identify individual Glashow events via spatially correlated nuclear-recoil tracks rather than only integrated track-length spectra.",
+          "method": "The hadronic Glashow rate $\\bar{\\nu}_{e}+e^{-}\\to W^{-}\\to\\mathrm{hadrons}$ at $6.3~\\mathrm{PeV}$ is computed via $N_{\\mathrm{G}}=TN\\int\\sigma_{\\mathrm{res}}(E)\\,\\Phi(E)\\,\\mathrm{d}E$ using IceCube's broken power-law electron-flavour flux with $\\bar{\\nu}_{e}:\\nu_{e}=1:3.5$ ($2/9$ $\\bar{\\nu}_{e}$ fraction). Signal showers are modeled with 100 prompt $W^{-}$ decays in Pythia 8.317 and transported in Geant4 11.4.1 (`FTFP_BERT_HP`, EM option 4, $1~\\mathrm{MeV}$ threshold) inside a $10~\\mathrm{m}\\times 20~\\mathrm{m}$ halite cylinder ($\\rho=2.16~\\mathrm{g/cm^{3}}$), sampled in $1\\times 1\\times 5~\\mathrm{cm^{3}}$ ($10~\\mathrm{g}$-normalized) volumes along and off the axis, with recoil ranges from PRImuS. Backgrounds combine `paleopy` ($1~\\mathrm{ppb}$ $^{238}\\mathrm{U}$ fission), MCEq+MUTE underground muons ($66{,}432$ muons, $0.1\\text{--}10^{5}~\\mathrm{GeV}$, $3~\\mathrm{km}$ rock / $7.95~\\mathrm{km}$ w.e.) in Geant4 11.2.0, a single $10~\\mathrm{PeV}$ $\\mu^{+}$ run, and digitized atmospheric neutrinos.",
+          "assumptions": [
+            "The astrophysical antineutrino flux model neglects attenuation of downward-going antineutrinos in the overburden.",
+            "The sampling-volume analysis assumes a known shower axis."
+          ],
+          "limits": [
+            "The minimum atomic number $Z_{\\min}$ required to produce geologically preserved, readable damage tracks in halite remains uncertain.",
+            "A practical search still requires a strategy to locate candidate Glashow showers within bulk rock.",
+            "The background assessment has not yet established the rate at which rare events, such as energetic muon showers, mimic the elongated high-range recoil pattern."
+          ],
+          "citation_leads": [
+            "I Introduction: “We propose RockCube as a complementary search for ultra-high-energy cosmic neutrinos using meter-scale volumes”",
+            "II Simulation: “For $10^{3}~\\mathrm{m^{3}}$ of halite, $N_{\\mathrm{G}}=2.03$ over $10~\\mathrm{Myr}$ and $N_{\\mathrm{G}}=203$ over $1~\\mathrm{Gyr}$”",
+            "II Simulation: “we generate 100 prompt hadronic $W^{-}$ decays at resonance with Pythia 8.317”",
+            "II Simulation: “The flux model neglects attenuation of downward-going antineutrinos in the overburden.”",
+            "III Results and discussions: “Of the on-axis positions sampled, $z=-5~\\mathrm{m}$ gives the highest mean yield, about 31 recoils”",
+            "III Results and discussions: “The mean falls to 0.12 at the same depth just $5~\\mathrm{cm}$ off axis.”",
+            "III Results and discussions: “requiring $Z\\geq 6$ retains $31$–$53\\%$ of the long-range population, whereas requiring $Z\\geq 7$ retains $9$–$23\\%$.”",
+            "III Results and discussions: “The minimum atomic number for producing readable tracks in halite remains uncertain.”",
+            "IV Summary and outlook: “The sampling analysis assumes a known shower axis. A practical search also needs a way to locate candidate showers.”",
+            "IV Summary and outlook: “The background assessment still needs to establish how often rare events, including energetic muon showers”"
+          ],
+          "research_progress": "Extends paleo-detector studies from integrated recoil-spectrum probes (dark matter, atmospheric neutrinos) to single-event UHE $\\bar{\\nu}_{e}$ identification via 3D spatial correlation of long-range ($R\\geq 100~\\mu\\mathrm{m}$) recoils, quantifying a sharp transverse gradient ($30.94$ on axis vs. $0.12$ at $5~\\mathrm{cm}$ off axis per $10~\\mathrm{g}$ at $z=-5~\\mathrm{m}$) and the retention fraction $F(Z_{\\min})=N(R\\geq 100~\\mu\\mathrm{m},\\,Z\\geq Z_{\\min})/N(R\\geq 100~\\mu\\mathrm{m},\\,Z\\geq 3)$.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11083/glashow.png",
+              "caption": "Figure 1: Schematic of a Glashow resonance event ($\\bar{\\nu}_{e}+e^{-}\\to W^{-}$) in halite. (a) The resonantly produced $W^{-}$ boson decays promptly, initiating an extensive hadronic shower. (b) Zoomed-in view of the induced nuclear recoils, whose damage tracks can be retained in natural minerals [ 24 ].",
+              "label": "Fig. 1",
+              "category": "theoretical",
+              "category_badge": "Physical Model Schematic",
+              "physical_core": "Illustrates the physical detection mechanism of RockCube: a cosmic electron antineutrino undergoes Glashow resonance ($\\bar{\\nu}_e + e^- \\to W^-$) in halite, where the prompt $W^-$ decay initiates a hadronic shower that induces nuclear recoils whose damage tracks can be preserved in natural minerals.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.11083/birth_points_part0000_downward.png",
+              "caption": "Figure 3: Projected recoil birth positions in one hadronic Glashow event in halite. Panel (a) shows all recorded nuclear births, and panel (b) shows those with $Z\\geq 3$ and estimated ranges above $100~$\\mathrm{\\SIUnitSymbolMicro m}$. The shower propagates along the positive $z$ axis from the injection point at $(0,0,-7)~\\mathrm{m}$. Color indicates the number of births per projected pixel.",
+              "label": "Fig. 3",
+              "category": "theoretical",
+              "category_badge": "Physical Model Schematic",
+              "physical_core": "Shows the simulated spatial geometry of nuclear recoil birth positions from a single hadronic Glashow resonance event in halite propagating along the $+z$ axis from $(0,0,-7)~\\mathrm{m}$, comparing all nuclear births with those having $Z \\geq 3$ and estimated ranges above $100~\\mu\\mathrm{m}$, demonstrating an elongated distribution concentrated near the shower axis.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.11090",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "1e614516de5af872b2ba8943cd2ee645f4314ab09a882f8d558340dba479adb6",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "worth_knowing",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.11090v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "2 Observations",
+            "2.1 The survey",
+            "2.2 Data reduction",
+            "3 Method",
+            "3.1 The model",
+            "3.2 Vetting",
+            "4 Results",
+            "4.1 The power-law index",
+            "4.2 Agreement with catalogued measurements",
+            "4.3 Agreement with MeerKAT Thousand-Pulsar-Array",
+            "4.4 The $tau$–DM relation",
+            "4.5 Slope precision of the $tau$–DM fit",
+            "4.6 The $tau$–DM slope relates to survey scattering floor",
+            "4.7 The $tau$–DM relation only valid above the $alpha$ cut",
+            "4.8 Testing the $alpha$ cut with simulated profiles",
+            "4.9 Impact of the broadening function choice",
+            "5 Discussion",
+            "5.1 A systematic in the fitted dispersion offset",
+            "5.2 Predicting $tau$ at a given DM",
+            "5.3 Limitations",
+            "6 Conclusions",
+            "References",
+            "Appendix A Vetted fits",
+            "Appendix B Observing epochs",
+            "Instructions for reporting errors",
+            "Introduction",
+            "A wideband pulse-broadening–dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz",
+            "Data availability"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11090v1",
+              "locator": "1 Introduction; 2 Observations; 2.1 The survey; 2.2 Data reduction; 3 Method; 3.1 The model; 3.2 Vetting; 4 Results; 4.1 The power-law index; 4.2 Agreement with catalogued measurements; 4.3 Agreement with MeerKAT Thousand-Pulsar-Array; 4.4 The $tau$–DM relation; 4.5 Slope precision of the $tau$–DM fit; 4.6 The $tau$–DM slope relates to survey scattering floor; 4.7 The $tau$–DM relation only valid above the $alpha$ cut; 4.8 Testing the $alpha$ cut with simulated profiles; 4.9 Impact of the broadening function choice; 5 Discussion; 5.1 A systematic in the fitted dispersion offset; 5.2 Predicting $tau$ at a given DM; 5.3 Limitations; 6 Conclusions; References; Appendix A Vetted fits; Appendix B Observing epochs; Instructions for reporting errors; Introduction; A wideband pulse-broadening–dispersion-measure relation for 39 southern pulsars from 704 to 4032 MHz; Data availability",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "3d730b883c0e87565b0ab2d008237987d365c46eb7c8490b3fedd9f032ccbd1d"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:05:58.679Z",
+          "reason": "This full-text wideband (704–4032 MHz) study of 39 southern pulsars constrains the interstellar $\\tau$–$\\mathrm{DM}$ scaling relation and demonstrates how survey scattering floors and profile-evolution cuts bias empirical scattering laws, making it a useful reference for dispersion and scattering propagation in transient astrophysics.",
+          "result": "For 39 vetted southern pulsars ($41.9 \\le \\mathrm{DM} \\le 1077.0\\,\\mathrm{pc\\,cm^{-3}}$, $\\tau_{1\\,\\mathrm{GHz}}$ from $0.31\\pm 0.03\\,\\mathrm{ms}$ to $115.56\\pm 1.70\\,\\mathrm{ms}$), wideband joint fitting yields $\\log_{10}\\tau[\\mathrm{s}]=(-6.41\\pm 0.78)+(1.64\\pm 0.32)\\log_{10}\\mathrm{DM}$ with an intrinsic scatter of $0.55\\,\\mathrm{dex}$, steepening to a slope of $3.06\\pm 0.71$ when threshold selection is modelled ($2.73\\pm 0.81$ excluding 3 low-$\\mathrm{DM}$ limit sources). Above the $\\alpha \\ge 3$ cut, the median frequency index is $\\alpha = 4.08$ ($4.07$ over the 39 vetted fits, range $3.07\\pm 0.26$ to $5.70\\pm 0.24$), and 10 pulsars receive their first catalogued scattering measurements. Compared with MeerKAT TPA ($n=9$ overlapping), $\\tau$ agrees within $+0.015\\,\\mathrm{dex}$ ($\\rho=0.97$), whereas NE2025 leaves a $0.87\\,\\mathrm{dex}$ residual scatter and NE2001/NE2025/YMW16 predict steeper $\\mathrm{DM}$ slopes ($4.6, 3.7, 4.2$).",
+          "reading_entry": "4.6 The $tau$–DM slope relates to survey scattering floor",
+          "problem": "Empirical $\\tau$–$\\mathrm{DM}$ relations compiled from heterogeneous narrowband pulsar surveys exhibit 2–3 orders of magnitude scatter, struggle to separate dispersion offsets ($\\propto \\nu^{-2}$) from scattering tails ($\\tau \\propto \\nu^{-\\alpha}$), and suffer from intrinsic frequency-dependent profile evolution mimicking pulse broadening.",
+          "method": "Continuous single-instrument Parkes UWL observations (704–4032 MHz, 185 pulsars, 504 epochs) are RFI-cleaned in four stages and split into 16 log-spaced subbands around $\\nu_{\\rm ref}\\simeq 1.7\\,\\mathrm{GHz}$. Each subband profile is jointly modelled as $m_b(\\phi)=a_b[x\\otimes\\mathrm{PBF}(\\tau_b)](\\phi-\\Delta\\phi_b)+c_b$ using a wrapped thin-screen one-sided exponential $\\mathrm{PBF}(t;\\tau)=\\frac{1}{\\tau}\\exp(-t/\\tau)$, single power-law $\\tau_b=\\tau_{\\rm ref}(\\nu_b/\\nu_{\\rm ref})^{-\\alpha}$, dispersion offset $\\Delta\\phi_b=\\frac{K\\,\\Delta\\mathrm{DM}}{P}(\\nu_b^{-2}-\\nu_{\\rm ref}^{-2})$, and 4 shared von Mises components, followed by five vetting criteria including $\\alpha\\ge 3$ and profile-evolution simulations.",
+          "assumptions": [
+            "Pulse broadening follows a thin-screen one-sided exponential kernel $\\mathrm{PBF}(t;\\tau)=\\frac{1}{\\tau}\\exp(-t/\\tau)$ (wrapped over pulse period $P$) with a single power-law frequency scaling $\\tau \\propto \\nu^{-\\alpha}$ across 704–4032 MHz."
+          ],
+          "limits": [
+            "The wideband fit tests only a thin-screen exponential kernel and an extended-medium gamma kernel (near 50-50 split: 19 vs 20 pulsars), without covering anisotropic or multi-screen scattering geometries.",
+            "14 short-tail sources ($<15$ phase bins in the lowest subband) are less reliable ($+0.32\\,\\mathrm{dex}$ above catalogue values), and the $\\tau$–$\\mathrm{DM}$ slope is sensitive to the survey scattering floor ($\\simeq 0.31\\,\\mathrm{ms}$ here vs $2.36\\,\\mathrm{ms}$ in TPA) and shows curvature between low- and high-$\\mathrm{DM}$ halves."
+          ],
+          "citation_leads": [
+            "1 Introduction: “For a thin screen of Kolmogorov turbulence the expectation is $\\tau\\propto\\nu^{-\\alpha}$”",
+            "4.1 The power-law index: “Above the cut, the median is $\\alpha=4.08$ (4.07 over the 39 vetted fits).”",
+            "4.3 Agreement with MeerKAT Thousand-Pulsar-Array: “While an agreement with the ATNF catalogue is reassuring, it cannot in itself validate the measurement”",
+            "4.6 The $tau$–DM slope relates to survey scattering floor: “The slope is as much a property of a survey’s scattering detection threshold as a property of the interstellar medium.”",
+            "4.9 Impact of the broadening function choice: “the gamma kernel provides better fits for 19 pulsars, while the one-sided exponential favors the remaining 20.”",
+            "6 Conclusions: “We obtain a relation of $\\log_{10}\\tau[\\mathrm{s}]=(-6.41\\pm 0.78)+(1.64\\pm 0.32)\\log_{10}\\mathrm{DM}$”"
+          ],
+          "research_progress": "Demonstrates with a uniform 5.7-octave wideband sample that the $\\tau$–$\\mathrm{DM}$ slope ($1.64\\pm 0.32$, or $3.06\\pm 0.71$ selection-corrected) is heavily governed by the survey's scattering detection floor (reconciling $1.67\\pm 0.31$ vs Oswald et al. 2021 $0.91\\pm 0.33$ when restricted to $\\tau > 5\\,\\mathrm{ms}$) and that an $\\alpha \\ge 3$ spectral-index cut is essential to reject profile-evolution contamination (lifting the slope from $0.19\\pm 0.10$ for $n=91$ to $2.16\\pm 0.46$ for $n=39$).",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "causal_anchor": {
+          "primary_axis": "observable",
+          "anchored_stages": [
+            {
+              "stage_id": "stage:zhang-frb-intergalactic-plasma-propagation",
+              "work_slug": "zhang-frb-2023",
+              "relation": "constrains",
+              "reason": "Quantifies ISM tau-DM slope, intrinsic scatter, and survey floor bias."
+            }
+          ],
+          "review_state": "unreviewed_machine_inference"
+        }
       },
       {
         "arxiv_id": "2612.11140",
@@ -8815,10 +9492,130 @@
       {
         "arxiv_id": "2612.11293",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "c987e8779ac3217bc6cf2cd648a5a1a0c2d293b850ff4be8742cd4b3b76e8c6b",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": true,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.11293v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "2 Observations",
+            "3 Polarisation of the core",
+            "3.1 Choice of the extraction region and leakage",
+            "3.2 Measurement and upper limits",
+            "4 Spectra, jet kinematics, and polarisation of the components",
+            "4.1 Thermal jets and their lines",
+            "4.2 Jet kinematics and the precession phase",
+            "4.3 Polarisation of the components",
+            "4.4 A polarised hard component",
+            "5 Discussion",
+            "5.1 Thermal jets dilute scattered light",
+            "5.2 Polarisation expected from a scattering funnel",
+            "5.3 Implications for the hard excess and super-critical accretion",
+            "5.4 The core in context",
+            "5.5 Limitations and future tests",
+            "6 Conclusions",
+            "Acknowledgements",
+            "Data Availability",
+            "References",
+            "Appendix A Calculation of the upper limits",
+            "Appendix B Line identification and phase fit",
+            "Appendix C Spectral evolution",
+            "Introduction",
+            "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11293v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "ae5be76c2e2e1f8d2266e6c833db3441a60e338ba0a2858c6afa0e9ac11437eb"
+            }
+          ],
+          "source_sections": [
+            "1 Introduction",
+            "2 Observations",
+            "3 Polarisation of the core",
+            "3.1 Choice of the extraction region and leakage",
+            "3.2 Measurement and upper limits",
+            "4 Spectra, jet kinematics, and polarisation of the components",
+            "4.1 Thermal jets and their lines",
+            "4.2 Jet kinematics and the precession phase",
+            "4.3 Polarisation of the components",
+            "4.4 A polarised hard component",
+            "5 Discussion",
+            "5.1 Thermal jets dilute scattered light",
+            "5.2 Polarisation expected from a scattering funnel",
+            "5.3 Implications for the hard excess and super-critical accretion",
+            "5.4 The core in context",
+            "5.5 Limitations and future tests",
+            "6 Conclusions",
+            "Acknowledgements",
+            "Data Availability",
+            "References",
+            "Appendix A Calculation of the upper limits",
+            "Appendix B Line identification and phase fit",
+            "Appendix C Spectral evolution",
+            "Introduction",
+            "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": false,
+            "method": true,
+            "results": false,
+            "limitations": true,
+            "appendices": "checked"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:08:24.982Z",
+          "reason": "This paper directly investigates astrophysical radiation mechanisms and high-energy compact-object jets in the microquasar SS 433 using full-text IXPE, NuSTAR, and Swift/XRT observations. Its strong X-ray polarimetric upper limits rule out a dominant single-scattered polarised beam from a narrow wind funnel and establish that thermal emission from the precessing jets dominates the core.",
+          "result": "A $387\\,\\mathrm{ks}$ IXPE observation of the SS 433 core yields a non-detection of $2\\text{--}8\\,\\mathrm{keV}$ polarisation, with upper limits of $3.9\\%\\text{--}8.9\\%$ across extraction radii ($40''\\text{--}100''$), observation halves, and pre-eclipse/eclipse intervals (peak $1.7\\sigma$ in $4\\text{--}6\\,\\mathrm{keV}$, below the $99\\%$ minimum detectable polarisation of $4.29\\sigma$). Joint IXPE, NuSTAR, and Swift/XRT spectroscopy ($\\chi^2/\\mathrm{dof}=1259.1/1022$) is described by absorbed thermal bremsstrahlung ($N_{\\mathrm{H}}=1.63\\pm0.09\\times10^{22}\\,\\mathrm{cm}^{-2}$, $kT=22.4^{+0.7}_{-0.6}\\,\\mathrm{keV}$) plus narrow Fe XXV ($6.472\\,\\mathrm{keV}$), Ni XXVII ($7.558\\,\\mathrm{keV}$), and broad $5.65\\,\\mathrm{keV}$ lines. Single-scattering funnel models predict $P_{\\mathrm{s}}=97\\%, 92\\%, 77\\%, 55\\%, 20\\%$ for half-opening angles $\\alpha=5^\\circ, 10^\\circ, 20^\\circ, 30^\\circ, 45^\\circ$; combined with $fP<3.9\\%$, single-scattered light contributes at most $4.2\\%\\text{--}7.1\\%$ for $\\alpha=10^\\circ\\text{--}30^\\circ$ ($4.1\\%\\text{--}6.4\\%$ for the far wall only), well below the hard component's $14\\%\\text{--}31\\%$ share of the $2\\text{--}8\\,\\mathrm{keV}$ flux ($25\\%\\text{--}28\\%$ in reflection models).",
+          "reading_entry": "1 Introduction",
+          "problem": "Whether the X-ray emission from the core of SS 433 (within $1'$ of the binary, with $0.26c$ precessing jets) is dominated by unpolarised thermal emission from hot jet plasma ($10\\text{--}30\\,\\mathrm{keV}$ bremsstrahlung and Doppler-shifted lines) or includes a bright, highly polarised $>15\\,\\mathrm{keV}$ hard excess scattered off an asymmetric wind-funnel wall as seen in Cygnus X-3.",
+          "method": "Joint analysis of a $387\\,\\mathrm{ks}$ IXPE observation (ObsID 04002899, orbital phases $0.20\\text{--}0.11$, precession phases $0.66\\text{--}0.74$) with NuSTAR and Swift/XRT spectra using `ixpeobssim` weighted extraction centred on the X-ray peak ($\\ge 40''$ radius, $200''\\text{--}300''$ background annulus) to avoid mirror-halo leakage. Polarisation upper limits for $\\mathrm{PD}=\\sqrt{q^2+u^2}$ are derived via the Rice distribution $f(p\\,|\\,p_0,\\sigma)=\\frac{p}{\\sigma^2}\\exp\\left(-\\frac{p^2+p_0^2}{2\\sigma^2}\\right)I_0\\left(\\frac{p\\,p_0}{\\sigma^2}\\right)$ and spectral $\\Delta\\chi^2=4.61$ ($90\\%$) / $9.21$ ($99\\%$). Jet kinematics follow $1+z=\\gamma(1\\mp\\beta\\cos\\eta)$ with $\\cos\\eta=\\sin\\theta\\sin i\\cos 2\\pi\\psi+\\cos\\theta\\cos i$ ($\\beta=0.2602$, $\\theta=19.85^\\circ$, $i=78.83^\\circ$), and funnel single-scattering polarisation is computed via $P_{\\mathrm{s}}=\\left|\\oint\\sin^2\\chi\\cos 2\\beta\\,\\mathrm{d}\\varphi\\right|/\\oint(1+\\cos^2\\chi)\\,\\mathrm{d}\\varphi$ with $\\cos\\chi=\\sin\\alpha\\sin\\eta\\cos\\varphi+\\cos\\alpha\\cos\\eta$.",
+          "assumptions": [],
+          "limits": [
+            "No $2\\text{--}8\\,\\mathrm{keV}$ core polarisation is detected; upper limits range from $3.9\\%$ to $8.9\\%$ across extraction radii ($40''\\text{--}100''$) and time/eclipse selections."
+          ],
+          "citation_leads": [
+            "1 Introduction: “The polarisation of the core is therefore a direct test of these pictures”",
+            "5.1 Thermal jets dilute scattered light: “The non-detection is expected if the core X-rays are thermal emission from the jets, and it limits any scattered light.”",
+            "5.3 Implications for the hard excess and super-critical accretion: “its X-rays are dominated by the thermal emission of the precessing jets, as the Doppler shifts of their lines show.”",
+            "Appendix A Calculation of the upper limits: “Because PD is positive, it is biased high when the true polarisation is small.”"
+          ],
+          "research_progress": "Establishes the first IXPE $2\\text{--}8\\,\\mathrm{keV}$ upper limits ($3.9\\%\\text{--}8.9\\%$) on the SS 433 core, constraining the single-scattered funnel fraction via $fP<3.9\\%$ to $\\le 4.2\\%\\text{--}7.1\\%$ for $\\alpha=10^\\circ\\text{--}30^\\circ$ and demonstrating that unpolarised thermal emission from the precessing jets ($kT=22.4^{+0.7}_{-0.6}\\,\\mathrm{keV}$) dilutes any scattered component, unlike Cygnus X-3 or SS 433's polarised eastern lobe ($38\\%\\text{--}77\\%$).",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11293/fig1_measurement.png",
+              "caption": "Figure 1: Polarisation measurement. (a) 2–8 keV IXPE image with a $15^{\\prime\\prime}$ circle at the catalogue position (solid; cross) and $40^{\\prime\\prime}$ and $80^{\\prime\\prime}$ circles centred on the emission peak (dashed; plus sign); a pointing error puts the peak $17^{\\prime\\prime}$ west of the catalogue position. (b) Polarisation in 2–4 keV in each region (points) and the instrumental halo expected from LeakageLib (bars): a small region at the catalogue position gives an artificial 19 per cent signal that centred regions avoid (Section 3.1 ). (c) Polarisation degree in four bands in the $80^{\\prime\\prime}$ circle with $1\\sigma$ errors, minimum detectable polarisation (red bars), and 99 per cent upper limits (triangles). (d) Polarisation angle, wrapped around the lowest band, with open symbols where the polarisation is below the minimum detectable value. No band is significant (Section 3.2, Table 2 ).",
+              "label": "Fig. 1",
+              "category": "observational",
+              "category_badge": "Key Observational Evidence",
+              "physical_core": "Presents the first IXPE X-ray polarisation measurement of the SS 433 core, showing no significant polarisation degree or angle across four energy bands in the centred 80 arcsec region (2-8 keV upper limit 3.9 per cent), while demonstrating via LeakageLib comparison that the 19 per cent 2-4 keV signal at the catalogue position is an instrumental halo artefact from a 17 arcsec pointing error.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.11312",
@@ -8973,10 +9770,103 @@
       {
         "arxiv_id": "2612.11407",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "acb7309952b7d10ae8a6c1a10a9379420719d604eab94a8e4cefaeef5556b3b5",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.11407v1",
+          "inspected_sections": [
+            "Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence",
+            "1 Introduction",
+            "2 Available data",
+            "3.1 SPICE-RACS",
+            "3.2 Analysis of legacy surveys",
+            "4.1.1 Model 1: a field that is frozen and then rolls",
+            "4.1.2 Model 2: a kicked field",
+            "4.1.3 Model 3: energy injection from dark matter",
+            "4.2.2 The mean rotation of the whole sample",
+            "4.2.3 Rotation in redshift bins",
+            "4.2.4 A matched filter for the redshift dependence",
+            "5 Summary and future prospects",
+            "References",
+            "Introduction",
+            "3 Results",
+            "4 Implications for models of cosmic birefringence",
+            "4.1 Physical models",
+            "4.2 Implications of the radio measurements",
+            "4.2.1 Data",
+            "4.2.5 Prospects",
+            "Acknowledgements",
+            "Data availability",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11407v1",
+              "locator": "Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence; 1 Introduction; 2 Available data; 3.1 SPICE-RACS; 3.2 Analysis of legacy surveys; 4.1.1 Model 1: a field that is frozen and then rolls; 4.1.2 Model 2: a kicked field; 4.1.3 Model 3: energy injection from dark matter; 4.2.2 The mean rotation of the whole sample; 4.2.3 Rotation in redshift bins; 4.2.4 A matched filter for the redshift dependence; 5 Summary and future prospects; References; Introduction; 3 Results; 4 Implications for models of cosmic birefringence; 4.1 Physical models; 4.2 Implications of the radio measurements; 4.2.1 Data; 4.2.5 Prospects; Acknowledgements; Data availability; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "07da40ab93322af608f44939f0a44fe2b1815fb487115d4bafd60f6f4c4b2a97"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:11:49.789Z",
+          "reason": "This paper uses polarization and structural position angles of jet-powered radio AGN (SPICE-RACS, NVSS, FIRST, RFC, CLASS) as a cosmological probe to constrain Cosmic Birefringence and axion-like scalar field models, rather than investigating high-energy transients, jet/shock radiation mechanisms, cosmic rays, or high-energy neutrino sources.",
+          "result": "For SPICE-RACS, unweighted MCMC/bootstrap fitting yields a headline peak in $\\beta_{R}$ of $\\mu_{\\beta} = (-0.15 \\pm 0.20)^{\\circ}$, while bootstrap analysis yields $\\mu_{\\beta} = (0.09 \\pm 0.16)^{\\circ}$; redshift-binned measurements across 25,679 sources are consistent with zero ($\\chi^{2} = 5.4$ for 7 bins). Matched filtering gives $\\hat{s} = -2.4 \\pm 6.4$ for a light field ($m_{\\phi} = 1.25 H_{0}$) and a maximum fluctuation $A_{1} = 3.9^{\\circ} \\pm 0.9^{\\circ}$ for heavy fields ($10^{-31.5} < m_{\\phi} < 10^{-29.8}\\,\\mathrm{eV}$), excluding $0.12 < \\kappa < 0.33$ at $m_{\\phi} = 1.25 H_{0}$ and $\\kappa > 0.60$ at $m_{\\phi} = 2.5 H_{0}$ (for $z_{\\mathrm{k}}=20$) as well as 30% of the phase space on average in dark-matter energy-injection Model 3.",
+          "reading_entry": "5 Summary and future prospects",
+          "problem": "Constraining Cosmic Birefringence (vacuum rotation of photon polarization position angle $\\alpha \\equiv \\frac{1}{2}\\tan^{-1}(U/Q)$ beyond classical Maxwell equations, e.g. from axion-like scalar fields) independently of CMB measurements ($\\beta_{\\mathrm{CMB}} = (0.277 \\pm 0.057)^{\\circ}$) using jet-powered extragalactic radio sources, while controlling for Faraday rotation ($\\propto \\mathrm{RM}\\cdot\\lambda^{2}$) and instrumental polarization angle calibration systematics.",
+          "method": "Measures $\\beta_{R} \\equiv ((\\theta - \\alpha) \\bmod 180^{\\circ}) - 90^{\\circ}$ (where $\\theta$ is the structural position angle and $\\alpha$ is the polarization position angle) across 251,806 polarized components ($\\mathrm{SNR}>7$) associated with 136,191 sources in SPICE-RACS (799.5–1087.5 MHz, $\\simeq 15''$ resolution), using $3''$ deduplication, $45''$ friends-of-friends grouping, emcee MCMC and bootstrap fitting of two equal-width Gaussians at $0^{\\circ}$ and $90^{\\circ}$ plus a flat background, redshift-binned fits ($\\Delta z=0.5$), and matched filtering $\\delta(z) = c + s\\,T(z)$ for 14,352 sources with accurate redshifts.",
+          "assumptions": [
+            "Absence of uncorrected systematic biases in polarization position angle measurements after Galactic Faraday rotation correction."
+          ],
+          "limits": [
+            "Absolute $\\mu_{\\beta}$ values remain limited by an approximately $1^{\\circ}$ global polarization position angle calibration uncertainty (and up to $5^{\\circ}$ estimated absolute calibration precision relative to 3C286 in SPICE-RACS)."
+          ],
+          "citation_leads": [
+            "Standard Crosses (+) and tracks (=): using jet-powered radio sources to constrain Cosmic Birefringence: “comprising 251,806 polarized components associated with 136,191 radio sources”",
+            "3.1 SPICE-RACS: “In this way a bootstrap analysis gives $\\mu_{\\beta}=(0.09\\pm 0.16)^{\\circ}$ as the final constraint.”",
+            "3.2 Analysis of legacy surveys: “The absence of systematic biases in polarization position angle measurements is a prerequisite for our investigations.”",
+            "4.1.2 Model 2: a kicked field: “rotate the polarization of sources at $z\\sim 1$ by at least $3\\times$ the CMB angle”",
+            "5 Summary and future prospects: “Here, we find for SPICE-RACS a best value for the peak in $\\beta_{R}$ of $(-0.15\\pm 0.20)^{\\circ}$.”"
+          ],
+          "research_progress": "Demonstrates that SPICE-RACS DR2 (approximately 87.5% sky coverage) tightens radio constraints on Cosmic Birefringence to $\\mu_{\\beta} = (-0.15 \\pm 0.20)^{\\circ}$ (headline) and $(0.09 \\pm 0.16)^{\\circ}$ (bootstrap), approaching the sensitivity needed to rule out $m_{\\phi} \\sim H_{0}$ scalar-field models (requiring $\\sim 10\\times$ more sources) and constraining kicked heavy-field ($m_{\\phi} \\gg H_{0}$, $3 \\lesssim z_{k} \\lesssim 10^{3}$) and dark-matter energy-injection scenarios.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11407/spice_snrgt7.png",
+              "caption": "Figure 1: Differences of $\\beta_{R}$ for SPICE (structural minus polarization position angles, plus $90^{\\circ}$); the histogram of $\\beta_{R}$ is fitted with a uniform background plus two Gaussians of equal width and separated by $90^{\\circ}$, with free parameters as in Fig. 7. Only detections at $>7\\sigma$ in polarized flux density are used, with equal weights. The estimate of $\\mu_{\\beta}$ is ($-$ 0.15 $\\pm$ 0.20) ∘ both from an unweighted bootstrap fit and the MCMC estimator. The best fit is overlaid in red on the histogram. Further reduction in the error is possible by weighting of the bootstrap fit (see text).",
+              "label": "Fig. 1",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Distribution of $\\beta_{R}$ (structural minus polarization position angles, plus $90^{\\circ}$) for $>7\\sigma$ polarized SPICE-RACS detections, fitted with a uniform background and two equal-width Gaussians separated by $90^{\\circ}$ (corresponding to the perpendicular crosses and parallel tracks populations), yielding a mean cosmic birefringence rotation $\\mu_{\\beta} = (-0.15 \\pm 0.20)^{\\circ}$.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.11407/fig_constraints.png",
+              "caption": "Figure 11: Constraints on the models. (a) Model 1: the mean rotation predicted for the whole sample, $\\beta_{\\rm CMB}\\langle R\\rangle$, as a function of mass (solid blue line, with the uncertainty in $\\beta_{\\rm CMB}$), compared with the measured $\\mu_{\\beta}$ (orange bands, $1\\sigma$ and $2\\sigma$). The error bar shows the uncertainty for 100 times as many sources. (b) Model 2, light field, for a kick of size $\\kappa$ at $z_{\\rm k}=20$: regions excluded at 95 per cent confidence by the mean of the whole sample (blue) and by the redshift bins (between the orange lines), and the region that would be excluded by the mean of a sample 100 times larger if no rotation were seen (grey). (c) Model 3: fraction of present-day phases $\\psi_{0}$ excluded by the oscillation search, as a function of mass and injection strength. Above the dotted line all phases would be excluded with 100 times as many sources. Circles mark the three examples of Sirletti et al. (2026).",
+              "label": "Fig. 11",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Parameter-space constraints on three scalar-field cosmic birefringence models: (a) Model 1 comparing predicted $\\beta_{\\rm CMB}\\langle R\\rangle$ versus mass against the measured $\\mu_{\\beta}$ ($1\\sigma$ and $2\\sigma$ bands), (b) 95% confidence exclusion regions for a light field with kick $\\kappa$ at $z_{\\rm k}=20$ from the full-sample mean and redshift bins, and (c) the fraction of present-day phases $\\psi_{0}$ excluded by the redshift-oscillation search as a function of mass and injection strength, along with projections for a 100 times larger sample.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.11414",
@@ -9081,26 +9971,503 @@
       {
         "arxiv_id": "2612.11485",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "7b1b52734b1faef909c3b7f7297bde1ed50d3cf3a10125ffe09c6e4280aa320b",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": true,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.11485v1",
+          "inspected_sections": [
+            "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+            "I Introduction",
+            "II Dynamical assumptions and bounds",
+            "II.1 Single phase",
+            "II.2 Two phases with uncertain density and energy loss",
+            "II.3 Several phases linked by density constraints",
+            "II.4 Density anchors and distinct dynamical asymptotes",
+            "II.5 A constant-energy counterexample",
+            "III Image size and an observational error budget",
+            "III.1 Conservative confidence construction",
+            "III.2 Exact minimization over simultaneous slope intervals",
+            "III.3 An observing-precision criterion",
+            "IV Application to published VLBI constraints",
+            "IV.1 GRB 030329: the importance of the dynamical regime",
+            "IV.2 GRB 221009A: global slopes are not independent phases",
+            "V Dynamical applicability and environmental information",
+            "VI Prospective VLBI measurement requirements",
+            "VI.1 Angular size, baseline and visibility sensitivity",
+            "VII Conclusions",
+            "Appendix A Selected numerical diagnostics",
+            "A.1 Resolution dependence of the geometric edge",
+            "Appendix B Synchrotron image profiles and numerical sensitivity",
+            "Introduction",
+            "Verification.",
+            "Data Availability",
+            "Declaration of Competing Interest",
+            "Author Contributions",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11485v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "3ed8b370270b3e385f5e23447274aba1237fa936e18062c0ec1a49d9a3416550"
+            }
+          ],
+          "source_sections": [
+            "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+            "I Introduction",
+            "II Dynamical assumptions and bounds",
+            "II.1 Single phase",
+            "II.2 Two phases with uncertain density and energy loss",
+            "II.3 Several phases linked by density constraints",
+            "II.4 Density anchors and distinct dynamical asymptotes",
+            "II.5 A constant-energy counterexample",
+            "III Image size and an observational error budget",
+            "III.1 Conservative confidence construction",
+            "III.2 Exact minimization over simultaneous slope intervals",
+            "III.3 An observing-precision criterion",
+            "IV Application to published VLBI constraints",
+            "IV.1 GRB 030329: the importance of the dynamical regime",
+            "IV.2 GRB 221009A: global slopes are not independent phases",
+            "V Dynamical applicability and environmental information",
+            "VI Prospective VLBI measurement requirements",
+            "VI.1 Angular size, baseline and visibility sensitivity",
+            "VII Conclusions",
+            "Appendix A Selected numerical diagnostics",
+            "A.1 Resolution dependence of the geometric edge",
+            "Appendix B Synchrotron image profiles and numerical sensitivity",
+            "Introduction",
+            "Verification.",
+            "Data Availability",
+            "Declaration of Competing Interest",
+            "Author Contributions",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": false,
+            "limitations": true,
+            "appendices": "checked"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:14:40.736Z",
+          "reason": "This paper directly addresses relativistic GRB forward-shock dynamics, circumburst density profiles, and synchrotron image evolution within the core direction, and passes the full-text evidence gate with exact multi-phase energy-growth bounds, archival VLBI re-analysis, and prospective ngVLA requirements.",
+          "result": "For a single self-similar relativistic phase ($\\rho \\propto R^{-k}$, $0 \\le k \\le 2$), the effective energy exponent $e$ ($E \\propto t^e$) satisfies $e = (4-k)r - 1 \\ge 2r - 1 = 4h - 3$, requiring $h \\ge 5/8$ for $e \\ge 0$ and $H - g_C > 3/4$ when brightness-profile evolution $g_C = \\mathrm{d}\\ln C/\\mathrm{d}\\ln t$ is included (a uniform-disk to thin-ring transition increases $C$ by $\\sqrt{2}$, adding $0.151$ over a decade). Linking two phases with $|k_i - k_j| \\le \\Delta k$ and $e_j \\ge -\\lambda$ ($0 \\le \\lambda < 1$) yields $e_i \\ge \\max[2r_i - 1, r_i((1-\\lambda)/r_j - \\Delta k) - 1]$ for $4r_j \\ge 1 - \\lambda$; ignoring $\\Delta k = 2$ in a wind-to-ISM transition ($k_i=2 \\to k_j=0$) produces a spurious $e_i \\ge 1$ instead of $e_i \\ge 0$. Multi-phase graph bounds match linear programming to $4.44 \\times 10^{-16}$ and raise a three-phase lower bound from $0.178$ to $0.518$ when a late Newtonian phase is included. Neither GRB 030329 ($H=0.449$ over 25–806 d, $\\chi^2=1.31$, already in the jet/trans-relativistic regime) nor GRB 221009A ($H=0.69^{+0.13}_{-0.14}$ and $0.52^{+0.14}_{-0.12}$) certifies positive energy growth. On an $8860\\,\\mathrm{km}$ ngVLA baseline for a fiducial burst ($d_A=200\\,\\mathrm{Mpc}$, $E=10^{53}\\,\\mathrm{erg}$, $n=10^{-3}\\,\\mathrm{cm}^{-3}$), achieving $\\sigma_H=0.01$ requires $S/\\sigma_{V,86}=2133$ at $t=0.03\\,\\mathrm{d}$ ($D=5.20\\,\\mu\\mathrm{as}$) and $83$ at $t=6.00\\,\\mathrm{d}$ ($D=177.45\\,\\mu\\mathrm{as}$). Numerical diagnostics show $1024$-grid hydrodynamic slopes ($h=0.61725$ for $k=0$, $0.73576$ for $k=2$) retain residual offsets from self-similar limits ($0.625$, $0.750$), and no synchrotron radiative-transfer frequency passes the full joint convergence screen.",
+          "reading_entry": "II Dynamical assumptions and bounds",
+          "problem": "Resolving the degeneracy between forward-shock energy injection ($E \\propto t^e$) and microphysical or radiative-efficiency evolution in GRB afterglow light curves by using VLBI image expansion ($R_\\perp \\propto t^h$), while maintaining robustness against uncertain circumburst density slopes $k$, radiative losses, and brightness-profile evolution $C(t)$.",
+          "method": "Self-similar relativistic blast-wave scaling ($E \\propto \\Gamma^2 R^{3-k}$, $t \\propto R/\\Gamma^2$, $r=(1+e)/(4-k)$, $h=(1+r)/2$), graph-theoretic shortest-path propagation of density-difference bounds ($|k_i - k_j| \\le \\Delta k$) and energy-loss floors across mixed relativistic/Newtonian phases (verified against linear programming), Gaussian FWHM slope decomposition ($H = h + g_C$), visibility SNR error-budget propagation ($S/\\sigma_V \\gtrsim \\exp(x)/(2x s_D)$ with $x=(\\pi B_{\\mathrm{p}} D/\\Lambda)^2/(4\\ln 2)$), and numerical resolution/radiative-transfer convergence diagnostics.",
+          "assumptions": [],
+          "limits": [
+            "Existing VLBI measurements of GRB 030329 and GRB 221009A lack independent pre-jet-break phases or sufficient slope precision ($\\sigma_H \\sim 0.13$ vs target $0.01$) to certify positive energy growth.",
+            "No tested synchrotron radiative-transfer frequency passes the complete joint numerical convergence screen (absolute drift change $<0.005$, relative RMS-radius change $<0.01$, relative integrated-intensity change $<0.05$, and coverage)."
+          ],
+          "citation_leads": [
+            "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution: “Resolved gamma-ray burst (GRB) afterglows constrain blast-wave dynamics independently of the flux normalization”",
+            "III Image size and an observational error budget: “Thus the single-phase criterion requires $H-g_{C}>3/4$, rather than simply $H>3/4$.”",
+            "VI Prospective VLBI measurement requirements: “The design is sensitive to both stochastic and bounded systematic errors”",
+            "VII Conclusions: “Image expansion can constrain the effective forward-shock energy exponent through a sharp lower endpoint”",
+            "Appendix B Synchrotron image profiles and numerical sensitivity: “No frequency passes the complete joint screen (absolute drift change below 0.005”"
+          ],
+          "research_progress": "Generalizes single-phase image-expansion bounds to arbitrary multi-phase density-constrained graphs across relativistic and Newtonian regimes, incorporates brightness-profile drift $g_C$ into the observable criterion ($H - g_C > 3/4$), derives a microphysics-sensitive density anchor $k = 2(4r - 1 - f + \\mu)/(3r)$, and establishes quantitative ngVLA visibility SNR requirements ($S/\\sigma_V$) for certifying energy injection.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11485/finite_gamma_bias.png",
+              "caption": "Figure 4: Finite-Lorentz-factor correction $h_{\\rm fitted}-h_{\\rm similarity}$ for prescribed spherical decelerating trajectories. Each curve varies the minimum shock Lorentz factor at fixed $k$ and similarity energy exponent $e$. Dashed lines show the illustrative slope tolerance $\\pm 0.005$. These are exact-arrival-time geometrical benchmarks, not independent hydrodynamic solutions.",
+              "label": "Fig. 4",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Quantifies the finite-Lorentz-factor correction $h_{\\mathrm{fitted}} - h_{\\mathrm{similarity}}$ for prescribed spherical decelerating blast-wave trajectories across varying minimum shock Lorentz factors at fixed ambient density slope $k$ and similarity energy exponent $e$, compared against an illustrative slope tolerance of $\\pm 0.005$.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.11485/brightness_drift.png",
+              "caption": "Figure 10: Original two-epoch logarithmic drift of $R_{\\rm rms}/R_{\\perp}$ in the injection, uniform and wind calculations at 2048 and 4096 cells. Observer epochs in code units are 1.2 and 2.4 for the first two cases, 0.3 and 0.6 for the wind. The coarse wind second epoch fails the coverage screen. These finite differences illustrate sensitivity and are not universal drift bounds.",
+              "label": "Fig. 10",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Shows the two-epoch logarithmic drift of the image-profile ratio $R_{\\mathrm{rms}}/R_{\\perp}$ for energy-injection, uniform-medium, and stellar-wind calculations at 2048 and 4096 cells, illustrating the sensitivity of brightness-profile evolution across physical regimes and resolution.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "causal_anchor": {
+          "primary_axis": "dynamics",
+          "anchored_stages": [
+            {
+              "stage_id": "stage:zhang-grb-radio-forward-shock-propagation",
+              "work_slug": "zhang-grb-radio-2022",
+              "relation": "constrains",
+              "reason": "Bounds forward-shock energy growth $e$ via VLBI expansion $h$."
+            },
+            {
+              "stage_id": "stage:sari-piran-narayan-inferred-energetics",
+              "work_slug": "sari-piran-narayan-1998",
+              "relation": "extends",
+              "reason": "Breaks energy-microphysics degeneracy using resolved image size."
+            },
+            {
+              "stage_id": "stage:zhang-grb-radio-power-law-medium",
+              "work_slug": "zhang-grb-radio-2022",
+              "relation": "tests",
+              "reason": "Propagates density-slope uncertainty $\\Delta k$ into energy bounds."
+            }
+          ],
+          "review_state": "unreviewed_machine_inference"
+        }
       },
       {
         "arxiv_id": "2612.11510",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "67510ba6129bed2afa7e72a2c22c29d0e0d32a90fe39d006af4c9da828f05d7e",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": true,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.11510v1",
+          "inspected_sections": [
+            "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+            "Introduction",
+            "I Observations and data reduction",
+            "I.1 X-ray observations",
+            "I.2 Gamma-ray observations",
+            "I.3 Optical observations",
+            "I.3.1 Optical imaging",
+            "I.3.2 Optical spectroscopy",
+            "I.4 Radio observations",
+            "II Prompt emission",
+            "II.1 Temporal analysis",
+            "II.1.1 X-ray duration",
+            "II.1.2 Gamma-ray pulse profile and duration",
+            "II.1.3 Spectral lag",
+            "II.1.4 Minimum variability timescale",
+            "II.2 Spectral analysis",
+            "II.2.1 Soft X-ray spectrum",
+            "II.2.2 Joint X-ray and gamma-ray spectral fitting",
+            "II.3 Prompt-emission energetics",
+            "III Afterglow",
+            "III.1 X-ray spectra and light curve",
+            "III.2 Optical-to-X-ray spectral energy distribution",
+            "III.3 Afterglow modeling",
+            "IV Host galaxy association",
+            "IV.1 Candidate host galaxy G1",
+            "IV.1.1 Morphology",
+            "IV.1.2 Spectroscopic redshift and line diagnostics",
+            "IV.1.3 Gas kinematics",
+            "IV.1.4 Stellar population",
+            "IV.2 Chance-coincidence probability",
+            "IV.3 Limits on an underlying host galaxy",
+            "IV.4 Host-hypothesis odds",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11510v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "3972fe00a2ced8b1aa0c21fd7942b2b9fbd7fdc29affc60a6109cc578792bfc2"
+            }
+          ],
+          "source_sections": [
+            "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+            "Introduction",
+            "I Observations and data reduction",
+            "I.1 X-ray observations",
+            "I.2 Gamma-ray observations",
+            "I.3 Optical observations",
+            "I.3.1 Optical imaging",
+            "I.3.2 Optical spectroscopy",
+            "I.4 Radio observations",
+            "II Prompt emission",
+            "II.1 Temporal analysis",
+            "II.1.1 X-ray duration",
+            "II.1.2 Gamma-ray pulse profile and duration",
+            "II.1.3 Spectral lag",
+            "II.1.4 Minimum variability timescale",
+            "II.2 Spectral analysis",
+            "II.2.1 Soft X-ray spectrum",
+            "II.2.2 Joint X-ray and gamma-ray spectral fitting",
+            "II.3 Prompt-emission energetics",
+            "III Afterglow",
+            "III.1 X-ray spectra and light curve",
+            "III.2 Optical-to-X-ray spectral energy distribution",
+            "III.3 Afterglow modeling",
+            "IV Host galaxy association",
+            "IV.1 Candidate host galaxy G1",
+            "IV.1.1 Morphology",
+            "IV.1.2 Spectroscopic redshift and line diagnostics",
+            "IV.1.3 Gas kinematics",
+            "IV.1.4 Stellar population",
+            "IV.2 Chance-coincidence probability",
+            "IV.3 Limits on an underlying host galaxy",
+            "IV.4 Host-hypothesis odds",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": true,
+            "limitations": true,
+            "appendices": "not_applicable"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:18:43.540Z",
+          "reason": "EP251021b/GRB 251021A provides the first observational candidate consistent with soft X-ray cocoon cooling emission from a neutron star merger, directly advancing relativistic jet/cocoon radiation physics and off-axis gravitational-wave electromagnetic counterpart searches.",
+          "result": "EP/WXT detected the fast X-ray transient EP251021b with $T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$, shorter than all 105 extragalactic FXTs detected by EP up to 2025 August 31, alongside an untriggered weak Fermi/GBM burst GRB 251021A ($T_{90,\\gamma} = 6.2^{+1.7}_{-1.2}\\,\\mathrm{s}$, $\\tau_{\\mathrm{lag}} = 0.2 \\pm 0.3\\,\\mathrm{s}$). Its 0.5–4 keV spectrum is fit by an absorbed power law with $\\Gamma_X = 2.4^{+0.7}_{-0.6}$ (unabsorbed flux $(3.8^{+1.6}_{-0.8})\\times 10^{-9}\\,\\mathrm{erg\\,cm^{-2}\\,s^{-1}}$), while a blackbody ($kT = 0.4 \\pm 0.1\\,\\mathrm{keV}$) is not excluded ($\\Delta\\mathrm{BIC} = 3.9$). At the candidate host galaxy G1 redshift $z = 0.19604 \\pm 0.00004$ (projected offset $23.3 \\pm 0.3\\,\\mathrm{kpc} \\sim 6.5\\,r_{\\mathrm{e}}$, $P_{\\mathrm{cc}} = 0.03$), the isotropic gamma-ray energy is $E_{\\gamma,\\mathrm{iso}} \\simeq 3.8\\times 10^{49}\\,\\mathrm{erg}$, and Bayesian hypothesis comparison favors a merger in G1 over a long GRB in an undetected host with Bayes factor $K = 33\\text{--}45$ ($P(H_2 \\mid D) = 2.2\\text{--}3.0\\%$). A single-shell coasting cocoon-cooling model fits the WXT light curve with $E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c = 6.5$, and effective $R_{\\mathrm{bo}} = 5\\times 10^{10}\\,\\mathrm{cm}$, while Gaussian structured-jet afterglow modeling ($q = \\theta_{\\mathrm{obs}}/\\theta_c = 2$) yields a core kinetic energy of a few $10^{51}\\,\\mathrm{erg}$. For cocoon viewing angles of $10^\\circ\\text{--}40^\\circ$, the GW–WXT joint detection rate ($\\sim 2.4\\%$ of GW BNS mergers; $0.03\\text{--}0.05\\,\\mathrm{yr^{-1}}$ at $D_{\\mathrm{range}} = 160\\text{--}190\\,\\mathrm{Mpc}$ and $0.3\\,\\mathrm{yr^{-1}}$ at $330\\,\\mathrm{Mpc}$) is roughly an order of magnitude higher than the on-axis GW–GBM rate ($\\sim 0.3\\%$).",
+          "reading_entry": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+          "problem": "Short GRBs from neutron star mergers are highly collimated and mostly missed by gamma-ray detectors at off-axis viewing angles, creating a need for wider-angle early soft X-ray counterparts—such as cocoon cooling emission—to enable rapid localization and multi-messenger follow-up of gravitational-wave events.",
+          "method": "Multi-wavelength observations and joint analysis using EP/WXT (0.5–4 keV), Fermi/GBM (8–900 keV, pulse profile $I(t)=A\\exp[2\\sqrt{\\tau_1/\\tau_2}-\\tau_1/(t-t_s)-(t-t_s)/\\tau_2]$ and BaySpec cstat fitting), optical imaging/spectroscopy (TRT-CTO, BOOTES-7, SVOM/VT, VST/OmegaCAM, VLT/FORS2, VLT/X-shooter), and ATCA 8.4 GHz radio upper limits. Broadband afterglow fitting uses VegasAfterglow for uniform-medium forward-shock synchrotron emission with a Gaussian structured jet ($\\frac{\\mathrm{d}E_k}{\\mathrm{d}\\Omega}(\\theta)$) sampled via emcee; host association uses a two-hypothesis Bayesian odds ratio $K = \\frac{p_1(\\theta)\\,w(z_{\\mathrm{G1}})}{p_2(\\theta)\\,N^{-1}\\sum_{i=1}^{N}w_i q_i}$ against $N=125$ TOUGH+HST long-GRB hosts; and GW–EM joint rates are evaluated via $\\dot{N}_{\\mathrm{GW+EM}} = \\frac{4\\pi}{3}R_{\\mathrm{BNS}} f_{\\mathrm{GW}} D_{\\mathrm{range}}^{3} C_{\\mathrm{EM}} P_{\\mathrm{EM}}$.",
+          "assumptions": [
+            "In broadband afterglow modeling, forward-shock synchrotron emission occurs in a uniform circumburst medium with synchrotron self-absorption included, while lateral spreading, reverse-shock emission, and inverse-Compton emission are neglected."
+          ],
+          "limits": [
+            "Afterglow modeling yields a broad posterior distribution for the circumburst density $n$ that permits low-density solutions, and optical light-curve comparisons with GRBs and kilonovae are limited by bandpass differences and lack of uniform $K$-corrections.",
+            "The Bayesian host-hypothesis odds interval ($K = 33\\text{--}45$) depends on how shallow host magnitude upper limits are treated and is restricted to the two-hypothesis ($H_1$ vs. $H_2$) comparison."
+          ],
+          "citation_leads": [
+            "A fast X-ray transient consistent with the cocoon emission from a neutron star merger: “The unusually short duration of the X-ray emission and the low energetics in the gamma-ray emission”",
+            "A fast X-ray transient consistent with the cocoon emission from a neutron star merger: “EP251021b may be the first event consistent with cocoon cooling from an NS merger.”",
+            "A fast X-ray transient consistent with the cocoon emission from a neutron star merger: “Such transients could provide a route to identifying off-axis counterparts to future GW events.”",
+            "References: “We included synchrotron self-absorption and neglected lateral spreading, reverse-shock emission”",
+            "References: “The joint GW–WXT detection rate for cocoon cooling emission is thus roughly an order of magnitude higher”",
+            "II.2.1 Soft X-ray spectrum: “used the Poisson source-and-background statistic implemented as cstat in BaySpec.”",
+            "III.2 Optical-to-X-ray spectral energy distribution: “Marginalizing over the other parameters, we obtain $z<3.3$ at the 95% confidence level.”",
+            "IV.4 Host-hypothesis odds: “the data strongly favor a merger associated with G1 over a long GRB in an undetected host.”"
+          ],
+          "research_progress": "Identifies EP251021b/GRB 251021A as a likely first soft X-ray cocoon cooling transient from an NS merger ($E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c = 6.5$, $R_{\\mathrm{bo}} = 5\\times 10^{10}\\,\\mathrm{cm}$) and quantifies that wide-field soft X-ray monitors like EP/WXT can achieve an order-of-magnitude higher joint GW–EM detection rate ($\\dot{N}_{\\mathrm{GW+WXT}} \\sim 0.03\\text{--}0.05\\,\\mathrm{yr^{-1}}$ at $D_{\\mathrm{range}} = 160\\text{--}190\\,\\mathrm{Mpc}$) than on-axis gamma-ray monitors.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11510/EP251021b_GRB_comparison_ab.png",
+              "caption": "Figure 7: Optical and X-ray emission of EP251021b in comparison with GRBs and kilonovae. (a) Rest-frame optical light curve of EP251021b compared with long and short GRBs and with AT2017gfo, GRB 211211A, GRB 230307A and GRB 060614 [ 102, 104, 106, 105, 103 ]. Magnitudes are absolute AB and corrected for Galactic extinction. (b) X-ray light curve of EP251021b compared with the Swift GRB afterglow population. Downward arrows indicate $3\\sigma$ upper limits.",
+              "label": "Fig. 7",
+              "category": "observational",
+              "category_badge": "Observational Light Curve / SED",
+              "physical_core": "Multi-wavelength rest-frame optical and X-ray light curves of EP251021b compared against long and short GRBs, the kilonova AT2017gfo, merger-driven GRBs (GRB 211211A, GRB 230307A, GRB 060614), and the Swift GRB X-ray afterglow population.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.11510/sed_xspec_sed_corner.png",
+              "caption": "Figure S3: Broadband spectral energy distribution of EP251021b at 1.3 d from the joint fit of the optical photometry and the FXT spectra. The model is a single power law attenuated by Galactic extinction and absorption, Small Magellanic Cloud (SMC)-type dust at the redshift of the burst and the intergalactic medium [ 78 ], fitted jointly to the optical photometry and the FXT spectra. (a) FXT spectra of both epochs (gray), unfolded through the best-fit model, rebinned for display and scaled to 1.3 d as $t^{-1.5}$, and the optical photometry (VT B blue, VST $r$ green, VT R red; not corrected for extinction), with the VST $r$ flux scaled to the VT epoch. The solid line is the best fit at the redshift of G1 ($z=0.19604$) without intrinsic extinction ($\\Gamma=1.85$), and the dotted gray line the same model without absorption or extinction. The dashed line is the best fit with the redshift fixed at the 95% upper limit, $z=3.3$, and the extinction free. Filter response curves of the three bands are drawn along the bottom. (b) Posterior distributions of $z$, $E(B-V)_{z}$, $\\Gamma$ and $F_{\\nu}(1\\,{\\rm keV})$ from the joint fit with the redshift free. Contours enclose 68% and 95% of the posterior. The gray dashed line in the $z$ panel marks the 95% upper limit, $z<3.3$, and the red dashed lines mark the redshift of G1.",
+              "label": "Fig. 4",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Joint optical-to-X-ray broadband SED fit at 1.3 d (with FXT spectra scaled as $t^{-1.5}$) using an absorbed and dust-extinguished single power law, yielding $\\Gamma = 1.85$ at $z = 0.19604$ (with zero intrinsic extinction) and posterior constraints on $z$, $E(B-V)_z$, $\\Gamma$, and $F_\\nu(1\\,\\mathrm{keV})$ that set a 95% upper limit of $z < 3.3$.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "causal_anchor": {
+          "primary_axis": "emission",
+          "anchored_stages": [
+            {
+              "stage_id": "stage:zhu-cocoon-breakout",
+              "work_slug": "zhu-2021",
+              "relation": "supports",
+              "reason": "Provides first candidate soft X-ray cocoon transient from NS merger"
+            },
+            {
+              "stage_id": "stage:tan-yu-off-axis-viewing-detection",
+              "work_slug": "tan-yu-2020",
+              "relation": "extends",
+              "reason": "Shows off-axis cocoon X-ray rate exceeds on-axis GRB rate by ~10x"
+            },
+            {
+              "stage_id": "stage:tan-yu-jet-angular-structure",
+              "work_slug": "tan-yu-2020",
+              "relation": "tests",
+              "reason": "Models prompt and afterglow data with Gaussian structured jet at q=2"
+            }
+          ],
+          "review_state": "unreviewed_machine_inference"
+        }
       },
       {
         "arxiv_id": "2612.11600",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "43672870aa970dacd926297c5571a0816adce41eafda36edfe847b1bbdbd3df6",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": false,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.11600v1",
+          "inspected_sections": [
+            "Introduction",
+            "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+            "1 Introduction",
+            "2 Evolutionary models",
+            "2.1 Stellar evolution",
+            "2.2 Pulsar evolution",
+            "2.3 Pulsar wind nebula evolution",
+            "2.4 Pulsar halos",
+            "Diffusion",
+            "3 Generating the population",
+            "4 Generating the synthetic PWNe and halo gamma-ray sky",
+            "4.1 Generation of synthetic sky maps",
+            "4.2 Source search algorithm",
+            "5 Preprocessing of the pulsar association catalogue",
+            "6 Results",
+            "6.1 Population normalisation",
+            "6.2 Distribution-level comparison",
+            "Luminosity.",
+            "Magnetic field.",
+            "Characteristic age.",
+            "6.3 Predictions for next-generation experiments",
+            "7 Discussion",
+            "8 Conclusions",
+            "Appendix A Lepton injection and diffusion",
+            "Appendix B Comparison of source radii",
+            "Appendix C Characteristic magnetic-field comparison",
+            "Acknowledgments",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11600v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "4beb97077d8012c665a208d305143a44925a0ca0756297ac3a2090327c714a97"
+            }
+          ],
+          "source_sections": [
+            "Introduction",
+            "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+            "1 Introduction",
+            "2 Evolutionary models",
+            "2.1 Stellar evolution",
+            "2.2 Pulsar evolution",
+            "2.3 Pulsar wind nebula evolution",
+            "2.4 Pulsar halos",
+            "Diffusion",
+            "3 Generating the population",
+            "4 Generating the synthetic PWNe and halo gamma-ray sky",
+            "4.1 Generation of synthetic sky maps",
+            "4.2 Source search algorithm",
+            "5 Preprocessing of the pulsar association catalogue",
+            "6 Results",
+            "6.1 Population normalisation",
+            "6.2 Distribution-level comparison",
+            "Luminosity.",
+            "Magnetic field.",
+            "Characteristic age.",
+            "6.3 Predictions for next-generation experiments",
+            "7 Discussion",
+            "8 Conclusions",
+            "Appendix A Lepton injection and diffusion",
+            "Appendix B Comparison of source radii",
+            "Appendix C Characteristic magnetic-field comparison",
+            "Acknowledgments",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": true,
+            "limitations": true,
+            "appendices": "checked"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:22:55.183Z",
+          "reason": "This paper falls within the core direction of high-energy compact object observations (Galactic VHE gamma-ray PWNe and pulsar halos), passes the full-text evidence gate across all body sections, and delivers strong statistical constraints on pulsar birth spin-down parameters alongside a fast population-synthesis pipeline and SWGO forecasts.",
+          "result": "Among five birth $(P_0, B_0)$ models, normalization-independent CDF comparisons against IACT ($36$ sources) and Full ($50$ sources) $1\\text{–}10\\,\\mathrm{TeV}$ pulsar-associated catalogs strongly favor the High Field model ($B_0 \\in [10^{12}, 10^{15}]\\,\\mathrm{G}$, $P_0 \\in [10, 100]\\,\\mathrm{ms}$ log-uniform; median $P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$), achieving an overall mean median KS distance $D_{\\rm KS} = 0.158$ ($16\\%\\text{–}84\\%$ quantile $0.118\\text{–}0.202$, median $p = 0.487$) compared to $0.392\\text{–}1.000$ for the other models. In luminosity (driven by $\\dot{E}_0 \\propto B_0^2 P_0^{-4}$), the Full sample favors High Field ($D_{\\rm KS} = 0.198$) and Fiducial ($D_{\\rm KS} = 0.216$), though all models underpredict faint sources $<10^{33}\\,\\mathrm{erg\\,s^{-1}}$ (Fiducial $4.4\\%$, High Field $7.5\\%$ vs. IACT $16.7\\%$, Full $20\\%$). Only High Field covers the $\\sim 20\\%$ high-$B$ observed population and minimizes $\\tau_{\\rm c} = P/(2\\dot{P})$ overestimation (whereas Low Field can yield $\\tau_{\\rm c} \\sim 10^9\\,\\mathrm{kyr}$ for $\\sim 10^3\\,\\mathrm{kyr}$ sources). Normalizing HAWC counts to 3HWC's $26$ sources ($k = 26/\\langle N_{\\rm PWN}^{\\rm HAWC} + N_{\\rm halo}^{\\rm HAWC}\\rangle$), SWGO (latitude $-24^\\circ$, zenith $<30^\\circ$) is predicted to detect $\\sim 48$ sources under High Field ($N_{\\rm PWN}^{\\rm SWGO} = 44.0 \\pm 3.8$, $N_{\\rm halo}^{\\rm SWGO} = 3.5 \\pm 1.1$, $\\sim 2\\times$ HAWC) and $\\sim 24$ under Short Period ($k = 0.176$, $22.3$ PWN and $2.9$ halo).",
+          "reading_entry": "6.2 Distribution-level comparison",
+          "problem": "Pulsar wind nebulae (PWNe) and pulsar halos dominate Galactic VHE ($E > 100\\,\\mathrm{GeV}$) gamma-ray sources, yet it remains unclear whether pulsar halos are a universal phase of middle-aged pulsars or arise from a specific subpopulation, and how observed $1\\text{–}10\\,\\mathrm{TeV}$ distributions constrain birth period $P_0$, birth magnetic field $B_0$, and spin-down evolution amid 3HWC normalization uncertainties (halo splitting, unassociated sources, aperture biases, and source blending).",
+          "method": "The authors build a fast end-to-end population synthesis pipeline starting from isolated massive stars ($8\\text{–}150\\,\\mathrm{M}_\\odot$, Kroupa 2001 IMF, $\\mathrm{Z}_\\odot = 0.0142$) evolved with COMPAS (v03.20.02) via electron-capture and core-collapse supernovae. Pulsars undergo pure magnetic dipole braking ($n=3$, $\\dot{\\Omega}(t) = -\\frac{8\\pi R^6\\sin^2\\alpha}{3\\mu_0 c^3 I}B(t)^2\\Omega(t)^3$ with $\\alpha = 45^\\circ$, $R = 10\\,\\mathrm{km}$, $I = 10^{45}\\,\\mathrm{g\\,cm^2}$) and exponential field decay $B(t) = (B_0 - B_{\\mathrm{min}})e^{-t/\\tau_{\\mathrm{d}}} + B_{\\mathrm{min}}$ ($B_{\\mathrm{min}} = 10^8\\,\\mathrm{G}$). PWN luminosity follows $\\log(L^{\\mathrm{PWN}}_{1-10\\,\\mathrm{TeV}}/\\mathrm{erg\\,s^{-1}}) = b + a\\log(\\dot{E}/10^{36}\\,\\mathrm{erg\\,s^{-1}})$ ($a = 0.59 \\pm 0.21$, $b = 33.22 \\pm 0.27$) with piecewise power-law $R_{\\mathrm{PWN}}(t)$; halos activate when $\\varepsilon_{\\mathrm{PWN}} < \\varepsilon_{\\mathrm{ISM}} = 1\\,\\mathrm{eV\\,cm^{-3}}$ and $\\dot{E} \\geq 10^{34}\\,\\mathrm{erg\\,s^{-1}}$, solved in GAMERA with cooling ($B_{\\mathrm{halo}} = 3\\,\\mu\\mathrm{G}$) and diffusion $D(E_{\\mathrm{e}}) = D_0(E_{\\mathrm{e}}/100\\,\\mathrm{TeV})^{0.33}$ ($\\eta = 0.1$, $E_{\\mathrm{b}} = 100\\,\\mathrm{GeV}$, $E_{\\mathrm{cut}} = 1\\,\\mathrm{PeV}$). Synthetic maps are searched with $0.3^\\circ$ (HAWC) and $0.1^\\circ$ (SWGO) apertures ($\\sqrt{\\mathrm{TS}} \\geq 5$) and evaluated over $100$ spatial realizations using KS ($D_{\\rm KS}$) and Kuiper ($V_{\\rm Kuiper}$) CDF tests.",
+          "assumptions": [
+            "All neutron stars are treated as pulsars upon formation with birth period $P_0$ and surface magnetic field $B_0$ drawn from predefined distributions, without binary interactions or pulsar recycling."
+          ],
+          "limits": [
+            "Pulsar natal kicks are not accounted for in the spatial distribution at present.",
+            "PWN luminosity relies on an empirical $\\dot{E}$ scaling and halos use a single-zone 1D diffusion model to retain fast computation across population-level studies."
+          ],
+          "citation_leads": [
+            "2.2 Pulsar evolution: “All neutron stars are treated as pulsars upon formation and have their birth period”",
+            "3 Generating the population: “We do not account for the effect of pulsar natal kicks in their spatial distribution at present.”",
+            "4.2 Source search algorithm: “inside the detection aperture, combining the PWN and halo contributions from the same pulsar.”",
+            "6.2 Distribution-level comparison: “The shapes of the cumulative distribution functions (CDFs) are independent of the overall population normalisation”",
+            "7 Discussion: “For High Field, the median birth period and field across spatial realisations are $P_{0}\\simeq 40\\,\\mathrm{ms}$”",
+            "8 Conclusions: “retaining the fast computation that enables population-level studies over dozens of different models.”"
+          ],
+          "research_progress": "Establishes a fast ZAMS-to-VHE-sky population synthesis pipeline for Galactic PWNe and pulsar halos, demonstrating via normalization-independent CDF tests that a High Field birth population ($P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$) best reproduces observed $1\\text{–}10\\,\\mathrm{TeV}$ luminosities ($\\dot{E}_0 \\propto B_0^2 P_0^{-4}$), magnetic fields, and characteristic ages, while forecasting $1.4\\text{–}3.3\\times$ more detections (up to $\\sim 48$ sources) for SWGO relative to HAWC.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.11600/ppdot_diagram_complete_v2.png",
+              "caption": "Figure 1: Synthetic pulsar populations on the $P-\\dot{P}$ plane for the Fiducial, High Field, Low Field, Short Period and Long Period models. The observed samples are from the ATNF pulsar catalogue [ 50 ], the McGill Magnetar Catalog [ 56 ] and the Third Fermi LAT Catalog of Gamma-ray Pulsars (3PC) [ 66 ]. Open downward triangles mark upper limits on $\\dot{P}$.",
+              "label": "Fig. 1",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Comparison of synthetic pulsar populations across five birth-property models (Fiducial, High Field, Low Field, Short Period, and Long Period) on the $P-\\dot{P}$ plane against observed pulsar and magnetar samples from the ATNF pulsar catalogue, McGill Magnetar Catalog, and Fermi-LAT 3PC.",
+              "is_schematic": false
+            },
+            {
+              "url": "/arxiv-figures/2612.11600/pulsar_period_field.png",
+              "caption": "Figure 7: Period and surface magnetic field of pulsars selected through their PWN or halo emission by HAWC, at birth (left) and at the simulated present age (right). All spatial realisations are included, with repeated coordinates plotted once. ATNF [ 50 ], Fermi LAT (3PC) [ 66 ] and the pulsar environment catalogue of Wach et al. [ 75 ] are shown at their observed present-day values in both panels. Catalogue fields use the standard orthogonal-dipole estimate, while synthetic fields are the model values for a magnetic inclination of $45^{\\circ}$.",
+              "label": "Fig. 7",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "Period and surface magnetic field evolution from birth to simulated present age for pulsars selected via their PWN or halo emission by HAWC, compared against present-day observed values from ATNF, Fermi-LAT 3PC, and the pulsar environment catalogue of Wach et al.",
+              "is_schematic": false
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        }
       },
       {
         "arxiv_id": "2612.11632",
@@ -9155,10 +10522,148 @@
       {
         "arxiv_id": "2612.11665",
         "revision": 1,
+        "status": "ready",
         "source_fingerprint": "921a45932f5c3388f79df679b43c23cb59cb2f66cb261abd13e4682dad9e3ba4",
-        "status": "failed",
-        "failure_reason": "API error HTTP 429",
-        "priority": "worth_knowing"
+        "priority": "must_read",
+        "own_direction": false,
+        "coverage": {
+          "level": "full_body",
+          "label": "已检查版本匹配的完整 TeX 正文",
+          "source_version": "arXiv:2612.11665v1",
+          "inspected_sections": [
+            "I Introduction",
+            "II Data and Samples",
+            "II.1 Fermi-GBM Flux Sample",
+            "II.2 Swift-BAT",
+            "II.3 Subsamples",
+            "II.4 External Constraints",
+            "III Forward Models",
+            "III.1 Channels",
+            "III.2 Redshift Evolution",
+            "III.3 Spectra",
+            "III.4 Luminosity Functions",
+            "III.5 Structured Jets",
+            "III.6 Cosmology",
+            "IV Tests",
+            "IV.1 Flux Distribution",
+            "IV.2 Observed Peak Energies",
+            "IV.3 Long GRB Tests",
+            "IV.4 Short GRB Tests",
+            "V Results",
+            "V.1 Collapsars",
+            "V.2 Merger-Origin Long GRBs",
+            "V.3 Short GRBs",
+            "V.4 Magnetar Giant Flares",
+            "V.5 Ultra-Long GRBs",
+            "V.6 Structured Jets",
+            "VI Conclusion",
+            "References",
+            "Introduction",
+            "Intrinsic Rates of Gamma-Ray Bursts",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.11665v1",
+              "locator": "Full body",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "f93bb30f6295489a20f727ca4d52adb1e1070c799fecd8353a145c1b098bd10d"
+            }
+          ],
+          "source_sections": [
+            "I Introduction",
+            "II Data and Samples",
+            "II.1 Fermi-GBM Flux Sample",
+            "II.2 Swift-BAT",
+            "II.3 Subsamples",
+            "II.4 External Constraints",
+            "III Forward Models",
+            "III.1 Channels",
+            "III.2 Redshift Evolution",
+            "III.3 Spectra",
+            "III.4 Luminosity Functions",
+            "III.5 Structured Jets",
+            "III.6 Cosmology",
+            "IV Tests",
+            "IV.1 Flux Distribution",
+            "IV.2 Observed Peak Energies",
+            "IV.3 Long GRB Tests",
+            "IV.4 Short GRB Tests",
+            "V Results",
+            "V.1 Collapsars",
+            "V.2 Merger-Origin Long GRBs",
+            "V.3 Short GRBs",
+            "V.4 Magnetar Giant Flares",
+            "V.5 Ultra-Long GRBs",
+            "V.6 Structured Jets",
+            "VI Conclusion",
+            "References",
+            "Introduction",
+            "Intrinsic Rates of Gamma-Ray Bursts",
+            "Instructions for reporting errors"
+          ],
+          "section_coverage": {
+            "problem": true,
+            "assumptions": true,
+            "method": true,
+            "results": true,
+            "limitations": true,
+            "appendices": "not_applicable"
+          }
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gemini-4-hydrogen-medium",
+          "analyzed_at": "2026-12-09T00:27:13.107Z",
+          "reason": "This paper fits the core high-energy transient directions (relativistic jets, supernova/compact-object central engines, and multi-messenger BNS merger counterparts) and passes the full-text evidence threshold. Using a unified forward-modeling framework calibrated to Fermi-GBM, Swift-BAT, Konus-Wind, and GW/SN limits, it tightly constrains the intrinsic local rates of all GRB physical subclasses.",
+          "result": "Local intrinsic GRB rates (in $\\mathrm{Gpc^{-3}\\ yr^{-1}}$, for $1\\text{–}10{,}000\\ \\mathrm{keV}$ isotropic-equivalent peak luminosity $L$) are: (1) bright collapsars ($L > 5 \\times 10^{49}\\ \\mathrm{erg\\ s^{-1}}$) have an on-axis rate of $0.045\\text{–}0.56$ (best $0.053\\text{–}0.14$) and a beaming-corrected rate of $2.2\\text{–}27$ (best $2.6\\text{–}6.9$), while total collapsars span $1.9\\text{–}290$ (dominated by faint nearby bursts), with evolutionary parameter $\\delta \\in [0.5, 2.0]$ viable; (2) merger-origin long GRBs span $0.091\\text{–}15$; (3) bright short GRBs from BNS mergers span $0.34\\text{–}4.5$, with total rates bounded above by the GWTC-5 BNS limit ($187.5\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$) and faint-end constrained by GRB 170817A ($\\ge 1\\%$ detection probability). Rates are insensitive to star formation history, cosmology, and whether faint bursts are a distinct population or off-axis structured jets.",
+          "reading_entry": "V Results and VI Conclusion",
+          "problem": "Phenomenological GRB classification around $T_{90} \\sim 2\\ \\mathrm{s}$ mixes distinct physical progenitors (collapsars, binary neutron star mergers, merger-origin long GRBs, ultra-long GRBs, and magnetar giant flares), making it necessary to disentangle their true intrinsic local volumetric rates, luminosity functions, and redshift evolutions under complex detector selection effects.",
+          "method": "A forward-modeling population synthesis framework normalized to the Fermi-GBM $\\log N\\text{–}\\log P$ flux distribution (with a $59.0\\%$ global observing probability and $50\\text{–}300\\ \\mathrm{keV}$ thresholds of $0.7$ and $3.5\\ \\mathrm{photons\\ s^{-1}\\ cm^{-2}}$ for long and short GRBs) and jointly tested against Swift-BAT effective solid angle $\\Omega_{\\rm eff}(P_0)=\\frac{1}{N(>P_0)}\\int d\\Omega\\int_{P_0}^\\infty \\epsilon(P,f)\\frac{dN}{dP}dP$, Konus-Wind spectra, and external SN Ic-BL ($\\sim 2350\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$) and GWTC-5 limits up to $z_{\\max}=30$. Models include $(1+z)^\\delta$ collapsar evolution, $\\propto t^n$ ($n=-1.5, t_{\\min}=20\\ \\mathrm{Myr}$) merger delay-time distributions, Yonetoku relation $\\mu_E(L)=\\log_{10}[348\\ \\mathrm{keV}\\,(L/10^{52}\\ \\mathrm{erg\\ s^{-1}})^{0.332\\pm 0.018}]$ ($\\sigma_E=0.26\\ \\mathrm{dex}$), broken power-law luminosity functions $\\phi(L)$ (up to $L_{\\max}=5\\times 10^{54}\\ \\mathrm{erg\\ s^{-1}}$), and structured-jet profiles $L=x(\\theta_v)L_c$ with $\\rho_{\\rm jet}=\\rho_0/f_{\\rm det}$, evaluated via deviance $D=2\\sum_i n_i\\ln(n_i/m_i)$, KS, and Cramér–von Mises $W^2$ tests.",
+          "assumptions": [
+            "Collapsar luminosity function does not evolve with redshift, with metallicity preference parameterized solely by $(1+z)^\\delta$."
+          ],
+          "limits": [],
+          "citation_leads": [
+            "II.1 Fermi-GBM Flux Sample: “we calculate a global chance of GBM observing a burst at 59.0%, which we account for in rates normalization.”",
+            "III Forward Models: “The comparison allows for tests of validity, and provides the absolute normalization.”",
+            "III.2 Redshift Evolution: “For collapsars the modification function scales as $(1+z)^{\\delta}$”",
+            "III.5 Structured Jets: “a single population of jets and the faint end of the luminosity function arises purely from jet structure.”",
+            "IV.1 Flux Distribution: “For long GRBs the model is the sum of collapsars, merger-origin long GRBs, and the fixed ultra-long component.”",
+            "VI Conclusion: “Forward models of each population are normalized to the *Fermi*-GBM flux distributions”"
+          ],
+          "research_progress": "Establishes the full span of viable local volumetric rates across all GRB physical channels rather than single-point fits, demonstrating that bright collapsars are pinned down to $0.045\\text{–}0.56\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$ (beaming-corrected $2.2\\text{–}27\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$) and proving that inferred rates are robust against SFH, cosmological parameters, and single-population structured-jet ($x(\\theta_v)=\\exp(-\\theta_v^2/2\\theta_c^2)$ or $\\min[1,(\\theta_v/\\theta_c)^{-k}]$) versus distinct faint-population interpretations.",
+          "figures": [],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "causal_anchor": {
+          "primary_axis": "observable",
+          "anchored_stages": [
+            {
+              "stage_id": "stage:tan-yu-jet-angular-structure",
+              "work_slug": "tan-yu-2020",
+              "relation": "tests",
+              "reason": "Tests structured-jet wing profiles against GRB luminosity functions and rates."
+            },
+            {
+              "stage_id": "stage:tan-yu-off-axis-viewing-detection",
+              "work_slug": "tan-yu-2020",
+              "relation": "constrains",
+              "reason": "Constrains off-axis structured-jet detection fractions via GRB 170817A and GBM."
+            }
+          ],
+          "review_state": "unreviewed_machine_inference"
+        }
       },
       {
         "arxiv_id": "2612.11672",
@@ -9316,7 +10821,7 @@
     "opening_brief": {
       "status": "ready",
       "edition_fingerprint": "3077d8f61e721b09e288202fd1da0039c9d168e3435ac95c99d0ddef31e4c283",
-      "intro": "Featured reading: \"Gravitational wave signatures from massive disks around spinning black holes\" and 17 other key developments.",
+      "intro": "Featured reading: \"Gravitational wave signatures from massive disks around spinning black holes\" and 27 other key developments.",
       "focus_paper": {
         "arxiv_id": "2612.08198",
         "revision": 1,
@@ -9404,6 +10909,51 @@
           "label": "New constraints on hadronic Galactic sources using IceCube data",
           "text": "Correcting two inconsistencies in the CRINGE unresolved source template against the reconstructed V22 HEALPix template yields intensity ratios $\\varphi_{\\mathrm{CRINGE,unr}}/\\varphi_{\\mathrm{V22}}$ of $0.64$ ($|l|<20^{\\circ}, |b|<15^{\\circ}$), $0.67$ ($|l|<80^{\\circ}, |b|<8^{\\circ}$), $1.76$ ($|l|>80^{\\circ}, |b|<8^{\\circ}$), and $1.26$ ($|b|>8^{\\circ}$) at $\\Phi_{\\mathrm{th}} = 0.1\\,\\Phi_{\\mathrm{Crab}}$, showing CRINGE underestimates the signal by $\\sim 35\\%$ in the IceCube Galactic center region.",
           "anchor": "radar-paper-2612-09729-v1"
+        },
+        {
+          "arxiv_id": "2612.11293",
+          "revision": 1,
+          "source_fingerprint": "c987e8779ac3217bc6cf2cd648a5a1a0c2d293b850ff4be8742cd4b3b76e8c6b",
+          "guide_fingerprint": "099a6e5e873c1f15f52a13394de5edf30e17ebb538de17e7afdce3acaa3914b4",
+          "label": "Precessing thermal jets dilute scattered light in SS 433: IXPE upper limits on core polarisation",
+          "text": "A $387\\,\\mathrm{ks}$ IXPE observation of the SS 433 core yields a non-detection of $2\\text{--}8\\,\\mathrm{keV}$ polarisation, with upper limits of $3.9\\%\\text{--}8.9\\%$ across extraction radii ($40''\\text{--}100''$), observation halves, and pre-eclipse/eclipse intervals (peak $1.7\\sigma$ in $4\\text{--}6\\,\\mathrm{keV}$, below the $99\\%$ minimum detectable polarisation of $4.29\\sigma$).",
+          "anchor": "radar-paper-2612-11293-v1"
+        },
+        {
+          "arxiv_id": "2612.11485",
+          "revision": 1,
+          "source_fingerprint": "7b1b52734b1faef909c3b7f7297bde1ed50d3cf3a10125ffe09c6e4280aa320b",
+          "guide_fingerprint": "e82777f27fdc5639c412afc50b0281cc7c5d345bcc2abdb80c41d053dd47a98a",
+          "label": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
+          "text": "For a single self-similar relativistic phase ($\\rho \\propto R^{-k}$, $0 \\le k \\le 2$), the effective energy exponent $e$ ($E \\propto t^e$) satisfies $e = (4-k)r - 1 \\ge 2r - 1 = 4h - 3$, requiring $h \\ge 5/8$ for $e \\ge 0$ and $H - g_C > 3/4$ when brightness-profile evolution $g_C = \\mathrm{d}\\ln C/\\mathrm{d}\\ln t$ is included (a uniform-disk to thin-ring transition increases $C$ by $\\sqrt{2}$, adding $0.151$ over a decade).",
+          "anchor": "radar-paper-2612-11485-v1"
+        },
+        {
+          "arxiv_id": "2612.11510",
+          "revision": 1,
+          "source_fingerprint": "67510ba6129bed2afa7e72a2c22c29d0e0d32a90fe39d006af4c9da828f05d7e",
+          "guide_fingerprint": "6cfbf8a2e27022c03bdd4d6f86915c4424a7f1ac1f5f8b6d2c4c59e7fce6f4cc",
+          "label": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
+          "text": "EP/WXT detected the fast X-ray transient EP251021b with $T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$, shorter than all 105 extragalactic FXTs detected by EP up to 2025 August 31, alongside an untriggered weak Fermi/GBM burst GRB 251021A ($T_{90,\\gamma} = 6.2^{+1.7}_{-1.2}\\,\\mathrm{s}$, $\\tau_{\\mathrm{lag}} = 0.2 \\pm 0.3\\,\\mathrm{s}$).",
+          "anchor": "radar-paper-2612-11510-v1"
+        },
+        {
+          "arxiv_id": "2612.11600",
+          "revision": 1,
+          "source_fingerprint": "43672870aa970dacd926297c5571a0816adce41eafda36edfe847b1bbdbd3df6",
+          "guide_fingerprint": "bd4fac2b82d1d535f9c05f3ec03d51a518e31c5e18a091e83120db4c87a5a488",
+          "label": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos",
+          "text": "Among five birth $(P_0, B_0)$ models, normalization-independent CDF comparisons against IACT ($36$ sources) and Full ($50$ sources) $1\\text{–}10\\,\\mathrm{TeV}$ pulsar-associated catalogs strongly favor the High Field model ($B_0 \\in [10^{12}, 10^{15}]\\,\\mathrm{G}$, $P_0 \\in [10, 100]\\,\\mathrm{ms}$ log-uniform; median $P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$), achieving an overall mean median KS distance $D_{\\rm KS} = 0.158$ ($16\\%\\text{–}84\\%$ quantile $0.118\\text{–}0.202$, median $p = 0.487$) compared to $0.392\\text{–}1.000$ for the other models.",
+          "anchor": "radar-paper-2612-11600-v1"
+        },
+        {
+          "arxiv_id": "2612.11665",
+          "revision": 1,
+          "source_fingerprint": "921a45932f5c3388f79df679b43c23cb59cb2f66cb261abd13e4682dad9e3ba4",
+          "guide_fingerprint": "df154725b657b6e93157c888ac3053b9316d69471c0efe0518f3458ca3b15b78",
+          "label": "Intrinsic Rates of Gamma-Ray Bursts",
+          "text": "Local intrinsic GRB rates (in $\\mathrm{Gpc^{-3}\\ yr^{-1}}$, for $1\\text{–}10{,}000\\ \\mathrm{keV}$ isotropic-equivalent peak luminosity $L$) are: (1) bright collapsars ($L > 5 \\times 10^{49}\\ \\mathrm{erg\\ s^{-1}}$) have an on-axis rate of $0.045\\text{–}0.56$ (best $0.053\\text{–}0.14$) and a beaming-corrected rate of $2.2\\text{–}27$ (best $2.6\\text{–}6.9$), while total collapsars span $1.9\\text{–}290$ (dominated by faint nearby bursts), with evolutionary parameter $\\delta \\in [0.5, 2.0]$ viable; (2) merger-origin long GRBs span $0.091\\text{–}15$; (3) bright short GRBs from BNS mergers span $0.34\\text{–}4.5$, with total rates bounded above by the GWTC-5 BNS limit ($187.5\\ \\mathrm{Gpc^{-3}\\ yr^{-1}}$) and faint-end constrained by GRB 170817A ($\\ge 1\\%$ detection probability).",
+          "anchor": "radar-paper-2612-11665-v1"
         }
       ],
       "key_highlights": [
@@ -9483,6 +11033,36 @@
           "revision": 1,
           "source_fingerprint": "a10c81b9d0beb63a555c95d2feeb4aca622eb6c056e6647ae347b2ffab98e2ba",
           "guide_fingerprint": "f3547e5bd46950c740cf71563ae94f3038960571110a6c6fedd94e8b5ca98146"
+        },
+        {
+          "arxiv_id": "2612.10659",
+          "revision": 1,
+          "source_fingerprint": "3fe0cffa31a1efdfe03c7dafdbe862f8848a64e0925ef3693720e97f676fcb72",
+          "guide_fingerprint": "38db31b5b917af5f89c35ff912670d8cfdbd13572936abc330713b4f0f35c026"
+        },
+        {
+          "arxiv_id": "2612.10806",
+          "revision": 1,
+          "source_fingerprint": "9dabcc194772358db5b721838bfa8d7e2dfde3f2c4486fcb55d37a2bbeac215e",
+          "guide_fingerprint": "c76df91b6392160e6554a660c7d9d392b97d5ff76fddb803a28aed0f1119bdac"
+        },
+        {
+          "arxiv_id": "2612.10916",
+          "revision": 1,
+          "source_fingerprint": "391094e81e4597a686facc23f75fd1a0a70507477259f1403df0b10ce8cce916",
+          "guide_fingerprint": "91991a4f7279e82fa03ee31e4c18a221e5a3281a57453c749a87c35baf5fc35e"
+        },
+        {
+          "arxiv_id": "2612.11083",
+          "revision": 1,
+          "source_fingerprint": "710ba55c826c67f6d8b3a27591178bbcdccb5e75a6ba87ac278482ef5b8ff6e3",
+          "guide_fingerprint": "7266e2f19ed35cfadf25df296b191622486e193dc23d07b98d6bd68100db0376"
+        },
+        {
+          "arxiv_id": "2612.11090",
+          "revision": 1,
+          "source_fingerprint": "1e614516de5af872b2ba8943cd2ee645f4314ab09a882f8d558340dba479adb6",
+          "guide_fingerprint": "3083b41b6281504d11d6f921ebd50a7a7e1b0c441f8d6c2b13ea720afaebd1f8"
         }
       ],
       "skim_topics": [
@@ -9874,6 +11454,12 @@
           "guide_fingerprint": "55b47e885d2eb42fe454883a1b42520c4d18862ee7237bb7c7db8783d960d04e"
         },
         {
+          "arxiv_id": "2612.10954",
+          "revision": 1,
+          "source_fingerprint": "c3ca1bfc3c71ad83ef6741b7021255eee47e88729dc467f7eea35b0863a20cc8",
+          "guide_fingerprint": "edf9b2638f2102c6c7c17a7df9a9b976a1ae43b638c96faf7d1f6f7405b8e880"
+        },
+        {
           "arxiv_id": "2612.10982",
           "revision": 1,
           "source_fingerprint": "d1bcbe35c647b85136823d536387500fe29ddfd91b424297d0035ead753a6568",
@@ -9932,6 +11518,12 @@
           "revision": 1,
           "source_fingerprint": "0a2a01698010f52d412970bc18ef8c02e1de5ebda0cef1a8c374fccbd6595798",
           "guide_fingerprint": "2e4e71ee15557c88ed217544f88d81d79a453b71f0f48bb3f01220f54dc0ca1b"
+        },
+        {
+          "arxiv_id": "2612.11407",
+          "revision": 1,
+          "source_fingerprint": "acb7309952b7d10ae8a6c1a10a9379420719d604eab94a8e4cefaeef5556b3b5",
+          "guide_fingerprint": "e62e7a6d1fac852e20af800abae28a3978281d9b1e44e619b1dd462c4f59daf6"
         },
         {
           "arxiv_id": "2612.11414",

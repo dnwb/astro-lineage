@@ -8,9 +8,25 @@
     "utc_iso": "2026-12-05T18:57:23.200Z",
     "circular_id": 46417
   },
-  "best_redshift": null,
+  "best_redshift": {
+    "z": 4.322,
+    "z_err": null,
+    "type": "spectroscopic",
+    "instrument": "Optical Spectroscopy",
+    "circular_id": 46420,
+    "note": ""
+  },
   "has_redshift_conflict": false,
-  "redshifts": [],
+  "redshifts": [
+    {
+      "circular_id": 46420,
+      "z": 4.322,
+      "z_err": null,
+      "type": "spectroscopic",
+      "instrument": "Optical Spectroscopy",
+      "note": ""
+    }
+  ],
   "photometry_points": [],
   "xray_points": [],
   "radio_points": [],
@@ -18,8 +34,8 @@
   "feature_zoom": {
     "enabled": false
   },
-  "circular_count": 6,
-  "last_circular_id": 46417,
-  "last_updated_utc": "2026-12-06T22:17:46.780Z",
+  "circular_count": 11,
+  "last_circular_id": 46427,
+  "last_updated_utc": "2026-12-08T19:33:29.187Z",
   "status": "active"
 }

@@ -885,9 +885,7 @@
     "grb-261113a": {
       "slug": "grb-261113a",
       "primary_id": "GRB 261113A",
-      "aliases": [
-        "AT 6250a"
-      ],
+      "aliases": [],
       "event_type": "GRB",
       "canonical_t0": {
         "instrument": "SVOM/ECLAIRs",
@@ -904,7 +902,7 @@
       },
       "circular_count": 33,
       "last_updated_utc": "2026-12-01T04:40:31.797Z",
-      "status": "active",
+      "status": "archived",
       "has_photometry": true,
       "figure_path": "/gcn-figures/grb-261113a.png"
     },
@@ -965,9 +963,16 @@
         "utc_iso": "2026-12-05T18:57:23.200Z",
         "circular_id": 46417
       },
-      "best_redshift": null,
-      "circular_count": 6,
-      "last_updated_utc": "2026-12-06T22:17:46.780Z",
+      "best_redshift": {
+        "z": 4.322,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "Optical Spectroscopy",
+        "circular_id": 46420,
+        "note": ""
+      },
+      "circular_count": 11,
+      "last_updated_utc": "2026-12-08T19:33:29.187Z",
       "status": "active",
       "has_photometry": false,
       "figure_path": null
@@ -977,10 +982,8 @@
       "primary_id": "GRB 261201A",
       "aliases": [
         "SN 2026alij",
-        "AT 2026alij",
-        "SN 2016hgs",
         "AT 2026alhu",
-        "GOTO26NCA",
+        "AT 2026alij",
         "GOTO26NCG"
       ],
       "event_type": "GRB",
@@ -989,9 +992,16 @@
         "utc_iso": "2026-12-01T03:00:07.000Z",
         "circular_id": 46395
       },
-      "best_redshift": null,
-      "circular_count": 6,
-      "last_updated_utc": "2026-12-05T17:14:26.760Z",
+      "best_redshift": {
+        "z": 0.0505,
+        "z_err": null,
+        "type": "spectroscopic",
+        "instrument": "Optical Spectroscopy",
+        "circular_id": 46422,
+        "note": ""
+      },
+      "circular_count": 8,
+      "last_updated_utc": "2026-12-08T15:54:20.296Z",
       "status": "active",
       "has_photometry": true,
       "figure_path": "/gcn-figures/grb-261201a.png"

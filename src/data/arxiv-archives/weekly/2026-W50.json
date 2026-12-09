@@ -1,123 +1,122 @@
 {
   "schema_version": "astrolineage-weekly-summary-v1",
-  "generated_at": "2026-12-09T02:32:23.047Z",
+  "generated_at": "2026-12-09T18:28:28.496Z",
   "week_id": "2026-W50",
   "title": "Weekly Scientific Lineage · 2026-W50",
   "date_range": "2026-12-07 ~ 2026-12-13",
-  "executive_summary": "This week's high-energy astrophysics literature advances the causal chain from progenitor structure and central-engine microphysics (neutrino transport, finite-temperature nuclear equations of state, and Blandford-Znajek magnetohydrodynamics) through relativistic jet collimation, cocoon breakout, and compact-binary or nuclear-disk interactions to multi-messenger observables and host-environment inference.\n- **Central Engines, Mergers & Nuclear Microphysics (R1/R2)**: arXiv:2612.11885 demonstrated self-consistent Blandford-Znajek jet launching ($L_{\\mathrm{Poy,iso}} \\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$) and net black-hole spin-down ($\\approx -5\\times 10^{-3}\\,\\mathrm{s^{-1}}$) in a $1.35\\text{--}1.35\\,M_\\odot$ binary neutron star merger; arXiv:2612.08365 showed that neutrino fast flavor conversion in a $10\\,\\mathrm{s}$ black hole-torus simulation suppresses pair-annihilation heating $L_{\\mathrm{pair}}$ by up to a factor of $\\approx 2$ and lowers ejecta $Y_e$ by $\\approx 0.013$; arXiv:2612.07422 proved that finite-temperature SFHo EOS pressure and neutrino trapping prevent sub-solar neutron star formation in collapsar disks ($M_{\\mathrm{rest}} = 1.3244\\,M_\\odot$ at $T_c \\gtrsim 2.6\\,\\mathrm{MeV}$); arXiv:2612.08198 identified Type III gravitational-wave waveforms ($m=2$ to $m=1$ Papaloizou-Pringle transition) from massive ($M_0/M_{\\mathrm{BH}} \\sim 60\\%$) self-gravitating disks; arXiv:2612.08244 showed that varying core Si-burning convective boundary mixing in $25\\,M_\\odot$ progenitors changes 2D CCSN diagnostic energies from $0.282\\,\\mathrm{B}$ to $0.798\\,\\mathrm{B}$.\n- **Relativistic Jets, GRBs & Cocoon Transients (R2/R1)**: arXiv:2612.11510 identified EP251021b ($T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$) and GRB 251021A ($E_{\\gamma,\\mathrm{iso}} \\simeq 3.8\\times 10^{49}\\,\\mathrm{erg}$ at $z=0.19604$) as neutron-star merger cocoon cooling emission ($E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c = 6.5$), yielding a GW-WXT joint rate $\\sim 10\\times$ higher than on-axis GW-GBM; arXiv:2612.11485 derived graph-theoretic bounds on GRB afterglow energy injection $E \\propto t^e$ from VLBI image expansion ($R_\\perp \\propto t^h$), showing neither GRB 030329 nor GRB 221009A certifies positive energy growth; arXiv:2612.11665 disentangled local volumetric rates for bright collapsars ($2.2\\text{--}27\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$ beaming-corrected), merger-origin long GRBs ($0.091\\text{--}15\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$), and bright short GRBs ($0.34\\text{--}4.5\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$); arXiv:2612.08246 showed via Gaussian-process modeling of 68 sGRB hosts that rapid BNS mergers ($f_{<40\\,\\mathrm{Myr}} = 0.024^{+0.127}_{-0.024}$) remain compatible with observations.\n- **AGN Jets & Jet Launching Physics (R2/R6)**: arXiv:2612.06406 demonstrated via $237\\,\\mathrm{yr}$ 3D GRMHD simulations that stochastic jet wobble in an aligned M87* flow reproduces the observed $\\sim 10^\\circ$ peak-to-peak, $\\sim 11\\,\\mathrm{yr}$ PA oscillation via $\\mathrm{PA} \\approx \\delta/\\sin 17^\\circ = 3.4\\,\\delta$ without Lense-Thirring precession; arXiv:2612.11939 constrained M87* jet-sheath parameters ($-0.5 \\lesssim a \\lesssim 0.5$, $q \\approx 1.8$, $\\Gamma_j \\sim 1.5$) from $22\\text{--}230\\,\\mathrm{GHz}$ VLBI; arXiv:2612.09452 derived steep pair-loading scalings ($L_\\nu / M_{\\mathrm{BH}}^{3/2} \\propto \\dot{m}^{5/2}\\Phi_{\\mathrm{BH}}^5$) from near-horizon $\\gamma\\gamma \\to e^+e^-$ reconnection; arXiv:2612.08679 showed that $91\\%$ of $E > 100\\,\\mathrm{GeV}$ photons in 4FHL BL Lacs occur in quiescence, consistent with a constant-shape null.\n- **Pulsar Winds, High-Energy Binaries & Hadronic Sources (R4/R6)**: arXiv:2612.06825 constrained coronal proton acceleration in Cygnus X-3 to $L_{p,\\max} \\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$ using LHAASO PeV gamma rays and IceCube neutrino limits, with Wolf-Rayet wind $pp$ optical depth $\\tau_{pp,\\mathrm{WR}} \\simeq 0.15$; arXiv:2612.11293 placed $3.9\\%\\text{--}8.9\\%$ IXPE X-ray polarization upper limits on the SS 433 core, bounding single-scattered funnel light to $\\le 4.2\\%\\text{--}7.1\\%$; arXiv:2612.11600 favored a High Field birth model ($P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$) for TeV PWNe and halos ($D_{\\mathrm{KS}} = 0.158$); arXiv:2612.09729 constrained the Galactic gamma-ray source hadronic fraction to $\\eta = 13\\%\\text{--}15\\%$ using IceCube data.\n- **FRB Environments & Magnetar/Compact-Object Burst Constraints (R5)**: arXiv:2612.12171 ruled out extragalactic millisecond pulsar giant pulses as the source of cosmological or repeating FRBs (detectable rate $\\le 5.1\\,\\mathrm{yr^{-1}}$ vs. $7.7\\times 10^5\\,\\mathrm{yr^{-1}}$) across $1700\\,\\mathrm{hr}$ of GREENBURST monitoring of 87 MSPs; arXiv:2612.08498 calibrated PATH unseen-host priors $P(U)$ and showed that magnitude bias stems primarily from non-associations of faint hosts ($62.6\\%$ unassociated at $P(O_i|x) > 80\\%$ for CHIME/Outriggers); arXiv:2612.12200 and arXiv:2612.08590 used FRB dispersion measures with kSZ and $3\\times 2$-point cross-correlations to constrain baryonic feedback ($S(k=1\\,h\\,\\mathrm{Mpc^{-1}}) = 0.92\\text{--}0.94$) and $f_{\\mathrm{diffuse}} = 0.609^{+0.431}_{-0.415}$.\n- **Nuclear Transients, Multimessenger Pipelines & X-ray Accretion Support (R6/R7)**: arXiv:2612.06407 formulated a limit-cycle radiation-pressure disk instability framework for long-recurrence QPEs ($E_{\\mathrm{fl}} \\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$), while arXiv:2612.07076 explained Ansky's $\\Delta t_{\\mathrm{peak}}$ growth ($5\\text{--}13.5\\,\\mathrm{days}$) via a hierarchical SMBH binary plus sBH disc crossings; arXiv:2612.06408 presented TROVE for real-time GW counterpart vetting; arXiv:2612.08751, arXiv:2612.11886, arXiv:2612.06933, and arXiv:2612.09153 advanced observational and two-temperature GRRMHD diagnostics of black-hole X-ray binary hard/intermediate states.",
+  "executive_summary": "This week's high-energy astrophysics literature advances the full causal chain of explosive transients—from progenitor structure and central-engine magnetohydrodynamics/neutrino microphysics to relativistic jet/cocoon breakout, nuclear disk instabilities, and multi-messenger counterpart vetting.\n- **Central Engines & Progenitors (R1/R3)**: arXiv:2612.11885 demonstrates self-consistent Blandford-Znajek black-hole spin-down ($-5\\times 10^{-3}\\,\\mathrm{s}^{-1}$) and Poynting-flux launching ($L_{\\mathrm{Poy,iso}}\\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$) in a $1.35\\text{--}1.35\\,M_\\odot$ BNS merger; arXiv:2612.08365 shows fast neutrino flavor conversion in a post-merger BH-torus suppresses pair-annihilation heating by $\\approx 2\\times$ and lowers ejecta $Y_e$ by $\\approx 0.013$ (boosting $Y_{e,\\mathrm{eje}}\\le 0.3$ mass from $0.1\\%$ to $9\\%$); arXiv:2612.07422 rules out sub-solar neutron star formation in collapsar disks via finite-temperature SFHo TOV and 1D GR$\\nu$HD simulations; arXiv:2612.08244 reveals that convective boundary mixing during Si burning alters explosion energies ($0.282\\text{--}0.798\\,\\mathrm{B}$) across identical $25\\,M_\\odot$ progenitors; arXiv:2612.08198 identifies Type III gravitational-wave signatures from massive ($M_0/M_{\\mathrm{BH}}\\sim 60\\%$) self-gravitating BH disks; and arXiv:2612.06599 stabilizes stiff ($S\\sim 10^{20}$) non-LTE supernova kinetics with a positivity-controlled 4th-order Rosenbrock solver.\n- **Relativistic Jets, Cocoons & GRB Demographics (R2)**: arXiv:2612.11510 reports the $T_{90,X}=23.7\\pm 1.6\\,\\mathrm{s}$ Einstein Probe fast X-ray transient EP251021b consistent with neutron-star-merger cocoon cooling ($E^c_{k,\\mathrm{iso}}=6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c=6.5$); arXiv:2612.11485 establishes graph-theoretic energy-growth bounds for GRB afterglow VLBI images accounting for density jumps and brightness-profile evolution; arXiv:2612.11665 disentangles intrinsic local volumetric rates for bright collapsars ($2.2\\text{--}27\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$ beaming-corrected) and BNS short GRBs ($0.34\\text{--}4.5\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$); arXiv:2612.06406 shows stochastic MAD/SANE jet wobble at $\\theta_{\\mathrm{v}}=17^\\circ$ reproduces M87*'s $\\sim 11\\,\\mathrm{yr}$ PA oscillation without Lense-Thirring precession; arXiv:2612.09452 derives steep radio-loudness scalings ($L_\\nu/M_{\\mathrm{BH}}^{3/2}\\propto \\dot{m}^{5/2}\\Phi_{\\mathrm{BH}}^5$) from near-horizon pair loading; and arXiv:2612.11939 constrains M87's inner jet sheath to $-0.5\\lesssim a\\lesssim 0.5$ and $\\Gamma_j\\sim 1.5$.\n- **High-Energy Binaries & Pulsar Winds (R4)**: arXiv:2612.06825 constrains Cygnus X-3's coronal proton luminosity to $L_{p,\\max}\\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$ using LHAASO sub-PeV $\\gamma$-rays and IceCube limits; arXiv:2612.11293 places $3.9\\%\\text{--}8.9\\%$ IXPE $2\\text{--}8\\,\\mathrm{keV}$ polarization upper limits on SS 433's core, limiting funnel-scattered emission to $\\le 4.2\\%\\text{--}7.1\\%$; and arXiv:2612.11600 finds that a High Field birth population ($B_0\\in[10^{12},10^{15}]\\,\\mathrm{G}$) best reproduces $1\\text{--}10\\,\\mathrm{TeV}$ PWN and pulsar halo distributions.\n- **FRB Hosts & MSP Energetics (R5)**: arXiv:2612.08498 calibrates unseen-host priors $P(U)$ in PATH and shows magnitude bias stems primarily from non-associations of faint hosts at $>1''$ localizations; and arXiv:2612.12171 rules out extragalactic MSP giant pulses as the source of cosmological FRBs ($\\le 5.1\\,\\mathrm{yr^{-1}}$ vs. $7.7\\times 10^5\\,\\mathrm{yr^{-1}}$) via a $1700\\,\\mathrm{hr}$ GREENBURST census of 87 MSPs.\n- **Nuclear Transients & Multimessenger Counterparts (R6)**: arXiv:2612.06407 formulates a radiation-pressure limit-cycle disk-instability model distinguishing disk-instability QPEs from stellar EMRIs; arXiv:2612.07076 models Ansky's period increase ($5\\to 13.5\\,\\mathrm{d}$) as an sBH-disk system perturbed by an outer SMBH binary companion; arXiv:2612.06408 introduces TROVE for real-time GW counterpart vetting; arXiv:2612.08246 reconciles sGRB host delay times with rapid ($<40\\,\\mathrm{Myr}$) BNS mergers; and arXiv:2612.06394 predicts TeV–EeV gamma-ray bursts from self-gravitating dark-matter collapse in compact objects.\n- **X-Ray Binaries & Accretion Geometry (R7)**: arXiv:2612.11886 demonstrates self-consistent formation of a two-temperature corona ($\\sim 87\\%$ of escaping luminosity) atop a collapsed inner thin disk at $\\dot{M}/\\dot{M}_{\\mathrm{Edd}}\\approx 5\\times 10^{-3}$; arXiv:2612.08751 detects a compact soft thermal component in EP J182730.0$-$095633 favoring a re-condensed inner disk; arXiv:2612.06933 reports marginal Fe K absorption features in XRISM/Resolve spectra of GS 1354$-$645; and arXiv:2612.09153 tracks a failed hard-to-intermediate state transition in Cygnus X-1 below $1.8\\%\\,L_{\\mathrm{Edd}}$.",
   "overview_matrix": [
     {
-      "domain": "Central Engines & Merger/Collapsar Microphysics (R1/R2)",
-      "key_question": "How do self-consistent magnetic-field amplification, neutrino flavor/EOS microphysics, and progenitor core structure govern central-engine jet launching, remnant stability, and ejecta composition?",
+      "domain": "Central Engines, Progenitors & Compact-Object Mergers (R1 / R3)",
+      "key_question": "How do progenitor core mixing, neutrino microphysics, and dynamo-driven magnetic fields govern compact-object collapse, Poynting-flux jet launching, and ejecta nucleosynthesis?",
       "representative_papers": [
         "2612.11885",
         "2612.08365",
         "2612.07422",
+        "2612.08244",
         "2612.08198",
-        "2612.08244"
+        "2612.06599"
       ],
-      "core_findings": "- [arXiv:2612.11885]: Full GRMHD $1.35\\text{--}1.35\\,M_\\odot$ BNS merger simulation ($12.5\\,\\mathrm{m}$ finest grid) forms a $M_{\\mathrm{BH}} \\approx 2.57\\,M_\\odot$, $\\chi \\approx 0.69$ black hole after $t_{\\mathrm{life}} \\approx 25\\,\\mathrm{ms}$, launching a Poynting jet ($L_{\\mathrm{Poy,iso}} \\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$) with net BZ spin-down $\\approx -5\\times 10^{-3}\\,\\mathrm{s^{-1}}$.\n- [arXiv:2612.08365]: Over $10\\,\\mathrm{s}$ in a BH-torus system, neutrino fast flavor conversion boosts $\\nu_x, \\bar{\\nu}_x$ luminosity yet suppresses pair-annihilation heating $L_{\\mathrm{pair}}$ by up to a factor of $\\approx 2$, lowering ejecta mass-averaged $Y_e$ by $\\approx 0.013$ and raising the $Y_{e,\\mathrm{eje}} \\le 0.3$ fraction from $0.1\\%$ to $9\\%$.\n- [arXiv:2612.07422]: Finite-temperature SFHo TOV equilibria and 1D GR$\\nu$HD simulations show collapsar disk clumps ($T_c \\gtrsim 2.6\\,\\mathrm{MeV}$, $Y_e \\sim 0.05$) yield super-solar equilibria ($M_{\\mathrm{rest}} = 1.3244\\,M_\\odot$) and undergo neutrino-trapping-delayed hydrodynamic bounce rather than forming sub-solar neutron stars.\n- [arXiv:2612.08198]: Extended massive BH-torus disks ($M_0/M_{\\mathrm{BH}} \\sim 60\\%$) delay $m=1$ Papaloizou-Pringle growth and emit Type III GW waveforms transitioning from $m=2$ to $m=1$ modes, reaching peak accretion luminosities $\\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$ ($\\epsilon = 1\\%$) and CE/DECIGO horizons of $\\sim 80\\,\\mathrm{Mpc}$/$\\sim 9\\,\\mathrm{Gpc}$.\n- [arXiv:2612.08244]: Varying core Si-burning convective boundary mixing ($f_{\\mathrm{CBM,Si}} \\in [0.002, 0.032]$) in four $25\\,M_\\odot$ progenitors reduces $M_{\\mathrm{Fe}}^{\\mathrm{psn}}$ from $1.68\\,M_\\odot$ to $1.45\\,M_\\odot$ and yields 2D explosion energies $E_{\\mathrm{ov}}^+ = 0.282\\text{--}0.798\\,\\mathrm{B}$.",
-      "significance": "First-principles microphysics and high-resolution GRMHD directly bridge progenitor/merger initial conditions to jet power, kilonova nucleosynthesis ($Y_e$), and remnant demographics, revising simplified cold-EOS or prescribed-field assumptions."
+      "core_findings": "- [arXiv:2612.11885]: High-resolution ($\\Delta x_{16}=12.5\\,\\mathrm{m}$) GRMHD BNS merger simulation ($1.35\\text{--}1.35\\,M_\\odot$, SFHo) forms a $\\chi\\approx 0.69$ BH with $\\langle \\bar{B}^r\\rangle\\approx 1.8\\times 10^{15}\\,\\mathrm{G}$, launching a $L_{\\mathrm{Poy,iso}}\\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$ jet at $65\\,\\mathrm{ms}$ with a net Blandford-Znajek spin-down rate of $\\approx -5\\times 10^{-3}\\,\\mathrm{s}^{-1}$.\n- [arXiv:2612.08365]: Subgrid fast flavor conversion in a $10\\,\\mathrm{s}$ BH-torus simulation eliminates ELN-XLN crossings, suppresses pair-annihilation heating $L_{\\mathrm{pair}}$ by $\\approx 2\\times$, lowers ejecta mass-averaged $Y_e$ by $\\approx 0.013$, and raises the $Y_{e,\\mathrm{eje}}\\le 0.3$ mass fraction from $0.1\\%$ to $9\\%$.\n- [arXiv:2612.07422]: Finite-temperature SFHo TOV equilibria ($M_{\\mathrm{rest}}\\ge 0.254\\,M_\\odot$ only at $T_c\\lesssim 2\\,\\mathrm{MeV}$) and 1D GR$\\nu$HD simulations show neutrino trapping and adiabatic bounce prevent sub-solar NS formation in collapsar disks ($M_b\\le 1.64\\,M_\\odot$ unbinds; collapse requires $M_b\\ge 2.53\\,M_\\odot$).\n- [arXiv:2612.08244]: Four 2D Chimera CCSN simulations of $25\\,M_\\odot$ progenitors varying only Si-burning convective boundary mixing yield explosion energies $E_{\\mathrm{ov}}^+=0.282\\text{--}0.798\\,\\mathrm{B}$ at $t_{\\mathrm{pb}}=1.6\\,\\mathrm{s}$ and PNS masses scaling with $M_{\\mathrm{Fe}}^{\\mathrm{psn}}$ ($1.45\\text{--}1.68\\,M_\\odot$).\n- [arXiv:2612.08198]: Full GRHD simulations of massive self-gravitating BH disks ($M_0/M_{\\mathrm{BH}}\\sim 60\\%$) reveal Type III GW waveforms transitioning from $m=2$ to $m=1$ Papaloizou-Pringle modes, detectable by Cosmic Explorer to $\\sim 80\\,\\mathrm{Mpc}$ ($50\\,M_\\odot$) and DECIGO to $\\sim 9\\,\\mathrm{Gpc}$ ($10^3\\,M_\\odot$).\n- [arXiv:2612.06599]: A 4th-order $L$-stable Rosenbrock solver with Goldin-Kalitkin positivity control and CSP-guided level deactivation eliminates negative populations in stiff ($S\\sim 10^{20}$) non-LTE supernova envelope kinetics.",
+      "significance": "Self-consistent GRMHD and neutrino-transport modeling now directly links horizon-scale magnetic amplification and flavor conversion to observable jet luminosities and r-process ejecta $Y_e$, while finite-temperature microphysics closes off low-mass collapsar clump collapse channels."
     },
     {
-      "domain": "Relativistic Jets, GRB Afterglows & Merger Cocoons (R2/R1)",
-      "key_question": "How can we break degeneracies in GRB afterglow energy injection, identify off-axis merger cocoon counterparts, and disentangle intrinsic progenitor rates and delay times?",
+      "domain": "Relativistic Jets, GRB Afterglows & Volumetric Rates (R2)",
+      "key_question": "How can early X-ray cocoons, VLBI image expansion, and population selection effects break degeneracies in jet structure, energy injection, and volumetric event rates?",
       "representative_papers": [
         "2612.11510",
         "2612.11485",
         "2612.11665",
-        "2612.08246",
         "2612.06406",
-        "2612.11939",
         "2612.09452",
+        "2612.11939",
         "2612.08679"
       ],
-      "core_findings": "- [arXiv:2612.11510]: EP/WXT transient EP251021b ($T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$) paired with GRB 251021A ($z=0.19604$, $E_{\\gamma,\\mathrm{iso}} \\simeq 3.8\\times 10^{49}\\,\\mathrm{erg}$) is fit by cocoon cooling ($E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c = 6.5$), giving a GW-WXT joint rate ($\\sim 2.4\\%$) $\\sim 10\\times$ above GW-GBM.\n- [arXiv:2612.11485]: Multi-phase graph bounds on VLBI image expansion ($R_\\perp \\propto t^h$) require $H - g_C > 3/4$ for positive energy injection ($e \\ge 0$); neither GRB 030329 ($H=0.449$) nor GRB 221009A ($H=0.69^{+0.13}_{-0.14}, 0.52^{+0.14}_{-0.12}$) certifies energy growth.\n- [arXiv:2612.11665]: Joint Fermi-GBM/Swift-BAT population synthesis yields local volumetric rates of $2.2\\text{--}27\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$ (beaming-corrected bright collapsars), $0.091\\text{--}15\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$ (merger long GRBs), and $0.34\\text{--}4.5\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$ (bright short GRBs).\n- [arXiv:2612.08246]: Semi-parametric GP modeling of 68 sGRB hosts constrains the DTD from $136\\,\\mathrm{Myr}$ to $11.4\\,\\mathrm{Gyr}$ ($\\alpha = -1.46^{+0.28}_{-0.29}$) while allowing rapid mergers ($f_{<40\\,\\mathrm{Myr}} = 0.024^{+0.127}_{-0.024}$) consistent with r-process enrichment.\n- [arXiv:2612.06406]: In $237\\,\\mathrm{yr}$ 3D GRMHD runs, aligned M87* jets exhibit $4.0^\\circ\\text{--}5.3^\\circ$ 16-yr PA rms wobble ($\\mathrm{PA} \\approx 3.4\\,\\delta$), mimicking $\\sim 11\\,\\mathrm{yr}$ Lense-Thirring precession in $14\\%\\text{--}16\\%$ of windows.\n- [arXiv:2612.11939]: Multi-frequency ($22\\text{--}230\\,\\mathrm{GHz}$) VLBI modeling constrains M87* to $-0.5 \\lesssim a \\lesssim 0.5$, parabolic collimation $q \\approx 1.8$, and jet-sheath $\\Gamma_j \\sim 1.5$.\n- [arXiv:2612.09452]: Near-horizon $\\gamma\\gamma \\to e^+e^-$ pair loading in BZ jets yields $\\dot{N}_\\pm \\simeq 5.0\\times 10^{39}\\,\\mathrm{s^{-1}}$ and steep radio loudness $L_\\nu/M_{\\mathrm{BH}}^{3/2} \\propto \\dot{m}^{5/2}\\Phi_{\\mathrm{BH}}^5$ ($p_{\\mathrm{tail}} < 3$).\n- [arXiv:2612.08679]: Across 111 4FHL BL Lacs, $91\\%$ of $E > 100\\,\\mathrm{GeV}$ photons arrive in quiescence, matching the $92\\%$ constant-shape Null B expectation with no subgroup reaching $3\\sigma$ flare excess.",
-      "significance": "Soft X-ray cocoon detections (EP/WXT) and VLBI expansion bounds open new observational handles on off-axis jets and blast-wave energetics, while GRMHD and population studies caution against over-interpreting apparent periodicity or $T_{90}$-based progenitor splits."
+      "core_findings": "- [arXiv:2612.11510]: EP/WXT detected EP251021b ($T_{90,X}=23.7\\pm 1.6\\,\\mathrm{s}$) coincident with weak GRB 251021A ($z=0.19604$, $E_{\\gamma,\\mathrm{iso}}\\simeq 3.8\\times 10^{49}\\,\\mathrm{erg}$), fit by NS-merger cocoon cooling ($E^c_{k,\\mathrm{iso}}=6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c=6.5$) and boosting GW-WXT joint BNS rates ($\\sim 2.4\\%$) by $\\sim 10\\times$ over GBM.\n- [arXiv:2612.11485]: Graph-theoretic shortest-path bounds on VLBI expansion $R_\\perp\\propto t^h$ require $H-g_C>3/4$ for positive energy growth and show ignoring wind-to-ISM transitions ($\\Delta k=2$) creates spurious $e_i\\ge 1$; neither GRB 030329 nor GRB 221009A certifies positive energy growth.\n- [arXiv:2612.11665]: Joint Fermi-GBM/Swift-BAT/Konus-Wind population synthesis yields local beaming-corrected bright collapsar rates of $2.2\\text{--}27\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$, merger-origin long GRBs of $0.091\\text{--}15\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$, and bright BNS short GRBs of $0.34\\text{--}4.5\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$.\n- [arXiv:2612.06406]: 237-yr 3D GRMHD H-AMR simulations show aligned-spin stochastic wobble at $\\theta_{\\mathrm{v}}=17^\\circ$ amplifies $1.2\\text{--}1.6^\\circ$ rms tilt by $3.4\\times$, matching M87*'s $\\sim 10^\\circ$ peak-to-peak, $\\sim 11\\,\\mathrm{yr}$ PA oscillation in $14\\%\\text{--}16\\%$ of 16-yr red-noise windows.\n- [arXiv:2612.09452]: Near-horizon radiative magnetic reconnection ($\\gamma\\gamma\\to e^+e^-$) regulates jet magnetization $\\sigma\\propto \\dot{m}^{-1}\\Phi_{\\mathrm{BH}}^{-2}$ and produces a steep radio luminosity scaling $L_\\nu/M_{\\mathrm{BH}}^{3/2}\\propto \\dot{m}^{5/2}\\Phi_{\\mathrm{BH}}^5$ ($p_{\\mathrm{tail}}<3$).\n- [arXiv:2612.11939]: Multi-frequency ($22\\text{--}230\\,\\mathrm{GHz}$) VLBI constraints collapse M87's parabolic ($q\\approx 1.8$) jet sheath to $-0.5\\lesssim a\\lesssim 0.5$, $44^\\circ\\lesssim \\theta_o\\lesssim 48^\\circ$, $n_{0,j}\\lesssim 0.01\\,\\mathrm{cm^{-3}}$, and $\\Gamma_j\\sim 1.5$.\n- [arXiv:2612.08679]: Analysis of 111 4FHL BL Lacs shows $E\\ge 20\\,\\mathrm{GeV}$ photons exhibit $<3\\sigma$ excess over constant-shape Null B during GeV flares, with $91\\%$ of $>100\\,\\mathrm{GeV}$ HSP photons arriving in quiescence.",
+      "significance": "Wide-field soft X-ray triggers from merger cocoons open an order-of-magnitude larger off-axis GW counterpart channel, while rigorous VLBI expansion bounds and red-noise GRMHD statistics prevent misattributing geometric or stochastic variations to energy injection or disk precession."
     },
     {
-      "domain": "Pulsar Winds, High-Energy Binaries & Hadronic Sources (R4/R6)",
-      "key_question": "Where and how efficiently are PeV hadrons and TeV leptons accelerated in compact binaries and pulsar wind nebulae, and what fraction of Galactic VHE sources are hadronic?",
+      "domain": "Pulsar Winds, High-Energy Binaries & Hadronic Coronas (R4 / R6)",
+      "key_question": "Where are PeV hadrons accelerated in microquasar coronas and Galactic sources, and how do thermal jets and pulsar birth fields shape X-ray polarization and TeV halo populations?",
       "representative_papers": [
         "2612.06825",
         "2612.11293",
         "2612.11600",
-        "2612.09729"
+        "2612.09729",
+        "2612.13571"
       ],
-      "core_findings": "- [arXiv:2612.06825]: Modeling LHAASO $0.06\\text{--}3.7\\,\\mathrm{PeV}$ gamma rays from Cygnus X-3 against IceCube limits caps coronal proton luminosity at $L_{p,\\max} \\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$ ($f_{\\mathrm{esc}} \\sim 25\\%$), with binary-scale $pp$ optical depth $\\tau_{pp,\\mathrm{WR}} \\simeq 0.15$ in the Wolf-Rayet wind.\n- [arXiv:2612.11293]: A $387\\,\\mathrm{ks}$ IXPE observation of the SS 433 core finds no $2\\text{--}8\\,\\mathrm{keV}$ polarization ($<3.9\\%\\text{--}8.9\\%$), limiting single-scattered funnel light to $\\le 4.2\\%\\text{--}7.1\\%$ ($\\alpha = 10^\\circ\\text{--}30^\\circ$) due to dilution by unpolarized $kT = 22.4^{+0.7}_{-0.6}\\,\\mathrm{keV}$ jet bremsstrahlung.\n- [arXiv:2612.11600]: Population synthesis of $1\\text{--}10\\,\\mathrm{TeV}$ PWNe and halos favors a High Field birth model ($P_0 \\simeq 40\\,\\mathrm{ms}$, $B_0 \\simeq 3.5\\times 10^{12}\\,\\mathrm{G}$, $D_{\\mathrm{KS}} = 0.158$) and predicts $\\sim 48$ detections for SWGO.\n- [arXiv:2612.09729]: Correcting the CRINGE unresolved template and updating CR proton spectra to LHAASO data constrains the hadronic fraction of Galactic gamma-ray sources to $\\eta = 13\\%\\text{--}15\\%$ in IceCube.",
-      "significance": "Joint gamma-ray, neutrino, and X-ray polarimetry constraints tighten the energetic budgets of microquasar coronae and precessing jets while establishing that only a modest ($\\sim 13\\text{--}15\\%$) fraction of Galactic TeV sources are hadronic."
+      "core_findings": "- [arXiv:2612.06825]: Modeling Cygnus X-3's $0.06\\text{--}3.7\\,\\mathrm{PeV}$ LHAASO emission against IceCube limits requires near-Bohm coronal proton acceleration ($f_{\\mathrm{esc}}\\sim 25\\%$) with $L_{p,\\max}\\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$ and binary-scale $pp$ optical depths $\\tau_{pp,\\mathrm{WR}}\\simeq 0.15$.\n- [arXiv:2612.11293]: A $387\\,\\mathrm{ks}$ IXPE observation of SS 433 sets $2\\text{--}8\\,\\mathrm{keV}$ polarization upper limits of $3.9\\%\\text{--}8.9\\%$, limiting single-scattered funnel light to $\\le 4.2\\%\\text{--}7.1\\%$ ($\\alpha=10^\\circ\\text{--}30^\\circ$), well below the hard component's $14\\%\\text{--}31\\%$ flux share.\n- [arXiv:2612.11600]: Population synthesis of $1\\text{--}10\\,\\mathrm{TeV}$ PWNe and pulsar halos favors a High Field birth distribution ($B_0\\in[10^{12},10^{15}]\\,\\mathrm{G}$, $P_0\\in[10,100]\\,\\mathrm{ms}$, $D_{\\mathrm{KS}}=0.158$) and predicts $\\sim 48$ SWGO detections.\n- [arXiv:2612.09729]: Correcting CRINGE's unresolved-source template (which underestimated the Galactic center signal by $\\sim 35\\%$) against IceCube's Galactic plane neutrino flux constrains the hadronic fraction of Galactic $\\gamma$-ray sources to $\\eta=13\\%\\text{--}15\\%$.\n- [arXiv:2612.13571]: CRPropa 3 SDE transport in Enzo MHD clusters shows switching from central to extended CR sources reduces $1\\,\\mathrm{PeV}$ cluster neutrino flux by $\\sim 4\\times$ ($\\mathcal{R}_{\\mathrm{geom}}^{\\mathrm{Earth}}=0.26\\text{--}0.30$) while boosting dipole anisotropy by $\\sim 2.9\\times$.",
+      "significance": "Combining LHAASO PeV $\\gamma$-rays, IXPE polarimetry, and IceCube neutrino constraints sharpens the separation between unpolarized thermal/coronal emission and hadronic/scattered components in Galactic accelerators."
     },
     {
-      "domain": "FRB Progenitors, Host Associations & IGM/CGM Probes (R5)",
-      "key_question": "Can millisecond pulsar giant pulses explain repeating/cosmological FRBs, and how do host-association biases and DM cross-correlations affect FRB physical inferences?",
+      "domain": "Fast Radio Burst Environments & Host Associations (R5)",
+      "key_question": "How do localization geometry and catalog depth bias FRB host associations, and can Galactic millisecond pulsar giant pulses explain cosmological FRBs?",
       "representative_papers": [
-        "2612.12171",
         "2612.08498",
-        "2612.12200",
-        "2612.08590",
-        "2612.07224"
+        "2612.12171"
       ],
-      "core_findings": "- [arXiv:2612.12171]: A $1700\\,\\mathrm{hr}$ GREENBURST census of 87 Galactic MSPs detects single pulses in only 4 sources, bounding the extragalactic MSP giant-pulse rate to $\\le 5.1\\,\\mathrm{yr^{-1}}$ ($1.5\\times 10^5\\times$ below the all-sky FRB rate) and FRB 20200120E-like waiting times to $\\ge 4\\times 10^4\\,\\mathrm{yr}$.\n- [arXiv:2612.08498]: Simulated FRB catalogs ($N_{\\mathrm{FRB}} = 100{,}000$) show PATH posteriors are well-calibrated at $\\lesssim 1''$ but miscalibrated for larger elliptical localizations, with magnitude bias driven by faint-host non-associations ($62.6\\%$ unassociated at $P(O_i|x) > 80\\%$ for CHIME/Outriggers).\n- [arXiv:2612.12200]: Jointly analyzing 114 localized FRBs with DESI DR2 $\\times$ ACT DR6 kSZ profiles constrains matter power suppression to $S(k=1\\,h\\,\\mathrm{Mpc^{-1}}) = 0.92^{+0.04}_{-0.04}$ (S19) and $0.94^{+0.03}_{-0.03}$ (S25), excluding Illustris/IllustrisTNG at $>90\\%$ confidence.\n- [arXiv:2612.08590]: A $3\\times 2$-point analysis of CHIME Catalog 2 FRBs, DESI LIS DR9 LRGs, and Planck CMB lensing yields $f_{\\mathrm{diffuse}} = 0.609^{+0.431}_{-0.415}$ and $\\sigma_8 = 0.804^{+0.028}_{-0.027}$.\n- [arXiv:2612.07224]: Ten-year LOFAR monitoring of 3 pulsars behind HII regions finds elevated $C_n^2$ in two sources and $>1\\sigma$ tension between DM structure-function extrapolations and refractive scintillation $\\hat{\\Delta t}_d$.",
-      "significance": "Ruling out extragalactic MSP giant pulses sharpens the focus on magnetar-driven FRB engines, while calibrated PATH priors and DM-LSS cross-correlations turn localized FRBs into precision cosmological and baryonic-feedback probes."
+      "core_findings": "- [arXiv:2612.08498]: Simulating $10^5$ FRBs across $1.1\\times 10^6$ galaxies shows PATH posteriors are calibrated at $\\lesssim 1''$ but miscalibrated for $>1''$ elliptical localizations; at $P(O_i|x)>80\\%$, default-CK yields $62.6\\%$ unassociated hosts, proving magnitude bias arises from faint-host non-associations rather than bright interlopers.\n- [arXiv:2612.12171]: A $1700\\,\\mathrm{hr}$ GREENBURST census of 87 Galactic MSPs detects single pulses in only 4 sources, constrains undetected lognormal energy widths to $\\sigma<1.0$ (39 MSPs), and limits extragalactic MSP giant pulses to $\\le 5.1\\,\\mathrm{yr^{-1}}$ ($\\sim 1.5\\times 10^5\\times$ below the all-sky FRB rate).",
+      "significance": "Calibrating unseen-host priors $P(U)$ and lowering association thresholds at subarcsecond precision mitigates dwarf-host selection biases, while empirical MSP single-pulse limits decisively rule out rotation-powered MSP giant pulses as the dominant FRB channel."
     },
     {
-      "domain": "Nuclear Transients, TDEs & Multimessenger Follow-up (R6/R1)",
-      "key_question": "What physical mechanisms drive long-recurrence quasi-periodic eruptions and off-nuclear TDEs, and how can real-time pipelines isolate true GW/high-energy counterparts?",
+      "domain": "Nuclear Transients, QPEs & Multimessenger Counterparts (R6)",
+      "key_question": "What physical mechanisms drive long-period and period-evolving QPEs, and how can real-time vetting and delay-time inference sharpen multimessenger transient searches?",
       "representative_papers": [
         "2612.06407",
         "2612.07076",
         "2612.06408",
+        "2612.08246",
+        "2612.06394",
         "2612.07319",
         "2612.08187",
+        "2612.07679",
         "2612.08908"
       ],
-      "core_findings": "- [arXiv:2612.06407]: Radiation-pressure disk instability limit cycles yield duty cycles $\\mathcal{D} \\approx 10\\%$ and $E_{\\mathrm{fl}} = 2\\times 10^{47}\\,\\mathrm{erg}\\,\\eta_{0.1}\\alpha_{0.1}^{2/3}h_{\\mathrm{c},0.1}^{7/3}M_{\\bullet,6}^{1/3}(t_{\\mathrm{rec}}/1\\,\\mathrm{d})^{5/3}$, separating QPEs into stellar EMRIs ($E_{\\mathrm{fl}}/(L_{\\mathrm{Q}}t_{\\mathrm{rec}}) \\lesssim 10^{-2}$) and disk-instability sources ($E_{\\mathrm{fl}} \\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$).\n- [arXiv:2612.07076]: Joint NICER/XMM/Swift analysis of Ansky (33 eruptions, $\\Delta t_{\\mathrm{peak}}$ growing from $\\sim 5\\,\\mathrm{d}$ to $\\sim 13.5\\,\\mathrm{d}$) is explained by a hierarchical SMBH binary ($q=0.5$) perturbing an sBH whose disc crossings shift from two to one per orbit.\n- [arXiv:2612.06408]: The TROVE vetting platform ranks simulated kilonovae in the top decile (1/119 for GW 190425, 2/94–8/94 for GW 241109115924) and scores BBH AGN-flare candidate AT 2020afis at $S_{\\mathrm{NO}} = 0.92$.\n- [arXiv:2612.07319]: White dwarf-gas giant TDEs produce super-Eddington optically thick winds ($10\\text{--}100\\,\\mathrm{days}$ in UV/optical) and polar-funnel X-rays peaking at $L_{\\mathrm{X,app}} \\sim 10^{39\\text{--}40}\\,\\mathrm{erg\\,s^{-1}}$.\n- [arXiv:2612.08187]: Satellite-galaxy inspirals supply an integrated off-nuclear TDE rate $f_{\\mathrm{sat}} \\approx 0.25$ of central TDEs, with 5 satellite-hosted TDEs identified in ZTF/ASAS-SN.\n- [arXiv:2612.08908]: GW-FALCON II achieves $98\\%\\text{--}99.7\\%$ BNS early-warning accuracy with $476\\,\\mathrm{s}$ pre-merger lead time in simulated ET2+CE1 streams.",
-      "significance": "QPE modeling is bifurcating into EMRI-shock vs. disk-instability/SMBH-binary channels, while automated pre-merger GW alerts (GW-FALCON II) and multi-catalog vetting (TROVE) prepare the community for LSST-era counterpart discovery."
+      "core_findings": "- [arXiv:2612.06407]: A radiation-pressure limit-cycle disk-instability model yields $\\mathcal{D}\\approx 10\\%$ and $t_{\\mathrm{rec,rad}}\\propto \\dot{M}^{3/2}$, naturally separating disk-instability QPEs ($E_{\\mathrm{fl}}\\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$, e.g., Ansky, ASASSN-14ko) from stellar EMRIs ($E_{\\mathrm{fl}}/(L_{\\mathrm{Q}}t_{\\mathrm{rec}})\\lesssim 10^{-2}$).\n- [arXiv:2612.07076]: Joint NICER/XMM/Swift analysis of Ansky (33 eruptions) tracks $\\Delta t_{\\mathrm{peak}}$ rising from $\\sim 5\\,\\mathrm{d}$ to $\\sim 13.5\\,\\mathrm{d}$ ($L_{\\mathrm{peak}}\\sim 2\\text{--}4\\times 10^{43}\\,\\mathrm{erg\\,s^{-1}}$), explained by an sBH-disk system shifting from two to one crossing per orbit under an outer SMBH binary ($q=0.5$) before ejection in $\\sim 30\\,\\mathrm{yr}$.\n- [arXiv:2612.06408]: The TROVE real-time vetting platform combines $\\gtrsim 10^{10}$ static catalog objects with multi-stream alerts to rank real (AT 2017gfo) and injected kilonovae in the top decile (e.g., 1/119 for GW 190425).\n- [arXiv:2612.08246]: Gaussian-process delay-time modeling of 68 sGRB hosts finds $\\alpha=-1.46^{+0.28}_{-0.29}$ while allowing $f_{<40\\,\\mathrm{Myr}}=0.024^{+0.127}_{-0.024}$ and ruling out Rician models ($\\Delta\\ln\\mathcal{Z}=-17.6$), reconciling sGRBs with rapid r-process enrichment.\n- [arXiv:2612.06394]: Self-gravitating collapse of symmetric dark matter in WDs and NSs releases $2\\times 10^{41}\\,\\mathrm{erg}$ (WDs) and $7\\times 10^{37}\\,\\mathrm{erg}$ (NSs) in asymmetric TeV-EeV $\\gamma$-ray and neutrino bursts.\n- [arXiv:2612.07319]: White-dwarf tidal disruptions of gas giant planets drive super-Eddington outflows for hundreds of days, producing $\\sim 10\\text{--}100\\,\\mathrm{d}$ UV/optical transients and $L_{\\mathrm{X,app}}\\sim 10^{39\\text{--}40}\\,\\mathrm{erg\\,s^{-1}}$ polar X-rays detectable by EP/WXT within $1\\,\\mathrm{Mpc}$.\n- [arXiv:2612.08187]: Minor-merger satellite inspirals generate an integrated off-nuclear TDE fraction $f_{\\mathrm{sat}}\\approx 0.25$ (with $\\sim 5\\%$ at $R<10\\,\\mathrm{kpc}$) via tidal loss-cone refilling.\n- [arXiv:2612.07679]: A $40$-tonne xenon detector achieves $90\\%$ C.L. sensitivity $\\mu_\\nu^{90}\\sim(2\\text{--}8)\\times 10^{-10}\\,\\mu_B$ to a $10\\,\\mathrm{kpc}$ Galactic CCSN via $\\mathrm{CE}\\nu\\mathrm{NS}$ and $\\mathrm{E}\\nu\\mathrm{ES}$.\n- [arXiv:2612.08908]: GW-FALCON II feature-driven ANNs achieve $>98\\%$ BNS/NSBH early-warning accuracy in 3G networks, triggering $476\\,\\mathrm{s}$ (BNS) and $112\\,\\mathrm{s}$ (NSBH) pre-merger.",
+      "significance": "Period-increasing QPEs such as Ansky provide decisive discriminants between intrinsic disk limit cycles and hierarchical SMBH-binary dynamics, while automated vetting and 3G early-warning pipelines prepare multi-messenger follow-up for the LSST/ET/CE era."
     },
     {
-      "domain": "Black-Hole X-ray Binary Accretion Geometry & Spectroscopy (R7)",
-      "key_question": "What sets the inner disc-corona geometry and suppresses hard-to-soft state transitions in low-luminosity and failed-outburst black-hole X-ray binaries?",
+      "domain": "Compact-Object X-Ray Timing, Spectroscopy & Accretion Geometry (R7)",
+      "key_question": "What physical mechanism sets the inner disk truncation and supports hard-state coronas and persistent jets in black hole X-ray binaries at $L/L_{\\mathrm{Edd}}\\sim 10^{-3}\\text{--}10^{-2}$?",
       "representative_papers": [
-        "2612.08751",
         "2612.11886",
+        "2612.08751",
         "2612.06933",
         "2612.09153"
       ],
-      "core_findings": "- [arXiv:2612.08751]: Joint EP/FXT and NICER spectroscopy of EP J182730.0-095633 detects an additional soft component in 9/20 spectra ($N_{\\mathrm{H}} = 2.959^{+0.085}_{-0.085}\\times 10^{22}\\,\\mathrm{cm^{-2}}$) whose small radius ($R_{\\mathrm{in}} \\simeq 1.52\\,R_g$) favors a compact re-condensed inner disc over a truncated thin disc.\n- [arXiv:2612.11886]: Two-temperature GRRMHD simulations at $\\dot{M}/\\dot{M}_{\\mathrm{Edd}} \\approx 5\\times 10^{-3}$ show Coulomb cooling collapses the inner $20\\,R_g$ into a cold thin disc coexisting with a corona ($T_i/T_e \\gtrsim 10^2$) producing $\\sim 87\\%$ of escaping luminosity and a SANE Poynting jet ($\\eta_{\\mathrm{jet}} \\approx 25\\%$).\n- [arXiv:2612.06933]: A $130\\,\\mathrm{ks}$ XRISM/Resolve spectrum of GS 1354-645 reveals only marginal Fe K absorption ($1.9\\text{--}2.0\\sigma$ at $6.82$ and $7.143\\,\\mathrm{keV}$) during its hard-intermediate state.\n- [arXiv:2612.09153]: 109 XSPECT/XPoSat observations of Cygnus X-1 track a failed state transition confined to $\\lambda_{\\mathrm{Edd}} \\sim (1.9\\text{--}17.7)\\times 10^{-3}$, below the $1\\%\\text{--}4\\%\\,L_{\\mathrm{Edd}}$ hard-to-soft threshold.",
-      "significance": "EP, NICER, XSPECT, and XRISM observations alongside two-temperature GRRMHD simulations converge on a picture where inner re-condensed cold discs can coexist with magnetically dominated, jet-launching coronae in hard states."
+      "core_findings": "- [arXiv:2612.11886]: Two-temperature GRRMHD H-AMR simulations show that at $\\dot{M}/\\dot{M}_{\\mathrm{Edd}}\\approx 5\\times 10^{-3}$, Coulomb cooling collapses the inner $20\\,R_g$ into a cold thin disk ($T_i<10^8\\,\\mathrm{K}$) while a midplane-penetrating corona ($T_i\\gtrsim 10^{11}\\,\\mathrm{K}$) emits $\\sim 87\\%$ of escaping luminosity and launches a SANE jet ($\\eta_{\\mathrm{jet}}\\approx 25\\%$).\n- [arXiv:2612.08751]: Joint EP/FXT and NICER spectroscopy of EP J182730.0$-$095633 detects an additional soft thermal component in 9 of 20 hard-state spectra ($kT_{\\mathrm{in}}=0.64^{+0.11}_{-0.15}\\,\\mathrm{keV}$), whose small radius ($\\simeq 1.52\\,R_g$ for $a_*=0.998$) favors a compact re-condensed inner cold disk over a standard truncated disk.\n- [arXiv:2612.06933]: A $\\sim 250\\,\\mathrm{ks}$ XRISM/Resolve observation of GS 1354$-$645 in its 2026 hard-intermediate state reveals marginal Fe K absorption features at $6.82\\pm 0.07\\,\\mathrm{keV}$ ($2.0\\sigma$) and $7.143\\pm 0.009\\,\\mathrm{keV}$ ($1.9\\sigma$), disfavoring a single steady absorber.\n- [arXiv:2612.09153]: 109 XSPECT/XPoSat observations of Cygnus X-1 track a failed hard-to-intermediate transition ($\\lambda_{\\mathrm{Edd}}\\sim 0.0019\\text{--}0.018$, $F_{\\mathrm{comp}}\\sim 40\\%\\text{--}83\\%$), showing strong positive correlations of $N_{\\mathrm{H}}$, $R_{\\mathrm{in}}$, and $\\Gamma$ with $\\log F_{\\mathrm{T}}$ ($r_s\\ge 0.95$) in the intermediate state.",
+      "significance": "Two-temperature GRRMHD simulations now provide a first-principles cooling-collapse mechanism for hard-state corona-dominated inner disks, directly complementing high-resolution EP, NICER, XRISM, and XSPECT constraints on inner-disk condensation and failed state transitions."
     }
   ],
   "thematic_highlights": [
     {
-      "theme_name": "From Merger/Collapsar Microphysics to Electromagnetic & GW Observables",
-      "summary": "Several studies this week tighten the physical link between small-scale nuclear/MHD processes and macroscopic transient signatures. In binary neutron star mergers, full GRMHD modeling ($\\Delta x_{16} = 12.5\\,\\mathrm{m}$, arXiv:2612.11885) demonstrates self-consistent Blandford-Znajek jet launching and black-hole spin-down without artificial seed fields, while $10\\,\\mathrm{s}$ Monte Carlo neutrino-transport simulations (arXiv:2612.08365) show that fast flavor conversion suppresses pair-annihilation heating by $\\sim 2\\times$ and shifts ejecta $Y_e$ downward by $\\approx 0.013$. In collapsar disks, finite-temperature SFHo EOS and neutrino-trapping calculations (arXiv:2612.07422) rule out sub-solar neutron star formation from disk fragmentation, and massive-disk GRHD simulations (arXiv:2612.08198) reveal Type III GW waveforms from Papaloizou-Pringle instabilities.",
+      "theme_name": "From Merger Microphysics to Off-Axis Soft X-Ray Cocoons",
+      "summary": "A coherent multi-scale picture of compact-binary merger engines and their early electromagnetic signatures emerged this week. At the horizon scale, $12.5\\,\\mathrm{m}$-resolution GRMHD modeling in arXiv:2612.11885 demonstrates that MRI-driven poloidal field growth around a post-merger spinning black hole launches a $L_{\\mathrm{Poy,iso}}\\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$ Poynting jet with measurable Blandford-Znajek spin-down, while arXiv:2612.08365 shows fast neutrino flavor conversion in the post-merger torus reduces pair-annihilation heating by $\\approx 2\\times$ and shifts ejecta $Y_e$ downward. Observationally, arXiv:2612.11510 identifies EP251021b ($T_{90,X}=23.7\\,\\mathrm{s}$) as cocoon cooling emission ($\\Gamma_c=6.5$) from a neutron star merger, showing that wide-field soft X-ray monitors can increase joint GW-EM detection rates by an order of magnitude over on-axis gamma-ray triggers, supported by real-time vetting pipelines (arXiv:2612.06408) and flexible delay-time constraints (arXiv:2612.08246).",
       "paper_ids": [
         "2612.11885",
         "2612.08365",
-        "2612.07422",
-        "2612.08198",
-        "2612.08244"
-      ]
-    },
-    {
-      "theme_name": "Off-Axis Merger Cocoons, Afterglow Expansion & GRB Demographics",
-      "summary": "Multi-wavelength observations and population synthesis continue to reshape how we classify and detect compact-object mergers and collapsars. Einstein Probe's detection of EP251021b alongside weak GRB 251021A (arXiv:2612.11510) provides a compelling neutron-star merger cocoon-cooling candidate ($\\Gamma_c = 6.5$, $E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$) that increases expected GW-EM joint detection rates by an order of magnitude over on-axis gamma-ray triggers. On longer timescales, graph-theoretic VLBI image-expansion bounds (arXiv:2612.11485) show how density-slope transitions and brightness-profile evolution mimic energy injection, while joint Fermi/Swift rate modeling (arXiv:2612.11665) and GP host delay-time analysis (arXiv:2612.08246) reconcile sGRB demographics with rapid r-process enrichment.",
-      "paper_ids": [
         "2612.11510",
-        "2612.11485",
-        "2612.11665",
+        "2612.06408",
         "2612.08246"
       ]
     },
     {
-      "theme_name": "Multi-Messenger Probes of Relativistic Jets, Microquasars & FRB Engines",
-      "summary": "High-energy and radio constraints this week sharpen the particle-acceleration and progenitor budgets across jets and compact objects. For Cygnus X-3, combining LHAASO PeV gamma-ray data with IceCube neutrino bounds (arXiv:2612.06825) caps coronal proton luminosity at $L_{p,\\max} \\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$, while IXPE polarimetry of SS 433 (arXiv:2612.11293) shows unpolarized thermal jet plasma dilutes funnel-scattered X-rays below $4\\%\\text{--}9\\%$. In AGN jets, $237\\,\\mathrm{yr}$ GRMHD simulations (arXiv:2612.06406) attribute M87*'s $\\sim 11\\,\\mathrm{yr}$ PA oscillation to stochastic wobble rather than disk precession. Meanwhile, GREENBURST's 87-MSP census (arXiv:2612.12171) rules out extragalactic MSP giant pulses as FRB progenitors, and PATH bias calibration (arXiv:2612.08498) quantifies faint-host non-association effects for CHIME/Outriggers and DSA-110.",
+      "theme_name": "Disk Instabilities vs. Three-Body Dynamics in Quasi-Periodic Eruptions",
+      "summary": "Long-recurrence and period-evolving quasi-periodic eruptions challenge simple stellar-EMRI collision models on energetic and optical-depth grounds. arXiv:2612.06407 develops a radiation-pressure limit-cycle disk-instability framework that reproduces $\\sim 10\\%$ duty cycles and $E_{\\mathrm{fl}}\\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$ energetics for long-period nuclear transients such as Ansky and ASASSN-14ko. Focusing specifically on Ansky's rapid period growth ($5\\,\\mathrm{d}\\to 13.5\\,\\mathrm{d}$ over 33 eruptions) and non-monotonic X-ray luminosity, arXiv:2612.07076 demonstrates an alternative hierarchical SMBH-binary mechanism in which tidal perturbations shift the sBH orbit from two to one disk crossing per orbit before eventual ejection.",
       "paper_ids": [
+        "2612.06407",
+        "2612.07076"
+      ]
+    },
+    {
+      "theme_name": "Two-Temperature Corona-Dominated Accretion and Multimessenger Constraints",
+      "summary": "High-resolution X-ray spectroscopy, polarimetry, and two-temperature GRRMHD simulations are converging on how coronas and winds operate in hard and intermediate states. arXiv:2612.11886 shows from first principles that Coulomb cooling at $\\dot{M}/\\dot{M}_{\\mathrm{Edd}}\\approx 5\\times 10^{-3}$ collapses the inner flow into a cold thin disk embedded in a midplane-penetrating corona that radiates $\\sim 87\\%$ of the luminosity and powers a SANE jet—providing a physical basis for the compact re-condensed inner disk inferred in EP J182730.0$-$095633 (arXiv:2612.08751). In Galactic microquasars, arXiv:2612.06825 bounds Cygnus X-3's coronal proton luminosity using LHAASO PeV $\\gamma$-rays and IceCube limits, while arXiv:2612.11293 uses IXPE non-detections to rule out a dominant funnel-scattered hard component in SS 433.",
+      "paper_ids": [
+        "2612.11886",
+        "2612.08751",
         "2612.06825",
         "2612.11293",
-        "2612.06406",
-        "2612.12171",
-        "2612.08498"
+        "2612.09153"
       ]
     }
   ],
@@ -129,32 +128,14 @@
       "source_fingerprint": "79394c69ad81df5cda6e9d37bfcef8e8ceb56ddd6b158941b43d9b05c015667d",
       "title": "Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger",
       "priority": "must_read",
-      "recommendation_reason": "Provides the first self-consistent full-GRMHD demonstration of Blandford-Znajek jet launching and black-hole spin-down following a binary neutron star merger without artificial post-collapse magnetic fields.",
-      "core_insight": "MRI transverse cascade and magnetic buoyancy build a $\\langle \\bar{B}^r \\rangle \\approx 1.8\\times 10^{15}\\,\\mathrm{G}$ horizon field after HMNS collapse ($M_{\\mathrm{BH}} \\approx 2.57\\,M_\\odot$, $\\chi \\approx 0.69$), launching a $L_{\\mathrm{Poy,iso}} \\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$ jet with net BZ spin-down $\\approx -5\\times 10^{-3}\\,\\mathrm{s^{-1}}$.",
-      "reading_guide": "Focus on the post-collapse poloidal field growth rate ($0.09\\,\\mathrm{ms^{-1}}$ vs. $\\alpha\\Omega$ dynamo) and the funnel $\\Omega_F/\\Omega_H$ extraction diagnostics.",
+      "recommendation_reason": "First self-consistent BNS merger GRMHD simulation resolving KHI-to-MRI poloidal field amplification, Poynting-flux jet launching, and physical Blandford-Znajek spin-down.",
+      "core_insight": "In a $1.35\\text{--}1.35\\,M_\\odot$ BNS merger, MRI-driven large-scale poloidal fields reach $\\langle \\bar{B}^r\\rangle\\approx 1.8\\times 10^{15}\\,\\mathrm{G}$ and launch a $L_{\\mathrm{Poy,iso}}\\sim 10^{52}\\,\\mathrm{erg\\,s^{-1}}$ jet at $t-t_{\\mathrm{merger}}\\approx 65\\,\\mathrm{ms}$ with a net BZ spin-down rate of $\\approx -5\\times 10^{-3}\\,\\mathrm{s}^{-1}$.",
+      "reading_guide": "Focus on the post-collapse MRI poloidal-mode growth comparison against $\\alpha\\Omega$ dynamos and the horizon $\\Omega_F/\\Omega_H$ spin-down budget.",
       "authors": [
         "Kenta Kiuchi",
         "Joaquin Pelle",
         "Alexis Reboul-Salze",
         "Yuichiro Sekiguchi",
-        "Masaru Shibata"
-      ],
-      "own_direction": false
-    },
-    {
-      "arxiv_id": "2612.08365",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-07",
-      "source_fingerprint": "b44da74634b69184383f7c9f982163dd672cd354f7345c9a657c747d66c253fe",
-      "title": "Long-term Effects of Fast Flavor Conversion in a Black Hole-Torus System",
-      "priority": "must_read",
-      "recommendation_reason": "Quantifies for the first time how neutrino fast flavor conversion (FFC) impacts $10\\,\\mathrm{s}$ BH-torus central-engine cooling, pair-annihilation jet power, and kilonova ejecta $Y_e$.",
-      "core_insight": "FFC suppresses total neutrino pair-annihilation heating $L_{\\mathrm{pair}}$ by up to a factor of $\\approx 2$ and lowers ejecta mass-averaged $Y_e$ by $\\approx 0.013$, boosting the $Y_{e,\\mathrm{eje}} \\le 0.3$ mass fraction from $0.1\\%$ to $9\\%$.",
-      "reading_guide": "Examine the spherical-harmonic ELN-XLN crossing reconstruction with shot-noise thresholding and the $t=1\\text{--}10\\,\\mathrm{s}$ ejecta $Y_e$ distribution shifts.",
-      "authors": [
-        "Kyohei Kawaguchi",
-        "Hiroki Nagakura",
-        "Sho Fujibayashi",
         "Masaru Shibata"
       ],
       "own_direction": false
@@ -166,9 +147,9 @@
       "source_fingerprint": "67510ba6129bed2afa7e72a2c22c29d0e0d32a90fe39d006af4c9da828f05d7e",
       "title": "A fast X-ray transient consistent with the cocoon emission from a neutron star merger",
       "priority": "must_read",
-      "recommendation_reason": "Presents EP251021b/GRB 251021A as a prime soft X-ray cocoon-cooling counterpart to a neutron star merger, directly validating wide-field X-ray follow-up strategies for GW events.",
-      "core_insight": "With $T_{90,X} = 23.7 \\pm 1.6\\,\\mathrm{s}$ and $E_{\\gamma,\\mathrm{iso}} \\simeq 3.8\\times 10^{49}\\,\\mathrm{erg}$ at $z=0.19604$, EP251021b is fit by cocoon cooling ($E^{c}_{k,\\mathrm{iso}} = 6\\times 10^{50}\\,\\mathrm{erg}$, $\\Gamma_c = 6.5$), implying a GW-WXT joint rate ($\\sim 2.4\\%$) an order of magnitude above GW-GBM.",
-      "reading_guide": "Check the Bayesian host-association odds ($K = 33\\text{--}45$) for G1 ($23.3\\,\\mathrm{kpc}$ offset) and the cocoon vs. structured-jet afterglow parameterizations.",
+      "recommendation_reason": "Provides direct Einstein Probe observational evidence for wider-angle cocoon cooling emission from a neutron star merger, unlocking a higher-rate soft X-ray GW counterpart channel.",
+      "core_insight": "EP251021b ($T_{90,X}=23.7\\pm 1.6\\,\\mathrm{s}$, $z=0.19604$) is fit by a coasting cocoon with $E^c_{k,\\mathrm{iso}}=6\\times 10^{50}\\,\\mathrm{erg}$ and $\\Gamma_c=6.5$, implying a GW-WXT joint BNS detection fraction ($\\sim 2.4\\%$) an order of magnitude above GW-GBM ($\\sim 0.3\\%$).",
+      "reading_guide": "Examine the Bayesian host-association odds ($K=33\\text{--}45$) and the joint cocoon-cooling plus Gaussian structured-jet afterglow modeling.",
       "authors": [
         "Cui-Yuan Dai",
         "Yu-Han Yang",
@@ -208,9 +189,9 @@
       "source_fingerprint": "7b1b52734b1faef909c3b7f7297bde1ed50d3cf3a10125ffe09c6e4280aa320b",
       "title": "Energy-growth constraints from gamma-ray burst afterglow images: robustness to density and brightness evolution",
       "priority": "must_read",
-      "recommendation_reason": "Establishes rigorous model-independent bounds on GRB forward-shock energy injection from VLBI image expansion while exposing pitfalls from density transitions and brightness-profile evolution.",
-      "core_insight": "Including brightness-profile evolution $g_C$ requires $H - g_C > 3/4$ for positive energy injection ($e \\ge 0$); multi-phase graph bounds show neither GRB 030329 ($H=0.449$) nor GRB 221009A ($H=0.69, 0.52$) certifies energy growth.",
-      "reading_guide": "Review the two-phase density-jump bound ($\\Delta k = 2$ wind-to-ISM) and the ngVLA visibility SNR requirements for $\\sigma_H = 0.01$.",
+      "recommendation_reason": "Establishes a rigorous, model-independent framework to test forward-shock energy injection from VLBI afterglow expansion without false positives from medium transitions.",
+      "core_insight": "Single-phase energy growth requires $H-g_C>3/4$ (with brightness-profile evolution $g_C$), while multi-phase graph bounds show ignoring $\\Delta k=2$ wind-to-ISM jumps produces spurious $e_i\\ge 1$ and confirm neither GRB 030329 nor GRB 221009A certifies positive energy growth.",
+      "reading_guide": "Review the graph-theoretic shortest-path propagation across mixed relativistic/Newtonian phases and the ngVLA visibility SNR requirements.",
       "authors": [
         "Sachin Pandey",
         "Anwesha Sarma",
@@ -220,15 +201,33 @@
       "own_direction": true
     },
     {
+      "arxiv_id": "2612.08365",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-07",
+      "source_fingerprint": "b44da74634b69184383f7c9f982163dd672cd354f7345c9a657c747d66c253fe",
+      "title": "Long-term Effects of Fast Flavor Conversion in a Black Hole-Torus System",
+      "priority": "must_read",
+      "recommendation_reason": "Quantifies the $10\\,\\mathrm{s}$ dynamical and nucleosynthetic impact of fast neutrino flavor conversion in post-merger BH-torus outflows using shot-noise-filtered Monte Carlo transport.",
+      "core_insight": "FFC feedback eliminates ELN-XLN crossings within $t\\lesssim 300\\,\\mathrm{ms}$, suppresses pair-annihilation heating $L_{\\mathrm{pair}}$ by $\\approx 2\\times$, lowers ejecta mass-averaged $Y_e$ by $\\approx 0.013$, and increases the $Y_{e,\\mathrm{eje}}\\le 0.3$ mass fraction from $0.1\\%$ to $9\\%$.",
+      "reading_guide": "Check the adaptive spherical-harmonic ELN-XLN filtering and the $t=10\\,\\mathrm{s}$ ejecta $Y_e$ distribution shifts.",
+      "authors": [
+        "Kyohei Kawaguchi",
+        "Hiroki Nagakura",
+        "Sho Fujibayashi",
+        "Masaru Shibata"
+      ],
+      "own_direction": false
+    },
+    {
       "arxiv_id": "2612.07422",
       "revision": 1,
       "historical_edition": "announcement-2026-12-06",
       "source_fingerprint": "853ff1a47e888e6fb1093fb1ed187464d8afc7f79fd9047d19192f14c02d4fe5",
       "title": "Microphysical Constraints on Sub-solar Mass Neutron Star Formation in Collapsar Disks",
       "priority": "must_read",
-      "recommendation_reason": "Overturns cold-EOS collapsar disk fragmentation claims by showing finite-temperature nuclear pressure and neutrino trapping prevent sub-solar neutron star collapse.",
-      "core_insight": "At typical collapsar clump conditions ($T_c \\gtrsim 2.6\\,\\mathrm{MeV}$, $Y_e \\sim 0.05$), SFHo TOV equilibria require $M_{\\mathrm{rest}} = 1.3244\\,M_\\odot$, while neutrino trapping delays contraction past $30\\text{--}300$ shear times and rapid infall triggers hydrodynamic bounce.",
-      "reading_guide": "Focus on the isentropic TOV mass curves versus $T_c$ and the 1D GR$\\nu$HD bounce behavior for $M_b \\le 1.64\\,M_\\odot$.",
+      "recommendation_reason": "Tests whether collapsar disk fragmentation can actually form sub-solar neutron stars when finite-temperature nuclear EOS and multigroup neutrino transport are included.",
+      "core_insight": "Hydrostatic SFHo TOV equilibria require $M_{\\mathrm{rest}}\\ge 0.254\\,M_\\odot$ (only at $T_c\\lesssim 2\\,\\mathrm{MeV}$), while neutrino trapping delays contraction beyond $30\\text{--}300$ shear times and rapid infall triggers hydrodynamic bounce that unbinds $M_b\\le 1.64\\,M_\\odot$ clumps.",
+      "reading_guide": "Inspect the isentropic TOV mass-temperature boundary and the 1D GR$\\nu$HD bounce behavior under homologous infall perturbations.",
       "authors": [
         "Patrick Chi-Kit Cheong",
         "Stephan Rosswog"
@@ -236,78 +235,36 @@
       "own_direction": false
     },
     {
-      "arxiv_id": "2612.11665",
+      "arxiv_id": "2612.08244",
       "revision": 1,
       "historical_edition": "announcement-2026-12-07",
-      "source_fingerprint": "921a45932f5c3388f79df679b43c23cb59cb2f66cb261abd13e4682dad9e3ba4",
-      "title": "Intrinsic Rates of Gamma-Ray Bursts",
+      "source_fingerprint": "cdda3a4f332aa7480963fcbaa562bfa61e13e7e120cf566897811e3c00dfe8df",
+      "title": "Same Mass, Different Explosions: Understanding the Progenitor-Supernova Connection through the Simulation of the Explosion of Four 25 Solar Mass Progenitors",
       "priority": "must_read",
-      "recommendation_reason": "Cleanly separates phenomenological $T_{90}$ classes into physical progenitor populations using joint Fermi-GBM, Swift-BAT, and GWTC-5 constraints.",
-      "core_insight": "Bright collapsars have a beaming-corrected local rate of $2.2\\text{--}27\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$, merger-origin long GRBs span $0.091\\text{--}15\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$, and bright BNS short GRBs span $0.34\\text{--}4.5\\,\\mathrm{Gpc^{-3}\\,yr^{-1}}$.",
-      "reading_guide": "Compare the structured-jet vs. distinct-faint-population luminosity functions and their consistency with SN Ic-BL and GWTC-5 BNS limits.",
+      "recommendation_reason": "Isolates how Si-burning convective boundary mixing alone reshapes core structure and drives large variations in 2D CCSN explosion energy at fixed ZAMS mass.",
+      "core_insight": "Across four $25\\,M_\\odot$ progenitors with $f_{\\mathrm{CBM,Si}}\\in[0.002,0.032]$, 2D Chimera simulations yield diagnostic energies $E_{\\mathrm{ov}}^+=0.282\\text{--}0.798\\,\\mathrm{B}$, with Si2 reaching the highest energy via stochastic accretion-stream heating despite a smaller PNS mass.",
+      "reading_guide": "Compare the Fe/Si-interface shock revival delays ($38\\text{--}54\\,\\mathrm{ms}$) and the role of stochastic accretion streams in breaking PNS-mass ordering.",
       "authors": [
-        "Eric Burns"
+        "Zhendong Zhang",
+        "W. Raphael Hix",
+        "Eric J. Lentz",
+        "Stephen W. Bruenn"
       ],
       "own_direction": false
     },
     {
-      "arxiv_id": "2612.08246",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-07",
-      "source_fingerprint": "9a7e8eb8dd51e1f14029bcdc6d09232c45f47f65191d8d6cedafec6b6c2f9e4e",
-      "title": "I Don't Think It's Gonna Be a Long, Long Time: Short Gamma-Ray Burst Observations Allow for Early Neutron Star Mergers",
-      "priority": "must_read",
-      "recommendation_reason": "Resolves the apparent tension between sGRB host-inferred delay times and rapid r-process enrichment in early/ultra-faint dwarf galaxies.",
-      "core_insight": "A semi-parametric Gaussian Process DTD across 68 sGRB hosts constrains $\\alpha = -1.46^{+0.28}_{-0.29}$ while permitting rapid mergers ($f_{<40\\,\\mathrm{Myr}} = 0.024^{+0.127}_{-0.024}$) without Bayesian evidence penalty ($\\Delta \\ln \\mathcal{Z} = -0.3$).",
-      "reading_guide": "Look at the divergence of parametric power laws below $0.1\\,\\mathrm{Gyr}$ and the GP cumulative merger fractions.",
-      "authors": [
-        "Sanika Khadkikar",
-        "Floor S. Broekgaarden",
-        "Michael Zevin"
-      ],
-      "own_direction": false
-    },
-    {
-      "arxiv_id": "2612.06825",
+      "arxiv_id": "2612.06407",
       "revision": 1,
       "historical_edition": "announcement-2026-12-06",
-      "source_fingerprint": "f28cea96ae9182910a6b7593f3f756016c498b0fd1e63cb8724be1e3fd27e533",
-      "title": "Probing Hadron Acceleration in the Corona of Cygnus X-3 with Neutrinos",
+      "source_fingerprint": "d084eaa6666ef9d8a882ede60ebb7a26f772a346798d81bf07803c9dd0c658d4",
+      "title": "Disk Instability Models of Quasi-Periodic Eruptions and Other Recurring Nuclear Transients",
       "priority": "must_read",
-      "recommendation_reason": "Connects LHAASO PeV gamma-ray detections of Cygnus X-3 to coronal $p\\gamma$/$pp$ microphysics and IceCube neutrino upper limits.",
-      "core_insight": "Bohm-limited coronal proton acceleration ($f_{\\mathrm{esc}} \\sim 25\\%$ via jet advection) reproduces LHAASO sub-PeV fluxes while IceCube limits bound $L_{p,\\max} \\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$, with Wolf-Rayet wind $\\tau_{pp,\\mathrm{WR}} \\simeq 0.15$.",
-      "reading_guide": "Inspect the saturation of $p\\gamma$ photomeson production above $E_p \\gtrsim 50\\,\\mathrm{TeV}$ and the WR-wind vs. disk-wind $pp$ scaling.",
+      "recommendation_reason": "Provides a quantitative limit-cycle disk-instability alternative to EMRI-disk collisions for long-recurrence QPEs and recurring nuclear transients.",
+      "core_insight": "Radiation-pressure unstable disks yield duty cycles $\\mathcal{D}\\approx 10\\%$ and $E_{\\mathrm{fl}}\\propto t_{\\mathrm{rec}}^{5/3}$, separating disk-instability QPEs ($E_{\\mathrm{fl}}\\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$) from stellar EMRIs ($E_{\\mathrm{fl}}/(L_{\\mathrm{Q}}t_{\\mathrm{rec}})\\lesssim 10^{-2}$).",
+      "reading_guide": "Focus on the $t_{\\mathrm{rec}}(\\dot{M})$ scaling in accumulation-limited vs. viscously evolving regimes and the 19-source RNT classification.",
       "authors": [
-        "Qi-Rui Yang",
-        "Su-Yu Wan",
-        "Ruo-Yu Liu",
-        "Xiang-Yu Wang"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.12171",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-08",
-      "source_fingerprint": "342adca3b1c5c5d6e353b28babff8c3f54af341f90394ec787e805b12087a9dd",
-      "title": "GREENBURST Single-Pulse Census of 87 Galactic Millisecond Pulsars",
-      "priority": "must_read",
-      "recommendation_reason": "Provides the largest uniform single-pulse census of Galactic MSPs to decisively test whether MSP giant pulses can explain repeating FRBs like FRB 20200120E.",
-      "core_insight": "Only 4 of 87 MSPs emit detectable single pulses over $1700\\,\\mathrm{hr}$, limiting the extragalactic MSP giant-pulse rate to $\\le 5.1\\,\\mathrm{yr^{-1}}$ ($1.5\\times 10^5$ times below the all-sky FRB rate) and active duty cycles to $\\delta \\lesssim 2\\times 10^{-3}$.",
-      "reading_guide": "Check the fluence distribution constraints ($\\sigma < 0.7$ for 21 MSPs) and the PSR B1937+21 to FRB 20200120E energetics extrapolation.",
-      "authors": [
-        "S. Tabassum",
-        "D. R. Lorimer",
-        "S. Paine",
-        "G. M. Doskoch",
-        "S. Sirota",
-        "A. Stone",
-        "K. Halley",
-        "M. Flanagan",
-        "M. A. McLaughlin",
-        "J. W. Kania",
-        "D. Agarwal",
-        "M. P. Surnis"
+        "Itai Linial",
+        "Eliot Quataert"
       ],
       "own_direction": false
     },
@@ -318,9 +275,9 @@
       "source_fingerprint": "6cfa2ebe770839405e5b3c839a9f42bbed1f23cd2fdc852ac21abdcdb229c8ce",
       "title": "Ansky: Quasi-periodic eruptions in a supermassive black hole binary",
       "priority": "must_read",
-      "recommendation_reason": "Solves the puzzling positive period derivative ($\\Delta t_{\\mathrm{peak}}$ growing from $5$ to $13.5\\,\\mathrm{days}$) and non-monotonic luminosity evolution in Ansky via three-body SMBH-binary dynamics.",
-      "core_insight": "A hierarchical SMBH binary ($M_1 = 5\\times 10^6\\,M_\\odot$, $q=0.5$) perturbs an orbiting sBH ($2\\times 10^4\\,M_\\odot$) so effective disc crossings shift from two to one per orbit, matching 33 NICER/XMM/Swift eruptions and ejecting the sBH in $\\sim 30\\,\\mathrm{yr}$.",
-      "reading_guide": "Follow the 1PN three-body integration coupled to linear bending-wave warp evolution and the MCMC fit using only $\\Delta t_{\\mathrm{peak}}$.",
+      "recommendation_reason": "Explains Ansky's anomalous factor-of-2.7 period increase and non-monotonic X-ray luminosity through joint NICER/XMM/Swift monitoring and three-body orbital-warp modeling.",
+      "core_insight": "33 X-ray eruptions show $\\Delta t_{\\mathrm{peak}}$ growing from $\\sim 5\\,\\mathrm{d}$ to $\\sim 13.5\\,\\mathrm{d}$, reproduced by an sBH-disk system transitioning from two to one crossing per orbit under an outer SMBH binary ($q=0.5$) prior to ejection in $\\sim 30\\,\\mathrm{yr}$.",
+      "reading_guide": "Examine the 1PN three-body plus bending-wave warp integration and the MCMC inference using only $\\Delta t_{\\mathrm{peak}}$ to predict $L_{\\mathrm{peak}}$ and $\\mathrm{FWHM}$.",
       "authors": [
         "Na Wang",
         "Tong Liu",
@@ -330,27 +287,29 @@
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.06407",
+      "arxiv_id": "2612.06825",
       "revision": 1,
       "historical_edition": "announcement-2026-12-06",
-      "source_fingerprint": "d084eaa6666ef9d8a882ede60ebb7a26f772a346798d81bf07803c9dd0c658d4",
-      "title": "Disk Instability Models of Quasi-Periodic Eruptions and Other Recurring Nuclear Transients",
+      "source_fingerprint": "f28cea96ae9182910a6b7593f3f756016c498b0fd1e63cb8724be1e3fd27e533",
+      "title": "Probing Hadron Acceleration in the Corona of Cygnus X-3 with Neutrinos",
       "priority": "must_read",
-      "recommendation_reason": "Establishes a quantitative limit-cycle disk-instability framework that resolves energetics and optical-depth failures of EMRI-shock models for long-recurrence QPEs.",
-      "core_insight": "Radiation-pressure instability yields $\\mathcal{D} \\approx 10\\%$ and $E_{\\mathrm{fl}} = 2\\times 10^{47}\\,\\mathrm{erg}\\,\\eta_{0.1}\\alpha_{0.1}^{2/3}h_{\\mathrm{c},0.1}^{7/3}M_{\\bullet,6}^{1/3}(t_{\\mathrm{rec}}/1\\,\\mathrm{d})^{5/3}$, dividing QPEs into stellar EMRIs ($E_{\\mathrm{fl}}/(L_{\\mathrm{Q}}t_{\\mathrm{rec}}) \\lesssim 10^{-2}$) and disk-instability sources ($E_{\\mathrm{fl}} \\sim L_{\\mathrm{Q}}t_{\\mathrm{rec}}$).",
-      "reading_guide": "Compare the accumulation-limited ($t_{\\mathrm{rec}} \\propto \\dot{M}^{-1}$) vs. viscously evolving ($t_{\\mathrm{rec}} \\propto \\dot{M}^{3/2}$) scaling regimes against the 19-source RNT table.",
+      "recommendation_reason": "Directly links LHAASO sub-PeV $\\gamma$-ray observations of Cygnus X-3 to coronal $p\\gamma$/$pp$ acceleration and IceCube neutrino constraints.",
+      "core_insight": "Near-Bohm coronal acceleration to tens of PeV with $f_{\\mathrm{esc}}\\sim 25\\%$ reproduces LHAASO fluxes while IceCube limits bound the proton luminosity to $L_{p,\\max}\\simeq 5\\times 10^{37}\\,\\mathrm{erg\\,s^{-1}}$, with $\\tau_{pp,\\mathrm{WR}}\\simeq 0.15$ in the Wolf-Rayet wind.",
+      "reading_guide": "Look at the $t_{\\mathrm{acc}}$ vs. $t_{p\\gamma}$ energy ceiling, $\\pi^\\pm/\\mu^\\pm$ cooling, and the wind-contact $pp$ optical depth calculation.",
       "authors": [
-        "Itai Linial",
-        "Eliot Quataert"
+        "Qi-Rui Yang",
+        "Su-Yu Wan",
+        "Ruo-Yu Liu",
+        "Xiang-Yu Wang"
       ],
-      "own_direction": false
+      "own_direction": true
     }
   ],
   "statistics": {
-    "total_analyzed": 202,
-    "must_read_count": 27,
+    "total_analyzed": 220,
+    "must_read_count": 28,
     "worth_knowing_count": 20,
-    "skip_count": 155
+    "skip_count": 172
   },
   "papers": [
     {
@@ -4523,6 +4482,26 @@
       "source_fingerprint": "4d6f6b85c41b43848cfe530d4660f847328025b8efc42a5ca23cf0c32f88159c"
     },
     {
+      "arxiv_id": "2612.13571",
+      "revision": 1,
+      "title": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+      "authors": [
+        "S. Adduci Faria",
+        "R. Alves Batista",
+        "E. M. de Gouveia Dal Pino"
+      ],
+      "priority": "must_read",
+      "own_direction": true,
+      "result": "At Coma-like redshift ($z_{\\rm obs}=0.0234$) with $\\alpha=2.0$ and $E_{\\rm cut}=10^{16}\\,\\mathrm{eV}$, predicted $1\\,\\mathrm{PeV}$ fluxes $E_{\\nu,\\rm obs}^{2}\\phi_{\\nu}^{\\rm Earth}$ span $2.6\\times 10^{-12}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (MER-D) to $1.234\\times 10^{-11}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (REL-C). Switching from a central source (REL-C) to a baryon-tracing extended source (REL-D) yields $\\mathcal{R}_{\\rm geom}^{\\rm Earth}=\\phi_{\\nu}^{\\rm Earth,REL-D}/\\phi_{\\nu}^{\\rm Earth,REL-C}=0.26\\text{--}0.30$ (~4x flux reduction) while increasing the surface flux dipole amplitude $A_{\\rm dip}$ by ~2.9x; among extended-source models, REL-D exceeds PMR-D and MER-D, which remain similar.",
+      "problem": "In galaxy clusters, the $pp$ energy-loss timescale at $1\\,\\mathrm{PeV}$ ($t_{pp}\\sim 40\\,\\mathrm{Gyr}\\propto n_{\\rm H}^{-1}$ for $n_{\\rm H}\\sim 10^{-3}\\,\\mathrm{cm}^{-3}$) exceeds the Hubble time, making neutrino yields sensitive to rigidity-dependent magnetic confinement, source locations, and merger-induced ICM substructure that 1D or single-zone models cannot capture.",
+      "method": "Two-stage post-processing on $z_{\\rm snap}=0.02$ Enzo ideal MHD snapshots ($1280^{3}$ grid, $3.95\\,\\mathrm{kpc}$ resolution) within a $R=2\\,\\mathrm{Mpc}$ analysis sphere for relaxed (REL), merging (MER), and post-merger (PMR) clusters: (1) CRPropa 3 SDE anisotropic proton diffusion with $\\kappa_{\\parallel}(E)=\\kappa_0(E/4\\,\\mathrm{GeV})^{1/3}$ ($\\kappa_0=6.1\\times 10^{24}\\,\\mathrm{m^{2}\\,s^{-1}}$) and $\\kappa_{\\perp}=0.1\\,\\kappa_{\\parallel}$, reweighted to $Q_p(E)\\propto E^{-\\alpha}\\exp(-E/E_{\\rm cut})$ normalized to $L_{\\rm CR}=\\eta_{\\rm CR}L_X=8.08\\times 10^{42}\\,\\mathrm{erg\\,s^{-1}}$ ($\\eta_{\\rm CR}=0.02$); (2) $pp$ neutrino emissivity integration on a $32^{3}$ voxel grid and HEALPix ($N_{\\rm side}=64$, $N_{\\rm LOS}=1000$) flux-map projection.",
+      "reason": "Belongs to the core cosmic-ray transport and high-energy neutrino source direction, verified with full-text body evidence; it quantifies how 3D MHD cluster magnetic geometry and source spatial distribution alter PeV neutrino fluxes and angular anisotropies beyond 1D/single-zone models.",
+      "url": "https://arxiv.org/abs/2612.13571v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "342d00de57bc9ecf2914477be77211666eb371f48ae83c713614d308980ab585"
+    },
+    {
       "arxiv_id": "2612.12359",
       "revision": 1,
       "title": "EVN imaging of the z = 5.56 blazar candidate PSO J1011-01",
@@ -5339,6 +5318,451 @@
       "announcement_date": "2026-12-08",
       "historical_edition": "announcement-2026-12-08",
       "source_fingerprint": "51d6d29ee758d77e3c181425aedfa3675ee5e6b77a601c9a27cd226df040f998"
+    },
+    {
+      "arxiv_id": "2612.12498",
+      "revision": 1,
+      "title": "Prospects of Detection of Strongly Lensed Gravitational Wave Sources with International Gravitational Wave Observatory Network of Five Detectors",
+      "authors": [
+        "Aniruddha Chakraborty",
+        "Suvodip Mukherjee"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper investigates the detection prospects and astrophysical false alarm rates of strongly lensed gravitational waves from binary black holes using a five-detector GW network. It does not address high-energy astrophysical transients, radiation mechanisms, cosmic rays, high-energy neutrinos, or related multi-messenger counterparts.",
+      "url": "https://arxiv.org/abs/2612.12498v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "9ef95d1f18d707cdea306b33f723fd3a87eaafdb28ade4703c2f82c4e10bdeff"
+    },
+    {
+      "arxiv_id": "2612.12516",
+      "revision": 1,
+      "title": "On the Lense-Thirring Effect and the Star S301 in the Galactic Centre",
+      "authors": [
+        "Lorenzo Iorio"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper investigates the general relativistic Lense-Thirring orbital shift of the Galactic Centre star S301 to constrain the SMBH spin, which is outside high-energy transients, astrophysical radiation mechanisms, cosmic rays, and high-energy neutrinos.",
+      "url": "https://arxiv.org/abs/2612.12516v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "8ec8f73573c712a45b1994e67e53963bf060360ff905b10485762adde76b523e"
+    },
+    {
+      "arxiv_id": "2612.12591",
+      "revision": 1,
+      "title": "Discovery, photometric follow-up and analysis of periodic variability and system parameters of WZ Sge-type dwarf nova TCP J05415572-2308340",
+      "authors": [
+        "A. N. Tarasenkov",
+        "S. V. Nazarov",
+        "F. -J. Hambsch",
+        "T. V. Migal",
+        "K. V. Sokolovsky",
+        "S. A. Korotkiy",
+        "E. Saveleva",
+        "S. Yu. Shugarov",
+        "O. V. Vozyakova",
+        "G. M. Hamed",
+        "A. M. Abdelaziz",
+        "I. E. Molotov",
+        "M. S. Aboueisha",
+        "A. Abulwfa",
+        "M. Abdelkareem",
+        "M. S. Odeh",
+        "P. Starr",
+        "H. Itoh",
+        "M. Moriyama",
+        "M. Funada",
+        "Y. Tampo"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper presents optical photometric follow-up and system parameter analysis of a WZ Sge-type dwarf nova (cataclysmic variable) during a superoutburst. It has no substantive connection to high-energy transients, high-energy compact-object observations, cosmic rays, high-energy neutrinos, or jet/shock/CSM radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.12591v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "4b19be624771464be9f55ae62f35801ede39639e23c321aaed98ab07f1b35c35"
+    },
+    {
+      "arxiv_id": "2612.12833",
+      "revision": 1,
+      "title": "Non-local thermodynamic equilibrium inversions of the Mg I 12.32 $\\mathrmμ$m line in the sunspot penumbra",
+      "authors": [
+        "Yuchuan Wu",
+        "Wenxian Li",
+        "Xianyong Bai",
+        "Feng Chen",
+        "Jinliang Wang",
+        "Yuliang Shen",
+        "Hao Li",
+        "Yuanyong Deng"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "论文属于太阳与日球物理观测方向，与高能瞬变及本方向无实质联系。",
+      "url": "https://arxiv.org/abs/2612.12833v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "0f0aca0ae77e29b5895cbf503dcb13615c90ee99a35068467ee3bad859aab903"
+    },
+    {
+      "arxiv_id": "2612.13270",
+      "revision": 1,
+      "title": "Revisiting the maximum size of neutron star mountains",
+      "authors": [
+        "Rajesh Maiti",
+        "Nikolai Shchechilin",
+        "Nicolas Chamel",
+        "Debarati Chatterjee"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper investigates elastic crustal deformations (mountains) in neutron stars and their resulting continuous gravitational wave emission, which lies outside high-energy transients, high-energy compact-object observations, and the group's core research themes.",
+      "url": "https://arxiv.org/abs/2612.13270v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "164a67f7347f32f284a26430fe87072b1e16921c336d3a8ff0be05204ec1a090"
+    },
+    {
+      "arxiv_id": "2612.13301",
+      "revision": 1,
+      "title": "Euclid: Data Release 1 (DR1) -- Discovery of new stellar streams in the Milky Way halo",
+      "authors": [
+        "M. Pelissier",
+        "P. S. Ferguson",
+        "A. Pai",
+        "M. Kuna",
+        "A. Drlica-Wagner",
+        "J. F. Macias-Perez",
+        "D. Maurin",
+        "N. Shipp",
+        "W. Cerny",
+        "C. Baccigalupi",
+        "R. Bender",
+        "A. Biviano",
+        "M. Brescia",
+        "V. Capobianco",
+        "C. Carbone",
+        "M. Castellano",
+        "A. Cimatti",
+        "C. Colodro-Conde",
+        "G. Congedo",
+        "C. J. Conselice",
+        "L. Conversi",
+        "J. -C. Cuillandre",
+        "C. Dolding",
+        "R. Farinelli",
+        "S. Ferriol",
+        "F. Finelli",
+        "N. Fourmanoit",
+        "E. Franceschi",
+        "L. Gabarra",
+        "F. Grupp",
+        "S. V. H. Haugan",
+        "S. Hemmati",
+        "H. Hoekstra",
+        "K. Jahnke",
+        "M. Jhabvala",
+        "B. Kubik",
+        "M. Kunz",
+        "S. Ligori",
+        "P. B. Lilje",
+        "M. Magliocchetti",
+        "E. Medinaceli",
+        "G. Meylan",
+        "A. Mora",
+        "F. Pasian",
+        "W. J. Percival",
+        "M. Poncet",
+        "L. A. Popa",
+        "A. Renzi",
+        "F. Rizzo",
+        "R. Saglia",
+        "P. Schneider",
+        "P. Tallada-Crespí",
+        "S. Toft",
+        "R. Toledo-Moreo",
+        "J. Valiviita",
+        "T. Vassallo",
+        "Y. Wang",
+        "J. Weller",
+        "J. García-Bellido",
+        "K. Tanidis"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper focuses on Galactic halo structure and the discovery of faint stellar streams from disrupted globular clusters and dwarf galaxies using Euclid DR1 data, which is unrelated to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or astrophysical radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13301v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "2ef6c6723211ecd596627a8ce792428134e2a2b26d686346849752f87c5dd79a"
+    },
+    {
+      "arxiv_id": "2612.13465",
+      "revision": 1,
+      "title": "Measuring Black Hole Spins: Complementary Approaches Across the Electromagnetic and Gravitational-Wave Spectra",
+      "authors": [
+        "Alejandro Cárdenas-Avendaño",
+        "Javier A. García",
+        "Delilah E. A. Gates",
+        "George N. Wong"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This is an Editorial introducing a Special Issue on measuring black hole spins via X-ray, gravitational-wave, and radio VLBI observations, which falls outside the group's focus on high-energy transients, relativistic jets, radiation mechanisms, cosmic rays, and high-energy neutrinos.",
+      "url": "https://arxiv.org/abs/2612.13465v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "bb1151367edd3167101f08d544076ee9eaf60f4cc57b5b0d79ed9b6ecfe2be23"
+    },
+    {
+      "arxiv_id": "2612.13525",
+      "revision": 1,
+      "title": "Accretion streamers in a distributed protostellar envelope",
+      "authors": [
+        "Emilio Tejeda",
+        "Roberto Galván-Madrid",
+        "Jaime E. Pineda"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper models accretion streamers in low- and high-mass protostellar envelopes (star formation, astro-ph.SR/GA). It has no substantive connection to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or jet/shock/CSM radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13525v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "e3b0b7212a741d27b7a030091a3f36b9c50e547720a2d076153e8fe81bd6df27"
+    },
+    {
+      "arxiv_id": "2612.13556",
+      "revision": 1,
+      "title": "Alone in the dark? A pulsar-timing limit on the nearest objects to the Solar System",
+      "authors": [
+        "Daniel Williams",
+        "Graham Woan",
+        "Norman Gray"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper uses pulsar timing array observations to constrain the gravitational jerk on the Solar System barycentre from a nearby non-emitting dark compact object. It focuses on dynamical pulsar timing rather than high-energy transients, high-energy compact-object observations, radiation mechanisms, cosmic rays, or neutrinos.",
+      "url": "https://arxiv.org/abs/2612.13556v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "6ce9cd848db38b3e59f1651b53cdd6d07da9b5f89a20fbbc02dcc975a115dc33"
+    },
+    {
+      "arxiv_id": "2612.13577",
+      "revision": 1,
+      "title": "Constraining Einstein scalar Gauss Bonnet with Population Inference and Single Events",
+      "authors": [
+        "Shaun Swain",
+        "Geraint Pratten"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "Off-domain: focuses on testing shift-symmetric Einstein-scalar-Gauss-Bonnet modified gravity using binary black hole gravitational-wave population inference (GWTC-4.0), with no connection to high-energy transients, cosmic rays, neutrinos, or astrophysical radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13577v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "2c49c127078b047e588a2a0caa9cc3aa94511c27bdfc6231c33f4b51c4d5393c"
+    },
+    {
+      "arxiv_id": "2612.13602",
+      "revision": 1,
+      "title": "Kinematic misalignment between the stars and gas in morphologically identified merger remnants: a MaNGA study of early-type galaxies in Stripe 82",
+      "authors": [
+        "Saili Keshri",
+        "Sudhanshu Barway",
+        "Gourab Giri",
+        "Somak Raychaudhury"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "Off-domain: an optical integral-field spectroscopic study of star-gas kinematic misalignment in early-type galaxy merger remnants (astro-ph.GA), unrelated to high-energy transients, cosmic rays, neutrinos, or radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13602v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "6237de823d10973529c3f9a6eed4adc038608014c643d2862ad1e0916d877938"
+    },
+    {
+      "arxiv_id": "2612.13617",
+      "revision": 1,
+      "title": "The Gravitational Engine: Generating Steady Thrust from Asymmetric Gravitational Wave Emission",
+      "authors": [
+        "Shaun David Brocus Fell"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "Off-domain: theoretical general-relativity study of steady gravitational-wave propulsion and multipole thrust-to-power bounds, unrelated to high-energy transient astrophysics, cosmic rays, neutrinos, or electromagnetic radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13617v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "b002fff8ca7d9f88f0e8223e5507c420677fd8fdce8cc2787475a37c2e796477"
+    },
+    {
+      "arxiv_id": "2612.13622",
+      "revision": 1,
+      "title": "Precision Galaxy Cluster Luminosity Functions: Unveiling a Persistent Faint-End Upturn across Hercules",
+      "authors": [
+        "Anthony M. Englert",
+        "Ian Dell'Antonio",
+        "Douglas Clowe",
+        "Zacharias Escalante",
+        "Shenming Fu",
+        "Eric Habjan",
+        "Soren Helhoski",
+        "Jacqueline McCleary",
+        "Mireia Montes",
+        "Jessica Nelson",
+        "Marc Postman",
+        "Jubee Sohn",
+        "Lillian E. Wright"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper studies galaxy cluster luminosity functions and dwarf galaxy populations in the Hercules Supercluster. It has no substantial connection to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or astrophysical radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13622v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "ff727d35807db376b1ab7740d87afbf0d5508f9e94d6a36923958782d780aee5"
+    },
+    {
+      "arxiv_id": "2612.13661",
+      "revision": 1,
+      "title": "Ages and metallicities of Globular Clusters in NGC 4258 using GTC/OSIRIS spectra",
+      "authors": [
+        "Luis Lomelí-Núñez",
+        "Rosa A. González-Lópezlira",
+        "B. Cuevas-Otahola",
+        "J. A.",
+        "Alzate-Trujillo",
+        "Y. D. Mayya",
+        "A. Cortesi",
+        "V. M. A. Gómez-González",
+        "Vasiliki Fragkou",
+        "Lino H. Rodríguez-Merino",
+        "P. A. Ovando"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper focuses on optical spectroscopy of globular clusters in NGC 4258 to study their ages, metallicities, and galaxy assembly history. It is outside the scope of high-energy transients and the core research directions.",
+      "url": "https://arxiv.org/abs/2612.13661v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "4ba6bb2028cf6b3c560bee9d4323cd04675a147a1d566b3df4109807911b38f3"
+    },
+    {
+      "arxiv_id": "2612.13669",
+      "revision": 1,
+      "title": "Discovery of nine OB + BH binaries in Gaia DR4",
+      "authors": [
+        "S. Janssens",
+        "H. Sana",
+        "J. Vrancken",
+        "K. Deshmukh",
+        "D. Takács",
+        "E. Šipková"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper characterizes nine detached OB + black hole binaries using Gaia DR4 astrometry, radial velocities, and stellar atmosphere modeling. It does not involve high-energy observations of compact objects, transient emission, radiation mechanisms, or multi-messenger counterparts.",
+      "url": "https://arxiv.org/abs/2612.13669v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "a6913dc972e96ffc1858d63bf7dfef11770d8d1cff4aad6ed8ad08cab067e623"
+    },
+    {
+      "arxiv_id": "2612.13680",
+      "revision": 1,
+      "title": "Motions of the Local Group dwarf galaxies with Gaia DR4. Systemic proper motions and internal velocity dispersions",
+      "authors": [
+        "Andrés del Pino",
+        "Alberto M. Martínez-García",
+        "Laura L. Watkins",
+        "Roeland P. van der Marel",
+        "José María Arroyo-Polonio",
+        "Kevin A. McKinnon",
+        "Jairo A. Alzate-Trujillo"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper measures 3D systemic motions and internal velocity dispersions of Local Group dwarf galaxies with Gaia DR4 to constrain their orbits and dark matter content. It is unrelated to high-energy transients, cosmic rays, neutrinos, or radiation physics.",
+      "url": "https://arxiv.org/abs/2612.13680v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "79a5841180a9bdf21bf1049000dbfd8f141659af8b5c7aa00a915aa5bac9f101"
+    },
+    {
+      "arxiv_id": "2612.13698",
+      "revision": 1,
+      "title": "Radial chevrons in the Milky Way: not driven by mergers or bar resonance alone",
+      "authors": [
+        "Hai Zhu",
+        "Juntai Shen",
+        "Rui Guo",
+        "Iulia T. Simion",
+        "Xiang-Xiang Xue",
+        "Vasily Belokurov"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper investigates Milky Way stellar halo kinematics, specifically radial phase-space chevrons produced by galactic mergers and bar resonance. It is outside the scope of high-energy transients, compact objects, cosmic rays, neutrinos, and astrophysical radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.13698v1",
+      "announcement_date": "2026-12-08",
+      "historical_edition": "announcement-2026-12-08",
+      "source_fingerprint": "2ef06c8e125f0c31014bde35ac34eacb7611c9130e016222e0ebd9dacd2e7b7c"
     }
   ]
 }

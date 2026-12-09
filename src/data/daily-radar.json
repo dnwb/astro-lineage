@@ -1,6 +1,6 @@
 {
   "edition": {
-    "generated_at": "2026-12-09T02:04:57.877Z",
+    "generated_at": "2026-12-09T18:00:06.604Z",
     "query": "(cat:astro-ph.HE OR cat:astro-ph.GA OR cat:astro-ph.SR) AND submittedDate:[202612071900 TO 202612081900]",
     "source_url": "https://export.arxiv.org/api/query?search_query=%28cat%3Aastro-ph.HE+OR+cat%3Aastro-ph.GA+OR+cat%3Aastro-ph.SR%29+AND+submittedDate%3A%5B202612071900+TO+202612081900%5D&sortBy=submittedDate&sortOrder=descending&start=0&max_results=2000",
     "coverage_kind": "announcement_batch",
@@ -2433,6 +2433,1260 @@
         "unresolved_checks": [
           "No independent peer review or line-by-line recalculation performed.",
           "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.12376",
+      "revision": 1,
+      "source_fingerprint": "1b7b5241ce576aba934c5eb88a2aa6c519ad3db3d2ca8ad3177b9b7f410466f2",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12380",
+      "revision": 1,
+      "source_fingerprint": "505bd3f4743ee8ed0c6fb9285bb4528999bc3bafad9e0ed76e160ebaa1a28af1",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12413",
+      "revision": 1,
+      "source_fingerprint": "9ee6982708a92f7e1e1fbfdc7612be184820c40e218fb329a2211020e8196bc9",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12424",
+      "revision": 1,
+      "source_fingerprint": "c8853fe739264b68e3d15a82f3a63c876fe11e04fe6bd91ddf5ab44555135667",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12456",
+      "revision": 1,
+      "source_fingerprint": "b23d2b918cbbbef0470bcbd277ac35008f10c5e31da5a3899a3680ff9aedc457",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.12498",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "9ef95d1f18d707cdea306b33f723fd3a87eaafdb28ade4703c2f82c4e10bdeff",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.12498v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.12498v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.773Z",
+        "reason": "This paper investigates the detection prospects and astrophysical false alarm rates of strongly lensed gravitational waves from binary black holes using a five-detector GW network. It does not address high-energy astrophysical transients, radiation mechanisms, cosmic rays, high-energy neutrinos, or related multi-messenger counterparts.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “This work aims to assess the feasibility of the detection of strongly lensed GWs from future observations with GW detectors, such as LIGO, Virgo, KAGRA, and LIGO-India.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.12516",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "8ec8f73573c712a45b1994e67e53963bf060360ff905b10485762adde76b523e",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.12516v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.12516v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.773Z",
+        "reason": "This paper investigates the general relativistic Lense-Thirring orbital shift of the Galactic Centre star S301 to constrain the SMBH spin, which is outside high-energy transients, astrophysical radiation mechanisms, cosmic rays, and high-energy neutrinos.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “discovered a new star, S301, along an extremely eccentric orbit within the stellar cluster surrounding the supermassive black hole (SMBH-or megapyknon) at the Galactic Centre (GC)”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.12591",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "4b19be624771464be9f55ae62f35801ede39639e23c321aaed98ab07f1b35c35",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.12591v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.12591v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "This paper presents optical photometric follow-up and system parameter analysis of a WZ Sge-type dwarf nova (cataclysmic variable) during a superoutburst. It has no substantive connection to high-energy transients, high-energy compact-object observations, cosmic rays, high-energy neutrinos, or jet/shock/CSM radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “We present the discovery, photometric follow-up, and analysis of the dwarf nova TCP J05415572-2308340, detected during its 2025 superoutburst by the New Milky Way survey.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.12592",
+      "revision": 1,
+      "source_fingerprint": "be8dd337f1fb1a8c209f33ab0f6ed523d60ef966cbde3412598d1af427d3c64c",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12685",
+      "revision": 1,
+      "source_fingerprint": "f529dcb66258bb72e1930426fb07db98d286cb75d0917c2e2edab709831cc48e",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12692",
+      "revision": 1,
+      "source_fingerprint": "2c3d52bbc267cc8407fe392bb49c689aad98bec92976e084a5e72ef74f1600b8",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12746",
+      "revision": 1,
+      "source_fingerprint": "547376195da5f843d8e0518ef41777d826e6c24f9fd9bc7054c32e65f0c28508",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12833",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "0f0aca0ae77e29b5895cbf503dcb13615c90ee99a35068467ee3bad859aab903",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.12833v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.12833v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "论文属于太阳与日球物理观测方向，与高能瞬变及本方向无实质联系。",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "摘要",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “This work studied the diagnostic potential of the Mg I 12.32 $\\mathrmμ$m line for inferring various”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.12867",
+      "revision": 1,
+      "source_fingerprint": "a015a6bb9795f500b6856af1025a45533847f55fb3e9c0c119ca775d8832ab20",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12887",
+      "revision": 1,
+      "source_fingerprint": "fc044f94f8b3ef5598aa596ca7e0691a57f402846a51a12de2b68697fa32bd7a",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12905",
+      "revision": 1,
+      "source_fingerprint": "868084728e7c8a43dce23172012a8e15b9263b52aabcdf18fa7799a12766e079",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12908",
+      "revision": 1,
+      "source_fingerprint": "ad568147d9926937e72163fedb840678597aa8d34db6bd8868ccfe359a82484b",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12913",
+      "revision": 1,
+      "source_fingerprint": "a01c60da088b96023bd41bf74c89c28d38d51fe907a57372a87072d9ebe69f45",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12920",
+      "revision": 1,
+      "source_fingerprint": "6677d569ffb537903d16e96ed071ea34878b08d8695019ce9ee76894efe273ad",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12928",
+      "revision": 1,
+      "source_fingerprint": "1a6cc840d4dcb71d3f98a255c00ae2ec83508a6bbde5e854f0a124222cf2bc28",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12937",
+      "revision": 1,
+      "source_fingerprint": "451018e3d97b41bb8917d62e131610758cc31f72564ca3f0f476e4c0ec7a236e",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.12942",
+      "revision": 1,
+      "source_fingerprint": "7c1500d70c4cf0cfea22e7530cd4f7ec7de70b7aecfc3640733bdc9317997ffb",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13000",
+      "revision": 1,
+      "source_fingerprint": "734872c6bdaf9408dfd3a40d34cd20bc6e20054e085d8138393201bfda8682a3",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13050",
+      "revision": 1,
+      "source_fingerprint": "1f3a4d7e83d007cf8db801fe9c479a1bcdc993b51cd7089ab75e6e74da611314",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13063",
+      "revision": 1,
+      "source_fingerprint": "57096d689817ac6cd4b34c95ede636fc68eb927b7771bbea342a610efcfeb249",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13070",
+      "revision": 1,
+      "source_fingerprint": "cdd0c3f9788a6b40ec4babc7731eca8231a1dc1a5639ec73280919cdd4b1ee97",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13156",
+      "revision": 1,
+      "source_fingerprint": "476c2c2814b4b25cd9073fd4fc37de0ae5ba0c8cca3c280918f3893ff12b67a7",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13235",
+      "revision": 1,
+      "source_fingerprint": "5a8228faeea95a33f364c50eb167ae11ef2939efac1f388969928a4817ec5128",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13270",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "164a67f7347f32f284a26430fe87072b1e16921c336d3a8ff0be05204ec1a090",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13270v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13270v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "This paper investigates elastic crustal deformations (mountains) in neutron stars and their resulting continuous gravitational wave emission, which lies outside high-energy transients, high-energy compact-object observations, and the group's core research themes.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “determine the detectability of the resulting continuous gravitational wave emission.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13276",
+      "revision": 1,
+      "source_fingerprint": "0c46cc0dffba84fa799ebe522c5a6c44bb38e2e710d2efc0829e11e219cb4b16",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13281",
+      "revision": 1,
+      "source_fingerprint": "171e5b2010d5ab742180fc6fbd56447dad50b723ac69b1c9d3d596d55b92d91f",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13288",
+      "revision": 1,
+      "source_fingerprint": "64c260504d5d4fe91af2c837a90d464ecae5e5920b5211045c78eb36ad36a43d",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13301",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "2ef6c6723211ecd596627a8ce792428134e2a2b26d686346849752f87c5dd79a",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13301v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13301v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "This paper focuses on Galactic halo structure and the discovery of faint stellar streams from disrupted globular clusters and dwarf galaxies using Euclid DR1 data, which is unrelated to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or astrophysical radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “We report the discovery of 10 new stream candidates in the Milky Way halo, identified through the application of a matched filter”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13405",
+      "revision": 1,
+      "source_fingerprint": "a531631f115efc898be6b237f58002722480193c3d07b59b3b0a19559deeeefa",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13414",
+      "revision": 1,
+      "source_fingerprint": "02864954c6662285ce742ebe0476ee998a1b6fab8a1d2286960d7cd851dfb396",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13420",
+      "revision": 1,
+      "source_fingerprint": "e2487f20d0f9aef87f4a234c7d788b8c924a817b6dbe1c769d7fd12e388d4a5b",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13465",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "bb1151367edd3167101f08d544076ee9eaf60f4cc57b5b0d79ed9b6ecfe2be23",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13465v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13465v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "This is an Editorial introducing a Special Issue on measuring black hole spins via X-ray, gravitational-wave, and radio VLBI observations, which falls outside the group's focus on high-energy transients, relativistic jets, radiation mechanisms, cosmic rays, and high-energy neutrinos.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “In this Editorial, we introduce the six contributions to this Special Issue and outline why black hole spin matters”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13472",
+      "revision": 1,
+      "source_fingerprint": "5d3448c6c3dbfbcea836eb393a1a55c5589e2fdd7a8078c1f67f1bb655186149",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13480",
+      "revision": 1,
+      "source_fingerprint": "b9066b020fed8ef3da083a2ebc90e577c3b29344d42d3e042045f4498b08baeb",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13495",
+      "revision": 1,
+      "source_fingerprint": "f9dfee6a31f160fe2ad0cec9a81b4ab38aaa8fc1205505523a1129f126f10ee7",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13525",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "e3b0b7212a741d27b7a030091a3f36b9c50e547720a2d076153e8fe81bd6df27",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13525v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13525v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.774Z",
+        "reason": "This paper models accretion streamers in low- and high-mass protostellar envelopes (star formation, astro-ph.SR/GA). It has no substantive connection to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or jet/shock/CSM radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “We present a streamer model that follows a fluid element falling through a spherically symmetric, power-law envelope, subject to radiation pressure and ram-pressure drag”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13527",
+      "revision": 1,
+      "source_fingerprint": "aa59a694cdeed583a6f4d749df2fa0c2cf4bc5704440516530beec82f7b12700",
+      "status": "failed",
+      "failure_reason": "API error HTTP 503"
+    },
+    {
+      "arxiv_id": "2612.13539",
+      "revision": 1,
+      "source_fingerprint": "12fc2bf21bbd7f2f42dd57e604eb8bafff17fca3e0e1ea577f3e40d394b396f0",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13545",
+      "revision": 1,
+      "source_fingerprint": "14d280610eccab360b28eb82c20ca43f3b3f0f922a343c69b1ffac1d13bac9dc",
+      "status": "failed",
+      "failure_reason": "The operation was aborted due to timeout"
+    },
+    {
+      "arxiv_id": "2612.13556",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "6ce9cd848db38b3e59f1651b53cdd6d07da9b5f89a20fbbc02dcc975a115dc33",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13556v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13556v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "This paper uses pulsar timing array observations to constrain the gravitational jerk on the Solar System barycentre from a nearby non-emitting dark compact object. It focuses on dynamical pulsar timing rather than high-energy transients, high-energy compact-object observations, radiation mechanisms, cosmic rays, or neutrinos.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “As an object passes close to the Solar System it will cause the Solar System barycentre to accelerate; the rate of change of this acceleration will imprint a signal in pulsar timing observations.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13571",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "342d00de57bc9ecf2914477be77211666eb371f48ae83c713614d308980ab585",
+      "priority": "must_read",
+      "own_direction": true,
+      "coverage": {
+        "level": "full_body",
+        "label": "已检查版本匹配的完整 TeX 正文",
+        "source_version": "arXiv:2612.13571v1",
+        "inspected_sections": [
+          "I Introduction",
+          "II Cluster Configurations",
+          "II.1 MHD Models",
+          "II.2 Fields used in the transport",
+          "III Numerical Methods",
+          "III.1 Source Injection and Normalization",
+          "III.2 Transport and Propagation Conditions",
+          "III.3 Reconstruction of the Proton Population",
+          "III.4 Neutrino Production and Observables",
+          "III.5 Emission Maps and Angular Distribution of the Neutrino Flux",
+          "IV Results",
+          "IV.1 Neutrino Production and Expected Flux at Earth",
+          "IV.2 Effect of the Spatial Distribution of Sources",
+          "IV.3 Comparison of the MHD Environments",
+          "IV.4 Emission Morphology and Angular Distribution of the Neutrino Flux",
+          "V Discussion",
+          "V.1 Effect of the Spatial Distribution of Sources and Energy Dependence",
+          "V.2 Differences among Environments with Extended Sources",
+          "V.3 Emission Morphology and Angular Distribution of the Neutrino Flux",
+          "V.4 Comparison with Previous Predictions and Observational Prospects",
+          "VI Conclusions",
+          "Data availability",
+          "Acknowledgements",
+          "Appendix A Reconstruction and Spatial Evolution of the Proton Population",
+          "Appendix B Dependence of the Flux on the Injection Parameters",
+          "Appendix C Post-processing Grid Convergence",
+          "Appendix D Construction of the Neutrino Maps",
+          "D.1 Projected Intensity",
+          "D.2 Angular Distribution of the Flux over the Analysis Sphere",
+          "References",
+          "Introduction",
+          "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+          "Instructions for reporting errors"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.13571v1",
+            "locator": "Full body",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "a851dba75b47951742663c471070948897ae1acce200e9b87feea37a58b4e2e5"
+          }
+        ],
+        "source_sections": [
+          "I Introduction",
+          "II Cluster Configurations",
+          "II.1 MHD Models",
+          "II.2 Fields used in the transport",
+          "III Numerical Methods",
+          "III.1 Source Injection and Normalization",
+          "III.2 Transport and Propagation Conditions",
+          "III.3 Reconstruction of the Proton Population",
+          "III.4 Neutrino Production and Observables",
+          "III.5 Emission Maps and Angular Distribution of the Neutrino Flux",
+          "IV Results",
+          "IV.1 Neutrino Production and Expected Flux at Earth",
+          "IV.2 Effect of the Spatial Distribution of Sources",
+          "IV.3 Comparison of the MHD Environments",
+          "IV.4 Emission Morphology and Angular Distribution of the Neutrino Flux",
+          "V Discussion",
+          "V.1 Effect of the Spatial Distribution of Sources and Energy Dependence",
+          "V.2 Differences among Environments with Extended Sources",
+          "V.3 Emission Morphology and Angular Distribution of the Neutrino Flux",
+          "V.4 Comparison with Previous Predictions and Observational Prospects",
+          "VI Conclusions",
+          "Data availability",
+          "Acknowledgements",
+          "Appendix A Reconstruction and Spatial Evolution of the Proton Population",
+          "Appendix B Dependence of the Flux on the Injection Parameters",
+          "Appendix C Post-processing Grid Convergence",
+          "Appendix D Construction of the Neutrino Maps",
+          "D.1 Projected Intensity",
+          "D.2 Angular Distribution of the Flux over the Analysis Sphere",
+          "References",
+          "Introduction",
+          "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+          "Instructions for reporting errors"
+        ],
+        "section_coverage": {
+          "problem": true,
+          "assumptions": true,
+          "method": true,
+          "results": true,
+          "limitations": true,
+          "appendices": "checked"
+        }
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:28:02.301Z",
+        "reason": "Belongs to the core cosmic-ray transport and high-energy neutrino source direction, verified with full-text body evidence; it quantifies how 3D MHD cluster magnetic geometry and source spatial distribution alter PeV neutrino fluxes and angular anisotropies beyond 1D/single-zone models.",
+        "result": "At Coma-like redshift ($z_{\\rm obs}=0.0234$) with $\\alpha=2.0$ and $E_{\\rm cut}=10^{16}\\,\\mathrm{eV}$, predicted $1\\,\\mathrm{PeV}$ fluxes $E_{\\nu,\\rm obs}^{2}\\phi_{\\nu}^{\\rm Earth}$ span $2.6\\times 10^{-12}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (MER-D) to $1.234\\times 10^{-11}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (REL-C). Switching from a central source (REL-C) to a baryon-tracing extended source (REL-D) yields $\\mathcal{R}_{\\rm geom}^{\\rm Earth}=\\phi_{\\nu}^{\\rm Earth,REL-D}/\\phi_{\\nu}^{\\rm Earth,REL-C}=0.26\\text{--}0.30$ (~4x flux reduction) while increasing the surface flux dipole amplitude $A_{\\rm dip}$ by ~2.9x; among extended-source models, REL-D exceeds PMR-D and MER-D, which remain similar.",
+        "reading_entry": "IV Results (IV.1–IV.4) and V Discussion (V.1–V.4)",
+        "problem": "In galaxy clusters, the $pp$ energy-loss timescale at $1\\,\\mathrm{PeV}$ ($t_{pp}\\sim 40\\,\\mathrm{Gyr}\\propto n_{\\rm H}^{-1}$ for $n_{\\rm H}\\sim 10^{-3}\\,\\mathrm{cm}^{-3}$) exceeds the Hubble time, making neutrino yields sensitive to rigidity-dependent magnetic confinement, source locations, and merger-induced ICM substructure that 1D or single-zone models cannot capture.",
+        "method": "Two-stage post-processing on $z_{\\rm snap}=0.02$ Enzo ideal MHD snapshots ($1280^{3}$ grid, $3.95\\,\\mathrm{kpc}$ resolution) within a $R=2\\,\\mathrm{Mpc}$ analysis sphere for relaxed (REL), merging (MER), and post-merger (PMR) clusters: (1) CRPropa 3 SDE anisotropic proton diffusion with $\\kappa_{\\parallel}(E)=\\kappa_0(E/4\\,\\mathrm{GeV})^{1/3}$ ($\\kappa_0=6.1\\times 10^{24}\\,\\mathrm{m^{2}\\,s^{-1}}$) and $\\kappa_{\\perp}=0.1\\,\\kappa_{\\parallel}$, reweighted to $Q_p(E)\\propto E^{-\\alpha}\\exp(-E/E_{\\rm cut})$ normalized to $L_{\\rm CR}=\\eta_{\\rm CR}L_X=8.08\\times 10^{42}\\,\\mathrm{erg\\,s^{-1}}$ ($\\eta_{\\rm CR}=0.02$); (2) $pp$ neutrino emissivity integration on a $32^{3}$ voxel grid and HEALPix ($N_{\\rm side}=64$, $N_{\\rm LOS}=1000$) flux-map projection.",
+        "assumptions": [],
+        "limits": [
+          "Transport and neutrino integration restricted to a $R=2\\,\\mathrm{Mpc}$ analysis sphere around each cluster center"
+        ],
+        "citation_leads": [
+          "I Introduction: “obtain spatially resolved predictions for high-energy neutrino emission from individual galaxy clusters”",
+          "II.2 Fields used in the transport: “we define an analysis sphere of radius $R=2\\,\\mathrm{Mpc}$ centered on each cluster.”",
+          "IV.2 Effect of the Spatial Distribution of Sources: “The ratio $\\mathcal{R}_{\\rm geom}^{\\rm Earth}$ remains between $0.26$ and $0.30$ across the entire energy range”",
+          "V.4 Comparison with Previous Predictions and Observational Prospects: “At $1~\\mathrm{PeV}$, the values of $E_{\\nu,\\rm obs}^{2}\\phi_{\\nu}^{\\rm Earth}$ predicted by the four configurations”",
+          "Appendix C Post-processing Grid Convergence: “whereas the spectra obtained with the $32^{3}$ and $64^{3}$ grids remain close.”"
+        ],
+        "research_progress": "Demonstrates in 3D MHD cluster environments that in the non-calorimetric regime, neutrino output depends on spatial overlap between anisotropically diffusing protons and target gas: $\\mathcal{R}_{\\rm geom}^{\\rm Earth}\\in[0.26,0.30]$ increases slightly with energy due to $\\kappa\\propto E_p^{1/3}$, while extended sources amplify $A_{\\rm dip}$ by ~2.9x and produce distinct fragmented (MER-D) versus elongated central (PMR-D) emission morphologies.",
+        "figures": [
+          {
+            "url": "/arxiv-figures/2612.13571/projected_neutrino_intensity_all_configurations.png",
+            "caption": "Figure 7: Projected neutrino intensity for the four configurations between $0.1$ and $10\\,\\mathrm{PeV}$ (top panels) and between $10$ and $100\\,\\mathrm{PeV}$ (bottom panels). The projection is performed along the $z$ axis within $R=2\\,\\mathrm{Mpc}$, with the cross and circle marking the center and boundary of the analysis sphere, respectively. The intensity is expressed in $\\mathrm{cm^{-2}\\,s^{-1}\\,sr^{-1}}$, using a common logarithmic scale for all configurations within each energy band.",
+            "label": "Fig. 7",
+            "category": "theoretical",
+            "category_badge": "Physical Evolution",
+            "physical_core": "Projected neutrino intensity maps within $R = 2\\,\\mathrm{Mpc}$ for the four cluster-source configurations in two energy bands ($0.1$–$10\\,\\mathrm{PeV}$ and $10$–$100\\,\\mathrm{PeV}$) on a common logarithmic scale, showing how source injection location (central vs. extended) and cluster dynamical state shape both the total neutrino intensity and its spatial morphology.",
+            "is_schematic": true
+          },
+          {
+            "url": "/arxiv-figures/2612.13571/neutrino_surface_flux_contrast_and_dipole.png",
+            "caption": "Figure 8: HEALPix maps of the contrast in the normal component of the neutrino flux across a sphere of radius $R_{\\rm surf}\\simeq 2\\,\\mathrm{Mpc}$. The contrast is defined as $\\delta_{F}=(F_{p}-\\langle F\\rangle_{\\rm surf})/\\langle F\\rangle_{\\rm surf}$, where $F_{p}$ is the normal flux at pixel $p$, integrated over the energy range $10^{14}$ – $10^{16}\\,\\mathrm{eV}$ (see Appendix D.2 ). In each panel, the star marks the direction in which the fitted dipole component reaches its maximum. For visualization, the maps were smoothed with a Gaussian filter of $\\mathrm{FWHM}=3^{\\circ}$. We calculated $A_{\\rm dip}$ from the original maps.",
+            "label": "Fig. 8",
+            "category": "theoretical",
+            "category_badge": "Physical Evolution",
+            "physical_core": "HEALPix maps of the normal neutrino flux contrast $\\delta_{F} = (F_{p} - \\langle F \\rangle_{\\rm surf})/\\langle F \\rangle_{\\rm surf}$ integrated over $10^{14}$–$10^{16}\\,\\mathrm{eV}$ across a sphere of radius $R_{\\rm surf} \\simeq 2\\,\\mathrm{Mpc}$, highlighting the angular anisotropy and the direction of the fitted dipole maximum ($A_{\\rm dip}$).",
+            "is_schematic": true
+          }
+        ],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13577",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "2c49c127078b047e588a2a0caa9cc3aa94511c27bdfc6231c33f4b51c4d5393c",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13577v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13577v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "Off-domain: focuses on testing shift-symmetric Einstein-scalar-Gauss-Bonnet modified gravity using binary black hole gravitational-wave population inference (GWTC-4.0), with no connection to high-energy transients, cosmic rays, neutrinos, or astrophysical radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “we perform a theory-specific hierarchical analysis of shift-symmetric Einstein-scalar-Gauss-Bonnet (EsGB) gravity using events from GWTC-4.0”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13602",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "6237de823d10973529c3f9a6eed4adc038608014c643d2862ad1e0916d877938",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13602v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13602v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "Off-domain: an optical integral-field spectroscopic study of star-gas kinematic misalignment in early-type galaxy merger remnants (astro-ph.GA), unrelated to high-energy transients, cosmic rays, neutrinos, or radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “We present an SDSS-IV MaNGA integral-field spectroscopic (IFS) study of 53 merger remnants selected from the deep Stripe 82 imaging survey.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13617",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "b002fff8ca7d9f88f0e8223e5507c420677fd8fdce8cc2787475a37c2e796477",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13617v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13617v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "Off-domain: theoretical general-relativity study of steady gravitational-wave propulsion and multipole thrust-to-power bounds, unrelated to high-energy transient astrophysics, cosmic rays, neutrinos, or electromagnetic radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “To our knowledge, no compact, externally driven source has been shown to sustain a steady gravitational wave thrust, nor has the maximum thrust per unit radiated power been determined.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13622",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "ff727d35807db376b1ab7740d87afbf0d5508f9e94d6a36923958782d780aee5",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13622v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13622v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "This paper studies galaxy cluster luminosity functions and dwarf galaxy populations in the Hercules Supercluster. It has no substantial connection to high-energy transients, compact objects, cosmic rays, high-energy neutrinos, or astrophysical radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “In this work, we develop a formalism for inferring the cluster luminosity function and discuss the key systematics that must be modeled for precision science.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13661",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "4ba6bb2028cf6b3c560bee9d4323cd04675a147a1d566b3df4109807911b38f3",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13661v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13661v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.775Z",
+        "reason": "This paper focuses on optical spectroscopy of globular clusters in NGC 4258 to study their ages, metallicities, and galaxy assembly history. It is outside the scope of high-energy transients and the core research directions.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “We present the results of an optical spectroscopic analysis of globular cluster (GC) candidates in the nearby spiral galaxy NGC~4258, located at a distance of 7.57~Mpc.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13669",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "a6913dc972e96ffc1858d63bf7dfef11770d8d1cff4aad6ed8ad08cab067e623",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13669v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13669v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.776Z",
+        "reason": "This paper characterizes nine detached OB + black hole binaries using Gaia DR4 astrometry, radial velocities, and stellar atmosphere modeling. It does not involve high-energy observations of compact objects, transient emission, radiation mechanisms, or multi-messenger counterparts.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “The masses for seven companions range between 10-13.5MSun, with two more extreme cases of 5MSun and 27MSun. Periods are in the range 55 to 1600d and most systems have modest eccentricities.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13680",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "79a5841180a9bdf21bf1049000dbfd8f141659af8b5c7aa00a915aa5bac9f101",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13680v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13680v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.776Z",
+        "reason": "This paper measures 3D systemic motions and internal velocity dispersions of Local Group dwarf galaxies with Gaia DR4 to constrain their orbits and dark matter content. It is unrelated to high-energy transients, cosmic rays, neutrinos, or radiation physics.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “The systemic motions of the Local Group dwarf galaxies determine their orbits, and their velocity dispersions trace their dark matter content.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      }
+    },
+    {
+      "arxiv_id": "2612.13698",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "2ef06c8e125f0c31014bde35ac34eacb7611c9130e016222e0ebd9dacd2e7b7c",
+      "priority": "skip",
+      "own_direction": false,
+      "coverage": {
+        "level": "abstract_only",
+        "label": "仅依据 arXiv 摘要筛选，未检查正文",
+        "source_version": "arXiv:2612.13698v1",
+        "inspected_sections": [
+          "Abstract"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_abstract",
+            "url": "https://arxiv.org/abs/2612.13698v1",
+            "locator": "Abstract",
+            "description": "arXiv abstract in the discovery record"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gemini-4-hydrogen-medium",
+        "analyzed_at": "2026-12-09T18:24:36.776Z",
+        "reason": "This paper investigates Milky Way stellar halo kinematics, specifically radial phase-space chevrons produced by galactic mergers and bar resonance. It is outside the scope of high-energy transients, compact objects, cosmic rays, neutrinos, and astrophysical radiation mechanisms.",
+        "result": "未能从已检查材料中核实论文结果。",
+        "reading_entry": "Abstract",
+        "problem": "未能从已检查材料中核实论文问题陈述。",
+        "method": "未能从已检查摘要中核实方法说明。",
+        "assumptions": [],
+        "limits": [],
+        "citation_leads": [
+          "Abstract: “Mergers therefore account for the symmetric chevrons but cannot sustain the prograde asymmetry.”"
+        ],
+        "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed."
         ],
         "potential_lineage": {
           "status": "no_match",
@@ -14093,8 +15347,8 @@
   ],
   "opening_brief": {
     "status": "ready",
-    "edition_fingerprint": "bd9fe3d496d096be6fb34aa903951cbceb2862ee7f63610e1f89ae3717c30a8e",
-    "intro": "Featured reading: \"Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger\" and 6 other key developments.",
+    "edition_fingerprint": "fb180731e359f67beb4357e26abc7dd5e1b9f8a884cbaf08de80d6b46c08ad57",
+    "intro": "Featured reading: \"Black-hole spin-down via the Blandford-Znajek mechanism in binary neutron star merger\" and 7 other key developments.",
     "focus_paper": {
       "arxiv_id": "2612.11885",
       "revision": 1,
@@ -14155,6 +15409,15 @@
         "label": "A Cross-Sample Consistency Test of Baryonic Feedback with Fast Radio Burst Dispersion Measures and the Kinematic Sunyaev-Zel'dovich Effect",
         "text": "On the consistent fiducial baseline (DMz+BGS+ELG, excluding DESI LRG which shows a $\\lesssim 2.5\\sigma$ tension with amplitude $A_{\\mathrm{LRG}} = 0.66^{+0.14}_{-0.08}$, $2.3\\sigma$ low), the matter power spectrum suppression at $k = 1\\,h\\,\\mathrm{Mpc}^{-1}$ is $S(k=1\\,h\\,\\mathrm{Mpc}^{-1}) = 0.92^{+0.04}_{-0.04}$ (S19) and $0.94^{+0.03}_{-0.03}$ (S25) (4–12% suppression relative to dark-matter-only), and the halo gas mass fraction at $M_{500\\mathrm{c}} = 10^{13.5}\\,h^{-1}M_\\odot$ is $f_{\\mathrm{gas},500\\mathrm{c}} = 0.037^{+0.015}_{-0.014}$ (S19) and $0.034^{+0.015}_{-0.012}$ (S25).",
         "anchor": "radar-paper-2612-12200-v1"
+      },
+      {
+        "arxiv_id": "2612.13571",
+        "revision": 1,
+        "source_fingerprint": "342d00de57bc9ecf2914477be77211666eb371f48ae83c713614d308980ab585",
+        "guide_fingerprint": "148ebef206539a4a3ebf35ee81130348aa832f97f9a937347144778855ef71a2",
+        "label": "High-Energy Neutrino Signatures of Cosmic-Ray Transport in Galaxy Clusters",
+        "text": "At Coma-like redshift ($z_{\\rm obs}=0.0234$) with $\\alpha=2.0$ and $E_{\\rm cut}=10^{16}\\,\\mathrm{eV}$, predicted $1\\,\\mathrm{PeV}$ fluxes $E_{\\nu,\\rm obs}^{2}\\phi_{\\nu}^{\\rm Earth}$ span $2.6\\times 10^{-12}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (MER-D) to $1.234\\times 10^{-11}\\,\\mathrm{GeV\\,cm^{-2}\\,s^{-1}}$ (REL-C).",
+        "anchor": "radar-paper-2612-13571-v1"
       }
     ],
     "key_highlights": [
@@ -14375,6 +15638,108 @@
         "revision": 1,
         "source_fingerprint": "51d6d29ee758d77e3c181425aedfa3675ee5e6b77a601c9a27cd226df040f998",
         "guide_fingerprint": "b42703a7b41f109c7058e9591d26c729384d464b15fcb00e411db3ff04f4d303"
+      },
+      {
+        "arxiv_id": "2612.12498",
+        "revision": 1,
+        "source_fingerprint": "9ef95d1f18d707cdea306b33f723fd3a87eaafdb28ade4703c2f82c4e10bdeff",
+        "guide_fingerprint": "59fa0d58c80e07012ea09e1d27e7b00b92eb612689cd14a245c5c11e62f9a424"
+      },
+      {
+        "arxiv_id": "2612.12516",
+        "revision": 1,
+        "source_fingerprint": "8ec8f73573c712a45b1994e67e53963bf060360ff905b10485762adde76b523e",
+        "guide_fingerprint": "91dbe6f5a6c7c3dd9cd25e4b0494284186f3ca13209eaf6e03154f97bef832e0"
+      },
+      {
+        "arxiv_id": "2612.12591",
+        "revision": 1,
+        "source_fingerprint": "4b19be624771464be9f55ae62f35801ede39639e23c321aaed98ab07f1b35c35",
+        "guide_fingerprint": "42f7fe381176f8e76e5e5b99e9f46311480653620fbca4448480cead99ed71db"
+      },
+      {
+        "arxiv_id": "2612.12833",
+        "revision": 1,
+        "source_fingerprint": "0f0aca0ae77e29b5895cbf503dcb13615c90ee99a35068467ee3bad859aab903",
+        "guide_fingerprint": "0c760cf9635b684e89494109e78048aced9960772ec8b8d02cf86c3f0cac467a"
+      },
+      {
+        "arxiv_id": "2612.13270",
+        "revision": 1,
+        "source_fingerprint": "164a67f7347f32f284a26430fe87072b1e16921c336d3a8ff0be05204ec1a090",
+        "guide_fingerprint": "e852973ab274d31ba80c773549e1b578c4d58d0a3f74288bc9458454594aad72"
+      },
+      {
+        "arxiv_id": "2612.13301",
+        "revision": 1,
+        "source_fingerprint": "2ef6c6723211ecd596627a8ce792428134e2a2b26d686346849752f87c5dd79a",
+        "guide_fingerprint": "3c2c96a3fe61fe52e3c4fcaa43b3b37fb9cfe1d8d90e156f1b9a3face9854973"
+      },
+      {
+        "arxiv_id": "2612.13465",
+        "revision": 1,
+        "source_fingerprint": "bb1151367edd3167101f08d544076ee9eaf60f4cc57b5b0d79ed9b6ecfe2be23",
+        "guide_fingerprint": "6e7338241630af7fd78659296fb686132ec6afabd189a91e798069878b16be8c"
+      },
+      {
+        "arxiv_id": "2612.13525",
+        "revision": 1,
+        "source_fingerprint": "e3b0b7212a741d27b7a030091a3f36b9c50e547720a2d076153e8fe81bd6df27",
+        "guide_fingerprint": "9f75c6b13c3ffc009fc28b04d03c0ac07cb76144e7045a375257fccdce55c5d2"
+      },
+      {
+        "arxiv_id": "2612.13556",
+        "revision": 1,
+        "source_fingerprint": "6ce9cd848db38b3e59f1651b53cdd6d07da9b5f89a20fbbc02dcc975a115dc33",
+        "guide_fingerprint": "ce46d561f41c8fdb52d3e43fcc08b60344945e69c549b960a06df28ce38f59a7"
+      },
+      {
+        "arxiv_id": "2612.13577",
+        "revision": 1,
+        "source_fingerprint": "2c49c127078b047e588a2a0caa9cc3aa94511c27bdfc6231c33f4b51c4d5393c",
+        "guide_fingerprint": "34ca53e5fde733898990ba6c5c8ea257d98890a04b34fb124848e5c6850611a4"
+      },
+      {
+        "arxiv_id": "2612.13602",
+        "revision": 1,
+        "source_fingerprint": "6237de823d10973529c3f9a6eed4adc038608014c643d2862ad1e0916d877938",
+        "guide_fingerprint": "0cb5823f59a14107f0457dedb9601771daacb46b9dfdc38122d061d8ab7508b8"
+      },
+      {
+        "arxiv_id": "2612.13617",
+        "revision": 1,
+        "source_fingerprint": "b002fff8ca7d9f88f0e8223e5507c420677fd8fdce8cc2787475a37c2e796477",
+        "guide_fingerprint": "1d07fdc861723b4f0e424283426ac5d38415d75fd480f7bea4c64938878b4b9d"
+      },
+      {
+        "arxiv_id": "2612.13622",
+        "revision": 1,
+        "source_fingerprint": "ff727d35807db376b1ab7740d87afbf0d5508f9e94d6a36923958782d780aee5",
+        "guide_fingerprint": "29313e901ab8fe16e8c81b328b7640f7a387ddcefaba97156b849e63b369ffb6"
+      },
+      {
+        "arxiv_id": "2612.13661",
+        "revision": 1,
+        "source_fingerprint": "4ba6bb2028cf6b3c560bee9d4323cd04675a147a1d566b3df4109807911b38f3",
+        "guide_fingerprint": "3e5247fffbe3cf14f43119dad71cbe2fbba3b13d42a648dc7b0e6fc18347fbff"
+      },
+      {
+        "arxiv_id": "2612.13669",
+        "revision": 1,
+        "source_fingerprint": "a6913dc972e96ffc1858d63bf7dfef11770d8d1cff4aad6ed8ad08cab067e623",
+        "guide_fingerprint": "5db90815b4d143f72871ecb1a82cfcfd358dfead9de2114dbb72ea747c1b53f1"
+      },
+      {
+        "arxiv_id": "2612.13680",
+        "revision": 1,
+        "source_fingerprint": "79a5841180a9bdf21bf1049000dbfd8f141659af8b5c7aa00a915aa5bac9f101",
+        "guide_fingerprint": "93eb7931f9fa2752dfcd2828be1dc9b32ebe706b6ef647eb851f3e13c5ff6772"
+      },
+      {
+        "arxiv_id": "2612.13698",
+        "revision": 1,
+        "source_fingerprint": "2ef06c8e125f0c31014bde35ac34eacb7611c9130e016222e0ebd9dacd2e7b7c",
+        "guide_fingerprint": "10ff2b1b5b53d80c021b2236dbfa8f0cc7e7c9aed9e79176c813b28b17af8c09"
       }
     ],
     "worth_knowing_summary": "At 1.658 GHz, EVN imaging resolves PSO J1011-01 on milliarcsecond scales into an elongated 2D Gaussian component with FWHM $(15.93 \\pm 3.31) \\times (1.67 \\pm 0.35)\\ \\mathrm{mas}$ at $\\chi = 84.6^\\circ$, exceeding the minimum resolvable sizes ($\\theta_{\\rm lim,maj} = 3.20\\ \\mathrm{mas}$, $\\theta_{\\rm lim,min} = 1.02\\ \\mathrm{mas}$)..",

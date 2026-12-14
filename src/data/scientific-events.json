@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T02:04:49.925Z",
-  "total_events": 219,
+  "generated_at": "2026-12-14T18:31:52.039Z",
+  "total_events": 220,
   "events": [
     {
       "event_id": "GW170817",
@@ -3249,6 +3249,83 @@
         "is_schematic": false
       },
       "lead_figure_arxiv_id": "2612.05918",
+      "canonical_t0": null,
+      "best_redshift": null,
+      "has_redshift_conflict": false,
+      "multi_messenger": [],
+      "gcn_aliases_label": null,
+      "canonical_t0_label": null,
+      "best_redshift_label": null,
+      "multi_messenger_badges": [],
+      "gcn_circular_count": 0,
+      "gcn_figure_path": null,
+      "gcn_aliases": [],
+      "gcn_slug": null,
+      "gcn_status": null
+    },
+    {
+      "event_id": "SN 2023RVE",
+      "event_type": "SN",
+      "tags": [
+        "SN"
+      ],
+      "heat_score": 22.6,
+      "paper_count": 1,
+      "headline": "Can partial fallback form a blac...",
+      "narrative": "SN 2023RVE 是近期重点瞬变天体事件，监测日期 2026-12-09，共聚合 1 篇研读文献（含 1 篇必读突破）。核心突破研判：For 15 Type II supernovae with contemporaneous optical and mid-infrared detections, including the infrared contribution raises $L_{\\rm bol}$ by a mean of $0.13\\,\\mathrm{dex}$ (median $0.10\\,\\mathrm{dex}$), with offsets up to $0.52\\,\\mathrm{dex}$. Among 14 objects with compared $^{56}\\mathrm{Ni}$ estimates, the median corrected-to-optical mass ratio is $M_{^{56}\\mathrm{Ni},\\mathrm{MIR}}/M_{^{56}\\mathrm{Ni},\\mathrm{opt}}=1.42$; the estimate for SN 2023rve rises by approximately $4.5$. Dust optical depths for three proposed fallback candidates are $\\tau\\gtrsim1$–$2$. The late-time NEOWISE detections provide no evidence for fallback in the examined literature candidates; the results disfavor older scenarios with $\\gtrsim50$-fold $^{56}\\mathrm{Ni}$ suppression but do not exclude smaller deficits.",
+      "first_seen": "2026-12-09",
+      "last_updated": "2026-12-09",
+      "papers": [
+        {
+          "arxiv_id": "2612.13847",
+          "revision": 1,
+          "title": "Do black holes form inside successful explosions? Late-time mid-infrared observations disfavor fallback in nearby Type II supernovae",
+          "authors": [
+            "Ana Lam",
+            "Kishalay De",
+            "Viraj R. Karambelkar",
+            "Kaustav K. Das",
+            "Jared A. Goldberg",
+            "Adam Burrows",
+            "David Vartanyan",
+            "Maya Fishbach"
+          ],
+          "date": "2026-12-09",
+          "priority": "must_read",
+          "bluf_result": "For 15 Type II supernovae with contemporaneous optical and mid-infrared detections, including the infrared contribution raises $L_{\\rm bol}$ by a mean of $0.13\\,\\mathrm{dex}$ (median $0.10\\,\\mathrm{dex}$), with offsets up to $0.52\\,\\mathrm{dex}$. Among 14 objects with compared $^{56}\\mathrm{Ni}$ estimates, the median corrected-to-optical mass ratio is $M_{^{56}\\mathrm{Ni},\\mathrm{MIR}}/M_{^{56}\\mathrm{Ni},\\mathrm{opt}}=1.42$; the estimate for SN 2023rve rises by approximately $4.5$. Dust optical depths for three proposed fallback candidates are $\\tau\\gtrsim1$–$2$. The late-time NEOWISE detections provide no evidence for fallback in the examined literature candidates; the results disfavor older scenarios with $\\gtrsim50$-fold $^{56}\\mathrm{Ni}$ suppression but do not exclude smaller deficits.",
+          "bluf_problem": "Can partial fallback form a black hole inside an otherwise successful Type II supernova, or can dust absorption and infrared re-emission instead explain its faint optical radioactive tail and apparently low $^{56}\\mathrm{Ni}$ yield?",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.13847/Figure2_SEDFits_15_SN_wlabels_L.png",
+              "label": "Fig. 2",
+              "caption": "Figure 2: Optical-to- MIR SED of the 15 Type IIP SN at the tail-phase epoch indicated in each panel. ZTF $g$, $r$, and $i$ bands and WISE $W1$ and $W2$ photometry formatted as in Figure 1; triangles denote $3\\sigma$ upper limits. All photometry is shown as $\\lambda L_{\\lambda}$. Lines show the MAP solution and 150 posterior draws from DUSTY models fit to a Nugent Type IIP spectral template attenuated and re-emitted by a silicate dust shell, for shell thicknesses $R_{2}/R_{1}=2$ (magenta) and $R_{2}/R_{1}=5$ (dark purple). The dotted red curve shows the dust emission component of the $R_{2}/R_{1}=2$ MAP model. For ZTF18abjndhh, the gray spectrum shows the unprocessed (no-dust) Nugent template at the same phase, scaled by the MAP amplitude. MAP parameter values for the $R_{2}/R_{1}=2$ model for each SED are annotated. The phase $t$ is measured from the estimated explosion epoch.",
+              "category": "fitting",
+              "category_badge": "Model vs Data Fitting",
+              "physical_core": "The figure compares late-time optical-to-mid-infrared SEDs of 15 Type IIP SNe with DUSTY models in which a silicate dust shell attenuates and re-emits a Type IIP spectral template. The fits show how dust reprocessing can contribute to the observed infrared emission and affect estimates of the late-time luminosity.",
+              "is_schematic": false
+            }
+          ],
+          "primary_figure": {
+            "url": "/arxiv-figures/2612.13847/Figure2_SEDFits_15_SN_wlabels_L.png",
+            "label": "Fig. 2",
+            "caption": "Figure 2: Optical-to- MIR SED of the 15 Type IIP SN at the tail-phase epoch indicated in each panel. ZTF $g$, $r$, and $i$ bands and WISE $W1$ and $W2$ photometry formatted as in Figure 1; triangles denote $3\\sigma$ upper limits. All photometry is shown as $\\lambda L_{\\lambda}$. Lines show the MAP solution and 150 posterior draws from DUSTY models fit to a Nugent Type IIP spectral template attenuated and re-emitted by a silicate dust shell, for shell thicknesses $R_{2}/R_{1}=2$ (magenta) and $R_{2}/R_{1}=5$ (dark purple). The dotted red curve shows the dust emission component of the $R_{2}/R_{1}=2$ MAP model. For ZTF18abjndhh, the gray spectrum shows the unprocessed (no-dust) Nugent template at the same phase, scaled by the MAP amplitude. MAP parameter values for the $R_{2}/R_{1}=2$ model for each SED are annotated. The phase $t$ is measured from the estimated explosion epoch.",
+            "category": "fitting",
+            "category_badge": "Model vs Data Fitting",
+            "physical_core": "The figure compares late-time optical-to-mid-infrared SEDs of 15 Type IIP SNe with DUSTY models in which a silicate dust shell attenuates and re-emits a Type IIP spectral template. The fits show how dust reprocessing can contribute to the observed infrared emission and affect estimates of the late-time luminosity.",
+            "is_schematic": false
+          }
+        }
+      ],
+      "lead_figure": {
+        "url": "/arxiv-figures/2612.13847/Figure2_SEDFits_15_SN_wlabels_L.png",
+        "label": "Fig. 2",
+        "caption": "Figure 2: Optical-to- MIR SED of the 15 Type IIP SN at the tail-phase epoch indicated in each panel. ZTF $g$, $r$, and $i$ bands and WISE $W1$ and $W2$ photometry formatted as in Figure 1; triangles denote $3\\sigma$ upper limits. All photometry is shown as $\\lambda L_{\\lambda}$. Lines show the MAP solution and 150 posterior draws from DUSTY models fit to a Nugent Type IIP spectral template attenuated and re-emitted by a silicate dust shell, for shell thicknesses $R_{2}/R_{1}=2$ (magenta) and $R_{2}/R_{1}=5$ (dark purple). The dotted red curve shows the dust emission component of the $R_{2}/R_{1}=2$ MAP model. For ZTF18abjndhh, the gray spectrum shows the unprocessed (no-dust) Nugent template at the same phase, scaled by the MAP amplitude. MAP parameter values for the $R_{2}/R_{1}=2$ model for each SED are annotated. The phase $t$ is measured from the estimated explosion epoch.",
+        "category": "fitting",
+        "category_badge": "Model vs Data Fitting",
+        "physical_core": "The figure compares late-time optical-to-mid-infrared SEDs of 15 Type IIP SNe with DUSTY models in which a silicate dust shell attenuates and re-emits a Type IIP spectral template. The fits show how dust reprocessing can contribute to the observed infrared emission and affect estimates of the late-time luminosity.",
+        "is_schematic": false
+      },
+      "lead_figure_arxiv_id": "2612.13847",
       "canonical_t0": null,
       "best_redshift": null,
       "has_redshift_conflict": false,
@@ -6873,8 +6950,8 @@
       "tags": [],
       "heat_score": 4.5,
       "paper_count": 1,
-      "headline": "AT 2026LCK 暂现源多波段随访与辐射特征",
-      "narrative": "AT 2026LCK 是近期重点瞬变天体事件，监测日期 2026-12-09，共聚合 1 篇研读文献。核心突破研判：未记录",
+      "headline": "Identifying and characterizing t...",
+      "narrative": "AT 2026LCK 是近期重点瞬变天体事件，监测日期 2026-12-09，共聚合 1 篇研读文献。核心突破研判：主要探讨《AT 2026lck: A New Galactic Recurrent Nova》",
       "first_seen": "2026-12-09",
       "last_updated": "2026-12-09",
       "papers": [
@@ -6908,8 +6985,8 @@
           ],
           "date": "2026-12-09",
           "priority": "skip",
-          "bluf_result": "未记录",
-          "bluf_problem": "未记录",
+          "bluf_result": "未能从已检查材料中核实论文结果。",
+          "bluf_problem": "Identifying and characterizing the eruptions, recurrence time, and quiescent counterpart of a new Galactic recurrent nova.",
           "figures": [],
           "primary_figure": null
         }

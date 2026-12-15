@@ -1,174 +1,187 @@
 {
   "schema_version": "astrolineage-weekly-summary-v1",
-  "generated_at": "2026-12-15T02:00:08.986Z",
+  "generated_at": "2026-12-15T02:20:12.322Z",
   "week_id": "2026-W51",
   "title": "Weekly Scientific Lineage · 2026-W51",
   "date_range": "2026-12-14 ~ 2026-12-20",
-  "executive_summary": "Across this week's relevant studies, the causal chain runs from central-engine or progenitor physics through ejecta and outflow dynamics, their interaction with surrounding matter, energy dissipation and radiative transfer, to time- and energy-dependent observables that constrain the underlying mechanism. Author names were not included in the supplied records, so citations below identify papers by arXiv ID rather than attributing unverified names.\n- **Supernova neutrino refraction**: arXiv:2612.17529 (author not identified in the supplied record) derives a leading-order, energy-dependent refractive splitting from virtual charged-current beta processes; for representative neutrino-decoupling conditions, it estimates contributions of about $40\\%$ and nearly twice the nonlocal matter term in the electron–muon and electron–tau sectors, respectively.\n- **Magnetar engines and stripped-envelope supernovae**: arXiv:2612.17829 (author not identified in the supplied record) fits six double-peaked events with a delayed neutron-star to hybrid-star conversion at approximately $30$–$110\\,\\mathrm{d}$ after explosion. Its event-by-event core fits substantially outperform the common-core fit, so the proposed mechanism is promising but does not establish a universal core size.\n- **Supernova shocks and gamma rays**: arXiv:2612.18947 (author not identified in the supplied record) reports a trial-calibrated, approximately $3.7\\sigma$ GeV excess from SN 2026sqf. A dense-CSM shock can meet the reported energetic requirements through either hadronic or inverse-Compton emission, but the LAT data do not distinguish the channels.\n- **Supernova radiative transfer**: arXiv:2612.17742 (author not identified in the supplied record) derives a logarithmic-frequency group treatment in which the Doppler frequency-derivative term is an exact group-edge flux difference. The method offers a deterministic alternative to opacity sampling under its stated homologous-expansion and line-interaction assumptions.\n- **Magnetar MeV emission**: arXiv:2612.17991 (author not identified in the supplied record) models electron Landau-transition photons and resonant reabsorption, finding substantial local direct-photon fractions in selected slab configurations. Its quantitative escape estimates depend on a prescribed opacity treatment, including prescribed off-resonance wings, and should not be read as a general escaping-luminosity prediction.\n- **Tidal-disruption-event outflows**: arXiv:2612.17967 (author not identified in the supplied record) connects viewing angle to an electron-scattering photosphere and predicts an X-ray delay increasing from approximately $0$ to $100\\,\\mathrm{d}$ between sightlines at $0^\\circ$ and $90^\\circ$.\n- **Accretion-powered outflows and bubbles**: arXiv:2612.18515 (author not identified in the supplied record) reports a radio bubble around the pulsating ULX NGC 1313 X-2 and infers mechanical powers of approximately $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet versus approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind. The geometry therefore dominates the energetic inference.\n- **Accretion-column diagnostics**: arXiv:2612.17824 (author not identified in the supplied record) finds that the NuSTAR spectrum of 1A 0535+262 near the estimated critical luminosity does not discriminate between radiative and gas-mediated shocks; the latter fit retains a $0.6\\%$–$1.1\\%$ excess at $5$–$12\\,\\mathrm{keV}$.\n- **Pulsar magnetospheres and colliding-wind binaries**: arXiv:2612.17835 (author not identified in the supplied record) finds distinct radio-component trends in $53$ millisecond pulsars, including an LC-component luminosity relation with $B_{\\rm LC}$; arXiv:2612.18547 (author not identified in the supplied record) reports no significant VHE detection from WR 140 during the campaign. These results inform magnetospheric emission and provide a nondetection constraint, rather than establishing a new high-energy binary emission mechanism.\n- **Relativistic plasma tools**: arXiv:2612.17550 (author not identified in the supplied record) presents a portable PIC/GRPIC framework and reports Wald-magnetosphere and Harris-layer benchmarks. This is a computational resource for plasma studies, not a new transient observation or a direct constraint on a specific explosion.\nNo paper in the supplied set directly studies a GRB or an FRB; the week therefore provides no basis for claiming a new result on those two subfields.",
+  "executive_summary": "This week's work traces the causal chain from compact-object engines and ejecta or outflows, through shocks, radiative transfer, and particle interactions, to observable light curves, spectra, and timing signatures. The supplied records do not include author names, so the paper identifiers are used as grammatical subjects rather than guessing authors. No paper this week directly studies GRB prompt emission or afterglows, or FRB propagation and magnetar environments; the strongest connections to the group's core are instead supernova engines and CSM shocks, magnetar emission, transient outflows, and accretion-powered systems.\n- **Engine-powered supernovae**: arXiv:2612.17829 (author not specified in the supplied record) fitted six double-peaked stripped-envelope supernovae with a delayed neutron-star-to-hybrid-star conversion at about $30$–$110$ days after explosion; its common-core fit is notably worse than the event-by-event fit, cautioning against treating the proposed engine as a universal parameterization.\n- **Supernova radiation transport**: arXiv:2612.17742 (author not specified in the supplied record) derived a logarithmic-frequency-group treatment in which the expansion-induced frequency derivative reduces exactly to a group-edge flux difference, offering a deterministic route to line-rich envelope transfer without opacity sampling.\n- **CSM shocks and high-energy emission**: arXiv:2612.18947 (author not specified in the supplied record) reported a trial-corrected $\\sim3.7\\sigma$ GeV excess at SN 2026sqf; dense-CSM hadronic and inverse-Compton interpretations remain viable, although the energetic estimates favor the hadronic channel.\n- **Supernova neutrino microphysics**: arXiv:2612.17529 (author not specified in the supplied record) calculated an energy-dependent, CP-even refractive contribution from virtual beta processes that can reach about $40\\%$ of the nonlocal matter term in the electron–muon sector and nearly twice that term in the electron–tau sector under the stated decoupling conditions.\n- **Magnetar radiation**: arXiv:2612.17991 (author not specified in the supplied record) modeled MeV photons from electron Landau de-excitation in supercritical fields; its local direct-photon fractions are high in the prescribed slab examples, but depend on assumptions about opacity and off-resonance absorption.\n- **Transient outflows**: arXiv:2612.17967 (author not specified in the supplied record) predicted that the viewing-angle-dependent photosphere in a TDE outflow can produce an X-ray delay increasing from approximately $0$ to $100$ days between polar and edge-on sightlines.\n- **Accretion-powered feedback and spectra**: arXiv:2612.18515 (author not specified in the supplied record) inferred a radio bubble around the pulsating ULX NGC 1313 X-2, with required mechanical power spanning about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet and approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider wind; arXiv:2612.17824 (author not specified in the supplied record) found that NuSTAR spectra near $L_{\\rm crit}$ do not distinguish radiative from gas-mediated accretion-column shocks.\n- **Relativistic jets and plasma diagnostics**: arXiv:2612.19319 (author not specified in the supplied record) measured a peak $2$–$8\\,\\mathrm{keV}$ polarization of $12.19\\pm0.66\\%$ for 1ES 1959+650 and modeled its broadband jet emission, while arXiv:2612.17550 (author not specified in the supplied record) introduced the Zeltron++ PIC/GRPIC framework for relativistic plasma calculations.\n- **Scope and non-core results**: arXiv:2612.18558 (author not specified in the supplied record) measured the neutrino–nucleon DIS cross section from $750\\,\\mathrm{GeV}$ to $10\\,\\mathrm{PeV}$ consistently with the Standard Model, but this energy range does not directly calibrate the MeV-scale supernova refractive calculation. The remaining papers include useful results on pulsar radio components, VHE limits for WR 140, the N157B progenitor, dormant black-hole binaries, EBL attenuation, cosmic rays, radio galaxies, and a high-redshift radio source; these do not constitute direct evidence for GRB or FRB physics this week.",
   "overview_matrix": [
     {
-      "domain": "Supernova neutrino flavor refraction",
-      "key_question": "Can virtual charged-current processes add a significant energy-dependent refractive potential near the neutrino-decoupling region, beyond the nonlocal matter contribution?",
-      "representative_papers": [
-        "2612.17529"
-      ],
-      "core_findings": "- 【arXiv:2612.17529】(author not identified in the supplied record): Virtual beta processes produce a negative, energy-dependent, leading-order CP-even splitting aligned with the nonlocal contribution. For representative decoupling conditions, the estimated electron–muon contribution is about $40\\%$ of the nonlocal term, while the electron–tau contribution is nearly twice that term.",
-      "significance": "If the calculation holds in realistic supernova matter, flavor evolution near neutrino decoupling may depend on refractive terms not captured by the usual local matter potential alone. The quantitative impact on flavor conversion requires incorporation into detailed transport and oscillation calculations."
-    },
-    {
-      "domain": "Magnetar engines and double-peaked stripped-envelope supernovae",
-      "key_question": "Can delayed neutron-star conversion and a change in spin-down power explain two light-curve peaks and their intervening minimum, and is the conversion delay set by spin-down or nucleation?",
+      "domain": "Central engines and double-peaked stripped-envelope supernovae",
+      "key_question": "Can delayed changes in compact-object spin-down power explain the two peaks and intervening minimum in stripped-envelope supernova light curves, and is the delay or remnant structure common across events?",
       "representative_papers": [
         "2612.17829"
       ],
-      "core_findings": "- 【arXiv:2612.17829】(author not identified in the supplied record): Fits to six double-peaked stripped-envelope supernovae place the proposed conversion approximately $30$–$110\\,\\mathrm{d}$ after explosion; the model uses magnetar spin-down injection and a change in surface field to reproduce both peaks and the minimum. The reported summed $\\chi^2$ is $389$ for a common-core fit and $278$ when each event has its own core.",
-      "significance": "The fits show that a delayed change in engine power can produce the observed light-curve morphology, but the poorer common-core fit cautions against interpreting the model as a universal parameterization. The inferred delay is model-dependent and does not by itself identify the conversion trigger."
+      "core_findings": "- 【arXiv:2612.17829】 (author not specified in the supplied record): Fits to six double-peaked stripped-envelope supernovae place the proposed neutron-star-to-hybrid-star conversion about $30$–$110$ days after explosion; the increase in surface magnetic field is used to modify the spin-down heating and reproduce the light-curve structure.\n- 【arXiv:2612.17829】 (author not specified in the supplied record): A common-core fit gives summed $\\chi^2=389$, compared with $278$ when each event has its own core size, so the sample does not support a single common core size within this model.",
+      "significance": "The model links a delayed change in remnant structure to a late-time change in engine injection, rather than attributing both peaks solely to ejecta or radioactive heating. The poorer common-core fit is an important warning that the proposed mechanism is not yet a universal one-parameter explanation."
     },
     {
-      "domain": "Supernova–CSM shocks and GeV emission",
-      "key_question": "Is the reported GeV excess a supernova signal, and can shock-accelerated hadrons or electrons in dense circumstellar material account for its energetics?",
-      "representative_papers": [
-        "2612.18947"
-      ],
-      "core_findings": "- 【arXiv:2612.18947】(author not identified in the supplied record): For SN 2026sqf, an optimized Fermi-LAT interval of days $25$–$115$ after discovery yields $\\mathrm{TS}_{\\rm unbinned}=25.6$ and an empirically calibrated significance of about $3.7\\sigma$ after trials; the signal is driven mainly by four photons at $5.8$–$11.9\\,\\mathrm{GeV}$. Under the paper's dense-CSM-shock assumptions, the hadronic interpretation requires $\\epsilon_p\\gtrsim0.05$ for $f_{pp}=f_{\\rm LAT}=1$, while the inverse-Compton interpretation requires $\\epsilon_e\\gtrsim0.02$.",
-      "significance": "The result motivates time-resolved high-energy follow-up of thermonuclear supernovae and makes shock–CSM interaction a viable interpretation. Its moderate post-trial significance and the degeneracy between hadronic and leptonic channels mean that the emission mechanism remains unresolved."
-    },
-    {
-      "domain": "Supernova-envelope opacity and radiation transport",
-      "key_question": "How can line-rich, homologously expanding supernova envelopes be treated in frequency groups without losing the Doppler-drift contribution or relying on prior opacity sampling?",
+      "domain": "Supernova opacity and radiative transfer",
+      "key_question": "How can line-rich, homologously expanding ejecta be modeled efficiently without losing the Doppler-frequency coupling that controls photon interactions?",
       "representative_papers": [
         "2612.17742"
       ],
-      "core_findings": "- 【arXiv:2612.17742】(author not identified in the supplied record): Averaging over logarithmic frequency bands, $d\\nu/\\nu=d\\ln\\nu$, makes the frequency-derivative term an exact group-edge flux difference. Under the stated Sobolev line assumptions, a line contributes a flux-mean term proportional to $R(\\nu_l)[1-e^{-\\tau_l}]/[ct\\chi_{\\rm SB}(\\nu_l^+)]$, with $\\tau_l=ct\\kappa_l/\\nu_l$.",
-      "significance": "The formulation directly addresses a closure problem in group-averaged transfer and offers a route to use complete line lists without replacing them with opacity-distribution functions. Its accuracy still depends on the adopted diffusion, characteristic, and line-interaction assumptions."
+      "core_findings": "- 【arXiv:2612.17742】 (author not specified in the supplied record): Averaging the transfer equation over logarithmic frequency groups, $d\\nu/\\nu=d\\ln\\nu$, makes the expansion-induced frequency derivative an exact group-edge flux difference, $F_{\\nu\\Delta^+}-F_{\\nu\\Delta^-}$.\n- 【arXiv:2612.17742】 (author not specified in the supplied record): Under the stated Sobolev line assumptions, a line contributes in proportion to $[1-e^{-\\tau_l}]/[ct\\chi_{\\rm SB}(\\nu_l^+)]$, with $\\tau_l=ct\\kappa_l/\\nu_l$, allowing line-list-based group opacities without prior opacity sampling.",
+      "significance": "The formulation preserves an exact frequency-boundary term that ordinary group averaging can lose, while retaining discrete-line contributions. It is a transport-method result, not a new observational constraint, and its utility will depend on validation in realistic ejecta and radiation-hydrodynamic calculations."
     },
     {
-      "domain": "Magnetar Landau transitions and MeV emission",
-      "key_question": "Can electron Landau de-excitation produce concentrated MeV photons that escape a magnetar environment despite recoil-electron accumulation and resonant reabsorption?",
+      "domain": "CSM interaction and GeV emission from supernovae",
+      "key_question": "Can a statistically credible GeV transient from a thermonuclear supernova be powered by particles accelerated at a dense-CSM shock, and can current data identify the dominant emission channel?",
+      "representative_papers": [
+        "2612.18947"
+      ],
+      "core_findings": "- 【arXiv:2612.18947】 (author not specified in the supplied record): The optimized Fermi-LAT search for SN 2026sqf found a days-$25$–$115$ excess with a trial-calibrated significance of about $3.7\\sigma$; the signal is driven mainly by four photons at $5.8$–$11.9\\,\\mathrm{GeV}$.\n- 【arXiv:2612.18947】 (author not specified in the supplied record): For a dense-CSM shock, the hadronic interpretation requires $\\epsilon_p\\gtrsim0.05$ if $f_{pp}=f_{\\rm LAT}=1$, while inverse Compton requires $\\epsilon_e\\gtrsim0.02$; the energetic comparison favors hadronic emission, but LAT data do not distinguish the channels.",
+      "significance": "If confirmed, the signal would connect particle acceleration at a supernova–CSM shock to GeV photons and provide a rare probe of the nonthermal shock budget. The modest trial-corrected significance and the unresolved hadronic-versus-leptonic interpretation make follow-up and independent confirmation essential."
+    },
+    {
+      "domain": "Supernova neutrino refraction and flavor evolution",
+      "key_question": "Can virtual charged-current beta processes add a significant energy-dependent flavor splitting near the neutrino-decoupling region beyond the nonlocal matter contribution?",
+      "representative_papers": [
+        "2612.17529"
+      ],
+      "core_findings": "- 【arXiv:2612.17529】 (author not specified in the supplied record): The calculated virtual-beta contribution is an energy-dependent, leading-order CP-even refractive splitting; the electron–muon term scales as $-G_{\\rm F}^2\\cos^2\\theta_{\\rm C}(1+3g_A^2)n_Bm_\\mu E/(4\\pi)$.\n- 【arXiv:2612.17529】 (author not specified in the supplied record): Under representative decoupling conditions, the contribution is about $40\\%$ of the nonlocal matter term in the electron–muon sector and nearly twice that term in the electron–tau sector; both shifts have the same sign as the nonlocal contribution.",
+      "significance": "The result identifies a potentially important matter-refraction term in supernova flavor evolution and motivates its inclusion in flavor calculations near decoupling. Its impact on flavor conversion remains a downstream question: the refractive correction must be propagated through the relevant density, composition, and neutrino angular distributions."
+    },
+    {
+      "domain": "Magnetar electron Landau transitions and MeV emission",
+      "key_question": "Can Landau de-excitation in supercritical magnetar fields produce escaping MeV photons once recoil-electron accumulation, resonant reabsorption, and the excitation budget are included?",
       "representative_papers": [
         "2612.17991"
       ],
-      "core_findings": "- 【arXiv:2612.17991】(author not identified in the supplied record): At $B=10^{15}\\,\\mathrm{G}$, the modeled fundamental transition gives an axial photon energy of approximately $1.70\\,\\mathrm{MeV}$, compared with approximately $2.97\\,\\mathrm{MeV}$ for perpendicular emission. In selected slab examples, the direct $7$–$22\\,\\mathrm{MeV}$ photon fraction remaining after $1\\,\\mathrm{ms}$ is approximately $96\\%$ with recoil opacity alone and approximately $88\\%$ for a configuration including Coulomb excitation and a cold hydrogen target.",
-      "significance": "The work identifies a possible channel linking supercritical-field microphysics to MeV emission, while showing that excitation, recoil opacity, and geometry cannot be varied independently. The escape fractions are conditional on the adopted slab and opacity prescriptions, particularly the prescribed off-resonance wings."
+      "core_findings": "- 【arXiv:2612.17991】 (author not specified in the supplied record): For $B=10^{15}\\,\\mathrm{G}$, the modeled fundamental transition produces an axial photon energy of about $1.70\\,\\mathrm{MeV}$, compared with about $2.97\\,\\mathrm{MeV}$ for perpendicular emission; for parallel electron Lorentz factors $\\gamma=3$–$4$, the source-frame energy is about $9.9$–$13.4\\,\\mathrm{MeV}$.\n- 【arXiv:2612.17991】 (author not specified in the supplied record): In the prescribed slab examples, the local direct-photon fraction in the $7$–$22\\,\\mathrm{MeV}$ band after $1\\,\\mathrm{ms}$ is about $96\\%$ with recoil opacity alone and about $88\\%$ in a configuration including Coulomb excitation and a cold hydrogen target.\n- 【arXiv:2612.17991】 (author not specified in the supplied record): The off-resonance wings are prescribed rather than derived from the nonresonant cross section, so the escape fractions and luminosity estimates are conditional on that opacity treatment.",
+      "significance": "The work supplies a concrete kinematic route from magnetar-field Landau transitions to MeV photons and explicitly tests local attenuation. The key uncertainty is radiative transfer and opacity realism, not merely the transition energy."
     },
     {
-      "domain": "Tidal-disruption-event outflows and delayed X-rays",
-      "key_question": "Can an angle-dependent outflow photosphere explain delayed X-ray emergence, and how should the delay vary with viewing angle?",
+      "domain": "TDE outflows and delayed X-ray emergence",
+      "key_question": "Can an angle-dependent outflow photosphere explain why X-rays emerge after optical or UV emission in tidal disruption events, and how strongly should the delay depend on viewing direction?",
       "representative_papers": [
         "2612.17967"
       ],
-      "core_findings": "- 【arXiv:2612.17967】(author not identified in the supplied record): Defining the photosphere by line-of-sight electron-scattering optical depth $\\tau_{{\\rm es},l}=1$, the model predicts that the X-ray delay rises from approximately $0$ to approximately $100\\,\\mathrm{d}$ as viewing angle increases from $0^\\circ$ to $90^\\circ$.",
-      "significance": "The model makes viewing geometry a direct contributor to the observed X-ray delay, linking a time-domain observable to the outflow photosphere. The supplied results do not establish that this mechanism uniquely explains observed TDE delays."
+      "core_findings": "- 【arXiv:2612.17967】 (author not specified in the supplied record): Defining the photosphere by line-of-sight electron-scattering optical depth $\\tau_{{\\rm es},l}=1$, the model predicts an X-ray delay rising from approximately $0$ to approximately $100$ days as viewing angle increases from $0^\\circ$ to $90^\\circ$.",
+      "significance": "The model makes viewing geometry a direct predictor of X-ray delay through the outflow column, rather than treating delay as a purely intrinsic engine timescale. The supplied result is a model prediction; its discriminating power requires comparison with measured viewing proxies and multi-band delay distributions."
     },
     {
-      "domain": "ULX outflows, radio bubbles, and mechanical feedback",
-      "key_question": "Does the radio structure around a pulsating ULX trace an outflow-inflated bubble, and how strongly does the inferred mechanical power depend on jet versus wind geometry?",
+      "domain": "Accretion columns, ULX outflows, and compact-binary feedback",
+      "key_question": "How do accretion geometry and outflow geometry shape the emergent X-ray spectrum and the mechanical energy deposited into the surrounding medium?",
       "representative_papers": [
-        "2612.18515"
+        "2612.17824",
+        "2612.18515",
+        "2612.18671"
       ],
-      "core_findings": "- 【arXiv:2612.18515】(author not identified in the supplied record): MeerKAT imaging reveals a radio bubble around NGC 1313 X-2, interpreted most likely as optically thin synchrotron emission. The inferred power is approximately $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet but approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.",
-      "significance": "The source provides a direct link between compact-object accretion and large-scale feedback, while demonstrating that geometry is a leading uncertainty in converting bubble properties into engine power. The radio spectrum does not uniquely exclude alternative emission interpretations."
+      "core_findings": "- 【arXiv:2612.17824】 (author not specified in the supplied record): In 1A 0535+262 at a luminosity within about $20\\%$ of $L_{\\rm crit}$, the NuSTAR spectrum does not distinguish a radiative shock from a gas-mediated shock; the gas-mediated fit retains a $+0.6$–$+1.1\\%$ excess at $5$–$12\\,\\mathrm{keV}$.\n- 【arXiv:2612.18515】 (author not specified in the supplied record): The radio bubble around NGC 1313 X-2 is most likely optically thin synchrotron emission; its inferred mechanical power is about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet and about $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.\n- 【arXiv:2612.18671】 (author not specified in the supplied record): For dormant Gaia black-hole binaries, the modeled X-ray luminosity scales as $L_X\\propto n_H^{1.65}$; disk-wind suppression with $s=0.5$ reduces the Gaia BH3 prediction by orders of magnitude and brings it into agreement with the stated upper limit.",
+      "significance": "These studies show that spectral degeneracy and feedback-power estimates depend strongly on the assumed geometry and mass-flow prescription. The ULX bubble provides an environmental energy-injection constraint, whereas the accretion-column and dormant-binary studies constrain how accretion power becomes observable radiation."
     },
     {
-      "domain": "Accretion-column structure near critical luminosity",
-      "key_question": "Can an X-ray spectrum near the critical luminosity distinguish radiative from gas-mediated accretion-column shocks?",
+      "domain": "Relativistic jets, plasma methods, and VHE constraints",
+      "key_question": "What can polarization, plasma simulations, and high-energy non-detections jointly tell us about jet fields, particle acceleration, and emission under changing source conditions?",
       "representative_papers": [
-        "2612.17824"
+        "2612.17550",
+        "2612.18547",
+        "2612.19319"
       ],
-      "core_findings": "- 【arXiv:2612.17824】(author not identified in the supplied record): In a NuSTAR analysis of 1A 0535+262 during outburst decay, the source lies within approximately $20\\%$ of $L_{\\rm crit}$, but the spectrum does not distinguish radiative from gas-mediated shocks; the gas-mediated fit retains a $0.6\\%$–$1.1\\%$ excess at $5$–$12\\,\\mathrm{keV}$.",
-      "significance": "The result cautions against treating proximity to $L_{\\rm crit}$ as sufficient to identify the shock regime from the spectrum alone. The residual offers a specific target for improved modeling, but the supplied record does not provide a verified methodological account."
+      "core_findings": "- 【arXiv:2612.19319】 (author not specified in the supplied record): IXPE measurements of 1ES 1959+650 reached a peak $2$–$8\\,\\mathrm{keV}$ polarization of $12.19\\pm0.66\\%$; the multi-state modeling found polarization positively associated with magnetic-field strength and particle spectral index, and negatively associated with Doppler factor.\n- 【arXiv:2612.17550】 (author not specified in the supplied record): Zeltron++ provides PIC/GRPIC capabilities, with reported MI250x per-particle, per-step costs of approximately $0.26$, $0.35$, and $0.65\\,\\mathrm{ns}$ in one, two, and three dimensions, respectively.\n- 【arXiv:2612.18547】 (author not specified in the supplied record): MAGIC and LST-1 detected no significant VHE emission from WR 140 in any of the three reported configurations during the periastron campaign.",
+      "significance": "Polarization supplies a magnetic-field and geometry diagnostic that complements broadband spectral fitting, while PIC/GRPIC tools can investigate the plasma microphysics underlying nonthermal emission. The WR 140 non-detection is a constraint on the observed campaign, not by itself a unique rejection of colliding-wind acceleration models."
     },
     {
-      "domain": "Pulsar magnetospheres and colliding-wind binary VHE searches",
-      "key_question": "Do pulsar radio components associated with different magnetospheric regions show distinct emission scalings, and was VHE emission detected from WR 140 near periastron?",
+      "domain": "Pulsar radio emission and high-energy binary context",
+      "key_question": "Do radio components associated with different magnetospheric regions trace distinct emission physics, and can compact-object binaries produce detectable emission from weak accretion or wind interactions?",
       "representative_papers": [
         "2612.17835",
-        "2612.18547"
+        "2612.18671"
       ],
-      "core_findings": "- 【arXiv:2612.17835】(author not identified in the supplied record): In $53$ millisecond pulsars, light-cylinder-associated radio components have median spectral index $\\alpha=-2.54$ and pseudo-luminosity scaling $L_{\\rm pseudo,LC}\\propto B_{\\rm LC}^{1.37\\pm0.26}$, whereas the corresponding polar-cap correlations are reported to be negligible.\n- 【arXiv:2612.18547】(author not identified in the supplied record): MAGIC and LST-1 report no significant VHE emission from WR 140 in any of three campaign configurations around periastron.",
-      "significance": "The pulsar result supports observational differences between radio-emitting regions, but does not directly determine their high-energy particle-acceleration physics. The WR 140 nondetection constrains detectable VHE output during the campaign; the supplied summary gives no flux limit with which to quantify model exclusion."
+      "core_findings": "- 【arXiv:2612.17835】 (author not specified in the supplied record): In $53$ millisecond pulsars, light-cylinder-only radio components have a median spectral index $\\alpha=-2.54$ and a fitted pseudo-luminosity relation $L_{\\rm pseudo,LC}\\propto B_{\\rm LC}^{1.37\\pm0.26}$, whereas the corresponding polar-cap correlations are negligible.\n- 【arXiv:2612.18671】 (author not specified in the supplied record): The modeled stellar-wind accretion usually dominates over interstellar-medium accretion in the Gaia black-hole binaries considered, but the predicted radiation is generally faint; Gaia BH15 is identified as a possible detectable case.",
+      "significance": "The radio-component correlations support distinct phenomenology across pulsar emission regions, but do not establish a unique emission mechanism. The dormant-binary calculations emphasize that upper limits can be controlled by accretion suppression and local gas density rather than by the black-hole mass alone."
     },
     {
-      "domain": "Relativistic plasma simulation methods",
-      "key_question": "Can portable PIC and GRPIC simulations efficiently represent relativistic plasma and magnetospheric processes while retaining charge-conserving particle–field evolution?",
+      "domain": "Supernova progenitors and remnant yield constraints",
+      "key_question": "What progenitor mass is consistent with the measured N157B ejecta abundances under different core-collapse yield prescriptions?",
       "representative_papers": [
-        "2612.17550"
+        "2612.19478"
       ],
-      "core_findings": "- 【arXiv:2612.17550】(author not identified in the supplied record): Zeltron++ reports MI250x costs of approximately $0.26$, $0.35$, and $0.65\\,\\mathrm{ns}$ per particle per step in $1$D, $2$D$, and $3$D, respectively. Its Wald benchmark reaches a steady state after approximately $t\\gtrsim30r_g/c$, while the Harris-layer benchmark stops reconnecting after plasmoid merger.",
-      "significance": "The framework may enable more realistic local studies of relativistic dissipation and curved-spacetime plasma dynamics. These code benchmarks are methodological advances, not direct evidence for a particular transient's engine or emission mechanism."
+      "core_findings": "- 【arXiv:2612.19478】 (author not specified in the supplied record): The N20 yield grid gives a best-fit progenitor mass of $17.7\\,M_\\odot$ with an approximate $2\\sigma$ interval of $17.3$–$21.6\\,M_\\odot$; the W18 grid gives $17.5\\,M_\\odot$ with an interval of $17.3$–$18.4\\,M_\\odot$.",
+      "significance": "The inferred mass is broadly stable at the best-fit level across the two stated yield grids, while the interval width is model-dependent. This is a progenitor constraint from remnant composition, not a direct constraint on the explosion engine or transient light curve."
+    },
+    {
+      "domain": "Neutrino interaction cross sections and transient interpretation",
+      "key_question": "How well are high-energy neutrino–nucleon interactions measured, and what is the scope of those measurements for interpreting transient neutrino signals?",
+      "representative_papers": [
+        "2612.18558"
+      ],
+      "core_findings": "- 【arXiv:2612.18558】 (author not specified in the supplied record): IceCube measured the neutrino–nucleon DIS cross section in five bins from $750\\,\\mathrm{GeV}$ to $10\\,\\mathrm{PeV}$, finding consistency with the Standard Model and better than $10\\%$ precision below $200\\,\\mathrm{TeV}$.\n- 【arXiv:2612.18558】 (author not specified in the supplied record): The measurement is compatible with both CSMS and WCG predictions and does not distinguish their energy dependences; its energy range does not directly test the MeV-scale matter-refraction calculation in supernovae.",
+      "significance": "The measurement strengthens the empirical basis for interpreting high-energy neutrino propagation and interaction rates. Its relevance to explosive transients is indirect and should not be conflated with the low-energy neutrino microphysics of supernova decoupling."
+    },
+    {
+      "domain": "Adjacent high-energy and radio-source studies",
+      "key_question": "Which results in the screened sample provide useful broader context but do not directly constrain the group's central transient-dynamics questions?",
+      "representative_papers": [
+        "2612.18340",
+        "2612.18535",
+        "2612.18775",
+        "2612.18864"
+      ],
+      "core_findings": "- 【arXiv:2612.18535】 (author not specified in the supplied record): An analysis of $1,677$ photons from $73$ BL Lac objects found an EBL optical-depth scale factor $b=0.87\\pm0.13$, consistent with the tested model value $b=1$, with attenuation significance of $7.8\\sigma$.\n- 【arXiv:2612.18775】 (author not specified in the supplied record): The EUSO-SPB2 Cherenkov analysis retained five PeV-scale cosmic-ray candidates and measured a normalization consistent with published ground-based results; this is not a transient-source result.\n- 【arXiv:2612.18340】 (author not specified in the supplied record): The MeerKAT–SPT study identified $14$ X-shaped radio galaxies and candidates; its resolved spectral maps show steeper, older plasma in secondary wings than in the active primary structures.\n- 【arXiv:2612.18864】 (author not specified in the supplied record): The radio spectrum of BBQSORS peaks at $0.188\\pm0.009\\,\\mathrm{GHz}$, while the reported synchrotron-self-absorption field estimate of approximately $9.2\\times10^7\\,\\mathrm{G}$ is implausible, leaving the turnover interpretation unresolved.",
+      "significance": "These papers contribute to EBL attenuation, cosmic-ray measurements, radio-source evolution, and compact-jet context, but they do not directly test the causal sequence of explosive transient engines, ejecta–environment interaction, and transient radiation."
     }
   ],
   "thematic_highlights": [
     {
-      "theme_name": "Delayed magnetar power and supernova light-curve structure",
-      "summary": "The proposed delayed neutron-star to hybrid-star conversion in arXiv:2612.17829 connects engine evolution to double-peaked stripped-envelope supernova light curves by changing the spin-down-powered heating history. Its fits place conversion at approximately $30$–$110\\,\\mathrm{d}$, but the poorer common-core fit indicates that the sample does not support a single shared core-size solution.",
+      "theme_name": "From remnant evolution to supernova light curves",
+      "summary": "The double-peaked supernova model in arXiv:2612.17829 connects a delayed remnant conversion to a change in magnetar spin-down heating on $30$–$110$ day timescales, while arXiv:2612.17742 addresses the complementary radiation-transport problem of moving photons through an expanding, line-rich envelope. Together they emphasize that interpreting a light curve requires both a physically specified engine history and transport that retains expansion-induced frequency coupling; the poor common-core fit in the former paper remains a key limitation.",
       "paper_ids": [
-        "2612.17829"
-      ]
-    },
-    {
-      "theme_name": "Shock-powered high-energy emission and radiation transport in supernovae",
-      "summary": "ArXiv:2612.18947 reports a trial-calibrated GeV excess consistent with, but not uniquely diagnostic of, dense-CSM shock emission; hadronic and inverse-Compton explanations remain viable. Separately, arXiv:2612.17742 develops a logarithmic-frequency group treatment of line-rich expanding envelopes, addressing how Doppler drift enters radiative transfer rather than identifying the origin of the GeV signal.",
-      "paper_ids": [
-        "2612.18947",
+        "2612.17829",
         "2612.17742"
       ]
     },
     {
-      "theme_name": "Magnetar microphysics from flavor refraction to MeV photons",
-      "summary": "ArXiv:2612.17529 estimates that virtual beta processes can contribute refractive splittings comparable to the nonlocal matter term near neutrino decoupling, potentially affecting flavor evolution. ArXiv:2612.17991 models MeV photons from electron Landau transitions, but its high direct escape fractions depend on a slab transport prescription and prescribed off-resonance opacity.",
+      "theme_name": "High-energy channels in magnetar and supernova environments",
+      "summary": "arXiv:2612.17991 explores whether Landau-transition photons can escape a magnetar environment in the MeV band, whereas arXiv:2612.18947 reports a trial-corrected GeV excess potentially associated with a supernova–CSM shock. These probe different stages and mechanisms—magnetic-field-mediated emission versus shock-accelerated particles—and neither result alone settles the relevant transfer or particle-channel uncertainties.",
+      "paper_ids": [
+        "2612.17991",
+        "2612.18947"
+      ]
+    },
+    {
+      "theme_name": "Neutrino physics as a probe of dense transient matter",
+      "summary": "arXiv:2612.17529 identifies a potentially substantial energy-dependent refractive contribution from virtual beta processes near supernova neutrino decoupling. The IceCube measurement in arXiv:2612.18558 provides an independent high-energy cross-section benchmark, but its $750\\,\\mathrm{GeV}$–$10\\,\\mathrm{PeV}$ range is distinct from the MeV-scale supernova flavor problem and should be treated as broader neutrino-interaction context rather than direct validation.",
       "paper_ids": [
         "2612.17529",
-        "2612.17991"
+        "2612.18558"
       ]
     },
     {
-      "theme_name": "Outflow geometry as an observable and energetic uncertainty",
-      "summary": "ArXiv:2612.17967 predicts a strong viewing-angle dependence of TDE X-ray delay through an angle-dependent scattering photosphere. ArXiv:2612.18515 shows that interpreting a ULX radio bubble as a jet or a broad wind changes the inferred mechanical power from approximately $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ to approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$.",
+      "theme_name": "Outflow geometry, accretion, and environmental feedback",
+      "summary": "The TDE model in arXiv:2612.17967 predicts a strong viewing-angle dependence of X-ray delay, while arXiv:2612.18515 uses a radio bubble to infer the mechanical energy deposited by a ULX outflow. The NuSTAR analysis in arXiv:2612.17824 further shows that even near the critical luminosity, accretion-column shock type can remain spectrally degenerate. Across these systems, geometry and optical depth mediate the mapping from engine power to observable radiation and environmental impact.",
       "paper_ids": [
         "2612.17967",
-        "2612.18515"
+        "2612.18515",
+        "2612.17824"
       ]
     },
     {
-      "theme_name": "Compact-object X-ray and radio diagnostics",
-      "summary": "ArXiv:2612.17824 finds that the NuSTAR spectrum of 1A 0535+262 near $L_{\\rm crit}$ does not resolve the accretion-column shock regime, despite a small residual in the gas-mediated fit. ArXiv:2612.17835 reports different radio-component correlations for polar-cap and light-cylinder-associated emission in millisecond pulsars, providing empirical evidence for distinct component behavior.",
+      "theme_name": "Jet microphysics and observables",
+      "summary": "The IXPE and broadband study of 1ES 1959+650 in arXiv:2612.19319 links X-ray polarization to modeled magnetic-field, particle-spectrum, and Doppler parameters, while arXiv:2612.17550 supplies a PIC/GRPIC framework for relativistic plasma calculations. The WR 140 campaign in arXiv:2612.18547 reports no significant VHE detection, illustrating that a non-detection constrains the observed configuration without uniquely identifying which acceleration or radiative mechanism failed.",
       "paper_ids": [
-        "2612.17824",
-        "2612.17835"
+        "2612.19319",
+        "2612.17550",
+        "2612.18547"
       ]
     }
   ],
   "top_picks": [
     {
-      "arxiv_id": "2612.17529",
+      "arxiv_id": "2612.18947",
       "revision": 1,
       "historical_edition": "announcement-2026-12-13",
-      "source_fingerprint": "617e70ad0dfad13ea0cf4a89165330978f1c2be611ec38b0c94546993925a432",
-      "title": "Neutrino Flavor Refraction From Virtual Beta Processes",
+      "source_fingerprint": "e516681cad9bf4e7d674d0127fa849c9274eaee4618b86c5784fac45a40136d5",
+      "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
       "priority": "must_read",
-      "recommendation_reason": "This calculation identifies a potentially consequential refractive contribution near supernova neutrino decoupling and quantifies it relative to the nonlocal matter term.",
-      "core_insight": "Virtual charged-current beta processes yield negative energy-dependent splittings estimated at about $40\\%$ and nearly twice the nonlocal term in the electron–muon and electron–tau sectors, respectively, under representative conditions.",
-      "reading_guide": "Start with the optical-theorem and Kramers–Kronig derivation, then examine the decoupling-regime estimates and the assumptions behind the parton-model composition correction.",
+      "recommendation_reason": "The trial-calibrated GeV excess offers a potentially important observational link between a thermonuclear supernova, dense CSM, and shock-accelerated particles, while exposing the remaining hadronic-versus-leptonic degeneracy.",
+      "core_insight": "The optimized signal is about $3.7\\sigma$ after trials and can be energetically explained by either hadronic emission with $\\epsilon_p\\gtrsim0.05$ or inverse Compton with $\\epsilon_e\\gtrsim0.02$ under the stated efficiencies.",
+      "reading_guide": "Start with the time-window and photon-energy optimization and empirical trial calibration, then compare the assumptions behind the hadronic and inverse-Compton energy estimates.",
       "authors": [
-        "Damiano F. G. Fiorillo",
-        "Georg G. Raffelt"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.17742",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-13",
-      "source_fingerprint": "344358af149ca39116c5dca17cee4fc493aa3fb7fa5cb7f4c306d15073c21b8d",
-      "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
-      "priority": "must_read",
-      "recommendation_reason": "The paper addresses a concrete closure difficulty in line-rich supernova transfer and may be useful for modeling radiation escape from expanding ejecta.",
-      "core_insight": "Averaging over $d\\nu/\\nu=d\\ln\\nu$ makes the Doppler frequency-derivative term an exact group-edge flux difference while retaining explicit Sobolev line contributions.",
-      "reading_guide": "Read the derivation of the logarithmic-frequency group equation first, then check the diffusion-limit and Sobolev assumptions before applying the opacity expressions.",
-      "authors": [
-        "M. Sh. Potashov",
-        "A. V. Yudin"
+        "Milena Crnogorčević",
+        "Ariel Goobar",
+        "Tim Linden"
       ],
       "own_direction": true
     },
@@ -179,46 +192,27 @@
       "source_fingerprint": "a47ca0f88c99a8ba556f49113645681982c8f6d215dcb32a790e13e4bf9fae85",
       "title": "Magnetars born late: a common mechanism for double-peaked stripped-envelope supernovae",
       "priority": "must_read",
-      "recommendation_reason": "It links a time-dependent central engine to a specific observed light-curve morphology across six stripped-envelope supernovae, while exposing an important limitation in the common-core fit.",
-      "core_insight": "A delayed conversion at approximately $30$–$110\\,\\mathrm{d}$ can reproduce two peaks in the adopted diffusion model, but the event-specific core fits outperform the common-core fit.",
-      "reading_guide": "Focus on the conversion-time prescriptions and the comparison between common-core and event-specific fits, then assess how one-zone diffusion and spin-down leakage affect the inference.",
+      "recommendation_reason": "This paper directly connects delayed compact-remnant evolution to magnetar heating and double-peaked supernova light curves, while its cross-event fit quality provides a useful test of model universality.",
+      "core_insight": "The proposed conversion occurs about $30$–$110$ days after explosion, but the common-core fit has summed $\\chi^2=389$ versus $278$ when core sizes vary by event.",
+      "reading_guide": "Read the one-zone diffusion and spin-down prescription first, then inspect the event-by-event versus common-core fit comparison and the assumed conversion-delay mechanism.",
       "authors": [
         "Rachid Ouyed"
       ],
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.18947",
+      "arxiv_id": "2612.17742",
       "revision": 1,
       "historical_edition": "announcement-2026-12-13",
-      "source_fingerprint": "e516681cad9bf4e7d674d0127fa849c9274eaee4618b86c5784fac45a40136d5",
-      "title": "Evidence for the First GeV Gamma-ray Signal from a Thermonuclear Supernova",
+      "source_fingerprint": "344358af149ca39116c5dca17cee4fc493aa3fb7fa5cb7f4c306d15073c21b8d",
+      "title": "Frequency Averaging of the Opacity of Expanding Supernova Envelopes",
       "priority": "must_read",
-      "recommendation_reason": "The trial-calibrated GeV excess is a potentially important high-energy probe of thermonuclear supernova shocks and circumstellar material, with explicit energetic tests of hadronic and leptonic channels.",
-      "core_insight": "The selected LAT interval gives approximately $3.7\\sigma$ post-trial evidence, but the required $\\epsilon_p\\gtrsim0.05$ or $\\epsilon_e\\gtrsim0.02$ estimates do not distinguish hadronic from inverse-Compton emission.",
-      "reading_guide": "Examine the time-window and photon-energy optimization and empirical tail calibration before assessing the shock energetics and channel degeneracy.",
+      "recommendation_reason": "Its exact treatment of the expansion-induced frequency derivative addresses a central numerical issue in line-rich supernova radiative transfer and can inform light-curve and spectral modeling.",
+      "core_insight": "Logarithmic frequency grouping converts the Doppler term into the exact boundary difference $F_{\\nu\\Delta^+}-F_{\\nu\\Delta^-}$ while retaining discrete Sobolev-line contributions.",
+      "reading_guide": "Focus on the group-averaged transfer equation and the derivation of the flux-mean line contribution, then assess the assumptions used in the diffusion and Sobolev limits.",
       "authors": [
-        "Milena Crnogorčević",
-        "Ariel Goobar",
-        "Tim Linden"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.17967",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-13",
-      "source_fingerprint": "beffe242feafe0f0948cb92a2bd3b5a97953555cdf3909652bfa4361a88b2dcc",
-      "title": "Dynamical outflow for the origin of X-ray time delay in tidal disruption events",
-      "priority": "must_read",
-      "recommendation_reason": "The angle-dependent photosphere supplies a testable geometrical explanation for delayed X-ray emergence in TDEs.",
-      "core_insight": "The model predicts that the delay increases from approximately $0$ to $100\\,\\mathrm{d}$ as viewing angle changes from $0^\\circ$ to $90^\\circ$.",
-      "reading_guide": "Start from the line-of-sight condition $\\tau_{{\\rm es},l}=1$, then trace how the inferred photosphere and predicted delay vary with viewing angle.",
-      "authors": [
-        "Yiyang Lin",
-        "Erlin Qiao",
-        "Jifeng Liu",
-        "Meng Guo"
+        "M. Sh. Potashov",
+        "A. V. Yudin"
       ],
       "own_direction": true
     },
@@ -229,12 +223,46 @@
       "source_fingerprint": "d5d2f7a7bb0969123e810ab9edab5b911248dec5a639abb04330c79d517a4e14",
       "title": "MeV Spectral Features from Electron Landau Transitions in Magnetar Environments",
       "priority": "must_read",
-      "recommendation_reason": "The work connects supercritical-field electron transitions to a possible MeV emission component and explicitly treats recoil opacity and resonant reabsorption.",
-      "core_insight": "For selected slab configurations, the direct $7$–$22\\,\\mathrm{MeV}$ fraction after $1\\,\\mathrm{ms}$ is approximately $96\\%$ with recoil opacity alone and approximately $88\\%$ with added Coulomb excitation and a cold hydrogen target.",
-      "reading_guide": "Read the transition kinematics and energy transformations first, then scrutinize the slab opacity treatment, especially the prescribed off-resonance wings, before interpreting the escape fractions.",
+      "recommendation_reason": "The paper quantifies both the MeV transition kinematics and local escape fractions, making it a useful test case for magnetar radiation and opacity modeling.",
+      "core_insight": "For $B=10^{15}\\,\\mathrm{G}$, the modeled axial transition energy is about $1.70\\,\\mathrm{MeV}$, with example direct-photon fractions of about $88\\%$–$96\\%$ after $1\\,\\mathrm{ms}$ under the prescribed opacity models.",
+      "reading_guide": "Begin with the transition kinematics and energy transformation, then scrutinize the recoil and target-electron optical depths, especially the prescribed off-resonance wings.",
       "authors": [
         "Nissim Fraija",
         "Peter Veres"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.17529",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-13",
+      "source_fingerprint": "617e70ad0dfad13ea0cf4a89165330978f1c2be611ec38b0c94546993925a432",
+      "title": "Neutrino Flavor Refraction From Virtual Beta Processes",
+      "priority": "must_read",
+      "recommendation_reason": "The proposed refractive term may be comparable to or larger than the nonlocal matter contribution near supernova neutrino decoupling and therefore merits evaluation in flavor-evolution calculations.",
+      "core_insight": "Under representative conditions, virtual beta processes contribute about $40\\%$ of the nonlocal matter term in the electron–muon sector and nearly twice that term in the electron–tau sector.",
+      "reading_guide": "Follow the optical-theorem and Kramers–Kronig derivation, then examine the assumed matter composition and the extrapolation of the inelastic cross-section contribution.",
+      "authors": [
+        "Damiano F. G. Fiorillo",
+        "Georg G. Raffelt"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.17967",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-13",
+      "source_fingerprint": "beffe242feafe0f0948cb92a2bd3b5a97953555cdf3909652bfa4361a88b2dcc",
+      "title": "Dynamical outflow for the origin of X-ray time delay in tidal disruption events",
+      "priority": "must_read",
+      "recommendation_reason": "The model makes a quantitative and testable connection between outflow geometry and delayed X-ray emergence in a major explosive-transient class.",
+      "core_insight": "The predicted X-ray delay increases from approximately $0$ to $100$ days as viewing angle changes from $0^\\circ$ to $90^\\circ$.",
+      "reading_guide": "Start with the line-of-sight optical-depth definition of the photosphere, then identify which assumed outflow properties control the angle-to-delay mapping.",
+      "authors": [
+        "Yiyang Lin",
+        "Erlin Qiao",
+        "Jifeng Liu",
+        "Meng Guo"
       ],
       "own_direction": true
     },
@@ -245,9 +273,9 @@
       "source_fingerprint": "6919ab6c3126ba71db807d9f4e44650e1bb063a65e24aa3807c657404a3708a5",
       "title": "MeerKAT's discovery of a radio emitting bubble around the pulsating ULX NGC 1313 X-2",
       "priority": "must_read",
-      "recommendation_reason": "The resolved radio bubble links a pulsating ULX to large-scale mechanical feedback and makes the jet-versus-wind energetic degeneracy explicit.",
-      "core_insight": "The inferred mechanical power is approximately $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet and approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.",
-      "reading_guide": "Compare the energy-driven bubble and self-similar jet estimates, then review how the radio spectrum supports but does not uniquely establish optically thin synchrotron emission.",
+      "recommendation_reason": "The radio bubble provides an environmental calorimeter for ULX feedback and shows how inferred mechanical power depends on whether the outflow is jet-like or wind-like.",
+      "core_insight": "The inferred power is about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet but approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.",
+      "reading_guide": "Compare the energy-driven bubble and Kaiser–Alexander jet estimates, then evaluate how the uncertain radio spectrum and outflow geometry affect the power inference.",
       "authors": [
         "C. Salvaggio",
         "S. E. Motta",
@@ -272,9 +300,9 @@
       "source_fingerprint": "36abc7a05e9f1b5c41e9469c6e1145b0d5f5a4187503112fd28a71c55c6e624c",
       "title": "Accretion-column structure and surface thermal emission in 1A 0535+262 near the critical luminosity: A Bayesian NuSTAR analysis with the Becker-Wolff model",
       "priority": "must_read",
-      "recommendation_reason": "This is a useful observational constraint on whether near-critical-luminosity X-ray spectra can identify the accretion-column shock regime.",
-      "core_insight": "Although the source is within approximately $20\\%$ of $L_{\\rm crit}$, the spectrum does not distinguish radiative from gas-mediated shocks, and the latter fit retains a $0.6\\%$–$1.1\\%$ excess at $5$–$12\\,\\mathrm{keV}$.",
-      "reading_guide": "Compare the competing shock fits and inspect the $5$–$12\\,\\mathrm{keV}$ residual; treat methodological details cautiously because they were not verified in the supplied record.",
+      "recommendation_reason": "This is directly relevant to the group's X-ray timing and accretion-pulsar support line and reports a useful constraint on shock-regime identifiability near critical luminosity.",
+      "core_insight": "At a luminosity within about $20\\%$ of $L_{\\rm crit}$, the spectrum does not distinguish radiative from gas-mediated shocks, although the gas-mediated fit retains a $0.6$–$1.1\\%$ excess at $5$–$12\\,\\mathrm{keV}$.",
+      "reading_guide": "Inspect the competing shock-model assumptions and the residual structure around $5$–$12\\,\\mathrm{keV}$; the supplied analysis record does not verify further methodological details.",
       "authors": [
         "Rodrigo R. da Silva",
         "Rafael C. R. de Lima",
@@ -285,10 +313,10 @@
     }
   ],
   "statistics": {
-    "total_analyzed": 71,
+    "total_analyzed": 92,
     "must_read_count": 11,
-    "worth_knowing_count": 7,
-    "skip_count": 53
+    "worth_knowing_count": 9,
+    "skip_count": 72
   },
   "papers": [
     {
@@ -2477,6 +2505,538 @@
       "announcement_date": "2026-12-13",
       "historical_edition": "announcement-2026-12-13",
       "source_fingerprint": "e6b5998c00f19078d4f9f4ea6f8d827d1afea00d2964d74760f07facdc6649a7"
+    },
+    {
+      "arxiv_id": "2612.19319",
+      "revision": 1,
+      "title": "Unveiling the Jet Physics of 1ES 1959+650 through X-ray Polarization and Multiwavelength SED Modeling",
+      "authors": [
+        "Tannu kumari",
+        "Joyshankar Majumdar",
+        "Raj Prince"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "For 1ES 1959+650, the peak 2–8 keV polarization on 2023 August 14 was $\\Pi_X=12.19\\pm0.66\\%$ with PCUBE and $12.44\\pm0.96\\%$ with spectropolarimetric fitting. The reported polarization rose from $1.74\\%$ in June 2022 to $8.77\\%$ in October 2022, and was highest in the August 2023 epoch. Across the modeled states, polarization degree correlated positively with magnetic-field strength and particle spectral index, and negatively with Doppler factor; it was also positively related to simultaneous X-ray flux except in October 2022. The SED fit gives a total jet luminosity of about $10^{44}\\,\\mathrm{erg\\,s^{-1}}$, while variability constrains the emitting-region radius to $R<1.26\\times10^{16}\\,\\mathrm{cm}$.",
+      "problem": "The study investigates how variable X-ray polarization in 1ES 1959+650 relates to magnetic-field strength, particle spectrum, Doppler boosting, and contemporaneous multiwavelength emission, and whether the X-ray and optical emission may arise in different regions.",
+      "method": "The authors analyze IXPE 2–8 keV polarization with PCUBE and fit the Stokes $I$, $Q$, and $U$ spectra with XSPEC, alongside multiwavelength light curves. They construct five-state broadband SEDs using Fermi-LAT, Swift-XRT/UVOT, and other data, and fit them with a single-zone leptonic JetSet model including synchrotron and inverse-Compton emission and disk/BLR external photon fields. The electron distribution is a broken power law, $N(\\gamma)=N_0\\gamma^{-p}$ below $\\gamma_{\\rm break}$ and $N(\\gamma)=N_0\\gamma_{\\rm break}^{p_1-p}\\gamma^{-p_1}$ above it.",
+      "reason": "This is a core jet-radiation study using X-ray polarimetry and broadband SED modeling to examine how polarization relates to jet parameters. Its source-specific correlations are useful to follow, but their generality remains untested, so the work is not elevated to Must Read.",
+      "url": "https://arxiv.org/abs/2612.19319v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "497152512d0801231fe73fe36a41fca8f20e55e1e733fa0356af7573a924734b"
+    },
+    {
+      "arxiv_id": "2612.19478",
+      "revision": 1,
+      "title": "Estimating the Progenitor Mass of the N157B Supernova Remnant",
+      "authors": [
+        "Elvira Cruz-Cruz",
+        "Laura A. Lopez",
+        "Jennifer A. Rodriguez",
+        "Sebastian Lopez",
+        "Tyler Holland-Ashford",
+        "Enrico Ramirez-Ruiz",
+        "Katie Auchettl"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "The N20 yield grid gives a best-fit progenitor mass of $17.7\\,M_{\\odot}$ with an approximate $2\\sigma$ interval of $17.3$–$21.6\\,M_{\\odot}$; the W18 grid gives $17.5\\,M_{\\odot}$ with an interval of $17.3$–$18.4\\,M_{\\odot}$.",
+      "problem": "The study investigates what progenitor mass is compatible with the N157B remnant’s ejecta and the compared core-collapse supernova yield models.",
+      "method": "未能从已检查正文中核实方法说明。",
+      "reason": "This is in-scope supernova-remnant and core-collapse nucleosynthesis work: it estimates the progenitor mass of N157B from ejecta. The resulting constraints are useful but specific to yield-model grids, so they do not establish a model-independent progenitor mass.",
+      "url": "https://arxiv.org/abs/2612.19478v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "e6dbe12c7f43acdc0f6adf83388118959929ec626af92abf8934e31d2e828b62"
+    },
+    {
+      "arxiv_id": "2612.19240",
+      "revision": 1,
+      "title": "The Roman GBTDS Commissioning Catalog",
+      "authors": [
+        "Sean K. Terry",
+        "Jay Anderson",
+        "Thomas Barclay",
+        "Rachael Beaton",
+        "Andrea Bellini",
+        "David P. Bennett",
+        "Aparna Bhattacharya",
+        "Luke Bouma",
+        "Alison Crisp",
+        "Alison Duck",
+        "Ashley Elliott",
+        "B. Scott Gaudi",
+        "Ryusei Hamada",
+        "Kelsey Hoffman",
+        "Casey Lam",
+        "Jessica R. Lu",
+        "Amber Malpas",
+        "Jorge Martinez-Palomera",
+        "Julie McEnery",
+        "Peter McGill",
+        "Greg Olmschenk",
+        "Dylan Paterson",
+        "Matthew Penny",
+        "Maxime Rizzo",
+        "Jason Rowe",
+        "Joshua Schlieder",
+        "Stela Ishitani Silva",
+        "Jennifer Sobeck",
+        "Aikaterini Vandorou",
+        "Himanshu Verma",
+        "Robert F. Wilson"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Producing photometric and astrometric catalogs from Roman GBTDS commissioning images.",
+      "method": "The authors reduce calibrated level-2 images across eight WFI filters, characterize the PSF, and measure luminosity functions and stellar surface densities.",
+      "reason": "This is a Roman commissioning catalog of Galactic stellar sources, without a substantive connection to high-energy transients or the specified research themes.",
+      "url": "https://arxiv.org/abs/2612.19240v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "fcf6b80459dc21936746335fdb2d82e88ff4f014277b11c8e67d00f22026e83e"
+    },
+    {
+      "arxiv_id": "2612.19241",
+      "revision": 1,
+      "title": "Identifying Two Branches behind Type Ia Supernovae with Unsupervised Machine Learning",
+      "authors": [
+        "Kohki Uno",
+        "Keiichi Maeda",
+        "Mao Ogawa"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Investigating whether observational diversity among Type Ia supernovae reflects distinct subpopulations.",
+      "method": "Unsupervised UMAP and HDBSCAN clustering of 119 near-maximum-light Type Ia supernova spectra, followed by comparison with host-environment and photometric properties.",
+      "reason": "The paper studies Type Ia supernova population classification and cosmological distance-related diversity, not the specified high-energy transient or own-direction topics.",
+      "url": "https://arxiv.org/abs/2612.19241v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "1968487a4e935ae813c589ddc4e1539df3154a117a8753e49d4796c170242f15"
+    },
+    {
+      "arxiv_id": "2612.19245",
+      "revision": 1,
+      "title": "The formation of dense stellar clusters in the VESTRAL star-by-star cosmological simulations of early Universe galaxies",
+      "authors": [
+        "Dylan Nelson",
+        "Annalisa Pillepich",
+        "Matthew C. Smith",
+        "Ralf Klessen",
+        "Simon C. O. Glover"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Investigating the formation and evolution of dense stellar clusters in early-Universe galaxies.",
+      "method": "High-resolution, star-by-star cosmological hydrodynamical simulations of high-redshift galaxies.",
+      "reason": "This work concerns dense star-cluster formation in early galaxies; the mention of compact-object remnants does not make it a substantive study of high-energy transients or the specified themes.",
+      "url": "https://arxiv.org/abs/2612.19245v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "83b8db764f2b08eddb3231ffd2b4f846868a0c9bb278230ce5d786983c00f354"
+    },
+    {
+      "arxiv_id": "2612.19249",
+      "revision": 1,
+      "title": "Direct Detection of Atomic Dark Matter",
+      "authors": [
+        "Zackaria Chacko",
+        "David Curtin",
+        "Ina Flood",
+        "Michael Geller",
+        "Keegan Humphrey",
+        "Yuhsin Tsai"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Assessing direct-detection sensitivity to atomic dark matter under different possible Milky Way distributions.",
+      "method": "Theoretical analysis using halo, ionized-halo, and ionized-disk benchmarks, including dark atomic form factors and plasma effects.",
+      "reason": "This paper addresses direct detection of atomic dark matter, rather than high-energy transients or the specified cosmic-ray, neutrino, radiation-mechanism, or related multimessenger topics.",
+      "url": "https://arxiv.org/abs/2612.19249v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "57e305d76c5143e93af6173442290480504d6db06be79379d1033ecf3dc10916"
+    },
+    {
+      "arxiv_id": "2612.19251",
+      "revision": 1,
+      "title": "(Non-)Convergence of the Small-Scale Ly$α$ Forest Flux Power Spectrum at $z = 4-5$ in Blue Tilt Cosmologies",
+      "authors": [
+        "Christopher Cain",
+        "Kimberly K. Boddy",
+        "Simeon Bird",
+        "Anson D'Aloisio",
+        "Hy Trac"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study examines how reionization pressure smoothing and enhanced small-scale dark matter structure affect the Ly$\\alpha$ forest flux power spectrum and its numerical convergence.",
+      "method": "The authors use simulations, reaching a spatial resolution of 2.5 $h^{-1}$ kpc in a 5 $h^{-1}$ Mpc box, and assess convergence at $k \\approx 0.2$--$0.3\\,\\mathrm{s\\,km^{-1}}$.",
+      "reason": "This paper concerns high-redshift Ly$\\alpha$ forest simulations and small-scale cosmological structure, with no substantive connection to the specified high-energy transient or own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19251v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "9e9b07483169d57d2f8598bd18ecb16864f01440560be6a2175215bc6d771106"
+    },
+    {
+      "arxiv_id": "2612.19252",
+      "revision": 1,
+      "title": "LADUMA: HI absorption detections towards low flux density sources in the Chandra Deep Field South",
+      "authors": [
+        "M. Glowacki",
+        "J. Darling",
+        "M. Naidoo",
+        "A. Mohapatra",
+        "K. W. Cook",
+        "R. Srianand",
+        "A. J. Baker",
+        "S. -L. Blyth",
+        "L. Chemin",
+        "J. Delhaize",
+        "K. M. Hess",
+        "M. Jarvis",
+        "A. Kazemi-Moridani",
+        "N. Stylianou",
+        "M. Vaccari",
+        "R. G. Varadaraj",
+        "J. F. Wu"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study searches for HI absorption toward radio sources in the Chandra Deep Field-South using the initial LADUMA observations.",
+      "method": "The authors search 130 hours of MeerKAT observations for absorption across the stated redshift ranges, finding four detections, including optical depths below 0.5%.",
+      "reason": "The paper reports neutral-hydrogen absorption in a deep radio survey, but the abstract does not establish a substantive connection to high-energy transients or the specified own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19252v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "4aaea2ae6976ad5eb0b0634a125772903b0ad40568c550bfd421aafb98380195"
+    },
+    {
+      "arxiv_id": "2612.19254",
+      "revision": 1,
+      "title": "TESS Mission Update. I. Science Overview",
+      "authors": [
+        "George R. Ricker",
+        "Joshua N. Winn",
+        "Roland Vanderspek",
+        "Allison Youngblood",
+        "Jon M. Jenkins",
+        "David W. Latham",
+        "Sara Seager",
+        "Daniel Huber",
+        "William J. Chaplin",
+        "Michael M. Fausnaugh",
+        "Michelle Kunimoto",
+        "Luke G. Bouma",
+        "Matthew J. Payne",
+        "Deborah F. Woods",
+        "Andras Pal",
+        "Thomas Barclay",
+        "Patricia T. Boyd",
+        "Knicole D. Colon",
+        "Diana Dragomir"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The article reviews TESS's scientific goals and results, including its exoplanet survey and broader astrophysical applications.",
+      "method": "It presents an overview of the TESS mission and its survey capabilities, including all-sky coverage, weeks-long observing intervals, and publicly available full-frame images.",
+      "reason": "This is a broad TESS mission overview focused primarily on exoplanets and stellar applications; the abstract does not describe a substantive study of high-energy transients or the specified own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19254v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "740fe319bfe8c0e4becb167af84c2522e9d4e4838c2f3390f924cdc28b203282"
+    },
+    {
+      "arxiv_id": "2612.19255",
+      "revision": 1,
+      "title": "The Molecular Cloud Lifecycle. III. Mapping H$_2$ Formation Rates in Different Environments",
+      "authors": [
+        "Madisen Johnson",
+        "Blakesley Burkhart",
+        "Uri Malamud",
+        "Shmuel Bialy",
+        "Benjamin Godard",
+        "Thavisha Dharmawardena"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study develops a way to estimate spatially resolved H$_2$ formation and destruction rates in molecular clouds.",
+      "method": "The authors calibrate an observational prescription with non-equilibrium RAMSES simulations and apply it to the Eos molecular cloud; the transition column scales as $N_{\\rm trans}\\propto G_0^{0.89}$.",
+      "reason": "The paper studies molecular hydrogen cycling in interstellar clouds, without a substantive connection to high-energy transients or the specified own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19255v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "ba8fef28f6c45e56573830f02dada533b1ff251a081bd26d358178ad651eea8d"
+    },
+    {
+      "arxiv_id": "2612.19260",
+      "revision": 1,
+      "title": "HII Region Properties of the TYPHOON Spiral Galaxies",
+      "authors": [
+        "Kathryn Grasha",
+        "Qian-Hui Chen",
+        "Lisa J. Kewley",
+        "Andrew J. Battisti",
+        "Rachael L. Beaton",
+        "Barry F. Madore",
+        "Jeffrey A. Rich",
+        "Mark Seibert"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study investigates the properties and spatial distribution of H II regions and metallicity across nearby spiral-galaxy disks.",
+      "method": "The authors use the TYPHOON survey to catalog H II regions and measure their physical and chemical properties.",
+      "reason": "This is a study of H II region properties and chemical structure in nearby spiral galaxies, with no substantial connection to the specified high-energy transient or related research themes.",
+      "url": "https://arxiv.org/abs/2612.19260v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "de5b0d87758b383078bb168cc087784faeb66cd89c09be72b08ff0b7169ea992"
+    },
+    {
+      "arxiv_id": "2612.19264",
+      "revision": 1,
+      "title": "DIVER: Nitrogen Enrichment and High-density Ionized Gas across Galaxies, AGNs and LRDs",
+      "authors": [
+        "Sijia Cai",
+        "Zheng Cai",
+        "Xiaojing Lin",
+        "Yongda Zhu",
+        "Fengwu Sun",
+        "Eiichi Egami",
+        "Xiaohui Fan",
+        "Fuyan Bian",
+        "Andrew J. Bunker",
+        "Kevin Hainline",
+        "Ryota Ikeda",
+        "Mingyu Li",
+        "Jianwei Lyu",
+        "Roberto Maiolino",
+        "Kimihiko Nakajima",
+        "Brant Robertson",
+        "Xiaohan Wang",
+        "Yunjing Wu",
+        "Junyu Zhang"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study examines the origin and properties of strong nitrogen emission in high-redshift galaxies, AGNs, and a Little Red Dot.",
+      "method": "The authors analyze rest-frame UV spectra from JWST/NIRSpec and use UV-line diagnostics.",
+      "reason": "The paper concerns nitrogen enrichment and UV line diagnostics in high-redshift galaxies and AGNs; the AGN context does not establish a substantive connection to the specified high-energy source or radiation-mechanism topics.",
+      "url": "https://arxiv.org/abs/2612.19264v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "a5ca778dfa93da85d058df623a7d945a884b1b637c4c8e9d7fa568ddceb4dd6e"
+    },
+    {
+      "arxiv_id": "2612.19289",
+      "revision": 1,
+      "title": "Phase Spirals across Galactic Discs III: Measuring the Macro Spiral in Gaia DR4",
+      "authors": [
+        "Vandana G. Kaushik",
+        "Jason A. S. Hunt",
+        "Kiyan Tavangar",
+        "Kathryn V. Johnston",
+        "Adrian M. Price-Whelan"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study investigates the morphology and possible origins of vertical phase-space spirals in the Milky Way disk.",
+      "method": "The authors map spiral properties in vertical action-angle coordinates using the Gaia DR4 radial-velocity sample.",
+      "reason": "This paper studies stellar phase-space spirals and the history of the Galactic disk, which are outside the specified high-energy transient and related research themes.",
+      "url": "https://arxiv.org/abs/2612.19289v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "3de61ae03abe428a1e73964b479620230db7c05c16dfbd87e7e6fd72276dad78"
+    },
+    {
+      "arxiv_id": "2612.19298",
+      "revision": 1,
+      "title": "A Self-lensing White Dwarf in a Gaia Astrometric Binary",
+      "authors": [
+        "D. M. Rowan"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "The study searches for and characterizes self-lensing binaries with compact-object companions.",
+      "method": "The authors search TESS photometry using Gaia astrometric orbits and jointly fit astrometry, radial velocities, and self-lensing pulses.",
+      "reason": "This is an optical and astrometric study of a white-dwarf self-lensing binary, with no substantive connection to the specified high-energy transient or related research themes.",
+      "url": "https://arxiv.org/abs/2612.19298v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "c19db606a7ff6ee89c79dd139567b7b6af87b667448be0bcbf525291274e3a05"
+    },
+    {
+      "arxiv_id": "2612.19315",
+      "revision": 1,
+      "title": "Spatially Resolved Stellar Feedback in Galactic H II Regions: Insights from W4",
+      "authors": [
+        "Shichao Han",
+        "Yunning Zhao",
+        "Wenfeng Wen",
+        "Tao Jing",
+        "Wei Zhang",
+        "Cheng Li",
+        "Zheng Zheng",
+        "Aiyuan Yang",
+        "Yanli Ai",
+        "Yanxia Zhang",
+        "Shiming Wen",
+        "Juanjuan Ren",
+        "Jianjun Chen",
+        "Hong Wu"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This studies stellar feedback in a Galactic H II region, rather than high-energy transients or one of the specified core research themes.",
+      "url": "https://arxiv.org/abs/2612.19315v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "95d8168dfb73a96b3def11cbdd6337f25dcfa439ae38d95beb2f4911b0e4b2bd"
+    },
+    {
+      "arxiv_id": "2612.19331",
+      "revision": 1,
+      "title": "Strong Constraints on Evaporating Primordial Black Holes and Sub-GeV Dark Matter with Interstellar H$α$ Emission",
+      "authors": [
+        "Rebecca K. Leane",
+        "Gowri Sundaresan"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This constrains primordial black holes and sub-GeV dark matter using Hα emission; it does not address the specified cosmic-ray, high-energy-neutrino, radiation-mechanism, or closely related multimessenger themes.",
+      "url": "https://arxiv.org/abs/2612.19331v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "f3d14659ab56b7e7bed39915718f7f5917da0b3c105fc78a30118bf5f5700e5b"
+    },
+    {
+      "arxiv_id": "2612.19346",
+      "revision": 1,
+      "title": "Ariel: the Star-Planet Connection",
+      "authors": [
+        "Nicolas B. Cowan"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This conference proceeding concerns exoplanet-atmosphere observations and stellar astrophysics, with no substantive connection to the specified high-energy transient or related research themes.",
+      "url": "https://arxiv.org/abs/2612.19346v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "ab2163329187b20ab0d237c95a95f5b1516b9d73395abee7cbd9aad4a69b2779"
+    },
+    {
+      "arxiv_id": "2612.19351",
+      "revision": 1,
+      "title": "Exploring black hole natal kicks with Gaia DR4",
+      "authors": [
+        "Michela Mapelli",
+        "Daniel Marín Pina",
+        "Stefano Rinaldi",
+        "Cecilia Sgalletta",
+        "Lukas M. da Silva Flügel",
+        "Christian Burt",
+        "Laura Hegeler",
+        "Giuliano Iorio",
+        "Amedeo Romagnolo",
+        "Lucas de Sá"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This study concerns the population synthesis and Gaia detections of dormant black-hole binaries, not a core high-energy transient or one of the specified own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19351v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "c0f212e1bc9f356e9aed8d77772264c9a3d18147dd7544564b0bd2553c666a8f"
+    },
+    {
+      "arxiv_id": "2612.19453",
+      "revision": 1,
+      "title": "Unveiling the nature of the Mira variable IRAS 01257+6257 in the field of open cluster NGC 559",
+      "authors": [
+        "Yogesh C. Joshi",
+        "Prasanta K. Nayak",
+        "Jennita Rachel A",
+        "Abhay Pratap Yadav"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper studies pulsation and dust-driven mass loss in an AGB Mira star, with no substantive connection to the specified high-energy transient or own-direction topics.",
+      "url": "https://arxiv.org/abs/2612.19453v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "b891ec1a81aa20da41d4e0b5577ec47ff71a7da0292acbb9e3c59febbd3fbdb1"
+    },
+    {
+      "arxiv_id": "2612.19454",
+      "revision": 1,
+      "title": "Photometric Survey of Variable Stars in the Open Clusters NGC 2506 and NGC 6709",
+      "authors": [
+        "Yogesh C. Joshi",
+        "Rittik Ram Bhattacharjee",
+        "Jayanand Maurya",
+        "Prasanta K. Nayak",
+        "Aaditri Saraswat",
+        "Yu Zhang"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This is a general variable-star survey and classification study in open clusters, without a substantive connection to the specified high-energy transient or own-direction topics.",
+      "url": "https://arxiv.org/abs/2612.19454v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "c6d937ce43eadff221eb954fb7e2a719731474f2a7c57230be8609e760229e70"
+    },
+    {
+      "arxiv_id": "2612.19587",
+      "revision": 1,
+      "title": "Probing beyond-Kerr spacetimes with gravitational waves from extreme mass-ratio inspirals",
+      "authors": [
+        "Shammi Tahura",
+        "Asad Mahdi",
+        "Kent Yagi"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This work studies gravitational-wave tests of beyond-Kerr black-hole spacetimes with LISA extreme-mass-ratio inspirals. It has no substantive connection to the specified high-energy transient or own-direction themes.",
+      "url": "https://arxiv.org/abs/2612.19587v1",
+      "announcement_date": "2026-12-14",
+      "historical_edition": "announcement-2026-12-14",
+      "source_fingerprint": "aa6a3d3a473bce5a87a35ceb0e6c76418a3e7348a1e89fd86d9083ae4208a579"
     }
   ]
 }

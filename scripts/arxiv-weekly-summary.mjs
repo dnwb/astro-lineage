@@ -10,6 +10,7 @@ import {
 } from "./arxiv-daily.mjs";
 import { normalizeArxivId, sourceFingerprint, validateDailyRadarPayload } from "./daily-radar.mjs";
 import { getDirtyWeeks, clearDirtyWeek } from "./arxiv-archive.mjs";
+import { createHttpApiError, resolveModelTimeoutMs } from "./agent-core.mjs";
 
 try {
   if (typeof process.loadEnvFile === "function" && existsSync(".env")) {
@@ -38,7 +39,12 @@ const FALLBACK_API_KEY = process.env.FALLBACK_OPENAI_API_KEY || process.env.ZHAN
 const DEFAULT_MODEL =
   process.env.AI_MODEL_WEEKLY || process.env.AI_MODEL_BODY || "gemini-4-hydrogen-medium";
 const DEFAULT_EFFORT = process.env.REASONING_EFFORT || "medium";
-const DEFAULT_TIMEOUT_MS = Number(process.env.WEEKLY_TIMEOUT_MS) || 180_000;
+const DEFAULT_TIMEOUT_MS = resolveModelTimeoutMs({
+  effort: DEFAULT_EFFORT,
+  envVar: "WEEKLY_TIMEOUT_MS",
+  defaultMs: 180_000,
+  xhighMs: 360_000,
+});
 const DEFAULT_WEEKLY_OUTPUT = resolve(
   fileURLToPath(new URL("../src/data/arxiv-weekly.json", import.meta.url))
 );
@@ -110,11 +116,19 @@ export async function executeChatCompletion({
   baseUrl,
   apiKey,
   retries = 2,
-  timeoutMs = DEFAULT_TIMEOUT_MS,
+  timeoutMs,
   fetchImpl = fetch,
 }) {
+  const effectiveTimeoutMs =
+    timeoutMs ??
+    resolveModelTimeoutMs({
+      effort,
+      envVar: "WEEKLY_TIMEOUT_MS",
+      defaultMs: 180_000,
+      xhighMs: 360_000,
+    });
   const tryCall = async (targetUrl, targetKey, targetModel, targetEffort, targetTimeout) => {
-    const cleanModel = targetModel.startsWith("agy/") ? targetModel.slice(4) : targetModel;
+    const cleanModel = targetModel;
     const payload = {
       model: cleanModel,
       messages: [
@@ -137,7 +151,7 @@ export async function executeChatCompletion({
     });
 
     if (!response.ok) {
-      throw new Error(`API returned HTTP ${response.status}`);
+      throw await createHttpApiError("API returned", response);
     }
 
     let json;
@@ -198,7 +212,13 @@ export async function executeChatCompletion({
             console.log(
               `[Weekly Summary] 正在通过供应商 ${provider.name} 降级尝试备选模型: ${currentModel}...`
             );
-          return await tryCall(provider.url, provider.key, currentModel, currentEffort, timeoutMs);
+          return await tryCall(
+            provider.url,
+            provider.key,
+            currentModel,
+            currentEffort,
+            effectiveTimeoutMs
+          );
         } catch (err) {
           lastError = safeProviderError(err);
           if (pool.length > 1 && pIdx < pool.length - 1) {

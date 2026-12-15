@@ -14,6 +14,7 @@ import { execSync } from "node:child_process";
 import { readFileSync, existsSync } from "node:fs";
 import { resolve, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
+import { normalizeModelName } from "./agent-core.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const projectRoot = resolve(__dirname, "..");
@@ -52,7 +53,33 @@ export function parseEnv(content) {
 }
 
 export function getEffectiveRunnerEnv(projectRoot) {
+  const modelKeys = [
+    "OPENAI_BASE_URL",
+    "IOA_API_KEY",
+    "OPENAI_API_KEY",
+    "AI_MODEL",
+    "AI_MODEL_TRIAGE",
+    "AI_TRIAGE_FALLBACK_MODELS",
+    "AI_MODEL_BODY",
+    "AI_BODY_FALLBACK_MODELS",
+    "AI_MODEL_WEEKLY",
+    "AI_MODEL_LEARNING",
+    "AI_FALLBACK_MODELS",
+    "BOT_AI_MODEL",
+    "BOT_FALLBACK_MODELS",
+  ];
   try {
+    const printfFormats = Array(5 + modelKeys.length)
+      .fill("%s\\0")
+      .join("");
+    const printfArgs = [
+      '"${CRON_GIT_PUSH:-}"',
+      '"${PUBLIC_SITE_URL:-}"',
+      '"${LOCAL_SITE_URL:-}"',
+      '"${SYNC_FIGURES_WEEKS:-}"',
+      '"${SYNC_FIGURES_MAX_MB:-}"',
+      ...modelKeys.map((k) => `"\${${k}:-}"`),
+    ].join(" \\\n        ");
     const cmd = `bash -c '
       cd "${projectRoot}" 2>/dev/null || exit 1
       if [ -f .env ]; then
@@ -60,34 +87,188 @@ export function getEffectiveRunnerEnv(projectRoot) {
         source .env
         set +a
       fi
-      printf "%s\\0%s\\0%s\\0%s\\0%s\\0" \\
-        "\${CRON_GIT_PUSH:-}" \\
-        "\${PUBLIC_SITE_URL:-}" \\
-        "\${LOCAL_SITE_URL:-}" \\
-        "\${SYNC_FIGURES_WEEKS:-}" \\
-        "\${SYNC_FIGURES_MAX_MB:-}"
+      printf "${printfFormats}" \\
+        ${printfArgs}
     '`;
     const stdout = execSync(cmd, { encoding: "utf8", stdio: ["pipe", "pipe", "pipe"] });
     const parts = stdout.split("\0");
-    return {
+    const result = {
       CRON_GIT_PUSH: parts[0] || "",
       PUBLIC_SITE_URL: parts[1] || "",
       LOCAL_SITE_URL: parts[2] || "",
       SYNC_FIGURES_WEEKS: parts[3] || "7",
       SYNC_FIGURES_MAX_MB: parts[4] || "300",
     };
+    modelKeys.forEach((k, idx) => {
+      result[k] = parts[5 + idx] || "";
+    });
+    return result;
   } catch {
     const envPath = resolve(projectRoot, ".env");
     const content = existsSync(envPath) ? readFileSync(envPath, "utf8") : "";
     const parsed = parseEnv(content);
-    return {
+    const result = {
       CRON_GIT_PUSH: parsed.CRON_GIT_PUSH ?? process.env.CRON_GIT_PUSH ?? "",
       PUBLIC_SITE_URL: parsed.PUBLIC_SITE_URL || process.env.PUBLIC_SITE_URL || "",
       LOCAL_SITE_URL: parsed.LOCAL_SITE_URL || process.env.LOCAL_SITE_URL || "",
       SYNC_FIGURES_WEEKS: parsed.SYNC_FIGURES_WEEKS || process.env.SYNC_FIGURES_WEEKS || "7",
       SYNC_FIGURES_MAX_MB: parsed.SYNC_FIGURES_MAX_MB || process.env.SYNC_FIGURES_MAX_MB || "300",
     };
+    for (const k of modelKeys) {
+      result[k] = parsed[k] ?? process.env[k] ?? "";
+    }
+    return result;
   }
+}
+
+export function collectConfiguredModelSpecs(effectiveEnv = {}, { scope = "all" } = {}) {
+  const pipelineSingles = [
+    "AI_MODEL",
+    "AI_MODEL_TRIAGE",
+    "AI_MODEL_BODY",
+    "AI_MODEL_WEEKLY",
+    "AI_MODEL_LEARNING",
+  ];
+  const pipelineLists = [
+    "AI_TRIAGE_FALLBACK_MODELS",
+    "AI_BODY_FALLBACK_MODELS",
+    "AI_FALLBACK_MODELS",
+  ];
+  const botSingles = ["BOT_AI_MODEL"];
+  const botLists = ["BOT_FALLBACK_MODELS"];
+  const singleKeys =
+    scope === "pipeline"
+      ? pipelineSingles
+      : scope === "bot"
+        ? botSingles
+        : [...pipelineSingles, ...botSingles];
+  const listKeys =
+    scope === "pipeline"
+      ? pipelineLists
+      : scope === "bot"
+        ? botLists
+        : [...pipelineLists, ...botLists];
+  const seen = new Map();
+  const addEntry = (key, raw) => {
+    const trimmed = String(raw || "").trim();
+    if (!trimmed) return;
+    const normalized = normalizeModelName(trimmed);
+    const existing = seen.get(normalized);
+    if (existing) {
+      if (!existing.keys.includes(key)) existing.keys.push(key);
+    } else {
+      seen.set(normalized, { model: normalized, rawModel: trimmed, keys: [key] });
+    }
+  };
+  for (const key of singleKeys) {
+    addEntry(key, effectiveEnv[key]);
+  }
+  for (const key of listKeys) {
+    for (const item of String(effectiveEnv[key] || "").split(",")) {
+      addEntry(key, item);
+    }
+  }
+  return [...seen.values()];
+}
+
+export async function checkModelGatewayContract({
+  baseUrl = "http://localhost:8318/v1",
+  apiKey = "",
+  models = [],
+  fetchImpl = globalThis.fetch,
+  timeoutMs = 5000,
+} = {}) {
+  const specs = Array.isArray(models) ? models : [];
+  if (!apiKey) {
+    return {
+      ok: true,
+      skipped: true,
+      reason: "no_api_key",
+      availableModels: [],
+      missingModels: [],
+      error: null,
+    };
+  }
+  if (specs.length === 0) {
+    return {
+      ok: true,
+      skipped: true,
+      reason: "no_models_configured",
+      availableModels: [],
+      missingModels: [],
+      error: null,
+    };
+  }
+
+  const endpoint = `${String(baseUrl || "http://localhost:8318/v1").replace(/\/+$/u, "")}/models`;
+  try {
+    const res = await fetchImpl(endpoint, {
+      method: "GET",
+      headers: { Authorization: `Bearer ${apiKey}` },
+      signal: AbortSignal.timeout(timeoutMs),
+    });
+    if (!res.ok) {
+      return {
+        ok: false,
+        skipped: false,
+        availableModels: [],
+        missingModels: specs.map((s) => (typeof s === "string" ? { model: s, keys: [] } : s)),
+        error: `GET ${endpoint} returned HTTP ${res.status}`,
+      };
+    }
+    const json = await res.json();
+    const availableModels = Array.isArray(json?.data)
+      ? json.data.map((m) => String(m?.id || "").trim()).filter(Boolean)
+      : [];
+    const availableSet = new Set(availableModels);
+    const missingModels = specs
+      .map((s) => (typeof s === "string" ? { model: s, keys: [] } : s))
+      .filter((s) => !availableSet.has(s.model));
+    return {
+      ok: missingModels.length === 0,
+      skipped: false,
+      availableModels,
+      missingModels,
+      error:
+        missingModels.length > 0
+          ? `网关缺少已配置模型: ${missingModels.map((m) => `${m.model} (${m.keys.join("/") || "env"})`).join(", ")}`
+          : null,
+    };
+  } catch (err) {
+    return {
+      ok: false,
+      skipped: false,
+      availableModels: [],
+      missingModels: specs.map((s) => (typeof s === "string" ? { model: s, keys: [] } : s)),
+      error: `无法连接模型网关 ${endpoint}: ${err.message}`,
+    };
+  }
+}
+
+export async function runModelGatewayDoctor(options = {}) {
+  const root = options.projectRoot || projectRoot;
+  const scope = options.scope || "all";
+  const effectiveEnv = options.effectiveEnv || getEffectiveRunnerEnv(root);
+  const baseUrl = effectiveEnv.OPENAI_BASE_URL || "http://localhost:8318/v1";
+  const apiKey = effectiveEnv.IOA_API_KEY || effectiveEnv.OPENAI_API_KEY || "";
+  const models = collectConfiguredModelSpecs(effectiveEnv, { scope });
+  const result = await checkModelGatewayContract({
+    baseUrl,
+    apiKey,
+    models,
+    fetchImpl: options.fetchImpl,
+    timeoutMs: options.timeoutMs,
+  });
+  if (result.skipped) {
+    console.log(`[deploy-doctor] 模型契约预检已跳过 (${result.reason})`);
+  } else if (result.ok) {
+    console.log(
+      `[deploy-doctor] ✓ AI 网关 (${baseUrl}) 模型契约通过: 已校验 ${models.length} 个配置模型`
+    );
+  } else {
+    console.error(`[deploy-doctor] ✗ AI 网关模型契约检查失败: ${result.error}`);
+  }
+  return result;
 }
 
 export function classifyWorkingTree(porcelainOutput) {
@@ -302,6 +483,19 @@ export function runDeployDoctor(options = {}) {
     blockers.push(`远程 Git 连通性探测失败: ${connectivity.error}`);
   }
 
+  const modelCheck = options.modelCheckResult ?? null;
+  if (modelCheck) {
+    console.log("\n[5/5] AI 网关模型契约:");
+    if (modelCheck.skipped) {
+      console.log(`  - 网关模型校验:           ℹ️ 已跳过 (${modelCheck.reason})`);
+    } else if (modelCheck.ok) {
+      console.log(`  - 网关模型校验:           ✅ 全部已配置模型与回退链路在网关 /v1/models 可用`);
+    } else {
+      console.log(`  - 网关模型校验:           ❌ ${modelCheck.error}`);
+      blockers.push(`AI 网关模型契约检查失败: ${modelCheck.error}`);
+    }
+  }
+
   console.log("\n========================================================");
   if (blockers.length === 0) {
     console.log("✅ 诊断结论: 部署链路配置完整，工作在主分支，门禁处于健康状态。");
@@ -324,9 +518,27 @@ export function runDeployDoctor(options = {}) {
     unpushedCommits,
     workingTree,
     connectivity,
+    modelCheck,
   };
 }
 
-if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
-  runDeployDoctor();
+if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {
+  const args = process.argv.slice(2);
+  const scopeArg = args.find((a) => a.startsWith("--scope="));
+  const scope = scopeArg ? scopeArg.slice("--scope=".length) : "all";
+  if (args.includes("--models-only")) {
+    const res = await runModelGatewayDoctor({ scope });
+    if (!res.ok) process.exit(1);
+  } else {
+    const effectiveEnv = getEffectiveRunnerEnv(projectRoot);
+    const modelCheckResult = args.includes("--skip-model-check")
+      ? { ok: true, skipped: true, reason: "cli_skip" }
+      : await checkModelGatewayContract({
+          baseUrl: effectiveEnv.OPENAI_BASE_URL || "http://localhost:8318/v1",
+          apiKey: effectiveEnv.IOA_API_KEY || effectiveEnv.OPENAI_API_KEY || "",
+          models: collectConfiguredModelSpecs(effectiveEnv, { scope }),
+        });
+    const report = runDeployDoctor({ effectiveEnv, modelCheckResult });
+    if (!report.ok && args.includes("--strict")) process.exit(1);
+  }
 }

@@ -30,7 +30,7 @@ async function probeModel({ baseUrl, apiKey, model, timeoutMs = 60000 }) {
         Authorization: `Bearer ${apiKey}`,
       },
       body: JSON.stringify({
-        model: normalizeModelName(model).replace(/^agy\//, ""),
+        model: normalizeModelName(model),
         messages: [{ role: "user", content: "hi" }],
         max_tokens: 5,
         temperature: 0.1,
@@ -92,8 +92,13 @@ async function main() {
       .map((m) => m.trim())
       .filter(Boolean)
   );
+  const weeklyCandidates = process.env.AI_MODEL_WEEKLY
+    ? [normalizeModelName(process.env.AI_MODEL_WEEKLY)]
+    : [];
   const botCandidates = buildModelCandidates(DEFAULT_MODEL, DEFAULT_FALLBACK_MODELS);
-  const allUniqueModels = [...new Set([...triageCandidates, ...bodyCandidates, ...botCandidates])];
+  const allUniqueModels = [
+    ...new Set([...triageCandidates, ...bodyCandidates, ...weeklyCandidates, ...botCandidates]),
+  ];
 
   console.log(`探测 ${allUniqueModels.length} 个配置模型：`);
   for (const model of allUniqueModels) {

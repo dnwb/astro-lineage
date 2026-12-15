@@ -31,10 +31,12 @@ import {
 import { triageBatch } from "./arxiv-triage.mjs";
 import { extractPaperFigures, buildModelFigureSelector } from "./arxiv-figures.mjs";
 import {
+  createHttpApiError,
   defaultGatewayCircuitBreaker,
   defaultModelHealthRegistry,
   normalizeModelName,
   loadProjectEnv,
+  resolveModelTimeoutMs,
 } from "./agent-core.mjs";
 import {
   sanitizeModelJsonString,
@@ -121,7 +123,12 @@ const MAX_MODEL_RESPONSE_BYTES = 2 * 1024 * 1024;
 const BODY_CHUNK_CHARS = 16_000;
 const MAX_BODY_CHUNKS = 40;
 const READING_CONTRACT_VERSION = "body-chunks-v1";
-const MODEL_TIMEOUT_MS = 120_000;
+const MODEL_TIMEOUT_MS = resolveModelTimeoutMs({
+  effort: DEFAULT_EFFORT,
+  envVar: "AI_MODEL_TIMEOUT_MS",
+  defaultMs: 120_000,
+  xhighMs: 300_000,
+});
 
 export function cleanJsonContent(raw) {
   return sanitizeModelJsonString(raw);
@@ -212,17 +219,25 @@ export async function executeChatCompletion({
   fallbackApiKey,
   fallbackModels,
   retries = 3,
-  timeoutMs = MODEL_TIMEOUT_MS,
+  timeoutMs,
   trace,
 }) {
+  const effectiveTimeoutMs =
+    timeoutMs ??
+    resolveModelTimeoutMs({
+      effort,
+      envVar: "AI_MODEL_TIMEOUT_MS",
+      defaultMs: 120_000,
+      xhighMs: 300_000,
+    });
   const tryCall = async (
     targetUrl,
     targetKey,
     targetModel,
     targetEffort,
-    targetTimeout = timeoutMs
+    targetTimeout = effectiveTimeoutMs
   ) => {
-    const cleanModel = targetModel.startsWith("agy/") ? targetModel.slice(4) : targetModel;
+    const cleanModel = targetModel;
     const payload = {
       model: cleanModel,
       messages: [
@@ -241,7 +256,7 @@ export async function executeChatCompletion({
       body: JSON.stringify(payload),
       signal: AbortSignal.timeout(targetTimeout),
     });
-    if (!response.ok) throw new Error(`API error HTTP ${response.status}`);
+    if (!response.ok) throw await createHttpApiError("API error", response);
     const content = JSON.parse(
       (await readLimitedResponse(response, MAX_MODEL_RESPONSE_BYTES, "Model response")).toString(
         "utf8"
@@ -1729,7 +1744,7 @@ export async function runAiAnalyzer({
   sourceLoader,
   fetchImpl = globalThis.fetch,
   sourceTimeoutMs = SOURCE_TIMEOUT_MS,
-  modelTimeoutMs = MODEL_TIMEOUT_MS,
+  modelTimeoutMs,
   renameImpl = rename,
   syncArchives,
   now = () => new Date(),
@@ -1914,7 +1929,14 @@ export async function runAiAnalyzer({
           apiKey: request.apiKey ?? apiKey,
           fallbackBaseUrl: resolvedFallbackBaseUrl,
           fallbackApiKey: resolvedFallbackApiKey,
-          timeoutMs: modelTimeoutMs,
+          timeoutMs:
+            modelTimeoutMs ??
+            resolveModelTimeoutMs({
+              effort: request.effort ?? effort,
+              envVar: "AI_MODEL_TIMEOUT_MS",
+              defaultMs: 120_000,
+              xhighMs: 300_000,
+            }),
           trace: request.trace,
         });
       });

@@ -117,3 +117,53 @@ test("consistency-diagnostic: enforces daily radar size budget and historical an
     `Should trigger RADAR_SIZE_EXCEEDED: ${result.diagnostics.join("; ")}`
   );
 });
+
+test("consistency-diagnostic: detects active daily feed and daily-radar announcement_date mismatch", async () => {
+  const tempDir = await mkdtemp(join(tmpdir(), "diag-daily-radar-parity-"));
+  try {
+    const dailyDir = join(tempDir, "archives", "daily");
+    const weeklyDir = join(tempDir, "archives", "weekly");
+    await mkdir(dailyDir, { recursive: true });
+    await mkdir(weeklyDir, { recursive: true });
+
+    const mockWeekArchive = {
+      week_id: "2026-W50",
+      papers: [{ arxiv_id: "2612.00001" }],
+      top_picks: [],
+    };
+    await writeFile(join(weeklyDir, "2026-W50.json"), JSON.stringify(mockWeekArchive), "utf8");
+    const activeWeeklyPath = join(tempDir, "arxiv-weekly.json");
+    await writeFile(activeWeeklyPath, JSON.stringify(mockWeekArchive), "utf8");
+
+    const activeFeedPath = join(tempDir, "arxiv-daily.json");
+    await writeFile(
+      activeFeedPath,
+      JSON.stringify({ window: { announcement_date: "2026-12-13" }, entries: [] }),
+      "utf8"
+    );
+    const dailyRadarPath = join(tempDir, "daily-radar.json");
+    await writeFile(
+      dailyRadarPath,
+      JSON.stringify({
+        edition: { window: { announcement_date: "2026-12-10" } },
+        historical_analyses: [],
+      }),
+      "utf8"
+    );
+
+    const result = await validateArchiveAndWeeklyConsistency({
+      archiveRoot: join(tempDir, "archives"),
+      activeFeedPath,
+      activeWeeklyPath,
+      dailyRadarPath,
+    });
+
+    assert.equal(result.valid, false);
+    assert.ok(
+      result.diagnostics.some((d) => d.includes("DAILY_RADAR_DATE_MISMATCH")),
+      `Should detect daily/radar date mismatch: ${result.diagnostics.join("; ")}`
+    );
+  } finally {
+    await rm(tempDir, { recursive: true, force: true });
+  }
+});

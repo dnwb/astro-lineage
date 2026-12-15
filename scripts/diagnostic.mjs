@@ -31,12 +31,16 @@ export function createDiagnostic({
   };
 }
 
+import { existsSync } from "node:fs";
 import { readdir, readFile, stat } from "node:fs/promises";
-import { resolve, join } from "node:path";
+import { dirname, resolve, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { buildDailyRadarModel } from "./daily-radar.mjs";
 
 const ARCHIVE_ROOT = resolve(fileURLToPath(new URL("../src/data/arxiv-archives", import.meta.url)));
+const DEFAULT_FEED_PATH = resolve(
+  fileURLToPath(new URL("../src/data/arxiv-daily.json", import.meta.url))
+);
 const DEFAULT_WEEKLY_PATH = resolve(
   fileURLToPath(new URL("../src/data/arxiv-weekly.json", import.meta.url))
 );
@@ -176,6 +180,7 @@ export async function runDiagnostic({ archiveRoot = ARCHIVE_ROOT, strict = false
 
 export async function validateArchiveAndWeeklyConsistency({
   archiveRoot = ARCHIVE_ROOT,
+  activeFeedPath,
   activeWeeklyPath = DEFAULT_WEEKLY_PATH,
   dailyRadarPath = DEFAULT_RADAR_PATH,
   maxDailyFileSize = 1.5 * 1024 * 1024,
@@ -298,7 +303,8 @@ export async function validateArchiveAndWeeklyConsistency({
     );
   }
 
-  // 4. Daily radar size & rolling window hygiene
+  // 4. Daily radar size, rolling window hygiene, and active feed date parity
+  let radarData = null;
   try {
     const radarStats = await stat(dailyRadarPath);
     if (radarStats.size > maxRadarFileSize) {
@@ -307,7 +313,7 @@ export async function validateArchiveAndWeeklyConsistency({
       );
     }
     const radarRaw = await readFile(dailyRadarPath, "utf8");
-    const radarData = JSON.parse(radarRaw);
+    radarData = JSON.parse(radarRaw);
     const radarHist = radarData.historical_analyses || [];
     if (radarHist.length > maxHistoricalAnalyses) {
       diagnostics.push(
@@ -316,6 +322,26 @@ export async function validateArchiveAndWeeklyConsistency({
     }
   } catch (err) {
     diagnostics.push(`RADAR_READ_ERROR: ${dailyRadarPath}: ${err.message}`);
+  }
+
+  const resolvedFeedPath =
+    activeFeedPath ??
+    (resolve(dailyRadarPath) === DEFAULT_RADAR_PATH
+      ? DEFAULT_FEED_PATH
+      : join(dirname(dailyRadarPath), "arxiv-daily.json"));
+  if (radarData && existsSync(resolvedFeedPath)) {
+    try {
+      const feedData = JSON.parse(await readFile(resolvedFeedPath, "utf8"));
+      const feedDate = feedData?.window?.announcement_date;
+      const radarDate = radarData?.edition?.window?.announcement_date;
+      if (feedDate && radarDate && feedDate !== radarDate) {
+        diagnostics.push(
+          `DAILY_RADAR_DATE_MISMATCH: Active daily feed (${feedDate}) does not match daily-radar (${radarDate})`
+        );
+      }
+    } catch (err) {
+      diagnostics.push(`DAILY_FEED_READ_ERROR: ${resolvedFeedPath}: ${err.message}`);
+    }
   }
 
   return {

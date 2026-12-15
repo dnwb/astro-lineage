@@ -7,6 +7,8 @@ import {
   classifyWorkingTree,
   getEffectiveRunnerEnv,
   checkGitRemoteConnectivity,
+  collectConfiguredModelSpecs,
+  checkModelGatewayContract,
   runDeployDoctor,
 } from "../scripts/deploy-doctor.mjs";
 import { createTemporaryWorkspace } from "./helpers/temporary-workspace.mjs";
@@ -173,4 +175,88 @@ test("deploy-doctor: runDeployDoctor registers network blocker when remote conne
   const fullOutput = logLines.join("\n");
   assert.ok(fullOutput.includes("SOCKS5-CONNECT:127.0.0.1:7890"));
   assert.ok(fullOutput.includes("校园网 / Clash TUN 代理修复指引"));
+});
+
+test("deploy-doctor: checkModelGatewayContract catches missing configured models and passes when present", async () => {
+  const specs = collectConfiguredModelSpecs({
+    AI_MODEL: "gpt-6-luna",
+    AI_MODEL_BODY: "agy/gemini-4-hydrogen-medium",
+    AI_BODY_FALLBACK_MODELS: "gpt-6.1-sol,missing-model",
+    BOT_AI_MODEL: "bot-only-model",
+  });
+  assert.deepEqual(
+    specs.map((s) => s.model),
+    ["gpt-6-luna", "agy/gemini-4-hydrogen-medium", "bot-only-model", "gpt-6.1-sol", "missing-model"]
+  );
+
+  const pipelineSpecs = collectConfiguredModelSpecs(
+    {
+      AI_MODEL: "gpt-6-luna",
+      BOT_AI_MODEL: "bot-only-model",
+    },
+    { scope: "pipeline" }
+  );
+  assert.deepEqual(
+    pipelineSpecs.map((s) => s.model),
+    ["gpt-6-luna"]
+  );
+
+  const mockFetch = async () =>
+    new Response(
+      JSON.stringify({
+        data: [{ id: "gpt-6-luna" }, { id: "agy/gemini-4-hydrogen-medium" }, { id: "gpt-6.1-sol" }],
+      }),
+      { status: 200 }
+    );
+
+  const failRes = await checkModelGatewayContract({
+    baseUrl: "http://localhost:8318/v1",
+    apiKey: "test-key",
+    models: specs,
+    fetchImpl: mockFetch,
+  });
+  assert.equal(failRes.ok, false);
+  assert.deepEqual(
+    failRes.missingModels.map((m) => m.model),
+    ["bot-only-model", "missing-model"]
+  );
+
+  const okRes = await checkModelGatewayContract({
+    baseUrl: "http://localhost:8318/v1",
+    apiKey: "test-key",
+    models: specs.filter((s) => !["missing-model", "bot-only-model"].includes(s.model)),
+    fetchImpl: mockFetch,
+  });
+  assert.equal(okRes.ok, true);
+  assert.equal(okRes.missingModels.length, 0);
+
+  const skipRes = await checkModelGatewayContract({
+    baseUrl: "http://localhost:8318/v1",
+    apiKey: "",
+    models: specs,
+  });
+  assert.equal(skipRes.ok, true);
+  assert.equal(skipRes.skipped, true);
+});
+
+test("deploy-doctor: runDeployDoctor registers blocker when modelCheckResult fails", (t) => {
+  const originalLog = console.log;
+  console.log = () => {};
+  t.after(() => {
+    console.log = originalLog;
+  });
+
+  const report = runDeployDoctor({
+    connectivityResult: { ok: true, hash: "abc1234", output: "abc1234 HEAD", error: null },
+    modelCheckResult: {
+      ok: false,
+      skipped: false,
+      availableModels: [],
+      missingModels: [{ model: "gemini-4-hydrogen-medium", keys: ["AI_MODEL"] }],
+      error: "网关缺少已配置模型: gemini-4-hydrogen-medium (AI_MODEL)",
+    },
+  });
+
+  assert.equal(report.ok, false);
+  assert.ok(report.blockers.some((b) => b.includes("AI 网关模型契约检查失败")));
 });

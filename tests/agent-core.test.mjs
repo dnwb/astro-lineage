@@ -19,6 +19,8 @@ import {
   AgyDaemonClient,
   executeAgyCompletion,
   resetAgentProviderCycleCounter,
+  resolveModelTimeoutMs,
+  GatewayCircuitBreaker,
 } from "../scripts/agent-core.mjs";
 import { readChannelShareUrl } from "../scripts/channel-publication.mjs";
 
@@ -767,4 +769,69 @@ test("callChatCompletion skips AGY provider when candidate model is not Gemini",
   assert.equal(result, "fallback ok");
   assert.equal(agyCalled, false);
   assert.deepEqual(httpAttempts, ["gpt-6.1-sol", "claude-opus-4-6-thinking"]);
+});
+
+test("resolveModelTimeoutMs scales xhigh effort and honors explicit env overrides", () => {
+  assert.equal(resolveModelTimeoutMs({ effort: "medium", env: {} }), 120_000);
+  assert.equal(resolveModelTimeoutMs({ effort: "xhigh", env: {} }), 300_000);
+  assert.equal(
+    resolveModelTimeoutMs({
+      effort: "xhigh",
+      env: { AI_MODEL_TIMEOUT_MS: "450000" },
+    }),
+    450_000
+  );
+  assert.equal(
+    resolveModelTimeoutMs({
+      effort: "xhigh",
+      envVar: "WEEKLY_TIMEOUT_MS",
+      env: {},
+      defaultMs: 180_000,
+      xhighMs: 360_000,
+    }),
+    360_000
+  );
+});
+
+test("callChatCompletion preserves agy/ prefix when sending HTTP request to local-8318", async (t) => {
+  let sentModel = null;
+  t.mock.method(globalThis, "fetch", async (_url, opts) => {
+    sentModel = JSON.parse(opts.body).model;
+    return new Response(JSON.stringify({ choices: [{ message: { content: "ok" } }] }), {
+      status: 200,
+    });
+  });
+
+  const result = await callChatCompletion({
+    prompt: "Check model name",
+    model: "agy/gemini-4-hydrogen-medium",
+    enableAgy: false,
+    providers: [
+      {
+        name: "Primary (local-8318)",
+        type: "http",
+        baseUrl: "http://localhost:8318/v1",
+        apiKey: "k",
+      },
+    ],
+  });
+
+  assert.equal(result, "ok");
+  assert.equal(sentModel, "agy/gemini-4-hydrogen-medium");
+});
+
+test("GatewayCircuitBreaker does not trip provider cooldown on HTTP 400 client/model errors", () => {
+  const breaker = new GatewayCircuitBreaker(60_000);
+  const err400 = Object.assign(new Error("API error HTTP 400"), {
+    status: 400,
+    code: "model_not_found",
+  });
+  breaker.recordFailure("Primary (local-8318)", err400);
+  breaker.recordFailure("Primary (local-8318)", err400);
+  breaker.recordFailure("Primary (local-8318)", err400);
+  assert.equal(breaker.isAvailable("Primary (local-8318)"), true);
+
+  const err503 = Object.assign(new Error("API error HTTP 503"), { status: 503 });
+  breaker.recordFailure("Primary (local-8318)", err503);
+  assert.equal(breaker.isAvailable("Primary (local-8318)"), false);
 });

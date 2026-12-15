@@ -87,4 +87,10 @@ test("classifyModelError correctly distinguishes terminal fail-fast vs transient
   const malformedJson = { message: "SyntaxError: Unexpected token in JSON at position 120" };
   const classificationJson = classifyModelError(malformedJson);
   assert.equal(classificationJson.shouldFallback, true);
+
+  // Missing model name on gateway (HTTP 400 + model_not_found): MUST fallback to next candidate
+  const missingModel = { status: 400, code: "model_not_found", message: "API error HTTP 400" };
+  const classificationMissing = classifyModelError(missingModel);
+  assert.equal(classificationMissing.shouldFallback, true);
+  assert.equal(classificationMissing.reason, "model_not_found");
 });

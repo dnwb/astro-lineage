@@ -95,8 +95,18 @@ export function resolveRoutingLadder(stage = PIPELINE_STAGES.DEEP_READ, env = pr
 export function classifyModelError(err) {
   if (!err) return { shouldFallback: false, reason: "unknown_empty" };
 
-  const status = Number(err.status || err.statusCode || err.code);
+  const status = Number(err.status || err.statusCode);
+  const errorCode = String(err.code || "").toLowerCase();
   const msg = String(err.message || "").toLowerCase();
+
+  // 0. Missing/unmapped model on gateway -> Try next candidate in fallback ladder
+  if (
+    errorCode === "model_not_found" ||
+    msg.includes("model_not_found") ||
+    msg.includes("unknown provider for model")
+  ) {
+    return { shouldFallback: true, reason: "model_not_found" };
+  }
 
   // 1. Terminal / Non-retryable errors -> Do NOT fallback
   if (status === 400 || msg.includes("bad request") || msg.includes("invalid request")) {

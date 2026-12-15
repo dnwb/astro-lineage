@@ -6,6 +6,7 @@
 #   bash scripts/cron-runner.sh auto      # [默认/定时任务] 每日抓取+研判+推送；周五自动追加周报生成与推送
 #   bash scripts/cron-runner.sh daily     # 强制仅执行每日流程
 #   bash scripts/cron-runner.sh weekly    # 强制仅执行每周综述流程
+#   bash scripts/cron-runner.sh backfill [--dates=YYYY-MM-DD,...]  # 带全局锁补跑积压待分析批次与周报
 #   bash scripts/cron-runner.sh build     # 仅重新构建静态页面
 # ==============================================================================
 set -euo pipefail
@@ -237,8 +238,16 @@ echo "Node binary:  $(which node 2>/dev/null || echo 'not found')"
 echo "NPM binary:   $(which npm 2>/dev/null || echo 'not found')"
 echo "========================================================"
 
+check_model_gateway() {
+  if [ -n "${IOA_API_KEY:-}" ] || [ -n "${OPENAI_API_KEY:-}" ]; then
+    echo "[cron-runner] 预检 AI 网关模型契约..."
+    node scripts/deploy-doctor.mjs --models-only --scope=pipeline
+  fi
+}
+
 case "${TASK}" in
   auto|sync)
+    check_model_gateway
     echo "[cron-runner] 步骤 1/4: 执行每日 arXiv 调度器与 AI 研判..."
     node scripts/arxiv-daily-scheduler.mjs
 
@@ -299,6 +308,7 @@ case "${TASK}" in
     ;;
 
   reconcile|fallback)
+    check_model_gateway
     echo "[cron-runner] 执行次日 02:00 兜底扫描与增量对账封板..."
     node scripts/arxiv-daily-scheduler.mjs --reconcile-previous
 
@@ -338,6 +348,7 @@ case "${TASK}" in
     ;;
 
   daily)
+    check_model_gateway
     echo "[cron-runner] 执行每日流程..."
     node scripts/arxiv-daily-scheduler.mjs
     echo "[cron-runner] 同步更新本周学术脉络总结与脏周级联..."
@@ -353,6 +364,7 @@ case "${TASK}" in
     ;;
 
   weekly)
+    check_model_gateway
     echo "[cron-runner] 执行每周综述流程..."
     node scripts/arxiv-weekly-summary.mjs
     node scripts/arxiv-weekly-summary.mjs --cascade || true
@@ -362,6 +374,22 @@ case "${TASK}" in
     record_current_build
     systemctl --user restart astrolineage-web.service || true
     node scripts/notebooklm-sync.mjs --deliver weekly "${BUILD_ID}" || DELIVERY_FAILED=1
+    sync_git_data
+    ;;
+
+  backfill|analyze-pending)
+    shift
+    check_model_gateway
+    echo "[cron-runner] 带锁补跑积压待分析论文并同步归档与周报..."
+    node scripts/arxiv-ai-analyzer.mjs --limit=0 "$@"
+    node scripts/arxiv-archive.mjs
+    node scripts/arxiv-weekly-summary.mjs --cascade || true
+    node scripts/transient-event-cluster.mjs || true
+    node scripts/sync-recent-figures.mjs --no-untrack --weeks "${SYNC_FIGURES_WEEKS:-7}" --max-mb "${SYNC_FIGURES_MAX_MB:-300}" || true
+    capture_current_build
+    npm run build
+    record_current_build
+    systemctl --user restart astrolineage-web.service || true
     sync_git_data
     ;;
 
@@ -387,7 +415,7 @@ case "${TASK}" in
     ;;
 
   *)
-    echo "[cron-runner] 错误：未知任务 '${TASK}'。可用参数: auto, reconcile, group-weekly, daily, weekly, agent, build, notebook, sync-git" >&2
+    echo "[cron-runner] 错误：未知任务 '${TASK}'。可用参数: auto, reconcile, group-weekly, daily, weekly, backfill, agent, build, notebook, sync-git" >&2
     exit 1
     ;;
 esac

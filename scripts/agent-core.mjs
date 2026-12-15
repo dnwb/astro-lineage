@@ -218,6 +218,39 @@ export async function loadAcademicKnowledge({
   } catch {}
   return `AstroLineage 课题组资料\n当前部署公网主站（Cloudflare Pages 全球 CDN）：${PUBLIC_SITE_URL}/\n当前部署校内直连（实验室局域网直连服务器）：${LOCAL_SITE_URL}/\n每日雷达：${PUBLIC_SITE_URL}/arxiv-daily/ (校内：${LOCAL_SITE_URL}/arxiv-daily/)\n周报：${PUBLIC_SITE_URL}/arxiv-weekly/ (校内：${LOCAL_SITE_URL}/arxiv-weekly/)\n频道讨论：${channelUrl || "频道链接尚未配置或配置无效，不得猜测地址。"}\n项目研究方向（来自 PROJECT_CONTEXT.md）：\n${directions}\n可见核心文献（仅书目，不代表已读全文）：\n${canonical}\n${daily}\n${weeklySummary}\n没有接入 NotebookLM，未读取论文全文。定时器是否启用与运行是否成功须查询运行状态，不能由计划日程推断。`;
 }
+export function resolveModelTimeoutMs({
+  effort,
+  envVar = "AI_MODEL_TIMEOUT_MS",
+  env = process.env,
+  defaultMs = 120_000,
+  xhighMs = 300_000,
+} = {}) {
+  const rawOverride = env?.[envVar];
+  if (rawOverride !== undefined && rawOverride !== null && String(rawOverride).trim() !== "") {
+    const parsed = Number(rawOverride);
+    if (Number.isFinite(parsed) && parsed > 0) return parsed;
+  }
+  return String(effort || "")
+    .trim()
+    .toLowerCase() === "xhigh"
+    ? xhighMs
+    : defaultMs;
+}
+
+export async function createHttpApiError(prefix, response) {
+  const err = new Error(`${prefix} HTTP ${response.status}`);
+  err.status = response.status;
+  try {
+    const raw = await response.text();
+    if (raw) {
+      const parsed = JSON.parse(raw);
+      const code = parsed?.error?.code;
+      if (typeof code === "string" && code.trim()) err.code = code.trim();
+    }
+  } catch {}
+  return err;
+}
+
 export async function executeChatCompletion({
   prompt,
   systemPrompt,
@@ -227,6 +260,7 @@ export async function executeChatCompletion({
   effort,
   baseUrl,
   apiKey,
+  timeoutMs,
 }) {
   const url = new URL(`${baseUrl.replace(/\/+$/u, "")}/chat/completions`);
   const isLoopback = url.hostname === "localhost" || url.hostname === "127.0.0.1";
@@ -234,7 +268,7 @@ export async function executeChatCompletion({
     throw new Error("Model endpoint requires HTTPS without URL credentials");
   if (!apiKey) throw new Error("Model API key is not configured");
   const resolvedModel = normalizeModelName(model);
-  const httpModel = resolvedModel.startsWith("agy/") ? resolvedModel.slice(4) : resolvedModel;
+  const httpModel = resolvedModel;
 
   const cleanHistory = Array.isArray(history)
     ? history
@@ -276,8 +310,16 @@ export async function executeChatCompletion({
   const body = JSON.stringify(payload);
   const maxBodyBytes = validImages.length > 0 ? 16 * 1024 * 1024 : 128 * 1024;
   if (Buffer.byteLength(body) > maxBodyBytes) throw new Error("Model request exceeds size limit");
+  const effectiveTimeoutMs =
+    timeoutMs ??
+    resolveModelTimeoutMs({
+      effort,
+      envVar: "BOT_MODEL_TIMEOUT_MS",
+      defaultMs: 60_000,
+      xhighMs: 180_000,
+    });
   const response = await fetch(url, {
-    signal: AbortSignal.timeout(60_000),
+    signal: AbortSignal.timeout(effectiveTimeoutMs),
     redirect: "error",
     method: "POST",
     headers: {
@@ -288,8 +330,7 @@ export async function executeChatCompletion({
   });
 
   if (!response.ok) {
-    await response.body?.cancel();
-    throw new Error(`Model API HTTP ${response.status}`);
+    throw await createHttpApiError("Model API", response);
   }
 
   const chunks = [];
@@ -649,9 +690,17 @@ export class GatewayCircuitBreaker {
   }
 
   recordFailure(name, error) {
+    const status = Number(error?.status || error?.statusCode);
+    const msg = String(error?.message || "");
+    const code = String(error?.code || "");
+    const isClientModelError =
+      (status >= 400 && status < 500 && status !== 429) ||
+      /\bHTTP 4(?:00|04|22)\b/i.test(msg) ||
+      code.toLowerCase() === "model_not_found";
+    if (isClientModelError) return;
+
     const count = (this.failures.get(name) || 0) + 1;
     this.failures.set(name, count);
-    const msg = String(error?.message || "");
     const isTimeout = error?.name === "TimeoutError" || error?.name === "AbortError";
     const isFatal = /HTTP (?:429|500|502|503|504)/i.test(msg);
     if (count >= 2 || isFatal || isTimeout) {
@@ -843,15 +892,13 @@ export async function callChatCompletion({
             model: actualModel,
           });
         } else {
-          // If HTTP provider is local-8318, strip agy/ prefix because local gateway expects unadorned model name
-          const targetModel =
-            isLocalGateway && candidate.startsWith("agy/") ? candidate.slice(4) : candidate;
+          // HTTP gateways (including localhost:8318) receive the full normalized model name (preserving agy/*)
           result = await executeChatCompletion({
             prompt,
             systemPrompt,
             history,
             images,
-            model: targetModel,
+            model: candidate,
             effort: candidateEffort,
             baseUrl: provider.baseUrl,
             apiKey: provider.apiKey,

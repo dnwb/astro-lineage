@@ -912,3 +912,55 @@ CRON_GIT_PUSH=true bash scripts/cron-runner.sh sync-git
     remoteBefore
   );
 });
+
+test("runner aborts auto before scheduler when model preflight fails and supports backfill", async (t) => {
+  const { path } = await createTemporaryWorkspace("astro-lineage-runner-preflight-", t);
+  await mkdir(resolve(path, "scripts"));
+  await copyFile(runner, resolve(path, "scripts/cron-runner.sh"));
+
+  const preflightLog = resolve(path, "preflight.log");
+  const failScript = `
+node() {
+  printf 'node %s\\n' "$*" >> "${preflightLog}"
+  if [[ "$*" == "scripts/deploy-doctor.mjs --models-only --scope=pipeline" ]]; then return 1; fi
+  return 0
+}
+export -f node
+IOA_API_KEY=test-key bash scripts/cron-runner.sh auto
+`;
+  const failRes = spawnSync("bash", ["-c", failScript], {
+    cwd: path,
+    encoding: "utf8",
+    env: cleanGitEnv(),
+  });
+  assert.equal(failRes.status, 1);
+  const failCalls = (await readFile(preflightLog, "utf8")).trim().split("\n");
+  assert.deepEqual(failCalls, ["node scripts/deploy-doctor.mjs --models-only --scope=pipeline"]);
+
+  const backfillLog = resolve(path, "backfill.log");
+  const backfillScript = `
+node() { printf 'node %s\\n' "$*" >> "${backfillLog}"; }
+npm() { printf 'npm %s\\n' "$*" >> "${backfillLog}"; }
+systemctl() { printf 'systemctl %s\\n' "$*" >> "${backfillLog}"; }
+git() { return 0; }
+export -f node npm systemctl git
+IOA_API_KEY=test-key bash scripts/cron-runner.sh backfill --dates=2026-12-09,2026-12-10
+`;
+  const backfillRes = spawnSync("bash", ["-c", backfillScript], {
+    cwd: path,
+    encoding: "utf8",
+    env: cleanGitEnv(),
+  });
+  assert.equal(backfillRes.status, 0, backfillRes.stderr);
+  const backfillCalls = (await readFile(backfillLog, "utf8")).trim().split("\n");
+  assert.ok(
+    backfillCalls.includes("node scripts/deploy-doctor.mjs --models-only --scope=pipeline")
+  );
+  assert.ok(
+    backfillCalls.includes(
+      "node scripts/arxiv-ai-analyzer.mjs --limit=0 --dates=2026-12-09,2026-12-10"
+    )
+  );
+  assert.ok(backfillCalls.includes("node scripts/arxiv-archive.mjs"));
+  assert.ok(backfillCalls.includes("node scripts/arxiv-weekly-summary.mjs --cascade"));
+});

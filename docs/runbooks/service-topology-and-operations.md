@@ -17,14 +17,14 @@ flowchart TD
     subgraph BotServices ["2. 实时交互智能体 (Agent Bots)"]
         QQBot[astrolineage-qq-bot.service<br/>官方 QQ 开放平台网关 Bot<br/>群聊 / 频道 / 私聊即时应答]
         GuildBot[astrolineage-bot.service<br/>腾讯频道帖子/评论巡检 Bot<br/>论坛型长文互动]
-        AgentCore[(scripts/agent-core.mjs<br/>双轨模型 RAG 大脑<br/>gpt-6-sol + gemini-4-hydrogen-medium)]
+        AgentCore[(scripts/agent-core.mjs<br/>双轨模型 RAG 大脑<br/>读取 .env BOT_AI_MODEL + Fallbacks)]
         QQBot --> AgentCore
         GuildBot --> AgentCore
     end
 
     subgraph CronPipeline ["3. 定时文献流水线 (Cron Pipeline)"]
         Cron[Crontab<br/>周一至周五 10:00 CST] --> Runner[scripts/cron-runner.sh auto]
-        Runner --> Fetch[arXiv 抓取与 gpt-6-luna 研判]
+        Runner --> Fetch[arXiv 抓取与 .env AI_MODEL 研判]
         Runner --> Publish[频道导读与学术周报发布]
         Runner --> Build[Astro 静态页面重建]
     end
@@ -42,22 +42,25 @@ flowchart TD
 | **`astrolineage-bot.service`**    | Systemd User | `node scripts/tencent-channel-bot.mjs` | 定时轮询腾讯频道论坛版块的帖子与评论，执行长文研读与互动                    |
 | **arXiv 自动化定时任务**          | Crontab      | `scripts/cron-runner.sh auto`          | 周一至周五 10:00 CST 执行抓取、AI 研判、构建页面与频道自动发布              |
 
-### 2. 双工作区架构与 Git 同步契约 (Dual-Worktree Architecture)
+### 2. Bare Hub 与双工作区架构 (Dual-Worktree Architecture)
 
-为了保证主线定时流水线的无人值守稳定性，宿主机物理环境区分为两个专职 Git Worktree：
+为了保证主线定时流水线的无人值守稳定性，宿主机按 bare 仓库中心加专职 Git Worktree 组织：
 
-1. **开发工作区 (`/home/long/astro-lineage`)**：
-   - 供人工 Session 与开发 Agent 进行日常编码、特性分支开发与单元测试；
-   - 严禁在此目录运行长周期 Crontab 自动同步。
-2. **生产宿主工作区 (`/home/long/astro-lineage-cron`)**：
+1. **Bare 仓库中心 (`/home/long/astro-lineage`)**：
+   - 仅保存共享 `.git` 对象库与 worktree 元数据，不包含工作树目录。
+2. **开发工作区 (`/home/long/astro-lineage-dev`)**：
+   - 常驻 `develop` 及特性分支，供人工 Session 与开发 Agent 进行编码、测试与 PR 提交；
+   - 不在此目录运行长周期 Crontab 自动同步。
+3. **生产宿主工作区 (`/home/long/astro-lineage-cron`)**：
    - 常驻 `master` 分支，承载 Systemd 常驻服务与定时 Crontab 任务；
-   - 严禁在此目录进行手工未提交的业务代码修改。
-3. **代码部署与数据推送契约**：
-   - **代码更新与部署 (Explicit Deployment)**：`cron-runner.sh` 严禁包含自动代码拉取逻辑，专注于抓取、研判、构建和数据同步。当特性分支合入远程 `master` 后，由部署步骤或运维人员显式执行一条拉取命令更新生产宿主工作区：
+   - 不在此目录进行手工未提交的业务代码修改。
+4. **代码部署与数据推送契约**：
+   - **代码更新与部署 (Explicit Deployment)**：`cron-runner.sh` 专注于抓取、研判、构建和数据同步，不自动拉取业务代码。当特性分支合入远程 `master` 后，由运维人员显式执行以下命令更新生产宿主工作区并重启服务：
      ```bash
      git -C /home/long/astro-lineage-cron pull --ff-only origin master
      ```
-   - **数据后置推送 (`sync_git_data`)**：由 `CRON_GIT_PUSH=true` 受控激活。采用 SSH 协议推送，仅在 master 且工作区纯净（仅数据和图表改动）时提交并推送。
+   - **数据后置推送 (`sync_git_data`)**：由 `CRON_GIT_PUSH=true` 受控激活。采用 SSH 协议推送，仅在 `master` 且工作区纯净（仅数据和图表改动）时提交并推送。
+   - **人工补跑隔离 (`backfill`)**：需在生产目录补跑积压任务时，使用 `bash scripts/cron-runner.sh backfill`（与定时 `auto`/`reconcile` 共用 `.cache/cron-runner.lock`），避免并发写冲突。
 
 ---
 
@@ -76,7 +79,7 @@ node scripts/qq-official-bot.mjs --doctor
 1. **环境变量**：核验 `QQ_APP_ID`（纯数字格式）与 `QQ_APP_SECRET`（纯 32 位 Hex，且无非法前缀）；
 2. **官方 OAuth 凭据交换**：通过 `getAppAccessToken` 向腾讯开放平台换取动态 AccessToken；
 3. **官方 Gateway 路由**：向 `api.sgroup.qq.com/gateway` 确认 WebSocket 网关地址可达；
-4. **AI 模型连通性**：向 `gpt-6-sol`（或备用 `gemini-4-hydrogen-medium`）发起微量连通性测试探针；
+4. **AI 模型连通性**：向 `.env` 配置的 `BOT_AI_MODEL`（及其 fallback 列表）发起微量连通性测试探针；
 5. **本地数据缓存完整性**：检查 `arxiv-daily.json`、`daily-radar.json`、`arxiv-weekly.json` 的有效性。
 
 **退出码约定**：

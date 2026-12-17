@@ -1,6 +1,6 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-16T18:04:02.074Z",
+  "updated_at": "2026-12-17T02:50:17.788Z",
   "total_weeks": 15,
   "total_daily_editions": 70,
   "latest_week_id": "2026-W51",
@@ -11,14 +11,14 @@
       "title": "Weekly Scientific Lineage · 2026-W51",
       "date_range": "2026-12-14 ~ 2026-12-20",
       "has_weekly_summary": true,
-      "executive_summary": "This week's work traces the causal chain from compact-object engines and ejecta or outflows, through shocks, radiative transfer, and particle interactions, to observable light curves, spectra, and timing signatures. The supplied records do not include author names, so the paper identifiers are used as grammatical subjects rather than guessing authors. No paper this week directly studies GRB prompt emission or afterglows, or FRB propagation and magnetar environments; the strongest connections to the group's core are instead supernova engines and CSM shocks, magnetar emission, transient outflows, and accretion-powered systems.\n- **Engine-powered supernovae**: arXiv:2612.17829 (author not specified in the supplied record) fitted six double-peaked stripped-envelope supernovae with a delayed neutron-star-to-hybrid-star conversion at about $30$–$110$ days after explosion; its common-core fit is notably worse than the event-by-event fit, cautioning against treating the proposed engine as a universal parameterization.\n- **Supernova radiation transport**: arXiv:2612.17742 (author not specified in the supplied record) derived a logarithmic-frequency-group treatment in which the expansion-induced frequency derivative reduces exactly to a group-edge flux difference, offering a deterministic route to line-rich envelope transfer without opacity sampling.\n- **CSM shocks and high-energy emission**: arXiv:2612.18947 (author not specified in the supplied record) reported a trial-corrected $\\sim3.7\\sigma$ GeV excess at SN 2026sqf; dense-CSM hadronic and inverse-Compton interpretations remain viable, although the energetic estimates favor the hadronic channel.\n- **Supernova neutrino microphysics**: arXiv:2612.17529 (author not specified in the supplied record) calculated an energy-dependent, CP-even refractive contribution from virtual beta processes that can reach about $40\\%$ of the nonlocal matter term in the electron–muon sector and nearly twice that term in the electron–tau sector under the stated decoupling conditions.\n- **Magnetar radiation**: arXiv:2612.17991 (author not specified in the supplied record) modeled MeV photons from electron Landau de-excitation in supercritical fields; its local direct-photon fractions are high in the prescribed slab examples, but depend on assumptions about opacity and off-resonance absorption.\n- **Transient outflows**: arXiv:2612.17967 (author not specified in the supplied record) predicted that the viewing-angle-dependent photosphere in a TDE outflow can produce an X-ray delay increasing from approximately $0$ to $100$ days between polar and edge-on sightlines.\n- **Accretion-powered feedback and spectra**: arXiv:2612.18515 (author not specified in the supplied record) inferred a radio bubble around the pulsating ULX NGC 1313 X-2, with required mechanical power spanning about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet and approximately $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider wind; arXiv:2612.17824 (author not specified in the supplied record) found that NuSTAR spectra near $L_{\\rm crit}$ do not distinguish radiative from gas-mediated accretion-column shocks.\n- **Relativistic jets and plasma diagnostics**: arXiv:2612.19319 (author not specified in the supplied record) measured a peak $2$–$8\\,\\mathrm{keV}$ polarization of $12.19\\pm0.66\\%$ for 1ES 1959+650 and modeled its broadband jet emission, while arXiv:2612.17550 (author not specified in the supplied record) introduced the Zeltron++ PIC/GRPIC framework for relativistic plasma calculations.\n- **Scope and non-core results**: arXiv:2612.18558 (author not specified in the supplied record) measured the neutrino–nucleon DIS cross section from $750\\,\\mathrm{GeV}$ to $10\\,\\mathrm{PeV}$ consistently with the Standard Model, but this energy range does not directly calibrate the MeV-scale supernova refractive calculation. The remaining papers include useful results on pulsar radio components, VHE limits for WR 140, the N157B progenitor, dormant black-hole binaries, EBL attenuation, cosmic rays, radio galaxies, and a high-redshift radio source; these do not constitute direct evidence for GRB or FRB physics this week.",
+      "executive_summary": "The week’s most relevant work traces transient signals from central-engine or progenitor conditions through ejecta and circumsource-medium interaction, plasma dissipation and radiative transfer to observable spectra, timing, and polarization; the supplied records identify no dedicated GRB-afterglow study, so jet results below are adjacent plasma-physics constraints rather than direct GRB measurements. The 174 analyzed papers include 29 retained high-energy transient works, while 136 were automatically screened as non-transient or broad galactic-background studies; author names were not included in the supplied records, so arXiv identifiers are used as explicit bibliographic subjects rather than assigning unverified authors.\n- **Engine-powered stripped-envelope supernovae**: arXiv:2612.17829 (author not specified in the supplied record) fitted six double-peaked events with delayed neutron-star to hybrid-star conversion at about 30–110 days after explosion, but its poorer common-core fit ($\\chi^2=389$ versus 278 for event-specific cores) weakens the claim of a universal core size.\n- **Supernova shocks, radiative transfer, and high-energy emission**: arXiv:2612.18947 (author not specified in the supplied record) reported a trial-calibrated, approximately $3.7\\sigma$ GeV excess from SN 2026sqf during days 25–115; dense-CSM hadronic and inverse-Compton explanations remain distinguishable only with further evidence. arXiv:2612.17742 (author not specified in the supplied record) derived a logarithmic-frequency group treatment that retains the exact Doppler frequency-boundary flux term, addressing a closure limitation in line-rich expanding ejecta.\n- **Neutrino microphysics and supernova inference**: arXiv:2612.17529 (author not specified in the supplied record) calculated energy-dependent, CP-even refractive contributions from virtual beta processes that can be comparable to or exceed the nonlocal matter term near neutrino decoupling. arXiv:2612.23154 (author not specified in the supplied record) found that known sources yield far fewer than one detectable interfering neutrino pair, ruling out practical neutrino intensity interferometry with considered detectors.\n- **Magnetar and FRB environments**: arXiv:2612.17991 (author not specified in the supplied record) modeled escaping MeV photons from electron Landau transitions while accounting for resonant reabsorption, and arXiv:2612.23264 (author not specified in the supplied record) found no measurable energy-dependent burst productivity in four repeating FRBs, with $a_{\\rm eff}=-0.030\\pm0.030$ and weak inferred triggering.\n- **Relativistic jet plasma and compact-object outflows**: arXiv:2612.24930 (author not specified in the supplied record) used 3D PIC simulations to connect kink-driven dissipation and synchrotron cooling to X-ray/optical polarization contrasts. arXiv:2612.18547 (author not specified in the supplied record) reported no significant VHE detection during the WR 140 periastron campaign, a useful constraint on particle acceleration in a colliding-wind binary.\n- **TDE outflows and accretion observables**: arXiv:2612.17967 (author not specified in the supplied record) predicted that an angle-dependent scattering photosphere can produce X-ray delays increasing from roughly 0 to 100 days between polar and equatorial viewing directions. arXiv:2612.24714 (author not specified in the supplied record) reviewed how repeated partial stripping, stellar structure, and stream–disk interactions complicate the mapping from fallback to observed luminosity.\n- **Compact-object observational support**: arXiv:2612.17824 (author not specified in the supplied record) found that NuSTAR spectra of 1A 0535+262 near the critical luminosity do not distinguish radiative from gas-mediated shocks, despite a residual 5–12 keV excess in the latter fit. arXiv:2612.18515 (author not specified in the supplied record) inferred that the radio bubble around NGC 1313 X-2 requires outflow power ranging from about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet to about $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.",
       "statistics": {
-        "total_analyzed": 92,
-        "must_read_count": 11,
-        "worth_knowing_count": 9,
-        "skip_count": 72
+        "total_analyzed": 174,
+        "must_read_count": 19,
+        "worth_knowing_count": 19,
+        "skip_count": 136
       },
-      "top_picks_count": 8,
+      "top_picks_count": 6,
       "days": [
         {
           "date": "2026-12-15",
@@ -26,14 +26,63 @@
           "week_id": "2026-W51",
           "batch_id": "announcement-2026-12-15",
           "total_papers": 84,
-          "analyzed_count": 1,
-          "must_read_count": 0,
-          "worth_knowing_count": 0,
-          "skip_count": 1,
-          "pending_count": 83,
+          "analyzed_count": 82,
+          "must_read_count": 8,
+          "worth_knowing_count": 10,
+          "skip_count": 64,
+          "pending_count": 2,
           "brief_status": "ready",
-          "brief_intro": "Standard screening batch, focused primarily on abstract skimming.",
-          "highlights": [],
+          "brief_intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 17 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.23124",
+              "priority": "must_read",
+              "title": "Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins",
+              "reason": "This is an own-direction astrophysical-radiation study: it measures the LRD mid-infrared excess and tests emission from a compact source and its surrounding material. Its sample-level measurements and constraints on possible emission mechanisms make it useful, even though the dominant mechanism remains unresolved."
+            },
+            {
+              "arxiv_id": "2612.23154",
+              "priority": "must_read",
+              "title": "Why neutrino intensity interferometry does not work",
+              "reason": "This is a core high-energy-neutrino methods paper, and its full-text analysis gives a quantitative no-go result for neutrino intensity interferometry across the source classes considered. The result is useful for ruling out an observational strategy on fundamental physical grounds, rather than merely identifying a technological limitation."
+            },
+            {
+              "arxiv_id": "2612.23264",
+              "priority": "must_read",
+              "title": "A Crustal-Avalanche Mechanism for Repeating Fast Radio Bursts Lacking Earthquake-Like Productivity",
+              "reason": "The paper directly addresses repeating-FRB engine physics. Its full-body results provide a near-zero burst-productivity measurement, constrain earthquake-like triggering, and show that a finite-size crustal-avalanche model is consistent with the observations, making it useful for evaluating FRB repetition mechanisms."
+            },
+            {
+              "arxiv_id": "2612.23485",
+              "priority": "must_read",
+              "title": "Expedited growth of intermediate-mass black holes fed by repeated tidal disruption of stars",
+              "reason": "This is relevant to the TDE transient channel because it models how a debris envelope changes stellar feeding and the TDE rate around an IMBH. Its quantified feeding-rate enhancement and TDE-rate suppression provide useful constraints on that channel."
+            },
+            {
+              "arxiv_id": "2612.23772",
+              "priority": "must_read",
+              "title": "Charge-Dependent Cosmic-Ray Injection at the Knee: Constraints from LHAASO",
+              "reason": "This is directly within cosmic-ray injection, propagation, and composition. The full-text results use an independent composition test to constrain charge-dependent injection and find the conclusion robust across three hadronic interaction models, making the result useful beyond a fit to the all-particle spectrum alone."
+            },
+            {
+              "arxiv_id": "2612.23829",
+              "priority": "must_read",
+              "title": "Sunward Cosmic-Ray Excess in the Hours Before ICME-Associated Disturbances Reach Earth",
+              "reason": "This paper is within scope because it studies cosmic-ray directional transport associated with ICME disturbances. Its event-based precursor measurement and quantified short-lead forecast improvement make it useful for research on cosmic-ray propagation."
+            },
+            {
+              "arxiv_id": "2612.24714",
+              "priority": "must_read",
+              "title": "Theoretical Models for Repeating Partial TDEs",
+              "reason": "This is a detailed theoretical review of repeating partial TDEs, a transient-accretion and flare-radiation problem that falls within the astrophysical radiation-mechanism remit. Its synthesis of formation, stripping, fallback, and stream-disk emission models is a useful reference for developing and testing physical interpretations."
+            },
+            {
+              "arxiv_id": "2612.24930",
+              "priority": "must_read",
+              "title": "Probing Kink-Driven Nonthermal Emission in Jets Using 3D PIC Simulations",
+              "reason": "This paper is directly within the core scope of relativistic-jet radiation and nonthermal particle acceleration. Its body-level results provide testable, band-dependent polarization predictions and show why X-ray polarization alone is not a unique discriminator of the acceleration mechanism."
+            }
+          ],
           "data_file": "daily/2026-12-15.json"
         },
         {

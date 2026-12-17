@@ -1,0 +1,91 @@
+{
+  "primary_id": "GRB 261216B",
+  "slug": "grb-261216b",
+  "aliases": [],
+  "event_type": "GRB",
+  "canonical_t0": {
+    "instrument": "Fermi/GBM",
+    "utc_iso": "2026-12-16T10:56:25.000Z",
+    "circular_id": 46467
+  },
+  "best_redshift": null,
+  "has_redshift_conflict": false,
+  "redshifts": [],
+  "photometry_points": [
+    {
+      "circular_id": 46461,
+      "dt_hours": 0.57,
+      "band": "Clear/L",
+      "mag": 20.13,
+      "mag_err": 0.3,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "Panzhihua 60cm",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46463,
+      "dt_hours": 45.35,
+      "band": "g",
+      "mag": 20.51,
+      "mag_err": 0.26,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "Unknown",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46463,
+      "dt_hours": 55.9,
+      "band": "r",
+      "mag": 20.02,
+      "mag_err": 0.2,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "Unknown",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46463,
+      "dt_hours": 67.28,
+      "band": "i",
+      "mag": 19.9,
+      "mag_err": 0.1,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "telescope": "Unknown",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    }
+  ],
+  "xray_points": [],
+  "radio_points": [],
+  "multi_messenger": [],
+  "feature_zoom": {
+    "enabled": true,
+    "bands": [
+      "r",
+      "i"
+    ],
+    "t_min_hours": 8,
+    "t_max_hours": 42,
+    "alpha_ref": 1.4,
+    "title": "Late-time plateau & rebrightening zoom",
+    "callouts": []
+  },
+  "circular_count": 12,
+  "last_circular_id": 46470,
+  "last_updated_utc": "2026-12-17T01:31:00.702Z",
+  "status": "active"
+}

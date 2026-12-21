@@ -7,16 +7,16 @@
   "generated_at": "2026-12-16T18:00:01.403Z",
   "counts": {
     "total": 84,
-    "analyzed": 82,
+    "analyzed": 84,
     "must_read": 8,
-    "worth_knowing": 10,
-    "skip": 64,
-    "pending": 2
+    "worth_knowing": 11,
+    "skip": 65,
+    "pending": 0
   },
   "opening_brief": {
     "status": "ready",
     "edition_fingerprint": "7838448ddd65d9ea814dc3fbdc05c6e02c4b122b83131813754fab735c2d6653",
-    "intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 17 other key developments.",
+    "intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 18 other key developments.",
     "focus_paper": {
       "arxiv_id": "2612.23124",
       "revision": 1,
@@ -162,6 +162,12 @@
         "revision": 1,
         "source_fingerprint": "f83afa232b5b9ad722a3b5d94230dafb955c70834ced5453dddc7c914ae5a96c",
         "guide_fingerprint": "38a7e0a2fbc4a7c16a400f2c6bbda41cc05079535408cc4eaffb3b24e53c2fd4"
+      },
+      {
+        "arxiv_id": "2612.24772",
+        "revision": 1,
+        "source_fingerprint": "20873e600152080f9b6e2b91250c418dfbf460d2a4d10ff5b21cc88d27074059",
+        "guide_fingerprint": "612eb6b7d4538e9182d2413d6e81391b59c26ec1fb94b9a90696657ee4ba7edc"
       },
       {
         "arxiv_id": "2612.24814",
@@ -475,6 +481,12 @@
         "guide_fingerprint": "7c98771ebe582f65d01c39838a2298fbedaaf0ea7bc96a285de10323d12cf479"
       },
       {
+        "arxiv_id": "2612.24507",
+        "revision": 1,
+        "source_fingerprint": "a6ca997784aee4e00474ba44e0e8c80d74e6f87b0f72d3b95267ad20cb735efb",
+        "guide_fingerprint": "78c604063f6c7191fd8bbd73c34bfa1c29bc7ba7d832ae32667756b3aa007bcb"
+      },
+      {
         "arxiv_id": "2612.24513",
         "revision": 1,
         "source_fingerprint": "51b1abda947f8194f553d833d60220305afde344793d72284b48734cbae07e17",
@@ -688,6 +700,12 @@
       "priority": "worth_knowing",
       "title": "Weighing a young pulsar and its Be companion with Gaia DR4, VLBI, and pulsar timing",
       "reason": "This is a compact-object study of the young pulsar binary PSR B1259−63/LS 2883, using the stellar reflex orbit to constrain the system masses and geometry. The measurements are useful for the source’s high-energy interpretation, but their system-specific scope and parallax-zero-point sensitivity make Follow more appropriate than Must Read."
+    },
+    {
+      "arxiv_id": "2612.24772",
+      "priority": "worth_knowing",
+      "title": "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+      "reason": "This review concerns core-collapse-supernova neutrino emission and observability, a neutrino multi-messenger counterpart topic. It is worth knowing for its quantitative source-to-detector synthesis and multi-detector inference framework, although the supplied evidence presents a broad review rather than a decisive new constraint or a demonstrated field-changing method."
     },
     {
       "arxiv_id": "2612.24814",
@@ -6437,14 +6455,6 @@
         }
       },
       {
-        "arxiv_id": "2612.24507",
-        "revision": 1,
-        "source_fingerprint": "a6ca997784aee4e00474ba44e0e8c80d74e6f87b0f72d3b95267ad20cb735efb",
-        "status": "failed",
-        "failure_reason": "API error HTTP 500",
-        "priority": "worth_knowing"
-      },
-      {
         "arxiv_id": "2612.24513",
         "revision": 1,
         "status": "ready",
@@ -6989,14 +6999,6 @@
           },
           "prerequisite_works": []
         }
-      },
-      {
-        "arxiv_id": "2612.24772",
-        "revision": 1,
-        "source_fingerprint": "20873e600152080f9b6e2b91250c418dfbf460d2a4d10ff5b21cc88d27074059",
-        "status": "failed",
-        "failure_reason": "API error HTTP 500",
-        "priority": "worth_knowing"
       },
       {
         "arxiv_id": "2612.24775",
@@ -8026,6 +8028,210 @@
           },
           "prerequisite_works": []
         }
+      },
+      {
+        "arxiv_id": "2612.24507",
+        "revision": 1,
+        "status": "ready",
+        "source_fingerprint": "a6ca997784aee4e00474ba44e0e8c80d74e6f87b0f72d3b95267ad20cb735efb",
+        "priority": "skip",
+        "own_direction": false,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.24507v1",
+          "inspected_sections": [
+            "Relativistic tidal properties of realistic anisotropic neutron stars",
+            "II.3 Magnetic-type love number",
+            "III Tidal Deformability",
+            "V Discussion",
+            "Appendix C Irrotational Branch",
+            "References",
+            "Introduction",
+            "I Introduction",
+            "II NS tidal love number",
+            "II.1 Unperturbed spherically symmetric configurations",
+            "II.2 Perturbed configuration",
+            "II.4 Electric-type Love number",
+            "IV Observational perspectives",
+            "Appendix A Static Background Configuration",
+            "Appendix B Time-dependent non-radial perturbation",
+            "B.1 Axial (magnetic) sector",
+            "B.2 Polar (electric) sector",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.24507v1",
+              "locator": "Relativistic tidal properties of realistic anisotropic neutron stars; II.3 Magnetic-type love number; III Tidal Deformability; V Discussion; Appendix C Irrotational Branch; References; Introduction; I Introduction; II NS tidal love number; II.1 Unperturbed spherically symmetric configurations; II.2 Perturbed configuration; II.4 Electric-type Love number; IV Observational perspectives; Appendix A Static Background Configuration; Appendix B Time-dependent non-radial perturbation; B.1 Axial (magnetic) sector; B.2 Polar (electric) sector; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "d8f6dc7dbdcfbb0f5078c9218e1b6155916ecb6c58c320f10a8ff1d4bf57840a"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gpt-6-luna",
+          "analyzed_at": "2026-12-17T18:39:28.994Z",
+          "reason": "The excerpts identify the work as a study of neutron-star tidal Love numbers and gravitational-wave tidal deformability. It does not directly address high-energy transient physics, astrophysical radiation, cosmic rays or neutrinos, or a multimessenger counterpart, so it is outside the stated core scope.",
+          "result": "未能从已检查材料中核实论文结果。",
+          "reading_entry": "III Tidal Deformability",
+          "problem": "未能从已检查材料中核实论文问题陈述。",
+          "method": "未能从已检查正文中核实方法说明。",
+          "assumptions": [],
+          "limits": [],
+          "citation_leads": [
+            "III Tidal Deformability: “In all cases, $\\bar{\\Lambda}$ decreases monotonically with compactness, spanning about six orders of magnitude”"
+          ],
+          "research_progress": "已检查材料不足以判断相对既有工作的增量。",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.24507/Tidal_Comp.png",
+              "caption": "Figure 5: Fractional difference between the dimensionless tidal deformability $\\bar{\\Lambda}$ computed with our formalism and the one obtained assuming $\\delta k^{\\theta}=0$, $\\bar{\\Lambda}^{\\delta k^{\\theta}=0}$, as a function of the stellar compactness $\\mathcal{C}$ for the Horvat (top panel) and Bowers–Liang (bottom panel) anisotropy models. Solid, dashed, and dotted lines correspond to the QHC21, GM1Y6, and SLy4 EOSs, respectively. The color scale indicates the value of the anisotropy parameter.",
+              "label": "Fig. 5",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Shows how the fractional difference in dimensionless tidal deformability between the paper’s formalism and the closure assumption $\\delta k^{\\theta}=0$ varies with compactness for two anisotropy models and three EOSs. The paper reports differences reaching about 30% for the Horvat model and more than 60% for the Bowers–Liang model.",
+              "is_schematic": true
+            },
+            {
+              "url": "/arxiv-figures/2612.24507/Tidal_LoveMag.png",
+              "caption": "Figure 1: Magnetic tidal Love numbers $k_{\\ell}^{\\rm mag}$ for $\\ell=2,3,4$ as a function of the stellar compactness $\\mathcal{C}$ for the Horvat (upper panel) and the Bowers–Liang (bottom panel) anisotropy model. Solid, dashed, and dotted lines correspond to the QHC21, GM1Y6, and SLy4 EOSs, respectively. The color scale corresponds to the value of the anisotropic parameter.",
+              "label": "Fig. 1",
+              "category": "theoretical",
+              "category_badge": "Physical Evolution",
+              "physical_core": "Shows magnetic tidal Love numbers for multipoles $\\ell=2,3,4$ versus compactness, across the Horvat and Bowers–Liang anisotropy models and three EOSs, with color indicating anisotropy strength.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "historical_edition": "announcement-2026-12-15",
+        "historical_edition_fingerprint": "7838448ddd65d9ea814dc3fbdc05c6e02c4b122b83131813754fab735c2d6653"
+      },
+      {
+        "arxiv_id": "2612.24772",
+        "revision": 1,
+        "status": "ready",
+        "source_fingerprint": "20873e600152080f9b6e2b91250c418dfbf460d2a4d10ff5b21cc88d27074059",
+        "priority": "worth_knowing",
+        "own_direction": true,
+        "coverage": {
+          "level": "body_partial",
+          "label": "已检查正文中支撑判断的指定章节",
+          "source_version": "arXiv:2612.24772v1",
+          "inspected_sections": [
+            "1 Introduction",
+            "3.3 Approaches to neutrino transport in supernova simulations",
+            "5.4 Cooling-phase emission",
+            "7.4.2 Multi-detector Bayesian inference and degeneracy breaking",
+            "7.5.5 High-volume optical modules: collective burst timing",
+            "8 Summary and Outlook",
+            "Introduction",
+            "Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability",
+            "2 Core-Collapse Supernovae and the Overall Picture of Neutrino Emission",
+            "2.1 Core collapse, bounce, and shock stall",
+            "2.2 Protoneutron-star formation and post-bounce evolution",
+            "2.3 Phases of supernova neutrino emission",
+            "3 Neutrino Microphysics and Radiation Transport",
+            "3.1 Neutrino production, absorption, and scattering",
+            "3.2 Neutrino opacity, neutrinospheres, and decoupling",
+            "3.4 Compact equations for heating, transport, and detector response",
+            "4 Explosion Mechanism and Multi-Dimensional Hydrodynamics",
+            "4.1 Delayed neutrino-heating mechanism",
+            "4.2 Gain region, heating and cooling balance",
+            "4.3 Convection, SASI, and protoneutron-star convection",
+            "5 Characteristics of Supernova Neutrino Emission",
+            "5.1 Pre-supernova neutrinos",
+            "5.2 Neutronization burst",
+            "5.3 Accretion-phase emission",
+            "5.5 Dependence on progenitor, equation of state, and dimensionality",
+            "6 Flavor conversion in the source-to-observer mapping",
+            "7 Neutrino Detection and Inference",
+            "7.1 Stage 0: pre-supernova monitoring",
+            "7.2 Detection prospects in terrestrial neutrino observatories",
+            "7.3 Initial alert packet and early localization",
+            "7.4 Detector-level forward modeling and joint inference",
+            "7.4.1 From simulation outputs to detector-level observables",
+            "7.5 Detector channel physics and event reconstruction",
+            "7.5.1 Compact benchmark rate model",
+            "7.5.2 Water Cherenkov detectors: high statistics and pointing",
+            "7.5.3 Liquid argon detectors: early electron-neutrino sensitivity",
+            "7.5.4 Scintillator detectors: spectroscopy and multi-channel decomposition",
+            "7.6 Scenario-based science return for a future Galactic event",
+            "References",
+            "Instructions for reporting errors"
+          ],
+          "source_references": [
+            {
+              "kind": "arxiv_source_package",
+              "url": "https://export.arxiv.org/src/2612.24772v1",
+              "locator": "1 Introduction; 3.3 Approaches to neutrino transport in supernova simulations; 5.4 Cooling-phase emission; 7.4.2 Multi-detector Bayesian inference and degeneracy breaking; 7.5.5 High-volume optical modules: collective burst timing; 8 Summary and Outlook; Introduction; Neutrinos in Core-Collapse Supernovae: Physics, Signals, and Observability; 2 Core-Collapse Supernovae and the Overall Picture of Neutrino Emission; 2.1 Core collapse, bounce, and shock stall; 2.2 Protoneutron-star formation and post-bounce evolution; 2.3 Phases of supernova neutrino emission; 3 Neutrino Microphysics and Radiation Transport; 3.1 Neutrino production, absorption, and scattering; 3.2 Neutrino opacity, neutrinospheres, and decoupling; 3.4 Compact equations for heating, transport, and detector response; 4 Explosion Mechanism and Multi-Dimensional Hydrodynamics; 4.1 Delayed neutrino-heating mechanism; 4.2 Gain region, heating and cooling balance; 4.3 Convection, SASI, and protoneutron-star convection; 5 Characteristics of Supernova Neutrino Emission; 5.1 Pre-supernova neutrinos; 5.2 Neutronization burst; 5.3 Accretion-phase emission; 5.5 Dependence on progenitor, equation of state, and dimensionality; 6 Flavor conversion in the source-to-observer mapping; 7 Neutrino Detection and Inference; 7.1 Stage 0: pre-supernova monitoring; 7.2 Detection prospects in terrestrial neutrino observatories; 7.3 Initial alert packet and early localization; 7.4 Detector-level forward modeling and joint inference; 7.4.1 From simulation outputs to detector-level observables; 7.5 Detector channel physics and event reconstruction; 7.5.1 Compact benchmark rate model; 7.5.2 Water Cherenkov detectors: high statistics and pointing; 7.5.3 Liquid argon detectors: early electron-neutrino sensitivity; 7.5.4 Scintillator detectors: spectroscopy and multi-channel decomposition; 7.6 Scenario-based science return for a future Galactic event; References; Instructions for reporting errors",
+              "description": "Complete, revision-matched arXiv TeX source package",
+              "sha256": "41705d555e4f9f9bc03854a18272a69702bf73d57b8ca227bdee8ff310e3471c"
+            }
+          ]
+        },
+        "analysis": {
+          "origin": "ai",
+          "model": "gpt-6-luna",
+          "analyzed_at": "2026-12-17T18:43:55.577Z",
+          "reason": "This review concerns core-collapse-supernova neutrino emission and observability, a neutrino multi-messenger counterpart topic. It is worth knowing for its quantitative source-to-detector synthesis and multi-detector inference framework, although the supplied evidence presents a broad review rather than a decisive new constraint or a demonstrated field-changing method.",
+          "result": "The review summarizes a core-collapse energy release of order $10^{53}\\,\\mathrm{erg}$, with about $99\\%$ emitted as neutrinos over roughly $10\\,\\mathrm{s}$. It describes a neutronization burst lasting about $10$–$30\\,\\mathrm{ms}$, an accretion phase of about $0.1$–$1\\,\\mathrm{s}$, and a cooling phase lasting seconds to tens of seconds. For some models at $10\\,\\mathrm{kpc}$, neutrinos may remain detectable in Super-Kamiokande beyond $30\\,\\mathrm{s}$ for low-mass neutron stars and beyond $100\\,\\mathrm{s}$ for high-mass models.",
+          "reading_entry": "7.4.2 Multi-detector Bayesian inference and degeneracy breaking",
+          "problem": "The central problem is mapping source emission through flavor conversion and propagation, and then through detector response, into observable counts from which explosion and remnant properties can be inferred. The review emphasizes that detector complementarity and inference degeneracies prevent a single detector from recovering the full flavor and spectral content.",
+          "method": "The review synthesizes supernova neutrino production and transport approaches, including multi-group Boltzmann transport, and detector-level forward modeling with joint multi-detector Bayesian inference. Its benchmark channel rate is $R_a(t)=\\frac{N_{T,a}}{4\\pi D^2}\\sum_{\\alpha\\in\\mathcal{F}_a}\\frac{L_\\alpha(t)}{\\langle E_\\alpha(t)\\rangle}\\langle\\sigma_a\\rangle_{\\alpha,\\mathrm{eff}}(t)$. For fixed spectral shape and $\\sigma_a\\propto E^n$, it gives $R_a\\propto L_\\nu\\langle E_\\nu\\rangle^{n-1}$; in particular, $R_{\\mathrm{IBD}}\\propto L_{\\bar\\nu_e}\\langle E_{\\bar\\nu_e}\\rangle$. These are approximate rate scalings, not a complete treatment of detector efficiencies, thresholds, and dead time.",
+          "assumptions": [
+            "Quantitative inference of source properties is conditional on the adopted flavor mapping."
+          ],
+          "limits": [
+            "The effects of collective and fast flavor conversion on detected signals remain uncertain, and inference is also affected by source-model, transport, and detector-response uncertainties."
+          ],
+          "citation_leads": [
+            "1 Introduction: “The collapse and rebound of a massive stellar core release an energy of order $10^{53}\\,\\mathrm{erg}$”",
+            "1 Introduction: “approximately $99\\%$ of that energy is emitted as neutrinos over a timescale of roughly ten seconds.”",
+            "5.4 Cooling-phase emission: “neutrinos may remain detectable in SK beyond $30\\,\\mathrm{s}$ for some low-mass neutron-star models”",
+            "5.4 Cooling-phase emission: “and beyond $100\\,\\mathrm{s}$ for some high-mass models at $10\\,\\mathrm{kpc}$.”",
+            "7.4.2 Multi-detector Bayesian inference and degeneracy breaking: “No single detector can recover the full flavor and spectral content of a CCSN burst.”",
+            "7.4.2 Multi-detector Bayesian inference and degeneracy breaking: “Bayesian joint analysis across detector classes is therefore essential.”",
+            "3.3 Approaches to neutrino transport in supernova simulations: “Multi-group Boltzmann transport in full six-dimensional phase space is the most complete classical description”",
+            "8 Summary and Outlook: “The quantitative inference prospects discussed here are therefore conditional on the adopted flavor mapping.”"
+          ],
+          "research_progress": "The review organizes a source-to-detector inference framework and stresses that cross-detector Bayesian analysis is needed to mitigate flavor and spectral degeneracies. It also gives explicit rate sensitivities to luminosity and mean energy, including the fixed-spectrum scaling $R_a\\propto L_\\nu\\langle E_\\nu\\rangle^{n-1}$, which helps connect source evolution to detector observables.",
+          "figures": [
+            {
+              "url": "/arxiv-figures/2612.24772/figure2.png",
+              "caption": "Figure 2: Schematic picture of energy- and flavor-dependent neutrino decoupling in a core-collapse supernova, adapted and extended from Raffelt [ 42 ]. The horizontal direction represents radius, and the vertical direction in each panel represents neutrino energy $E_{\\nu}$. Short randomly oriented arrows indicate repeated scatterings with short mean free paths in the optically thick interior, while longer outward arrows at larger radii indicate the transition to free streaming as the neutrino mean free path $\\lambda_{\\nu}$ increases. Electron-flavor neutrinos are shown with an effective charged-current neutrinosphere. For heavy-lepton flavors, thermal decoupling occurs at an energy sphere and transport decoupling at a farther-out transport sphere. The curved boundaries schematically show that higher-energy neutrinos generally decouple at larger radii; the actual layers depend on flavor, energy, interaction channel, matter profile, and transport treatment.",
+              "label": "Fig. 2",
+              "category": "theoretical",
+              "category_badge": "Physical Model Schematic",
+              "physical_core": "The schematic shows energy- and flavor-dependent neutrino decoupling in a core-collapse supernova: neutrinos transition from repeated scattering to free streaming as their mean free path increases. Electron-flavor neutrinos have an effective charged-current neutrinosphere, while heavy-lepton flavors have distinct energy and transport spheres; higher-energy neutrinos generally decouple at larger radii.",
+              "is_schematic": true
+            }
+          ],
+          "unresolved_checks": [
+            "No independent peer review or line-by-line recalculation performed.",
+            "Figures from source package have not undergone visual verification."
+          ],
+          "potential_lineage": {
+            "status": "no_match",
+            "reason": "No candidate scientific lineage identified from current evidence.",
+            "candidates": []
+          },
+          "prerequisite_works": []
+        },
+        "historical_edition": "announcement-2026-12-15",
+        "historical_edition_fingerprint": "7838448ddd65d9ea814dc3fbdc05c6e02c4b122b83131813754fab735c2d6653"
       }
     ],
     "knowledge_points": [],
@@ -8033,7 +8239,7 @@
     "opening_brief": {
       "status": "ready",
       "edition_fingerprint": "7838448ddd65d9ea814dc3fbdc05c6e02c4b122b83131813754fab735c2d6653",
-      "intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 17 other key developments.",
+      "intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 18 other key developments.",
       "focus_paper": {
         "arxiv_id": "2612.23124",
         "revision": 1,
@@ -8179,6 +8385,12 @@
           "revision": 1,
           "source_fingerprint": "f83afa232b5b9ad722a3b5d94230dafb955c70834ced5453dddc7c914ae5a96c",
           "guide_fingerprint": "38a7e0a2fbc4a7c16a400f2c6bbda41cc05079535408cc4eaffb3b24e53c2fd4"
+        },
+        {
+          "arxiv_id": "2612.24772",
+          "revision": 1,
+          "source_fingerprint": "20873e600152080f9b6e2b91250c418dfbf460d2a4d10ff5b21cc88d27074059",
+          "guide_fingerprint": "612eb6b7d4538e9182d2413d6e81391b59c26ec1fb94b9a90696657ee4ba7edc"
         },
         {
           "arxiv_id": "2612.24814",
@@ -8490,6 +8702,12 @@
           "revision": 1,
           "source_fingerprint": "701a78a733f1c638730bebd659a84d6a4f12ab8546ceebbd5185569c5cecb26d",
           "guide_fingerprint": "7c98771ebe582f65d01c39838a2298fbedaaf0ea7bc96a285de10323d12cf479"
+        },
+        {
+          "arxiv_id": "2612.24507",
+          "revision": 1,
+          "source_fingerprint": "a6ca997784aee4e00474ba44e0e8c80d74e6f87b0f72d3b95267ad20cb735efb",
+          "guide_fingerprint": "78c604063f6c7191fd8bbd73c34bfa1c29bc7ba7d832ae32667756b3aa007bcb"
         },
         {
           "arxiv_id": "2612.24513",

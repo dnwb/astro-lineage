@@ -1,38 +1,270 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-17T02:50:17.788Z",
+  "updated_at": "2026-12-21T02:24:18.985Z",
   "total_weeks": 15,
-  "total_daily_editions": 70,
+  "total_daily_editions": 72,
   "latest_week_id": "2026-W51",
-  "latest_daily_date": "2026-12-15",
+  "latest_daily_date": "2026-12-17",
   "weeks": [
     {
       "week_id": "2026-W51",
       "title": "Weekly Scientific Lineage · 2026-W51",
       "date_range": "2026-12-14 ~ 2026-12-20",
       "has_weekly_summary": true,
-      "executive_summary": "The week’s most relevant work traces transient signals from central-engine or progenitor conditions through ejecta and circumsource-medium interaction, plasma dissipation and radiative transfer to observable spectra, timing, and polarization; the supplied records identify no dedicated GRB-afterglow study, so jet results below are adjacent plasma-physics constraints rather than direct GRB measurements. The 174 analyzed papers include 29 retained high-energy transient works, while 136 were automatically screened as non-transient or broad galactic-background studies; author names were not included in the supplied records, so arXiv identifiers are used as explicit bibliographic subjects rather than assigning unverified authors.\n- **Engine-powered stripped-envelope supernovae**: arXiv:2612.17829 (author not specified in the supplied record) fitted six double-peaked events with delayed neutron-star to hybrid-star conversion at about 30–110 days after explosion, but its poorer common-core fit ($\\chi^2=389$ versus 278 for event-specific cores) weakens the claim of a universal core size.\n- **Supernova shocks, radiative transfer, and high-energy emission**: arXiv:2612.18947 (author not specified in the supplied record) reported a trial-calibrated, approximately $3.7\\sigma$ GeV excess from SN 2026sqf during days 25–115; dense-CSM hadronic and inverse-Compton explanations remain distinguishable only with further evidence. arXiv:2612.17742 (author not specified in the supplied record) derived a logarithmic-frequency group treatment that retains the exact Doppler frequency-boundary flux term, addressing a closure limitation in line-rich expanding ejecta.\n- **Neutrino microphysics and supernova inference**: arXiv:2612.17529 (author not specified in the supplied record) calculated energy-dependent, CP-even refractive contributions from virtual beta processes that can be comparable to or exceed the nonlocal matter term near neutrino decoupling. arXiv:2612.23154 (author not specified in the supplied record) found that known sources yield far fewer than one detectable interfering neutrino pair, ruling out practical neutrino intensity interferometry with considered detectors.\n- **Magnetar and FRB environments**: arXiv:2612.17991 (author not specified in the supplied record) modeled escaping MeV photons from electron Landau transitions while accounting for resonant reabsorption, and arXiv:2612.23264 (author not specified in the supplied record) found no measurable energy-dependent burst productivity in four repeating FRBs, with $a_{\\rm eff}=-0.030\\pm0.030$ and weak inferred triggering.\n- **Relativistic jet plasma and compact-object outflows**: arXiv:2612.24930 (author not specified in the supplied record) used 3D PIC simulations to connect kink-driven dissipation and synchrotron cooling to X-ray/optical polarization contrasts. arXiv:2612.18547 (author not specified in the supplied record) reported no significant VHE detection during the WR 140 periastron campaign, a useful constraint on particle acceleration in a colliding-wind binary.\n- **TDE outflows and accretion observables**: arXiv:2612.17967 (author not specified in the supplied record) predicted that an angle-dependent scattering photosphere can produce X-ray delays increasing from roughly 0 to 100 days between polar and equatorial viewing directions. arXiv:2612.24714 (author not specified in the supplied record) reviewed how repeated partial stripping, stellar structure, and stream–disk interactions complicate the mapping from fallback to observed luminosity.\n- **Compact-object observational support**: arXiv:2612.17824 (author not specified in the supplied record) found that NuSTAR spectra of 1A 0535+262 near the critical luminosity do not distinguish radiative from gas-mediated shocks, despite a residual 5–12 keV excess in the latter fit. arXiv:2612.18515 (author not specified in the supplied record) inferred that the radio bubble around NGC 1313 X-2 requires outflow power ranging from about $10^{37}$–$10^{38}\\,\\mathrm{erg\\,s^{-1}}$ for a collimated jet to about $10^{39}\\,\\mathrm{erg\\,s^{-1}}$ for a wider-angle wind.",
+      "executive_summary": "The week's causal chain runs from progenitor structure and compact-object engine physics through neutrino flavor evolution, magnetic dissipation, jet or wind launching, ejecta--CSM interaction, radiative transfer, and finally multi-messenger observables such as X-ray, gamma-ray, radio, neutrino, and gravitational-wave signals. Because first-author names were not included in the supplied metadata, the synthesis identifies papers explicitly by arXiv identifier and marks the author field as unavailable rather than inventing names.\n- **Core-collapse supernovae and neutrino physics**: arXiv:2612.25791 (first author not provided) found in 89 two-dimensional simulations that collective flavor conversion can either revive the shock or suppress explosion depending on conversion location and post-bounce phase; early heating can be enhanced, sustained-accretion heating can be reduced, and successful-model explosion energies can increase by up to a factor of $10$. arXiv:2612.17529 (first author not provided) derived an energy-dependent virtual-beta refractive splitting that reaches about $40\\%$ of the nonlocal matter term in the $e\\mu$ sector and nearly twice that term in the $e\\tau$ sector near neutrino decoupling. Together, these results show that neutrino microphysics can alter both flavor composition and the macroscopic explosion trajectory.\n- **Magnetar engines and high-energy emission**: arXiv:2612.17829 (first author not provided) fitted six double-peaked stripped-envelope supernovae with neutron-star to hybrid-star conversion delays of roughly $30$--$110$ days, but a common core-size fit remained poor with summed $\\chi^2=389$ versus $278$ for event-specific cores. arXiv:2612.17991 (first author not provided) showed that magnetar Landau transitions can produce local MeV features, while recoil and Coulomb reabsorption reduce the direct $7$--$22\\,\\mathrm{MeV}$ photon fraction from about $96\\%$ to $88\\%$ in the adopted examples. These calculations connect delayed engine evolution and magnetospheric radiative transfer to potentially diagnostic light-curve and MeV signatures.\n- **Supernova--CSM interaction and gamma rays**: arXiv:2612.18947 (first author not provided) reported a tentative $3.7\\sigma$ post-trial GeV signal from SN 2026sqf between days $25$ and $115$, with four photons at $5.8$--$11.9\\,\\mathrm{GeV}$; dense-CSM energetics favor hadronic emission but do not exclude inverse Compton radiation. arXiv:2612.27554 (first author not provided) reproduced several Type Ibn precursors with shock-powered He-rich CSM interaction requiring $D\\simeq10^{17}$--$5\\times10^{17}\\,\\mathrm{g\\,cm^{-1}}$ and ejecta energies of $10^{48}$--$1.5\\times10^{50}\\,\\mathrm{erg}$. arXiv:2612.17742 (first author not provided) supplied a deterministic logarithmic-frequency opacity averaging scheme that retains exact group-edge Doppler flux differences and Sobolev line contributions, directly improving radiation-transfer closure in expanding ejecta.\n- **Fast radio bursts and magnetar environments**: arXiv:2612.23264 (first author not provided) measured an effective productivity exponent $a_{\\rm eff}=-0.030\\pm0.030$ from $17{,}025$ bursts and constrained the ETAS branching ratio to $n\\lesssim0.05$--$0.2$, disfavoring earthquake-like triggering. arXiv:2612.27077 (first author not provided) found that simulated host dispersion measures evolve with redshift and turn over at feedback-dependent epochs, while current localized-FRB uncertainties cannot distinguish TNG, Illustris, and Simba. arXiv:2612.27819 (first author not provided) preferred a low-energy-broken cutoff power law for FRB 20240114A, but the apparent high-energy cutoff is not established because all cutoff models predict fewer than one burst above $10^{40}\\,\\mathrm{erg}$ despite one observed event.\n- **Relativistic jets and gamma-ray bursts**: arXiv:2612.24930 (first author not provided) used 3D PIC calculations to show that synchrotron cooling spatially separates X-ray and optical emitting particles in kink-driven jets, yielding X-ray polarization of roughly $10$--$15\\%$ near the flare peak and an X-ray-to-optical polarization ratio of about $4$--$6$. arXiv:2612.25341 (first author not provided) predicted that Rubin could discover approximately $406\\,\\mathrm{yr^{-1}}$ optical collapsar-GRB counterparts without gamma-ray triggers, but only about $2.3\\,\\mathrm{yr^{-1}}$ well-sampled orphan afterglows. arXiv:2612.26102 (first author not provided) identified 129 short-GRB-like episodes in 36 long GRBs, showing that Amati-plane location and spectral lag do not uniquely identify progenitor class.\n- **Tidal disruption events and accretion-flow transients**: arXiv:2612.17967 (first author not provided) predicted that an outflow photosphere can delay X-rays from nearly zero to roughly $100$ days as the viewing angle changes from $0^\\circ$ to $90^\\circ$. arXiv:2612.25652 (first author not provided) placed the transition from circularization limit cycles to stream destruction at about $1.7$--$3.3\\,t_{\\rm peak}$, linking optical/X-ray evolution to envelope growth and drag dissipation. arXiv:2612.28577 (first author not provided) found a second AT 2022dyt X-ray flare with $L_{\\rm X}\\simeq1.92\\times10^{43}\\,\\mathrm{erg\\,s^{-1}}$ and a post-plateau decay $L_{\\rm X}\\propto t^{-6.23}$, showing that radiation-pressure disk instability and repeated partial disruption remain observationally degenerate.\n- **Compact binaries and multimessenger counterparts**: arXiv:2612.26964 (first author not provided) produced 15 high-accuracy BH--NS waveforms spanning $q=2.5$--$5.0$ and $\\Lambda_2=505.2$--$2552.2$, with dominant-mode overlaps as high as $0.994$--$0.999$ for IMRPhenomNSBH. arXiv:2612.27753 (first author not provided) identified a $P\\simeq540\\,\\mathrm{s}$ helium ultracompact binary with $\\dot P=(-1.57\\pm0.16)\\times10^{-12}\\,\\mathrm{s\\,s^{-1}}$, slower than the pure-GW prediction and implying a semi-degenerate or contracting donor. arXiv:2612.27026 (first author not provided) showed that candidate GW--supernova associations require explicit temporal, three-dimensional localization, and event-rate factors; the studied candidates did not reach the stated confident-association threshold $\\mathcal{O}\\geq10$.\n- **X-ray binaries and accretion-flow observables**: arXiv:2612.17824 (first author not provided) found that NuSTAR spectra of 1A 0535+262 near $L_{\\rm crit}$ cannot distinguish radiative from gas-mediated shocks, while the gas-mediated model retains a $0.6$--$1.1\\%$ excess at $5$--$12\\,\\mathrm{keV}$. arXiv:2612.27457 (first author not provided) predicted that near-Eddington thick-disk spectra peak at $1$--$3\\,\\mathrm{keV}$ and that magnetic topology can drive polarization from below $4\\%$ for dipolar models to about $20\\%$ for quadrupolar models. arXiv:2612.28086 (first author not provided) found a shared nonlinear vortex-creep fraction $(I_{\\rm a}/I_{\\rm c})=(5.4\\pm0.1)\\times10^{-3}$ in PSR J2021+3651, with a Bayes factor of about $300$ over independent glitch fractions, but no significant GeV flux response to spin-down changes.",
       "statistics": {
-        "total_analyzed": 174,
-        "must_read_count": 19,
-        "worth_knowing_count": 19,
-        "skip_count": 136
+        "total_analyzed": 360,
+        "must_read_count": 52,
+        "worth_knowing_count": 31,
+        "skip_count": 277
       },
-      "top_picks_count": 6,
+      "top_picks_count": 14,
       "days": [
+        {
+          "date": "2026-12-17",
+          "weekday": "Thu",
+          "week_id": "2026-W51",
+          "batch_id": "announcement-2026-12-17",
+          "total_papers": 92,
+          "analyzed_count": 92,
+          "must_read_count": 19,
+          "worth_knowing_count": 2,
+          "skip_count": 71,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Globally Coherent Dynamo Waves in Thin Accretion Disks\" and 20 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.27359",
+              "priority": "must_read",
+              "title": "Globally Coherent Dynamo Waves in Thin Accretion Disks",
+              "reason": "This is an in-scope compact-object astrophysical radiation and variability-mechanism study: MRI dynamo waves transport magnetic energy into the disk atmosphere and are linked to coronal energetics. Its global-GRMHD validation and quantitative mean-field scalings make it a high-utility Must Read."
+            },
+            {
+              "arxiv_id": "2612.27360",
+              "priority": "must_read",
+              "title": "Superradiant Reverberation Mapping",
+              "reason": "This is a compact-object high-energy X-ray and astrophysical-radiation paper: it models Fe K$\\alpha$ reflection from black-hole X-ray binaries and develops a matched-template search for a superradiant-cloud signature. The complete body provides quantitative signal, coherence, noise, and detectability results, satisfying the field, evidence, and research-utility requirements for Must Read."
+            },
+            {
+              "arxiv_id": "2612.27432",
+              "priority": "must_read",
+              "title": "SDSS-V LVM: Mapping chemical abundances, ionization, and kinematics of the Wolf-Rayet bubbles S 308 and NGC 3199",
+              "reason": "Must Read: this paper directly addresses structured circumstellar media, wind-driven shocks, ionization, and stellar mechanical feedback. Its full-text sections provide spatially resolved quantitative constraints on WR-ejecta/ISM mixing, nebular kinematics, bow-shock interpretations, and wind-energy coupling."
+            },
+            {
+              "arxiv_id": "2612.27434",
+              "priority": "must_read",
+              "title": "The applicability of the averaged transition probability of neutrino oscillation in astrophysics",
+              "reason": "This is a core high-energy astrophysical-neutrino methodology paper that quantitatively tests when the oscillation-averaged flavor-transition probability is valid. Its wave-packet, source-geometry, source-motion, detector-size, and energy-bandwidth criteria provide reusable conditions for interpreting astrophysical neutrino flavor measurements."
+            },
+            {
+              "arxiv_id": "2612.27457",
+              "priority": "must_read",
+              "title": "Spectra and Polarimetry of Accretion Disks with Geometrically Thick Envelopes: Postprocessing Near-Eddington AthenaK Accretion Simulations",
+              "reason": "This is a core compact-object high-energy radiation study of near-Eddington black-hole accretion flows, with direct predictions for X-ray spectra and polarization. The complete body provides quantitative, testable inclination- and magnetic-topology diagnostics, making it useful for interpreting high-energy observations."
+            },
+            {
+              "arxiv_id": "2612.27554",
+              "priority": "must_read",
+              "title": "Wolf-Rayet progenitors: Shock-Powered Precursors of Type Ibn Supernovae",
+              "reason": "This paper is directly within the core direction because it models shock-powered Type Ibn precursors produced by ejecta interaction with pre-existing circumstellar material. The complete body provides quantitative shock dynamics, radiative diffusion, photospheric evolution, multi-object fits, and MESA/CHIPS progenitor constraints, satisfying both the body-evidence and research-utility requirements."
+            },
+            {
+              "arxiv_id": "2612.27753",
+              "priority": "must_read",
+              "title": "Discovery of a hot, 9-minute orbital period, ultra-compact accreting binary: BGEM J1853-1854",
+              "reason": "This is a compact-object multimessenger/LISA study of a newly discovered ultracompact accreting binary, directly relevant to the group’s compact-object and gravitational-wave counterpart scope. Its full text reports a statistically strong orbital-period derivative together with quantitative donor-structure and LISA constraints, making it a high-utility Must Read."
+            },
+            {
+              "arxiv_id": "2612.27819",
+              "priority": "must_read",
+              "title": "A Model Comparison of Power-law Forms for the Differential Energy Distribution of the Hyperactive Repeating FRB 20240114A",
+              "reason": "This is a core FRB burst-energy-distribution study with full-body evidence, quantitatively testing whether a high-energy cutoff is required and measuring activity-phase evolution. Its model comparison and robustness tests are directly useful for interpreting burst energetics, although they do not establish an intrinsic source cutoff."
+            },
+            {
+              "arxiv_id": "2612.28086",
+              "priority": "must_read",
+              "title": "Long-term evolution of PSR J2021+3651 with nearly 18 yr of Fermi-LAT observations",
+              "reason": "This is a core compact-object high-energy and astrophysical-radiation study of the gamma-ray pulsar PSR J2021+3651. The complete body provides a strong Bayesian constraint on glitch recovery and quantitative limits on the coupling between spin-down evolution and gamma-ray emission, making it worth reading in full."
+            },
+            {
+              "arxiv_id": "2612.28151",
+              "priority": "must_read",
+              "title": "Understanding spectral behaviors of blazars at optical window in a unified manner",
+              "reason": "This is a core relativistic-jet radiation-mechanism study of blazar optical synchrotron spectral variability. Its full-text modeling and sample analysis provide a quantitative, testable explanation of RWB/BWB behavior through peak-frequency shifts, Doppler changes, and background components."
+            },
+            {
+              "arxiv_id": "2612.28198",
+              "priority": "must_read",
+              "title": "A proton-synchrotron interpretation of the TeV excess in PG 1553+113",
+              "reason": "This paper directly concerns high-energy astrophysical radiation mechanisms, proton acceleration, and hadronic emission in an AGN jet. The complete body provides a quantitative two-zone leptohadronic interpretation of the TeV excess and tests the physical origin of a tentative GeV feature."
+            },
+            {
+              "arxiv_id": "2612.28271",
+              "priority": "must_read",
+              "title": "\"I'm back\": The dramatic return(s) of soft X-ray flares years after an X-ray-peaks-before-optical tidal disruption event",
+              "reason": "This is a core high-energy transient study of recurrent soft X-ray emission from a tidal disruption event (TDE). Its multi-epoch observations and comparison of explanations for the late flares provide useful constraints on TDE accretion and emission."
+            },
+            {
+              "arxiv_id": "2612.28356",
+              "priority": "must_read",
+              "title": "Warped Accretion Disks around Black Holes. I. Continuum Reverberation Mapping",
+              "reason": "This is an in-domain astrophysical radiation and reverberation-modeling study whose warped-disk self-irradiation materially changes continuum-lag interpretation. The complete body provides a quantitative model, fits to NGC 5548, and explicit low-frequency residuals rather than relying only on the abstract."
+            },
+            {
+              "arxiv_id": "2612.28577",
+              "priority": "must_read",
+              "title": "A Repeated X-ray Flare in the Tidal Disruption Event AT 2022dyt",
+              "reason": "This is a core high-energy transient and astrophysical-radiation study of a repeated TDE X-ray flare, testing late accretion activity and competing disk models. The full text provides an unusual decay law, multiwavelength constraints, and quantitative limits on the flare origin, making it useful for interpreting late-stage X-ray-selected TDEs."
+            },
+            {
+              "arxiv_id": "2612.28712",
+              "priority": "must_read",
+              "title": "Images of Neutron Stars with Anisotropic Pressure under Thick Disk Illumination",
+              "reason": "This paper lies within the core direction through relativistic thermal-synchrotron radiation, radiative transfer, and compact-object imaging around neutron stars and black holes. The complete body provides quantitative, testable image diagnostics for compactness, inclination, and magnetic-field angular dependence, making it useful for research on strong-gravity radiation signatures."
+            },
+            {
+              "arxiv_id": "2612.28952",
+              "priority": "must_read",
+              "title": "Prediction of TeV $γ$-ray Emission from galactic bubbles",
+              "reason": "This is a core cosmic-ray acceleration and high-energy radiation-mechanism study of forward shocks in galactic bubbles. The full text provides a transport calculation, a quantitative multi-TeV electron maximum, and a testable TeV inverse-Compton morphology, satisfying both the core-direction and full-text utility criteria."
+            },
+            {
+              "arxiv_id": "2612.28961",
+              "priority": "must_read",
+              "title": "A Fundamental Limit on the Adiabatic Index in Standing Accretion Shocks and The Near-Critical Nature of Core-Collapse Supernovae",
+              "reason": "This is a core-collapse-supernova standing-accretion-shock study, directly addressing shock dynamics and the stability of post-shock accretion flows. The complete body provides a quantitative adiabatic-index threshold, global eigenmode analysis, and numerical validation, making it a Must Read."
+            },
+            {
+              "arxiv_id": "2612.28985",
+              "priority": "must_read",
+              "title": "Neutron-star merger theory at the end of 2026",
+              "reason": "This is a core high-energy multimessenger review of neutron-star mergers, their relativistic jets, ejecta, electromagnetic counterparts, and post-merger gravitational waves. The full-text discussion provides quantitative merger thresholds, ejecta and remnant constraints, EOS scalings, and unresolved problems with direct research utility."
+            },
+            {
+              "arxiv_id": "2612.29438",
+              "priority": "must_read",
+              "title": "Stirring the Heart of the Fountain: JWST's View of Black Hole-Driven Jets, Shocks, and Star Formation in Abell 2597",
+              "reason": "This is a core-direction observational study of astrophysical radiation and energy transfer in black-hole-driven jets, shocks, and molecular gas. Full-body JWST results provide quantitative constraints on jet-driven mechanical heating and competing stellar, X-ray, and cosmic-ray heating, so it merits Must Read."
+            }
+          ],
+          "data_file": "daily/2026-12-17.json"
+        },
+        {
+          "date": "2026-12-16",
+          "weekday": "Wed",
+          "week_id": "2026-W51",
+          "batch_id": "announcement-2026-12-16",
+          "total_papers": 92,
+          "analyzed_count": 92,
+          "must_read_count": 14,
+          "worth_knowing_count": 9,
+          "skip_count": 69,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Gamma-Ray Burst Discovery in the Rubin Era\" and 22 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.25341",
+              "priority": "must_read",
+              "title": "Gamma-Ray Burst Discovery in the Rubin Era",
+              "reason": "This GRB afterglow and multimessenger-counterpart study belongs to the core direction. Its body-supported LSST simulations quantify detection yields and the difficulty of identifying off-axis events, making it useful for survey and follow-up planning."
+            },
+            {
+              "arxiv_id": "2612.25343",
+              "priority": "must_read",
+              "title": "Super-heavy annihilating dark matter at present and upcoming neutrino telescopes",
+              "reason": "This is a core high-energy-neutrino-source and neutrino-telescope constraint study. The full-text evidence shows that current IceCube data exclude substantial previously allowed parameter space, while the paper also develops projections for next-generation neutrino telescopes."
+            },
+            {
+              "arxiv_id": "2612.25359",
+              "priority": "must_read",
+              "title": "From UV to X-ray: AGN radiation strongly self-regulates the growth of intermediate-mass black holes in simulated low-mass galaxies",
+              "reason": "This is a core-direction AGN radiation and astrophysical feedback study using radiation-MHD, multifrequency UV/X-ray transfer, and non-equilibrium chemistry to model IMBH accretion. Its complete-body results provide a strong, quantitative and testable self-regulation mechanism, making it a Must Read."
+            },
+            {
+              "arxiv_id": "2612.25421",
+              "priority": "must_read",
+              "title": "NE2025 over-predicts angular broadening near the Galactic plane: A test of Galactic electron density models with VLBI core sizes of active galactic nuclei",
+              "reason": "This is a high-value constraint on Galactic plasma scattering, an important foreground contribution when interpreting radio-transient propagation, including FRBs. Although its data are AGN VLBI core sizes rather than FRBs, the full-text result identifies a substantial low-latitude overprediction in NE2025, making it a valuable propagation-model study."
+            },
+            {
+              "arxiv_id": "2612.25652",
+              "priority": "must_read",
+              "title": "Circularization by Limit Cycle and Stream Destruction in Tidal Disruption Events",
+              "reason": "This is a TDE circularization study focused on stream shocks, orbital drag, and mixing, relevant to high-energy transient dynamics. Its physically testable two-stage model also quantifies when stream-envelope interaction can take over from recurrent self-intersection."
+            },
+            {
+              "arxiv_id": "2612.25668",
+              "priority": "must_read",
+              "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
+              "reason": "This paper is directly relevant to multimessenger electromagnetic-counterpart searches: it develops an early-warning and localization workflow for massive black-hole binary mergers, with sky areas reaching the scale of an optical survey field. Its end-to-end detection, foreground-subtraction, and inference methods show substantial utility for counterpart follow-up, even though it does not study high-energy emission physics."
+            },
+            {
+              "arxiv_id": "2612.25791",
+              "priority": "must_read",
+              "title": "Collective neutrino flavor conversions in 2D supernova models: Reversed explosion outcomes, higher energies, and more neutron-rich ejecta",
+              "reason": "This paper is directly within core-collapse supernova neutrino physics and the high-energy-neutrino-source theme. Its broad 2D survey finds that collective flavor conversions can alter explosion outcomes, energy, ejecta, and remnant properties, making the results useful for CCSN modeling."
+            },
+            {
+              "arxiv_id": "2612.25802",
+              "priority": "must_read",
+              "title": "Searching for High-Energy Neutrinos in Stripped-Envelope Supernova Light-Curve Space",
+              "reason": "This is a core high-energy-neutrino source-search paper directly tied to stripped-envelope supernovae. The full-body analysis supplies a prespecified detector-level population method, quantitative null results, and a physical energy-scale constraint, making it useful as a Must Read."
+            },
+            {
+              "arxiv_id": "2612.26102",
+              "priority": "must_read",
+              "title": "Short-GRB-like Emission Episodes in Long Gamma-Ray Bursts: Implications for the Amati Classification",
+              "reason": "This is a time-resolved observational study of GRB prompt emission, directly relevant to GRB radiation and jet phenomenology. Its finding that short-GRB-like prompt properties occur in episodes within long bursts materially limits using the Amati classification alone as a progenitor diagnostic."
+            },
+            {
+              "arxiv_id": "2612.26735",
+              "priority": "must_read",
+              "title": "The MandelZoom project III: intermediate-mass black hole growth regulated by stellar feedback and AGN jets from accretion disc to circumgalactic scales",
+              "reason": "This is directly within the included AGN-jet and shock-feedback scope: it studies Blandford–Znajek jets from an intermediate-mass black hole and their coupling to a dwarf galaxy’s multiphase gas. The completed-body material provides quantitative results on long-lived circumnuclear gas supply, shock dissipation, and outflows, making it useful beyond background context."
+            },
+            {
+              "arxiv_id": "2612.26964",
+              "priority": "must_read",
+              "title": "Long, high-accuracy SpEC waveforms for black hole-neutron star binaries across mass ratio and tidal deformability",
+              "reason": "This is an in-scope compact-object multimessenger waveform-modeling study directly relevant to black hole-neutron star merger counterparts. The complete text provides quantitative numerical-error budgets and semi-analytical-model comparisons, making the waveform set useful for calibration, validation, and multimessenger interpretation."
+            },
+            {
+              "arxiv_id": "2612.27026",
+              "priority": "must_read",
+              "title": "Chance coincidences and the odds of gravitational-wave--supernova associations",
+              "reason": "This is a directly relevant gravitational-wave–supernova multi-messenger association study. It quantifies chance coincidences and provides a joint odds framework that shows why apparent matches should not be treated as confident associations."
+            },
+            {
+              "arxiv_id": "2612.27077",
+              "priority": "must_read",
+              "title": "Evidence for the Redshift Evolution of Fast Radio Burst Host Dispersion Measures from Hydrodynamical Simulations and Observations",
+              "reason": "This is a core FRB host-environment and dispersion-measure study. Its full-text simulation comparisons find substantial redshift evolution that depends on baryonic feedback, with implications for interpreting FRB dispersion measurements and their use in cosmology."
+            },
+            {
+              "arxiv_id": "2612.27087",
+              "priority": "must_read",
+              "title": "NSF-DOE Vera C. Rubin Observatory follow-up of the sub-solar mass gravitational wave candidate S251112cm",
+              "reason": "This is a core multimessenger counterpart study of a sub-solar-mass gravitational-wave candidate, with full-body evidence for a null optical counterpart and quantitative kilonova exclusions. Its model constraints and comparison of Rubin difference-imaging pipelines provide useful advances for transient and kilonova searches."
+            }
+          ],
+          "data_file": "daily/2026-12-16.json"
+        },
         {
           "date": "2026-12-15",
           "weekday": "Tue",
           "week_id": "2026-W51",
           "batch_id": "announcement-2026-12-15",
           "total_papers": 84,
-          "analyzed_count": 82,
+          "analyzed_count": 84,
           "must_read_count": 8,
-          "worth_knowing_count": 10,
-          "skip_count": 64,
-          "pending_count": 2,
+          "worth_knowing_count": 11,
+          "skip_count": 65,
+          "pending_count": 0,
           "brief_status": "ready",
-          "brief_intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 17 other key developments.",
+          "brief_intro": "Featured reading: \"Little Red Dots in the Mid-Infrared: Diversity and Clues to Their Physical Origins\" and 18 other key developments.",
           "highlights": [
             {
               "arxiv_id": "2612.23124",

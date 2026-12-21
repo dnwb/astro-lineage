@@ -1,6 +1,6 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-21T14:11:18.136Z",
+  "updated_at": "2026-12-21T18:35:52.957Z",
   "total_weeks": 16,
   "total_daily_editions": 73,
   "latest_week_id": "2026-W52",
@@ -8,17 +8,17 @@
   "weeks": [
     {
       "week_id": "2026-W52",
-      "title": "高能天体物理 arXiv 每周学术脉络 (2026-W52)",
+      "title": "Weekly Scientific Lineage · 2026-W52",
       "date_range": "2026-12-21 ~ 2026-12-27",
-      "has_weekly_summary": false,
-      "executive_summary": "本周暂未生成宏观脉络总结。",
+      "has_weekly_summary": true,
+      "executive_summary": "The causal chain highlighted this week runs from compact-object environments and accretion or shock dynamics, through energy injection, particle acceleration, radiation transfer, and absorption, to multimessenger observables and physical inference. The weekly metadata did not provide author names, so the synthesis identifies each study by its arXiv record rather than inventing first-author names.\n- **Tidal disruption dynamics and accretion physics**: arXiv:2612.29508 (first author unavailable) developed the Caronte multi-mass Fokker–Planck framework and found Milky-Way-nucleus rates of $\\Gamma_{\\mathrm{TDE}}=47.1\\times10^{-6}\\,\\mathrm{yr}^{-1}$, $\\Gamma_{\\mathrm{DP/PS}}=188\\times10^{-6}\\,\\mathrm{yr}^{-1}$, and $\\Gamma_{\\mathrm{EMRI}}=195\\times10^{-9}\\,\\mathrm{yr}^{-1}$, with $89\\%$ of EMRIs produced by stellar-mass black holes. arXiv:2612.29943 (first author unavailable) synthesized how fallback, circularization, disk-state transitions, corona formation, and selection effects connect TDE light curves to black-hole demographics. arXiv:2612.31160 (first author unavailable) argued that AT2018fyk is dynamically compatible with disruption by a $\\sim10^{5}\\,M_\\odot$ secondary in a supermassive-black-hole binary, while emphasizing that the spectral degeneracy with a host-mass black hole is not fully removed.\n- **Relativistic jets and gamma-ray bursts**: arXiv:2612.31240 (first author unavailable) showed that the soft-X-ray absence of Pulse 1 in GRB 250704B can be reproduced by a rapidly evolving foreground screen, with $N_{\\mathrm{H,eff}}(0.2\\,\\mathrm{s})/N_{\\mathrm{H,eff}}(0.8\\,\\mathrm{s})\\simeq300$, while synchrotron self-absorption and Compton scattering provide additional but more model-sensitive constraints.\n- **Kilonova radioactive heating**: arXiv:2612.29780 (first author unavailable) demonstrated that discrete $\\alpha$- and $\\beta^-$-decay networks produce late-time heating slopes ranging from approximately $t^{-1}$ to $t^{-4}$; after $200\\,\\mathrm{d}$, one heating prescription exceeds another by a factor of about $3$, with a maximum ratio near $7$, making late kilonova luminosities sensitive to nuclear data and thermalization rather than a universal power law.\n- **Shock acceleration and cosmic rays**: arXiv:2612.29556 (first author unavailable) identified Bell-instability growth as the bottleneck for cosmic-ray acceleration at shocks with $M_A\\simeq10$--$30$, finding $t_{\\mathrm{grow}}>t_{\\mathrm{acc}}$ and an effective diffusion coefficient $D_{\\mathrm{eff}}\\gtrsim D_{\\mathrm{Bohm}}$. arXiv:2612.29903 (first author unavailable) measured a softening near $29\\,\\mathrm{TeV}$ and a hardening near $89\\,\\mathrm{TeV}$ in the all-particle spectrum, while noting that the significance of the $90\\,\\mathrm{TeV}$ feature depends strongly on the assumed primary-composition model.\n- **Pulsar magnetospheres and dense-plasma QED**: arXiv:2612.29602 (first author unavailable) combined Euler–Heisenberg vacuum birefringence with streaming pair-plasma dispersion and found that finite density shifts Cherenkov thresholds, can open a plasma–QED frequency gap, and yields O/X threshold energies of approximately $72/95\\,\\mathrm{eV}$ at $B=10^{10}\\,\\mathrm{G}$; the predicted Cherenkov power remains far below synchrotron power in pulsar conditions.\n- **Accreting compact binaries and X-ray variability**: arXiv:2612.30220 (first author unavailable) reported a $9.5\\,\\mathrm{d}$ multi-flare outburst from AX J1910.7+0917 at $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$, together with an extreme spin period of $P\\simeq3.68\\times10^4\\,\\mathrm{s}$, supporting quasi-spherical settling accretion. arXiv:2612.30236 (first author unavailable) found a $12.96^{+1.90}_{-1.31}\\,\\mathrm{d}$ optical-to-X-ray delay in LMC X-3 and energy-dependent soft-X-ray phase offsets in LMC X-4, linking long-term timing structure to disk–wind coupling and propagation delays.\n- **Multimessenger localization and inference**: arXiv:2612.29942 (first author unavailable) showed that six-harmonic LISA localization can reduce the $90\\%$ sky area for an E3 system $6\\,\\mathrm{h}$ before merger from $315.9$ to $32.3\\,\\mathrm{deg}^2$ and the Rubin tiling burden from $29$ to $4$ fields. arXiv:2612.30505 (first author unavailable) established a reusable Gammapy framework for heterogeneous neutrino-detector responses and found Cash–Asimov discovery fluxes systematically lower than pseudo-experiment estimates by a factor $R\\simeq0.85$--$0.94$.",
       "statistics": {
-        "total_analyzed": 0,
-        "must_read_count": 0,
-        "worth_knowing_count": 0,
-        "skip_count": 0
+        "total_analyzed": 69,
+        "must_read_count": 15,
+        "worth_knowing_count": 3,
+        "skip_count": 51
       },
-      "top_picks_count": 0,
+      "top_picks_count": 8,
       "days": [
         {
           "date": "2026-12-20",
@@ -26,18 +26,109 @@
           "week_id": "2026-W52",
           "batch_id": "announcement-2026-12-20",
           "total_papers": 69,
-          "analyzed_count": 0,
-          "must_read_count": 0,
-          "worth_knowing_count": 0,
-          "skip_count": 0,
-          "pending_count": 69,
-          "brief_status": "unavailable",
-          "brief_intro": "常规高能天体物理监测批次",
-          "highlights": [],
+          "analyzed_count": 69,
+          "must_read_count": 15,
+          "worth_knowing_count": 3,
+          "skip_count": 51,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte\" and 17 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.29508",
+              "priority": "must_read",
+              "title": "Ferrying stars to the black hole: disruptions, plunges and inspirals with Caronte",
+              "reason": "This is directly relevant to compact-object multimessenger transient physics because it predicts TDE, direct-plunge, and EMRI outcomes together with their gravitational-wave-linked rates and eccentricities. The full body provides a unified dynamical model, numerical results, convergence tests, and explicit caveats that are useful for source-population modeling."
+            },
+            {
+              "arxiv_id": "2612.29556",
+              "priority": "must_read",
+              "title": "Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?",
+              "reason": "This is directly within the core topic of cosmic-ray acceleration at supernova-remnant shocks. The full-body analysis quantitatively identifies whether Bell-field growth or diffusive shock acceleration limits the maximum cosmic-ray energy, with a useful constraint on the effective diffusion coefficient."
+            },
+            {
+              "arxiv_id": "2612.29602",
+              "priority": "must_read",
+              "title": "Effect of non-zero plasma density on the thresholds of Cherenkov radiation in the QED vacuum",
+              "reason": "This is a core high-energy radiation-mechanism study of quantum-vacuum Cherenkov radiation in pulsar pair plasmas. The full-body results quantitatively determine how plasma dispersion changes the emission thresholds and frequency bands while QED vacuum polarization controls the emitted power."
+            },
+            {
+              "arxiv_id": "2612.29609",
+              "priority": "must_read",
+              "title": "Everything Everywhere: The Power Sources of Nearby LINERs",
+              "reason": "The paper is directly in the astrophysical-radiation-mechanism part of the target direction: it tests LLAGN photoionization, radiative shocks, and stellar ionization in spatially resolved LINERs. The complete body supplies sample-wide photon-budget, temperature, density, kinematic, and model-grid constraints that materially refine how shock and AGN contributions are assigned, so it merits Must Read."
+            },
+            {
+              "arxiv_id": "2612.29780",
+              "priority": "must_read",
+              "title": "Features of $α$ and $β$ decay heating rates and their role in the behavior of late-time kilonova curves",
+              "reason": "This is a core kilonova and r-process radioactive-heating study with complete body-level coverage. It quantitatively connects alpha- and beta-decay prescriptions, thermalization, and nuclear trajectories to late-time merger-ejecta luminosities, making it useful for interpreting and constraining kilonova emission."
+            },
+            {
+              "arxiv_id": "2612.29858",
+              "priority": "must_read",
+              "title": "Photospheric inverse-Compton cooling sets a parsec-scale radio escape threshold in little red dots",
+              "reason": "The paper directly addresses an astrophysical radiation mechanism: photospheric inverse-Compton cooling of synchrotron-emitting outflows in dense AGN/LRD environments. Its full body provides governing equations, quantitative escape-radius scalings, cooling suppression, X-ray constraints, and testable predictions, satisfying both the core-direction and full-body evidence requirements for Must Read."
+            },
+            {
+              "arxiv_id": "2612.29903",
+              "priority": "must_read",
+              "title": "Measurement of the all-particle energy spectrum of cosmic rays with the ALPAQUITA air shower observatory",
+              "reason": "This is a core cosmic-ray composition and spectrum measurement, directly within the stated high-energy transient astrophysics research scope. The complete body evidence reports a possible second spectral break near 90 TeV and quantitatively tests its dependence on analysis and primary-flux assumptions, giving it substantial research utility."
+            },
+            {
+              "arxiv_id": "2612.29942",
+              "priority": "must_read",
+              "title": "How LISA can guide telescopes before massive black holes merge",
+              "reason": "This is a core multimessenger counterpart and compact-object high-energy follow-up study that turns LISA massive-black-hole-binary signals into optical and X-ray searches before merger. Its higher-mode localization and candidate-vetting results have direct operational value for multimessenger observing, so it merits Must Read."
+            },
+            {
+              "arxiv_id": "2612.29943",
+              "priority": "must_read",
+              "title": "Tidal Disruption Events as Probes of Black Hole Accretion Physics and Demographics",
+              "reason": "This is a core high-energy-transient and astrophysical-radiation review covering TDE accretion flows, shocks, jets, X-ray emission, radio outflows, and black-hole demographics. Its quantitative synthesis of fallback, disk evolution, state transitions, and population constraints has clear research utility."
+            },
+            {
+              "arxiv_id": "2612.30220",
+              "priority": "must_read",
+              "title": "Prominent Flares from the Slowest Rotating X-ray Pulsar AX J1910.7$+$0917 Detected by XRISM/Xtend",
+              "reason": "This is an own-direction high-energy compact-object transient study of a wind-fed HMXB/SFXT: it reports XRISM/Xtend flares and an ultra-long coherent X-ray pulsation, and tests quasi-spherical settling accretion. The complete body provides quantitative observational and physical-model evidence with clear research utility."
+            },
+            {
+              "arxiv_id": "2612.30236",
+              "priority": "must_read",
+              "title": "Long-term Soft X-ray Timing Analysis of Bright Sources in the Large Magellanic Cloud",
+              "reason": "This is an in-domain compact-object high-energy and radiative-process study: it performs long-term soft-X-ray and optical timing of four LMC X-ray binaries to probe accretion-disk, wind-absorption, and optical/X-ray coupling effects. The complete body provides quantitative transient-period, lag, and energy-dependent phase-offset constraints with direct utility for high-energy compact-object studies."
+            },
+            {
+              "arxiv_id": "2612.30505",
+              "priority": "must_read",
+              "title": "A Multi-Detector Gammapy Framework for Neutrino Source Searches",
+              "reason": "This is a core high-energy neutrino point-source-search methods paper: it implements KM3NeT/ARCA analyses in Gammapy and evaluates an efficient discovery-flux approximation against pseudo-experiments. The full body quantifies the estimator difference and its threshold-mismatch caveat, making it useful for catalogue screening and future multi-detector analyses."
+            },
+            {
+              "arxiv_id": "2612.31109",
+              "priority": "must_read",
+              "title": "Data-driven improvement of HE to VHE extrapolation schemes of AGN spectra",
+              "reason": "This is an in-domain AGN gamma-ray and astrophysical-radiation methodology study. Its full body presents a data-driven validation of HE-to-VHE extrapolations, quantitatively rejects low-energy cutoffs, and provides a practical scheme for VHE source selection."
+            },
+            {
+              "arxiv_id": "2612.31160",
+              "priority": "must_read",
+              "title": "Tidal disruption events as probes of supermassive black-hole binarity: the case of AT2018fyk",
+              "reason": "This is an in-scope high-energy transient and astrophysical radiation study of a TDE, using a disc–corona model to infer the accreting black-hole mass and test an unresolved massive-black-hole binary. Its quantitative spectral constraints and dynamical interpretation make it a high-value Must Read."
+            },
+            {
+              "arxiv_id": "2612.31240",
+              "priority": "must_read",
+              "title": "Evolving X-ray Foreground Absorption and Synchrotron Self-Absorption in the First Two Pulses of GRB 250704B",
+              "reason": "This is a core high-energy transient and radiation-mechanism study of GRB prompt emission, evolving photoelectric/Compton absorption, and synchrotron self-absorption in a magnetized outflow. Its full-body quantitative comparison constrains the mechanisms that can produce the Pulse 1/Pulse 2 soft-X-ray contrast, giving it direct research utility."
+            }
+          ],
           "data_file": "daily/2026-12-20.json"
         }
       ],
-      "weekly_data_file": null
+      "weekly_data_file": "weekly/2026-W52.json"
     },
     {
       "week_id": "2026-W51",

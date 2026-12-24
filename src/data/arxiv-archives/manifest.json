@@ -1,25 +1,174 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-22T20:27:01.096Z",
+  "updated_at": "2026-12-24T03:37:50.291Z",
   "total_weeks": 16,
-  "total_daily_editions": 74,
+  "total_daily_editions": 75,
   "latest_week_id": "2026-W52",
-  "latest_daily_date": "2026-12-21",
+  "latest_daily_date": "2026-12-22",
   "weeks": [
     {
       "week_id": "2026-W52",
       "title": "Weekly Scientific Lineage · 2026-W52",
       "date_range": "2026-12-21 ~ 2026-12-27",
       "has_weekly_summary": true,
-      "executive_summary": "This week's causal chain runs from compact-object or stellar progenitors, through central-engine activity and relativistic or non-relativistic ejecta, to shock dissipation, radiative transfer, and multi-messenger observables that constrain the underlying dynamics. - **Kilonova heating and merger ejecta**: arXiv:2612.29780 (author metadata not provided) demonstrated that discrete beta-minus and alpha-decay chains can change late-time kilonova luminosities by factors of several to nearly two orders of magnitude, with alpha decay generally dominating after $\\sim10$ days and $L(t)$ tracking the instantaneous heating once diffusion becomes short. - **Black-hole--neutron-star merger engines**: arXiv:2612.35015 (author metadata not provided) found that a neutrino-cooled post-merger disk reaches $\\overline{B}\\simeq2.6\\times10^{14}\\,\\mathrm{G}$ but does not attain a sustained MAD state before neutrino cooling fails, implying that early ejecta and kilonova properties can be established without robust Blandford--Znajek extraction. - **Magnetar and fallback-powered short GRBs**: arXiv:2612.31965 (author metadata not provided) showed that fallback accretion plus propeller evolution can fit extended X-ray emission in eight of nine low-luminosity short GRBs, although some inferred fallback masses, such as $M_{\\rm fb}\\simeq2.2M_\\odot$, are much larger than standard BNS-merger expectations. - **GRB prompt radiative transfer**: arXiv:2612.31240 (author metadata not provided) demonstrated that a rapidly ionizing foreground screen can suppress Pulse 1 soft X-rays by factors of $\\sim50$--$300$ while allowing Pulse 2 to emerge, making evolving absorption a viable alternative to invoking intrinsically different emission mechanisms. - **Supernova--CSM interaction**: arXiv:2612.31534 (author metadata not provided), arXiv:2612.31564 (author metadata not provided), and arXiv:2612.31568 (author metadata not provided) collectively showed that dense CSM can dominate early luminosity, produce flash-ionization signatures, shorten or reshape plateaus, and sustain Type IIn emission; the inferred CSM masses range from $\\sim0.03M_\\odot$ in compact flash-ionized shells to $\\sim2.6M_\\odot$ in a slowly evolving Type IIn event. - **Relativistic shocks and particle acceleration**: arXiv:2612.29556 (author metadata not provided) identified Bell-instability growth, rather than diffusive acceleration, as the bottleneck for reaching the highest particle energies at typical SNR Alfvénic Mach numbers $M_A\\simeq10$--$30$, while arXiv:2612.33824 (author metadata not provided) showed that photohadronic modeling of GRB 201216C requires proton energies of order $10^{53}\\,\\mathrm{erg}$ for $\\tau_{p\\gamma}=0.1$--$0.2$. - **Magnetar and pulsar electrodynamics**: arXiv:2612.29602 (author metadata not provided) found that finite pair-plasma density opens separate plasma- and QED-dominated Cherenkov bands, while arXiv:2612.31554 (author metadata not provided) showed that pair creation can self-regulate reconnection layers toward a near-threshold magnetization state. - **FRB environments**: arXiv:2612.32251 (author metadata not provided) demonstrated that scattering selection effects can remove approximately $20\\%$ of detectable halo-crossing FRBs while removing more than half of the associated cold-gas electron column, potentially mimicking a deficit of hot circumgalactic gas. - **TDE accretion physics and demographics**: arXiv:2612.29943 (author metadata not provided) synthesized fallback, circularization, disk-state transitions, and demographic selection effects, while arXiv:2612.31160 (author metadata not provided) argued that AT2018fyk is consistent with disruption by the lower-mass member of a supermassive-black-hole binary, although the binary interpretation is not unique. - **X-ray binaries and accretion variability**: arXiv:2612.30220 (author metadata not provided) measured a $\\sim10$-hour spin period and a days-long outburst in AX J1910.7+0917, supporting quasi-spherical settling accretion, while arXiv:2612.30236 (author metadata not provided) found a $12.96$-day optical-to-X-ray lag in LMC X-3 and energy-dependent superorbital delays in LMC X-4. - **Core collapse and multi-messenger diagnostics**: arXiv:2612.32351 (author metadata not provided) linked black-hole formation to a rapidly rising gravitational-wave frequency up to $2.3$--$4.1\\,\\mathrm{kHz}$, abrupt neutrino termination, and dark long plateaus, while arXiv:2612.32422 (author metadata not provided) showed that the DSNB spectral hardness is more sensitive to the limiting proto-neutron-star mass than to the overall core-collapse-rate normalization.",
+      "executive_summary": "This week's causal chain runs from compact-object progenitors and central engines through magnetic dissipation, fallback or accretion, relativistic ejecta and circumstellar interaction, particle acceleration and radiative transfer, to multimessenger observables that constrain the underlying engine and environment.\n- **Magnetar engines, fallback accretion, and merger transients**: arXiv:2612.31965 (first author not supplied in the record) modeled nine short GRBs with extended X-ray emission and found that magnetar dipole-plus-propeller models can reproduce most light curves, but the inferred fallback mass of $M_{\\rm fb}\\simeq2.19\\,M_\\odot$ for GRB 200219A is $60$--$80$ times larger than typical BNS-merger simulation values, exposing a severe engine-ejecta consistency problem. arXiv:2612.35015 (first author not supplied in the record) showed in a 3D GRMHD BH--NS merger calculation that the disk reaches $\\overline{B}\\simeq2.6\\times10^{14}\\,\\mathrm{G}$ but does not reach MAD before neutrino cooling fails, with $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ compared with a cooling transition at $0.2$--$0.3\\,\\mathrm{s}$.\n- **GRB prompt radiative transfer and progenitor diagnostics**: arXiv:2612.31240 (first author not supplied in the record) demonstrated that an evolving foreground absorber can suppress the first soft-X-ray pulse of GRB 250704B while allowing the second pulse to emerge, requiring an effective column decrease by up to a factor of $300$. arXiv:2612.32743 (first author not supplied in the record) argued that GRB 261010A is compatible with a compact-merger Type-I origin despite $T_{90}=53.5\\,\\mathrm{s}$ because its prompt-emission index is $EPI=6.81$, while the absence of a kilonova leaves the classification non-unique.\n- **Supernova progenitors and CSM interaction**: arXiv:2612.31534 (first author not supplied in the record) found that SN 2025mqc requires a hybrid CSM-plus-$^{56}\\mathrm{Ni}$ model, with CSM interaction contributing about $91\\%$ of the peak luminosity and radioactive decay contributing $86\\pm3\\%$ at $+20$ days. arXiv:2612.31568 (first author not supplied in the record) inferred a nearly constant-density CSM for SN 2025bco, $s=0.08^{+0.09}_{-0.05}$, $M_{\\rm CSM}=2.62^{+0.07}_{-0.11}\\,M_\\odot$, and persistent H$\\alpha$ emission to $+342.9$ days, disfavoring a steady wind with $\\Delta\\ln Z=-30.8$.\n- **Kilonova heating and nuclear uncertainty**: arXiv:2612.29780 (first author not supplied in the record) showed that discrete beta-minus and alpha-decay chains produce late-time heating slopes ranging from approximately $t^{-1}$ to $t^{-4}$ and can generate order-of-magnitude or larger luminosity differences after $20$--$40$ days, so a single power-law heating prescription is not reliable for late kilonova inference.\n- **Relativistic jets, reconnection, and high-energy particles**: arXiv:2612.31554 (first author not supplied in the record) found stable near-threshold and supra-threshold equilibria in pair-loaded reconnection layers, with $\\sigma=\\sigma_0/(1+\\eta)$ and maximum pair multiplicity near the critical initial magnetization. arXiv:2612.33518 (first author not supplied in the record) found that reconnection-driven Penrose power is non-monotonic in horizon magnetization, peaking at $\\sigma_H^*\\simeq4.3$--$4.8\\,\\sigma_H^c$ and reaching about $0.52P_{\\rm BZ}$ for $a=0.99$.\n- **GRB and AGN high-energy emission**: arXiv:2612.33824 (first author not supplied in the record) fitted the MAGIC spectrum of GRB 201216C with a photohadronic model requiring $E_p\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$ for $\\tau_{p\\gamma}=0.1$--$0.2$, linking VHE photons to a possible neutrino channel. arXiv:2612.36493 (first author not supplied in the record) found that the HSP blazar 3HSP J021216.9$-$022155 has only a $15\\%$ probability of producing at least one $80\\,\\mathrm{TeV}$--$8\\,\\mathrm{PeV}$ neutrino during its two-year high state, so the IceCube-230724A association remains suggestive rather than established.\n- **FRB and magnetar environments**: arXiv:2612.32251 (first author not supplied in the record) showed that scattering by cool halo clouds can remove $20.0\\%$ of detectable halo-crossing FRBs while removing $62.6\\%$ of the cold-gas electron column, mimicking a deficit of hot circumgalactic gas. arXiv:2612.33101 (first author not supplied in the record) measured $P=841.245942(12)\\,\\mathrm{s}$ and $T_{\\rm B}\\sim10^{23}$--$10^{26}\\,\\mathrm{K}$ in J163430+445010, establishing coherent emission from a region no larger than $R\\lesssim3.6\\times10^6\\,\\mathrm{cm}$ but leaving the nature of the long-period object unresolved.\n- **X-ray binaries and accretion-flow diagnostics**: arXiv:2612.30220 (first author not supplied in the record) interpreted the $9.5$-day, multi-flare outburst of AX J1910.7+0917 as quasi-spherical settling accretion onto an unusually slow pulsar with $P\\simeq3.66\\times10^4\\,\\mathrm{s}$ and peak $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$. arXiv:2612.34095 (first author not supplied in the record) demonstrated that high-inclination wind scattering can make polarization rise from $3.36\\%$ to $7.38\\%$ while the scattered fraction falls from $29.3\\%$ to $21.2\\%$, resolving the apparent IXPE contradiction through Stokes-vector weighting and Doppler hardening.\n- **Core collapse and multimessenger constraints**: arXiv:2612.32351 (first author not supplied in the record) predicted a gravitational-wave ridge rising to $2.3$--$4.1\\,\\mathrm{kHz}$ before black-hole formation and showed that neutrino termination, radial-mode softening, and dark optical plateaus jointly diagnose the collapse outcome. arXiv:2612.32422 (first author not supplied in the record) found that the DSNB spectral hardness is more sensitive to the limiting proto-neutron-star mass than to the overall core-collapse rate, with $\\tau_{\\rm eff}$ increasing by $0.41$--$1.1\\,\\mathrm{MeV}$ when $M_{\\rm NS,b}^{\\rm lim}$ rises from $2.3$ to $3.5\\,M_\\odot$.",
       "statistics": {
-        "total_analyzed": 188,
-        "must_read_count": 56,
-        "worth_knowing_count": 6,
-        "skip_count": 126
+        "total_analyzed": 278,
+        "must_read_count": 78,
+        "worth_knowing_count": 9,
+        "skip_count": 191
       },
-      "top_picks_count": 10,
+      "top_picks_count": 11,
       "days": [
+        {
+          "date": "2026-12-22",
+          "weekday": "Tue",
+          "week_id": "2026-W52",
+          "batch_id": "announcement-2026-12-22",
+          "total_papers": 91,
+          "analyzed_count": 90,
+          "must_read_count": 22,
+          "worth_knowing_count": 3,
+          "skip_count": 65,
+          "pending_count": 1,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"First mid-infrared detection of OH$^+$ rotational emission: JWST/MIRI observations of highly excited OH$^+$ and OH in the Crab Nebula\" and 24 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.35596",
+              "priority": "must_read",
+              "title": "First mid-infrared detection of OH$^+$ rotational emission: JWST/MIRI observations of highly excited OH$^+$ and OH in the Crab Nebula",
+              "reason": "This paper is relevant to astrophysical radiation and ionization processes through molecular-line excitation diagnostics in the Crab Nebula. The complete body evidence establishes a first OH+ mid-infrared detection, a quantitative ionization-rate constraint, and a physically important high-N excitation problem."
+            },
+            {
+              "arxiv_id": "2612.35600",
+              "priority": "must_read",
+              "title": "How do cosmic rays penetrate molecular clouds?",
+              "reason": "This is directly within the core topic of cosmic-ray propagation and ionization in dense molecular-cloud environments. The full-body material provides a quantitative comparison of free streaming and self-modulation, derives CRIR scalings, and identifies an observational discriminator, making it a Must Read."
+            },
+            {
+              "arxiv_id": "2612.35683",
+              "priority": "must_read",
+              "title": "Physical Properties of Type Ibn Supernovae and of Their Progenitor Circumstellar Material from Bolometric Light Curve Modeling",
+              "reason": "This paper directly addresses supernova ejecta--CSM interaction and the associated radiation mechanism, which is within the core direction. Its full-body modeling shows that radioactive decay alone fails while an RD+CSM source gives physically plausible parameters, making it a high-value Must Read."
+            },
+            {
+              "arxiv_id": "2612.35747",
+              "priority": "must_read",
+              "title": "High Energy Neutrinos from the Milky Way",
+              "reason": "This review is directly within the core direction of high-energy neutrino sources, Galactic cosmic-ray acceleration and propagation, and multimessenger gamma-ray/neutrino emission. Its complete body provides quantitative observations, propagation-model comparisons, source-search limits, and transient implications that are useful for current research."
+            },
+            {
+              "arxiv_id": "2612.36150",
+              "priority": "must_read",
+              "title": "Oscillatory magnetic reconnection and its indirect link to quasi-periodic pulsations",
+              "reason": "The paper is in scope as an observational study of magnetic reconnection and quasi-periodic pulsation production in a solar flare, an astrophysical transient and radiation mechanism. Its full-body quantitative results separate global current-sheet oscillation from plasmoid-mediated QPP generation and provide explicit measurement limitations, so it merits Must Read."
+            },
+            {
+              "arxiv_id": "2612.36198",
+              "priority": "must_read",
+              "title": "Bayesian energy cross-calibration in hybrid air-shower observatories",
+              "reason": "Must read: this is a core cosmic-ray air-shower detector-calibration method, and the complete body shows a quantitative solution to selection-, composition-, and response-induced cross-calibration bias. It has direct methodological utility for reconstructing unbiased primary energies and propagating calibration uncertainty."
+            },
+            {
+              "arxiv_id": "2612.36224",
+              "priority": "must_read",
+              "title": "A Jet-driven Bipolar Molecular Outflow from the Microquasar 1E 1740.7-2942",
+              "reason": "This is a core-direction observational study of jet-driven molecular-gas interaction around a microquasar, directly probing jet dynamics and shocks. Its resolved bipolar morphology and quantitative outflow energetics provide a high-utility physical constraint on the jet power."
+            },
+            {
+              "arxiv_id": "2612.36234",
+              "priority": "must_read",
+              "title": "Measuring dense nuclear matter parameters with supernova gravitational waves",
+              "reason": "This is a core-collapse-supernova gravitational-wave and multimessenger study that quantitatively infers dense nuclear-matter parameters. The full-body analysis provides a validated waveform surrogate, Bayesian constraints, and explicit scope and systematic limits, making it useful for supernova central-engine and compact-object studies."
+            },
+            {
+              "arxiv_id": "2612.36240",
+              "priority": "must_read",
+              "title": "Far from home: Understanding the large offsets of short gamma-ray bursts with POSYDON",
+              "reason": "This is a core high-energy-transient and multimessenger study of short-GRB host offsets and double-neutron-star merger progenitor dynamics. Its full-text population modeling quantitatively constrains how natal kicks, binary delay times, host potentials, and host-association selection shape the observed offset distribution."
+            },
+            {
+              "arxiv_id": "2612.36279",
+              "priority": "must_read",
+              "title": "Complex Structure of the Broad-Line Region in NGC 4151 Revealed by Optical Line-Profile Variability and Its Implications for the X-ray Fe K$α$ Emission",
+              "reason": "This is a core-direction AGN high-energy line-emission and reverberation study with direct implications for X-ray Fe K$\\alpha$ emission. The full-text sections provide quantitative line-profile variability measurements and a fitted two-component BLR model, making the paper useful for interpreting high-energy line-emitting environments."
+            },
+            {
+              "arxiv_id": "2612.36367",
+              "priority": "must_read",
+              "title": "MUCUR GRMHD: Testing the Meridional-Plane Code, and Relativistic Jets from Equatorially Fed Kerr Black Holes",
+              "reason": "This is a core relativistic-jet and GRMHD numerical-physics paper, explicitly applying a meridional-plane code to an axisymmetric Kerr jet problem. Its full-body verification and quantitative parameter study provide directly usable constraints on Blandford–Znajek extraction, magnetic-flux accumulation, and jet arrest."
+            },
+            {
+              "arxiv_id": "2612.36373",
+              "priority": "must_read",
+              "title": "Enhanced Angular Reconstruction with Deep Learning in LHAASO-KM2A",
+              "reason": "This is an in-scope high-energy gamma-ray and cosmic-ray observation method for LHAASO-KM2A. The full body reports substantial improvements in angular reconstruction and estimated point-source sensitivity, so it passes the body-evidence and research-utility thresholds for Must Read."
+            },
+            {
+              "arxiv_id": "2612.36375",
+              "priority": "must_read",
+              "title": "Pop-III Stars and their Remnant Black Holes: The First Joint Constraints from JWST and LIGO-Virgo-KAGRA Stochastic Gravitational Wave Background",
+              "reason": "This is a core multimessenger compact-object population study linking JWST high-redshift UV luminosity functions to the LVK stochastic gravitational-wave background from Pop-III remnant binary black holes. The full body provides quantitative star-formation and merger-rate constraints, including an important data-sensitivity limitation for distinguishing population models."
+            },
+            {
+              "arxiv_id": "2612.36395",
+              "priority": "must_read",
+              "title": "Searching for dying active galactic nuclei at scales from jet to narrow line region",
+              "reason": "This is a core-direction AGN jet/lobe radiation and activity-evolution study: it compares nuclear and narrow-line-region tracers with fossil large-scale radio emission. The full-body evidence supports a quantitative 17-candidate sample and a physically useful shutdown diagnostic, so it merits Must Read status."
+            },
+            {
+              "arxiv_id": "2612.36438",
+              "priority": "must_read",
+              "title": "Which Mechanisms Power Electromagnetic Precursors to Compact Binary Mergers?",
+              "reason": "This is a core high-energy-transient radiation-mechanism study of electromagnetic precursors to NS–NS and NS–BH mergers. It derives and compares Poynting and magnetospheric-interaction powers, including orbital-decay and higher-order corrections with regime-dependent scaling laws, providing direct research utility."
+            },
+            {
+              "arxiv_id": "2612.36452",
+              "priority": "must_read",
+              "title": "From Local Electron Spectra to Galactic Diffuse Gamma Rays: Uncertainty from Stochastic Sources",
+              "reason": "This is a core cosmic-ray propagation and astrophysical radiation study, directly addressing how stochastic Galactic electron sources affect diffuse inverse-Compton gamma-ray emission. Its full-body results quantitatively demonstrate that local electron calibration can leave substantial, energy-dependent uncertainty in Galactic gamma-ray predictions."
+            },
+            {
+              "arxiv_id": "2612.36493",
+              "priority": "must_read",
+              "title": "Prolonged Gamma-Ray Activity and Very High Energy Emission from a Low-Luminosity HSP Blazar Coincident with IceCube-230724A",
+              "reason": "This is a core high-energy-neutrino-source and blazar multimessenger study, combining a prolonged gamma-ray high state with conditional neutrino-production modeling. The full-body evidence provides quantitative constraints on detectability, hadronic emission, and jet energetics rather than merely identifying a positional candidate."
+            },
+            {
+              "arxiv_id": "2612.36506",
+              "priority": "must_read",
+              "title": "Thermal Diffusivity at a Radio Pulsar's Surface",
+              "reason": "The paper is directly relevant to compact-object high-energy observations: it uses radio-mode-linked X-ray data to constrain polar-cap heating and surface thermal transport. Its full-text analysis provides a quantitative, testable diffusivity estimate together with meaningful model and transport limitations, so it merits Must Read."
+            },
+            {
+              "arxiv_id": "2612.36746",
+              "priority": "must_read",
+              "title": "The Origin of High-Energy Neutrinos in Starburst Galaxies and non-jetted Active Galactic Nuclei",
+              "reason": "This paper is directly focused on high-energy neutrino sources and cosmic-ray acceleration, transport, and interactions in starburst galaxies and non-jetted AGN. Its full-body discussion identifies transport-dependent spectral tests, unresolved acceleration mechanisms, and the need for spatially complex source models, giving it high research utility."
+            },
+            {
+              "arxiv_id": "2612.36776",
+              "priority": "must_read",
+              "title": "Bremsstrahlung Flashes from Captured Protons as a Probe of Compact Dark Stars",
+              "reason": "This paper belongs to the included astrophysical-radiation and compact-object high-energy-observation scope because it models thermal bremsstrahlung flashes and diffuse X-ray/\\gamma-ray emission from compact dark stars. The full text provides quantitative spectral peaks and strong abundance constraints, making it useful as a Must Read."
+            },
+            {
+              "arxiv_id": "2612.36808",
+              "priority": "must_read",
+              "title": "Eclipse Does Not Hide What It Occults: Insights into X-ray reprocessing in eclipsing X-ray Binaries with XMM-Newton",
+              "reason": "This is a core high-energy astrophysics and radiation-process study: the full body presents a systematic XMM-Newton eclipse-spectroscopy comparison of HMXBs and LMXBs with quantitative constraints on their reprocessing environments. The sample-level flux-ratio and line-region results are directly useful for interpreting compact-binary X-ray emission."
+            },
+            {
+              "arxiv_id": "2612.37081",
+              "priority": "must_read",
+              "title": "Detection of a Hot X-ray Halo around the Arches Star Cluster",
+              "reason": "This paper directly addresses high-energy astrophysical radiation from massive-star wind interactions by establishing a spatially extended hard-X-ray component and testing its thermal versus nonthermal origin. The full-body evidence provides quantitative morphology, spectral, and MHD-model constraints relevant to shock and circumstellar-environment physics."
+            }
+          ],
+          "data_file": "daily/2026-12-22.json"
+        },
         {
           "date": "2026-12-21",
           "weekday": "Mon",

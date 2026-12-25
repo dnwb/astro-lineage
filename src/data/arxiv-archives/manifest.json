@@ -1,25 +1,78 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-25T02:28:10.156Z",
+  "updated_at": "2026-12-25T18:53:58.619Z",
   "total_weeks": 16,
-  "total_daily_editions": 76,
+  "total_daily_editions": 77,
   "latest_week_id": "2026-W52",
-  "latest_daily_date": "2026-12-23",
+  "latest_daily_date": "2026-12-24",
   "weeks": [
     {
       "week_id": "2026-W52",
       "title": "Weekly Scientific Lineage · 2026-W52",
       "date_range": "2026-12-21 ~ 2026-12-27",
       "has_weekly_summary": true,
-      "executive_summary": "本周的主线可以概括为“前身星或致密双星系统塑造高密度环境，中心引擎释放能量，喷流/外流与周围介质相互作用并经历粒子加速、辐射转移和多信使传播，最终由光变、能谱、偏振、引力波与中微子共同反演动力学链条”。作者姓名未在输入元数据中提供，以下以“authors not provided”标注，避免虚构作者归属。\n- **中央引擎与引擎驱动瞬变**：arXiv:2612.31965 (authors not provided) 建立了磁星加回落盘的短伽马暴延展X射线模型，除 GRB 231117A 外多数事件可由吸积—磁转动制动—propeller 交替解释，但 GRB 200219A 所需 $M_{\\rm fb}\\simeq2.19M_\\odot$ 比双中子星模拟值高约 $60$--$80$ 倍，显示模型参数与真实抛射质量之间存在严重退化；arXiv:2612.35015 (authors not provided) 的黑洞—中子星并合模拟则发现磁通量增长主要来自 $\\dot M_{\\rm BH}$ 下降，外推的 $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ 晚于中微子冷却失效的 $0.2$--$0.3\\,\\mathrm{s}$，因此模拟阶段没有稳健的 MAD 或 Blandford–Znajek 提取。\n- **相对论喷流与伽马射线暴**：arXiv:2612.31505 (authors not provided) 通过时变前景吸收、同步自吸收和康普顿散射解释 GRB 250704B 的两个 prompt 脉冲为何只有 Pulse 2 具有软 X 射线对应体，模型要求 $N_{\\rm H,eff}$ 在 $0.2$--$0.8\\,\\mathrm{s}$ 间下降约 $300$ 倍；arXiv:2612.33824 (authors not provided) 对 GRB 201216C 的 MAGIC 光谱给出条件性的 $p\\gamma$ 解释，推得 $L_{\\rm VHE}\\simeq4.14\\times10^{48}\\,\\mathrm{erg\\,s^{-1}}$ 与 $E_{p}\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$，但该解释依赖 EBL 模型和未纳入的约 $191\\,\\mathrm{GeV}$ 上限；arXiv:2612.34036 (authors not provided) 发现 3C 84 的 VLBI 超光速结构 F1/F2 与 GeV/TeV耀发的时间重合经随机化检验并不显著，说明“运动亮结—高能耀发”关联仍不能仅凭时序重合确立。\n- **超新星前身星与 CSM 相互作用**：arXiv:2612.31534 (authors not provided) 对 SN 2025mqc 的 MOSFiT 比较支持 $M_{\\rm CSM}=0.7\\pm0.1M_\\odot$ 的 CSM+Ni 模型，并指出相互作用贡献约占峰值光度的 $91\\%$，而 $+20$ 天后放射性加热占 $86\\pm3\\%$；arXiv:2612.31564 (authors not provided) 通过闪光谱和辐射流体模型将 SN 2025cfc 的致密 CSM 约束为 $M_{\\rm CSM}=0.315^{+0.025}_{-0.05}M_\\odot$、$R_{\\rm ext}\\simeq800R_\\odot$；arXiv:2612.31568 (authors not provided) 则发现 SN 2025bco 偏好近似常密度 CSM，$s=0.08^{+0.09}_{-0.05}$，且稳态风 $s=2$ 被 $\\Delta\\ln Z=-30.8$ 强烈排斥。\n- **千新星与核合成辐射转移**：arXiv:2612.29780 (authors not provided) 显示离散的 $\\alpha$ 与 $\\beta^-$ 衰变链会在 $t\\gtrsim20$--$30\\,\\mathrm{d}$ 后显著改变千新星加热率，局部斜率可从 $t^{-1}$ 变化至近似 $t^{-4}$，不同衰变处方在 $30$--$40$ 天可造成接近两个数量级的光变差异，说明晚期千新星光变不能简单依赖单一幂律加热。\n- **磁星、FRB 环境与脉冲星磁层**：arXiv:2612.29602 (authors not provided) 证明在 $M_A\\simeq10$--$30$ 的超新星遗迹激波中，Bell 磁场放大时间 $t_{\\rm grow}$ 大于 DSA 加速时间 $t_{\\rm acc}$，最高能量属于增长受限而非加速受限；arXiv:2612.29602 (authors not provided) 的 QED—pair-plasma 计算进一步表明有限等离子体密度可在等离子体和 QED Cherenkov 发射带之间打开频率间隙；arXiv:2612.32251 (authors not provided) 则指出前景冷云散射可选择性剔除高晕电子柱的 FRB，从而伪造“热晕气体不足”的 DM 统计信号。\n- **中微子与多信使爆发**：arXiv:2612.32351 (authors not provided) 预测原恒星中子星塌缩为黑洞时，GW 频率脊线可升至 $2.3$--$4.1\\,\\mathrm{kHz}$，中微子信号会突然终止，且高质量模型可能产生较暗、持续 $287$--$366\\,\\mathrm{d}$ 的光学平台；arXiv:2612.32422 (authors not provided) 在 $10{,}800$ 个模型中得到基准 DSNB 通量 $3.78\\,\\mathrm{cm^{-2}\\,s^{-1}}$，并发现最大中子星质量主要改变光谱硬度而非仅改变归一化；arXiv:2612.35062 (authors not provided) 估计 $1\\,\\mathrm{t}$ GAGG 探测器在 $168\\,\\mathrm{pc}$ 超新星的前 $100\\,\\mathrm{ms}$ 可获得约 $48.1$--$65.5$ 个事件，10 t 配置的质量排序正确率最低约为 $98.7\\%$。\n- **吸积流、X射线双星与喷流反馈**：arXiv:2612.30220 (authors not provided) 发现 AX J1910.7+0917 在 $9.5\\,\\mathrm{d}$ 以上爆发期间达到 $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$，同时保持 $P\\simeq3.66\\times10^4\\,\\mathrm{s}$ 的超长自转周期，支持准球形沉降吸积而非简单自由落体；arXiv:2612.39665 (authors not provided) 通过16年相干计时得到 2S 1553-542 的 $\\dot\\nu\\propto L_X^{1.30\\pm0.07}$，显著偏离标准盘磁耦合的 $6/7$ 标度；arXiv:2612.34095 (authors not provided) 说明高倾角黑洞双星中，散射分数可随能量下降而净偏振上升，因而不能用 $f_{\\rm sc}$ 的单调性直接推断风散射几何。",
+      "executive_summary": "This week's results connect progenitor structure and compact-object dynamics to engine activity, relativistic outflows, shock or CSM interaction, particle acceleration, radiation transport, and multi-messenger observables, with the main physical bottlenecks shifting from energy injection to escape, dissipation, and inference bias.\n- **Central engines and merger transients**: arXiv:2612.31965 (author information not supplied) modeled nine short GRBs with extended X-ray emission and found that magnetar dipole plus fallback accretion can reproduce eight events, but one fit requires $M_{\\mathrm{fb}}\\simeq2.2M_\\odot$, far above typical BNS fallback predictions, exposing a serious engine--ejecta consistency problem. arXiv:2612.35015 (author information not supplied) showed that a BH--NS merger disk reaches $L_\\nu\\simeq1.6\\times10^{53}\\,\\mathrm{erg\\,s^{-1}}$ at $12\\,\\mathrm{ms}$, but the magnetic flux does not reach MAD levels before neutrino cooling fails at $0.2$--$0.3\\,\\mathrm{s}$, disfavoring prompt sustained BZ extraction in the simulated phase.\n- **GRB prompt emission and relativistic radiation transfer**: arXiv:2612.31515 (author information not supplied) demonstrated that an evolving absorbing screen can suppress the Pulse 1 soft-X-ray flux by a factor of up to $300$ while leaving Pulse 2 visible after ionization, whereas SSA and Compton scattering remain model-dependent alternatives. arXiv:2612.33824 (author information not supplied) fitted the MAGIC spectrum of GRB 201216C with a photohadronic model requiring $E_p\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$ for $\\tau_{p\\gamma}=0.1$--$0.2$, linking VHE photons to a potentially detectable neutrino channel.\n- **Supernovae and CSM interaction**: arXiv:2612.31534 (author information not supplied) found that CSM interaction supplies about $91\\%$ of the SN 2025mqc peak luminosity while $^{56}\\mathrm{Ni}$ supplies $86\\pm3\\%$ at $+20\\,\\mathrm{d}$, showing that a rapidly evolving Type Ic event can require two distinct power sources. arXiv:2612.31568 (author information not supplied) inferred $M_{\\mathrm{CSM}}=2.62^{+0.07}_{-0.11}M_\\odot$ and strongly disfavored a wind profile in SN 2025bco, with $\\Delta\\ln Z=-30.8$ for $s=2$ relative to an approximately constant-density CSM.\n- **Particle acceleration and high-energy emission**: arXiv:2612.29556 (author information not supplied) found in hybrid simulations that, for $M_A\\simeq10$--$30$, Bell-field growth is slower than DSA acceleration, so $E_{\\max}$ is growth-limited rather than scattering-limited; the result restricts how SNRs reach knee-scale energies. arXiv:2612.31554 (author information not supplied) derived stable near-threshold and supra-threshold pair-loaded reconnection states, with $\\sigma_{0,\\mathrm{c}}\\simeq10^{8.4}$ for a representative $B\\simeq250\\,\\mathrm{G}$ layer and a maximum pair multiplicity near the critical initial magnetization.\n- **Magnetars, pulsars, and FRB environments**: arXiv:2612.29602 (author information not supplied) showed that finite pair-plasma density changes QED-vacuum Cherenkov thresholds and can open a gap between plasma-dominated and QED-dominated emission bands; at $B=10^{10}\\,\\mathrm{G}$ the O/X thresholds are approximately $72/95\\,\\mathrm{eV}$. arXiv:2612.32251 (author information not supplied) demonstrated that scattering selection can remove $20\\%$ of detectable halo-crossing FRBs while removing $62.6\\%$ of their cold-gas electron column, potentially mimicking a deficit of hot circumgalactic gas.\n- **X-ray binaries and accretion-flow timing**: arXiv:2612.30220 (author information not supplied) interpreted the $9.5$-day, multi-flare outburst of AX J1910.7+0917 as settling accretion onto an exceptionally slow pulsar with $P\\simeq3.68\\times10^4\\,\\mathrm{s}$ and $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$. arXiv:2612.39665 (author information not supplied) measured a phase-coherent torque relation $\\dot{\\nu}\\propto L_X^{1.30\\pm0.07}$ in 2S 1553-542, significantly steeper than the canonical $L_X^{6/7}$ scaling.\n- **Multi-messenger supernovae and dense matter**: arXiv:2612.32351 (author information not supplied) linked black-hole formation to a rapidly rising GW ridge reaching $2.3$--$4.1\\,\\mathrm{kHz}$, abrupt neutrino termination, and dark or nickel-poor optical plateaus in high-mass progenitors. arXiv:2612.32422 (author information not supplied) showed across $10{,}800$ DSNB models that the limiting proto-neutron-star mass changes both flux and spectral hardness, with $\\tau_{\\mathrm{eff}}$ increasing by up to $1.1\\,\\mathrm{MeV}$ when the limit rises from $2.3$ to $3.5M_\\odot$.\n- **Jets, neutrinos, and environmental diagnostics**: arXiv:2612.36493 (author information not supplied) found that the HSP blazar 3HSP J021216.9−022155 has only a conditional $15\\%$ probability of producing at least one IceCube neutrino during its two-year high state, despite $L_\\gamma\\simeq1.8\\times10^{45}\\,\\mathrm{erg\\,s^{-1}}$. arXiv:2612.39446 (author information not supplied) constrained common Seyfert-corona reconnection models to $\\sigma_p\\lesssim10^4$ for the general population, while allowing NGC 1068 to be reproduced within about $2\\sigma$.\n- **Observation and inference methodology**: arXiv:2612.32461 (author information not supplied) showed that radiation-transfer emulators can provide speed-ups of up to roughly $200\\times$, but percent-level emulator biases can still narrow or shift black-hole X-ray posteriors. arXiv:2612.38871 (author information not supplied) demonstrated that additional Swift/XRT afterglow breaks improve AICc in most bursts but remain correlated with residual structure, so fitted temporal breaks cannot by themselves establish distinct physical emission phases.",
       "statistics": {
-        "total_analyzed": 340,
-        "must_read_count": 93,
-        "worth_knowing_count": 12,
-        "skip_count": 235
+        "total_analyzed": 380,
+        "must_read_count": 99,
+        "worth_knowing_count": 17,
+        "skip_count": 264
       },
-      "top_picks_count": 11,
+      "top_picks_count": 9,
       "days": [
+        {
+          "date": "2026-12-24",
+          "weekday": "Thu",
+          "week_id": "2026-W52",
+          "batch_id": "announcement-2026-12-24",
+          "total_papers": 40,
+          "analyzed_count": 40,
+          "must_read_count": 6,
+          "worth_knowing_count": 5,
+          "skip_count": 29,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing\" and 10 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.40348",
+              "priority": "must_read",
+              "title": "Evidence for a Prograde-spinning Neutron Star in HMXB 4U1538-522 Revealed by Fluorescent Iron Line Timing",
+              "reason": "This is a core compact-object high-energy observation and astrophysical reprocessing/timing study of fluorescent Fe Kα emission in an accreting neutron-star HMXB. The full body presents a new diagnostic that distinguishes prograde from retrograde neutron-star spin, giving it clear Must Read research utility."
+            },
+            {
+              "arxiv_id": "2612.40576",
+              "priority": "must_read",
+              "title": "The gamma-ray source catalog from ten years of DAMPE observations",
+              "reason": "This is a core high-energy gamma-ray observational study of astrophysical sources, including pulsars, SNR/PWNe, and AGN. The full body supplies a quantitative ten-year catalog plus spectral-curvature, pulsar-confirmation, extension, and systematic analyses with direct utility for high-energy-source studies."
+            },
+            {
+              "arxiv_id": "2612.40829",
+              "priority": "must_read",
+              "title": "Analytical models of X-ray polarization from accreting compact objects: Local emission, source geometry and relativistic transport",
+              "reason": "The paper directly addresses high-energy astrophysical radiation mechanisms and relativistic polarization transport in accreting compact objects. Its complete body presents a quantitatively tested analytic Stokes/geometry/relativistic-transfer framework with substantial methodological and physical utility."
+            },
+            {
+              "arxiv_id": "2612.40995",
+              "priority": "must_read",
+              "title": "Empirical modeling and in-flight characterization of the extended point spread function for the Einstein Probe Wide-field X-ray Telescope",
+              "reason": "This is a core high-energy-transient X-ray analysis tool: it provides an in-flight, energy-dependent PSF model for Einstein Probe WXT that directly controls bright-source contamination and masking in extended or diffuse X-ray analyses. Its quantified residual and flux-bias performance makes it a substantive data-reduction advance, despite the internal-only validation."
+            },
+            {
+              "arxiv_id": "2612.41336",
+              "priority": "must_read",
+              "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+              "reason": "This is directly in the core high-energy-neutrino observational and analysis-method domain. Its 13-year double-cascade sample, quantitative tau-neutrino selection performance, and flavor measurement provide a useful detector-level constraint, so it merits Must Read."
+            },
+            {
+              "arxiv_id": "2612.41431",
+              "priority": "must_read",
+              "title": "Discovery of Possibly Resonant Quasi Periodic Oscillations Using the XMM-Newton Observatory Data of Dwarf Nova Z Cha in Quiescence",
+              "reason": "The paper concerns compact-object high-energy X-ray timing and accretion-flow radiation physics, which falls within the stated high-energy and astrophysical-radiation scope. Full-body evidence supports a statistically tested pair of quiescent X-ray QPOs and a testable stream-overflow interpretation, so it merits Must Read."
+            }
+          ],
+          "data_file": "daily/2026-12-24.json"
+        },
         {
           "date": "2026-12-23",
           "weekday": "Wed",

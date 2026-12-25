@@ -12,14 +12,24 @@
   "has_redshift_conflict": false,
   "redshifts": [],
   "photometry_points": [],
-  "xray_points": [],
+  "xray_points": [
+    {
+      "circular_id": 46578,
+      "dt_hours": 0.783,
+      "band": "0.5-10 keV",
+      "flux_erg_cm2_s": 1.16e-12,
+      "flux_err": 1.93e-13,
+      "is_upper_limit": false,
+      "instrument": "EP-FXT"
+    }
+  ],
   "radio_points": [],
   "multi_messenger": [],
   "feature_zoom": {
     "enabled": false
   },
-  "circular_count": 9,
-  "last_circular_id": 46577,
-  "last_updated_utc": "2026-12-24T00:39:42.533Z",
+  "circular_count": 10,
+  "last_circular_id": 46578,
+  "last_updated_utc": "2026-12-24T04:12:05.745Z",
   "status": "active"
 }

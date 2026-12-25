@@ -21451,6 +21451,94 @@
       },
       "historical_edition": "announcement-2026-12-22",
       "historical_edition_fingerprint": "1371130a926c97f76ef4929c2a8a1b760cb240f6c32a35aa6bc6938e289f2954"
+    },
+    {
+      "arxiv_id": "2612.36949",
+      "revision": 1,
+      "status": "ready",
+      "source_fingerprint": "e13bd4e176d2cb050170c5baefcc5faaee50759e4712df1fc185ffeda31ff457",
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "coverage": {
+        "level": "body_partial",
+        "label": "已检查正文中支撑判断的指定章节",
+        "source_version": "arXiv:2612.36949v1",
+        "inspected_sections": [
+          "1 Introduction",
+          "2 Cross sections and mass composition from longitudinal profiles",
+          "3 Joint constraints from longitudinal and lateral shower development",
+          "4.1 Implications for primary fractions",
+          "5 Implications for the muon deficit",
+          "6 Conclusions",
+          "Acknowledgements",
+          "References",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies"
+        ],
+        "source_references": [
+          {
+            "kind": "arxiv_source_package",
+            "url": "https://export.arxiv.org/src/2612.36949v1",
+            "locator": "1 Introduction; 2 Cross sections and mass composition from longitudinal profiles; 3 Joint constraints from longitudinal and lateral shower development; 4.1 Implications for primary fractions; 5 Implications for the muon deficit; 6 Conclusions; Acknowledgements; References; 4 Constraining the $mathbfXmax$ scale at the highest energies",
+            "description": "Complete, revision-matched arXiv TeX source package",
+            "sha256": "1c02eb00393ab205edaf4647071e831f89ca7d5efb72e6ac185de0e065298085"
+          }
+        ]
+      },
+      "analysis": {
+        "origin": "ai",
+        "model": "gpt-6-luna",
+        "analyzed_at": "2026-12-25T02:08:58.468Z",
+        "reason": "The paper directly addresses ultra-high-energy cosmic-ray mass composition, a core topic in cosmic-ray composition, and provides quantitative constraints on the absolute $X_{\\max}$ scale and the residual muon deficit. Its joint treatment of longitudinal development and ground signals is directly useful for interpreting composition systematics.",
+        "result": "The complete-$X_{\\max}$ distribution fits find a deeper Sibyll 2.3d shift of approximately $\\Delta X_{\\max}=10\\pm2_{\\rm stat}\\pm14_{\\rm syst}\\,\\mathrm{g\\,cm^{-2}}$, while the inferred cross-section extrapolation remains compatible with model predictions. Joint fits of $X_{\\max}$ and $S(1000)$ reduce the remaining hadronic-signal deficit to a required enhancement of approximately $15$--$25\\%$, with an improvement above $5\\sigma$. Above $40\\,\\mathrm{EeV}$, the measured small $X_{\\max}$ fluctuations constrain the absolute scale to around the EPOS-LHC-R prediction within approximately $25\\,\\mathrm{g\\,cm^{-2}}$ under the stated limiting scenarios. QGSJet II-04 and Sibyll 2.3d still require a muon enhancement of approximately $20$--$40\\%$. The proton-enriched tail is modeled with $\\frac{\\mathrm{d}N}{\\mathrm{d}X_{\\max}}\\propto\\exp(-X_{\\max}/\\Lambda_{\\eta})$.",
+        "reading_entry": "3 Joint constraints from longitudinal and lateral shower development",
+        "problem": "The paper investigates how extrapolations of hadronic interaction properties, including cross section, elasticity, and multiplicity, propagate into the inferred UHECR mass composition through $X_{\\max}$ and the ground-level muon signal. The central observational conflict is the simultaneous description of fluorescence-detector longitudinal profiles and surface-detector ground signals, including the model-dependent $X_{\\max}$ scale and the simulated hadronic or muon deficit.",
+        "method": "The analysis uses Pierre Auger hybrid fluorescence-detector and surface-detector observables, simulated composition templates, complete $X_{\\max}$-distribution fits, and simultaneous two-dimensional fits of $X_{\\max}$ and $S(1000)$ in five zenith-angle intervals. The phenomenological modifications are $X_{\\max}\\longrightarrow X_{\\max}+\\Delta X_{\\max}$ and $S_{\\mathrm{had}}(\\theta)\\longrightarrow R_{\\mathrm{had}}(\\theta)S_{\\mathrm{had}}(\\theta)$. A Deep Neural Network applied to surface-detector time traces supplies high-energy $X_{\\max}$ moments, interpreted through $\\langle\\ln A\\rangle=\\frac{\\langle X_{\\max}\\rangle-\\langle X_{\\max}\\rangle_p}{f_E}$ and $\\sigma^2(\\ln A)=\\frac{\\sigma^2(X_{\\max})-\\sigma^2_{\\mathrm{sh}}(\\langle\\ln A\\rangle)}{b\\sigma_p^2+f_E^2}$.",
+        "assumptions": [
+          "Above $40\\,\\mathrm{EeV}$, nitrogen and iron are treated as limiting single-species compositions within the assumed range of nuclei.",
+          "The limiting-scenario fits use a constant, energy-independent $\\Delta X_{\\max}$ in the flux-suppression region.",
+          "For the joint fit, the phenomenological modification parameters are assumed to be independent of primary mass and energy within the fit range."
+        ],
+        "limits": [
+          "The analysis does not establish that nitrogen or iron is the actual composition above $40\\,\\mathrm{EeV}$ and does not exclude alternatives involving changed intrinsic shower fluctuations or a broader nuclear set.",
+          "Intermediate helium and nitrogen fractions need a scan of the allowed $X_{\\max}$ scale because their behavior is not necessarily monotonic."
+        ],
+        "citation_leads": [
+          "1 Introduction: “The mass composition of ultra-high-energy cosmic rays (UHECRs) is a key ingredient”",
+          "1 Introduction: “Consequently, differences between interaction models propagate into systematic uncertainties on the inferred primary masses.”",
+          "2 Cross sections and mass composition from longitudinal profiles: “a shift of approximately $10\\pm 2\\,\\mathrm{(stat.)}\\pm 14\\,\\mathrm{(syst.)}\\,\\mathrm{g\\,cm^{-2}}$”",
+          "2 Cross sections and mass composition from longitudinal profiles: “The resulting cross-section extrapolation remains compatible with the model predictions”",
+          "3 Joint constraints from longitudinal and lateral shower development: “two-dimensional distributions of $X_{\\max}$ and $S(1000)$ are fitted in five zenith-angle intervals simultaneously.”",
+          "3 Joint constraints from longitudinal and lateral shower development: “The remaining hadronic-signal deficit is reduced to a required enhancement of approximately 15–25%”",
+          "3 Joint constraints from longitudinal and lateral shower development: “The improvement in the data description remains above $5\\sigma$ for the experimental systematic variations considered in that analysis.”",
+          "3 Joint constraints from longitudinal and lateral shower development: “The parameters are assumed to be independent of primary mass and energy within the range of the fit.”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “The application of a Deep Neural Network (DNN) to SD time traces extends the measurement”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “Within the assumed range of nuclei, nitrogen and iron are used as limiting single-species mass compositions above 40 EeV”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “A constant shift $\\Delta X_{\\max}$ is fitted to the predicted mean $X_{\\max}$ in the flux suppression region”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “The Light-metal scenario is compatible with the fluctuation measurement only near the edge of the systematic uncertainties.”",
+          "4.1 Implications for primary fractions: “The behaviour of the intermediate components is not necessarily monotonic”",
+          "4.1 Implications for primary fractions: “a scan of the allowed $X_{\\max}$ scale is required to determine the maximal ranges of helium and nitrogen fractions.”",
+          "5 Implications for the muon deficit: “a remaining required muon enhancement at the level of $\\approx$20–40%.”",
+          "6 Conclusions: “The small fluctuations of $X_{\\max}$ measured above 40 EeV provide a powerful additional constraint.”",
+          "6 Conclusions: “approximately within $25\\,\\mathrm{g\\,cm^{-2}}$.”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “It does not establish that nitrogen or iron is the actual composition above 40 EeV”",
+          "4 Constraining the $mathbfXmax$ scale at the highest energies: “nor does it exclude all possible alternatives involving changes to intrinsic shower fluctuations or a broader set of nuclei.”",
+          "6 Conclusions: “The preliminary scenario fits provide comparatively model-insensitive constraints on proton and iron primary fractions”"
+        ],
+        "research_progress": "The work advances UHECR composition inference by combining the $X_{\\max}$ scale, longitudinal fluctuations, and ground hadronic signals to narrow the model-dependent composition range. Under the stated scenarios, it obtains comparatively model-insensitive proton and iron fraction constraints and reduces, but does not eliminate, the inferred muon deficit.",
+        "figures": [],
+        "unresolved_checks": [
+          "No independent peer review or line-by-line recalculation performed.",
+          "Figures from source package have not undergone visual verification."
+        ],
+        "potential_lineage": {
+          "status": "no_match",
+          "reason": "No candidate scientific lineage identified from current evidence.",
+          "candidates": []
+        },
+        "prerequisite_works": []
+      },
+      "historical_edition": "announcement-2026-12-22",
+      "historical_edition_fingerprint": "1371130a926c97f76ef4929c2a8a1b760cb240f6c32a35aa6bc6938e289f2954"
     }
   ],
   "opening_brief": {

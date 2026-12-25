@@ -1,37 +1,37 @@
 {
   "schema_version": "astrolineage-weekly-summary-v1",
-  "generated_at": "2026-12-24T19:12:40.186Z",
+  "generated_at": "2026-12-25T02:09:11.412Z",
   "week_id": "2026-W52",
   "title": "Weekly Scientific Lineage · 2026-W52",
   "date_range": "2026-12-21 ~ 2026-12-27",
-  "executive_summary": "This week's causal chain runs from progenitor structure and compact-object formation through central-engine energetics, jet or ejecta launching, shock and CSM interaction, particle acceleration, radiation transfer, and finally multi-messenger observables that constrain the underlying physics.\n- **Central engines and merger transients**: arXiv:2612.31965 (lead author not provided in source) modeled nine short GRBs and found that magnetar fallback-accretion/propeller models can reproduce most extended X-ray light curves, although GRB 200219A requires $M_{\\rm fb}\\simeq2.19M_\\odot$, roughly $60$--$80$ times typical BNS-simulation fallback masses. arXiv:2612.35015 (lead author not provided in source) showed that a BH--NS merger disk reaches $L_\\nu\\simeq1.6\\times10^{53}\\,\\mathrm{erg\\,s^{-1}}$ but is unlikely to reach MAD before neutrino cooling fails at $t\\sim0.2$--$0.3\\,\\mathrm{s}$.\n- **Relativistic jets and GRBs**: arXiv:2612.31554 (lead author not provided in source) found that evolving foreground ionization can reduce the effective column density of GRB 250704B by factors of $\\sim50$--$300$, explaining why only the second prompt pulse has a soft-X-ray counterpart. arXiv:2612.33824 (lead author not provided in source) fitted the MAGIC spectrum of GRB 201216C with a photohadronic model requiring $E_p\\sim(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$ for $\\tau_{p\\gamma}=0.1$--$0.2$.\n- **Supernovae and CSM interaction**: arXiv:2612.31534 (lead author not provided in source) found that CSM interaction contributes about $91\\%$ of the peak luminosity of SN 2025mqc, while $^{56}$Ni supplies $86\\pm3\\%$ at $+20$ days. arXiv:2612.31568 (lead author not provided in source) inferred $M_{\\rm CSM}=2.62^{+0.07}_{-0.11}M_\\odot$ and strongly disfavored a steady wind, with a nearly constant-density CSM profile $s\\simeq0.08$.\n- **Magnetar, pulsar, and FRB environments**: arXiv:2612.29602 (lead author not provided in source) showed that Bell-field growth, rather than diffusive shock acceleration, limits $E_{\\rm max}$ at supernova-remnant shocks for $M_A\\simeq10$--$30$. arXiv:2612.29602 also found $D_{\\rm eff}\\gtrsim D_{\\rm Bohm}$ and $\\eta\\lesssim2$, implying that rapid magnetic amplification does not automatically guarantee knee-scale acceleration.\n- **High-energy neutrinos and cosmic rays**: arXiv:2612.39446 (lead author not provided in source) constrained Seyfert-corona proton magnetization, finding that common populations with $\\sigma_p=10^3$--$10^4$ remain compatible with IceCube data whereas $\\sigma_p\\geq10^6$ is excluded at more than $5\\sigma$. arXiv:2612.39605 (lead author not provided in source) reproduced the Galactic-plane neutrino normalization with a Galactic-average CR flux about $3$ times the local flux at $10$--$100\\,\\mathrm{TeV}$.\n- **Core-collapse supernovae and dense matter**: arXiv:2612.32351 (lead author not provided in source) linked black-hole formation to a $2.3$--$4.1\\,\\mathrm{kHz}$ GW ridge, abrupt neutrino termination, and dark or weakly radioactive optical plateaus. arXiv:2612.36234 (lead author not provided in source) found that a Galactic CCSN with $\\rho=41.5$ can constrain the effective nucleon mass to about $6\\%$ and the symmetry energy to about $2.5\\%$.\n- **Accretion flows, X-ray binaries, and jet feedback**: arXiv:2612.30220 (lead author not provided in source) interpreted the $9.5$-day outburst of AX J1910.7+0917 as quasi-spherical settling accretion onto an exceptionally slow pulsar with $P\\simeq3.68\\times10^4\\,\\mathrm{s}$. arXiv:2612.36224 (lead author not provided in source) associated a $9$ pc bipolar molecular outflow with the microquasar 1E 1740.7-2942 and inferred $Q_{\\rm jet}\\simeq(2.3$--$5.3)\\times10^{36}\\,\\mathrm{erg\\,s^{-1}}$.\n- **Multi-messenger and observational inference**: arXiv:2612.29942 (lead author not provided in source) demonstrated that six-harmonic LISA localization can reduce the $90\\%$ sky area from $315.9$ to $32.3\\,\\mathrm{deg}^2$ six hours before merger in the E3 case. arXiv:2612.30505 (lead author not provided in source) showed that Cash--Asimov estimates underpredict KM3NeT discovery fluxes relative to pseudo-experiments by a factor $R\\simeq0.85$--$0.94$, quantifying an important analysis-systematics floor.",
+  "executive_summary": "本周的主线可以概括为“前身星或致密双星系统塑造高密度环境，中心引擎释放能量，喷流/外流与周围介质相互作用并经历粒子加速、辐射转移和多信使传播，最终由光变、能谱、偏振、引力波与中微子共同反演动力学链条”。作者姓名未在输入元数据中提供，以下以“authors not provided”标注，避免虚构作者归属。\n- **中央引擎与引擎驱动瞬变**：arXiv:2612.31965 (authors not provided) 建立了磁星加回落盘的短伽马暴延展X射线模型，除 GRB 231117A 外多数事件可由吸积—磁转动制动—propeller 交替解释，但 GRB 200219A 所需 $M_{\\rm fb}\\simeq2.19M_\\odot$ 比双中子星模拟值高约 $60$--$80$ 倍，显示模型参数与真实抛射质量之间存在严重退化；arXiv:2612.35015 (authors not provided) 的黑洞—中子星并合模拟则发现磁通量增长主要来自 $\\dot M_{\\rm BH}$ 下降，外推的 $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ 晚于中微子冷却失效的 $0.2$--$0.3\\,\\mathrm{s}$，因此模拟阶段没有稳健的 MAD 或 Blandford–Znajek 提取。\n- **相对论喷流与伽马射线暴**：arXiv:2612.31505 (authors not provided) 通过时变前景吸收、同步自吸收和康普顿散射解释 GRB 250704B 的两个 prompt 脉冲为何只有 Pulse 2 具有软 X 射线对应体，模型要求 $N_{\\rm H,eff}$ 在 $0.2$--$0.8\\,\\mathrm{s}$ 间下降约 $300$ 倍；arXiv:2612.33824 (authors not provided) 对 GRB 201216C 的 MAGIC 光谱给出条件性的 $p\\gamma$ 解释，推得 $L_{\\rm VHE}\\simeq4.14\\times10^{48}\\,\\mathrm{erg\\,s^{-1}}$ 与 $E_{p}\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$，但该解释依赖 EBL 模型和未纳入的约 $191\\,\\mathrm{GeV}$ 上限；arXiv:2612.34036 (authors not provided) 发现 3C 84 的 VLBI 超光速结构 F1/F2 与 GeV/TeV耀发的时间重合经随机化检验并不显著，说明“运动亮结—高能耀发”关联仍不能仅凭时序重合确立。\n- **超新星前身星与 CSM 相互作用**：arXiv:2612.31534 (authors not provided) 对 SN 2025mqc 的 MOSFiT 比较支持 $M_{\\rm CSM}=0.7\\pm0.1M_\\odot$ 的 CSM+Ni 模型，并指出相互作用贡献约占峰值光度的 $91\\%$，而 $+20$ 天后放射性加热占 $86\\pm3\\%$；arXiv:2612.31564 (authors not provided) 通过闪光谱和辐射流体模型将 SN 2025cfc 的致密 CSM 约束为 $M_{\\rm CSM}=0.315^{+0.025}_{-0.05}M_\\odot$、$R_{\\rm ext}\\simeq800R_\\odot$；arXiv:2612.31568 (authors not provided) 则发现 SN 2025bco 偏好近似常密度 CSM，$s=0.08^{+0.09}_{-0.05}$，且稳态风 $s=2$ 被 $\\Delta\\ln Z=-30.8$ 强烈排斥。\n- **千新星与核合成辐射转移**：arXiv:2612.29780 (authors not provided) 显示离散的 $\\alpha$ 与 $\\beta^-$ 衰变链会在 $t\\gtrsim20$--$30\\,\\mathrm{d}$ 后显著改变千新星加热率，局部斜率可从 $t^{-1}$ 变化至近似 $t^{-4}$，不同衰变处方在 $30$--$40$ 天可造成接近两个数量级的光变差异，说明晚期千新星光变不能简单依赖单一幂律加热。\n- **磁星、FRB 环境与脉冲星磁层**：arXiv:2612.29602 (authors not provided) 证明在 $M_A\\simeq10$--$30$ 的超新星遗迹激波中，Bell 磁场放大时间 $t_{\\rm grow}$ 大于 DSA 加速时间 $t_{\\rm acc}$，最高能量属于增长受限而非加速受限；arXiv:2612.29602 (authors not provided) 的 QED—pair-plasma 计算进一步表明有限等离子体密度可在等离子体和 QED Cherenkov 发射带之间打开频率间隙；arXiv:2612.32251 (authors not provided) 则指出前景冷云散射可选择性剔除高晕电子柱的 FRB，从而伪造“热晕气体不足”的 DM 统计信号。\n- **中微子与多信使爆发**：arXiv:2612.32351 (authors not provided) 预测原恒星中子星塌缩为黑洞时，GW 频率脊线可升至 $2.3$--$4.1\\,\\mathrm{kHz}$，中微子信号会突然终止，且高质量模型可能产生较暗、持续 $287$--$366\\,\\mathrm{d}$ 的光学平台；arXiv:2612.32422 (authors not provided) 在 $10{,}800$ 个模型中得到基准 DSNB 通量 $3.78\\,\\mathrm{cm^{-2}\\,s^{-1}}$，并发现最大中子星质量主要改变光谱硬度而非仅改变归一化；arXiv:2612.35062 (authors not provided) 估计 $1\\,\\mathrm{t}$ GAGG 探测器在 $168\\,\\mathrm{pc}$ 超新星的前 $100\\,\\mathrm{ms}$ 可获得约 $48.1$--$65.5$ 个事件，10 t 配置的质量排序正确率最低约为 $98.7\\%$。\n- **吸积流、X射线双星与喷流反馈**：arXiv:2612.30220 (authors not provided) 发现 AX J1910.7+0917 在 $9.5\\,\\mathrm{d}$ 以上爆发期间达到 $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$，同时保持 $P\\simeq3.66\\times10^4\\,\\mathrm{s}$ 的超长自转周期，支持准球形沉降吸积而非简单自由落体；arXiv:2612.39665 (authors not provided) 通过16年相干计时得到 2S 1553-542 的 $\\dot\\nu\\propto L_X^{1.30\\pm0.07}$，显著偏离标准盘磁耦合的 $6/7$ 标度；arXiv:2612.34095 (authors not provided) 说明高倾角黑洞双星中，散射分数可随能量下降而净偏振上升，因而不能用 $f_{\\rm sc}$ 的单调性直接推断风散射几何。",
   "overview_matrix": [
     {
-      "domain": "Central Engines, Magnetars, and Merger-Powered Transients",
-      "key_question": "Can fallback accretion, magnetar spin-down, propeller ejection, and merger-disk evolution jointly explain extended X-ray emission and kilonova properties without requiring physically implausible fallback masses or magnetic-flux growth?",
+      "domain": "Magnetar Central Engines, Short GRBs and Merger Disks",
+      "key_question": "延展X射线是否由长寿命磁星的偶极辐射和回落吸积共同驱动？黑洞—中子星并合盘能否在中微子冷却失效前积累足够磁通量进入 MAD 并启动强喷流？",
       "representative_papers": [
         "2612.31965",
         "2612.35015",
         "2612.36438"
       ],
-      "core_findings": "- 【arXiv:2612.31965】 (lead author not provided in source): Magnetar plus fallback-accretion/propeller models fit most of nine short GRBs with extended X-ray emission, but GRB 200219A requires $M_{\\rm fb}\\simeq2.19M_\\odot$, far above typical BNS fallback expectations.\n- 【arXiv:2612.35015】 (lead author not provided in source): A BH--NS merger disk reaches $L_\\nu\\simeq1.6\\times10^{53}\\,\\mathrm{erg\\,s^{-1}}$ and $B\\simeq2.6\\times10^{14}\\,\\mathrm{G}$, but extrapolated $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ exceeds the expected neutrino-cooling lifetime.\n- 【arXiv:2612.36438】 (lead author not provided in source): Magnetospheric interaction usually dominates NS--NS precursor luminosity, while Poynting radiation can dominate selected rapidly spinning NS--BH configurations near corotation.",
-      "significance": "The main physical tension is between phenomenological light-curve success and dynamically realistic fallback or magnetic-flux budgets. Merger engines may be powerful but short-lived, making the timing of jet formation and disk cooling decisive."
+      "core_findings": "- 【arXiv:2612.31965】(authors not provided)：九个短 GRB 中除 GRB 231117A 外多数可由磁星—回落盘模型拟合，但 GRB 200219A 需要 $M_{\\rm fb}\\simeq2.19M_\\odot$，约为双中子星模拟回落质量的 $60$--$80$ 倍；磁星解释因此受到质量预算的强烈约束。\n- 【arXiv:2612.35015】(authors not provided)：三维 GRMHD 模拟得到 $L_\\nu$ 从约 $1.6\\times10^{53}$ 降至 $2\\times10^{52}\\,\\mathrm{erg\\,s^{-1}}$，但 $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ 晚于约 $0.2$--$0.3\\,\\mathrm{s}$ 的中微子冷却失效时间，模拟阶段未见稳健 BZ/Penrose 提取。\n- 【arXiv:2612.36438】(authors not provided)：解析模型指出 NS--NS 体系通常由磁层相互作用主导，而部分 NS--BH 体系在近共转条件下可由 Poynting 辐射主导；不同机制的距离标度从 $r^{-4}$ 到 $r^{-21}$ 不等，预示并合前电磁先兆具有强烈的轨道阶段依赖。",
+      "significance": "这些结果将“磁星供能”与“并合盘磁通量供能”区分为两个不同时间尺度问题：前者受回落质量和几何束缚，后者受磁通量输运与冷却时序限制。"
     },
     {
-      "domain": "Relativistic Jets, Prompt GRBs, and VHE Emission",
-      "key_question": "Which combination of absorption, synchrotron self-absorption, Compton scattering, and hadronic radiation controls the diversity of prompt and very-high-energy GRB emission?",
+      "domain": "Relativistic Jets, GRBs and Very-High-Energy Emission",
+      "key_question": "GRB 软X射线缺失、VHE 光子和喷流高能耀发分别由前景吸收、辐射自吸收、康普顿散射还是内部强子过程控制？",
       "representative_papers": [
         "2612.31554",
         "2612.33824",
-        "2612.32743",
-        "2612.38871"
+        "2612.34036",
+        "2612.36493"
       ],
-      "core_findings": "- 【arXiv:2612.31554】 (lead author not provided in source): An evolving foreground screen reduces $N_{\\rm H,eff}$ by up to a factor of $300$ between $0.2$ and $0.8\\,\\mathrm{s}$, suppressing Pulse 1 below EP-WXT limits while allowing Pulse 2 to emerge.\n- 【arXiv:2612.33824】 (lead author not provided in source): A photohadronic fit to GRB 201216C requires $L_{\\rm VHE}\\simeq4.14\\times10^{48}\\,\\mathrm{erg\\,s^{-1}}$ and proton energy $E_p\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$ for $\\tau_{p\\gamma}=0.1$--$0.2$.\n- 【arXiv:2612.32743】 (lead author not provided in source): GRB 261010A has $T_{90}=53.5\\,\\mathrm{s}$ but a $0.5$--$2\\,\\mathrm{s}$ compact-merger-like prompt core and an extended-emission component, supporting the possibility of a Type-I long GRB without a confirmed kilonova.\n- 【arXiv:2612.38871】 (lead author not provided in source): Additional temporal breaks improve several Swift/XRT fits, but significant residual correlations show that fitting breaks alone does not establish distinct physical emission phases.",
-      "significance": "Prompt spectral diversity is not uniquely diagnostic of the central engine: evolving opacity can mimic intrinsic pulse differences, while VHE data can demand energetically expensive hadronic components. Joint temporal, spectral, and opacity modeling is essential."
+      "core_findings": "- 【arXiv:2612.31554】(authors not provided)：GRB 250704B 的演化屏模型使 $N_{\\rm H,eff}(0.2\\,\\mathrm{s})/N_{\\rm H,eff}(0.8\\,\\mathrm{s})\\simeq300$，可将 Pulse 1 的 EP-WXT 预测压到上限的 $0.42$ 以下，而 Pulse 2 的软X射线通量恢复到无额外吸收值的 $77\\%$--$96\\%$。\n- 【arXiv:2612.33824】(authors not provided)：GRB 201216C 的 MAGIC 三个探测点可由 EBL 衰减后的 $p\\gamma$ 模型拟合，得到 $L_{\\rm VHE}\\simeq4.14\\times10^{48}\\,\\mathrm{erg\\,s^{-1}}$，但所需 $E_p\\simeq(0.9$--$1.8)\\times10^{53}\\,\\mathrm{erg}$ 显示其强子能量预算很高。\n- 【arXiv:2612.34036】(authors not provided)：3C 84 中 F1/F2 的 $\\beta_{\\rm app}=2.58/2.22$，但随机化后至少一次 VLBI—GeV 重合概率为 $55\\%$，三次以上重合概率仅 $8.6\\%$，因此高能耀发与喷流结运动的因果关联尚未建立。\n- 【arXiv:2612.36493】(authors not provided)：3HSP J021216.9−022155 在两年高态期间的条件性期望缪子中微子事件数仅 $N_\\nu\\simeq0.157$，对应 $P(N\\geq1)\\simeq15\\%$；强子模型可行但当前宽带数据并不要求强子成分。",
+      "significance": "本方向的关键结论是高能光子和中微子信号的解释必须同时满足吸收、级联和能量预算，单一波段的谱拟合不足以确认喷流内的强子过程。"
     },
     {
       "domain": "Supernova Progenitors and Circumstellar-Medium Interaction",
-      "key_question": "When do rapid, luminous, or spectrally peculiar supernova light curves require CSM interaction rather than radioactive heating, magnetar input, or ordinary shock cooling?",
+      "key_question": "快速演化、窄线缺失或闪光谱超新星的光度究竟由放射性衰变、磁星还是不同密度结构的 CSM 相互作用主导？",
       "representative_papers": [
         "2612.31534",
         "2612.31564",
@@ -40,206 +40,159 @@
         "2612.35683",
         "2612.38155"
       ],
-      "core_findings": "- 【arXiv:2612.31534】 (lead author not provided in source): SN 2025mqc is best fit by a CSM+$^{56}$Ni model with $M_{\\rm CSM}=0.7\\pm0.1M_\\odot$, and interaction supplies about $91\\%$ of the peak luminosity.\n- 【arXiv:2612.31564】 (lead author not provided in source): SN 2025cfc requires a near-surface CSM shell with $M_{\\rm CSM}=0.315^{+0.025}_{-0.05}M_\\odot$ and $K\\simeq2.5\\times10^{18}\\,\\mathrm{g\\,cm^{-1}}$.\n- 【arXiv:2612.31568】 (lead author not provided in source): SN 2025bco favors nearly constant-density CSM, $s=0.08^{+0.09}_{-0.05}$, with $M_{\\rm CSM}=2.62^{+0.07}_{-0.11}M_\\odot$; the steady-wind case is disfavored by $\\Delta\\ln Z=-30.8$.\n- 【arXiv:2612.31582】 (lead author not provided in source): Flash spectroscopy of three Type II-P events implies compact CSM at $R_{\\rm CSM}\\simeq(3.2$--$6.3)\\times10^{14}\\,\\mathrm{cm}$ and pre-SN mass-loss rates of order $10^{-2}M_\\odot\\,\\mathrm{yr^{-1}}$.\n- 【arXiv:2612.35683】 (lead author not provided in source): Type Ibn bolometric fits generally require interaction, with typical $M_{\\rm ej}\\lesssim1M_\\odot$, $M_{\\rm CSM}\\lesssim0.5M_\\odot$, and $\\dot M\\sim10^{-1}$--$10^2M_\\odot\\,\\mathrm{yr^{-1}}$.\n- 【arXiv:2612.38155】 (lead author not provided in source): Low-metallicity red supergiants are more stable against pulsational ejection, suggesting fewer dense-CSM Type IIn events at low metallicity or high redshift.",
-      "significance": "The new events reinforce a causal link between late-stage stellar instability and structured CSM. Density profiles are often non-wind-like, so interpreting light curves with a fixed $\\rho\\propto r^{-2}$ prescription can bias progenitor mass-loss histories."
+      "core_findings": "- 【arXiv:2612.31534】(authors not provided)：SN 2025mqc 偏好 CSM+Ni 模型，$M_{\\rm CSM}=0.7\\pm0.1M_\\odot$，峰值附近 CSM 贡献约 $91\\%$，而 $+20$ 天放射性贡献约 $86\\pm3\\%$，直接展示了动力学供能向放射性供能的转换。\n- 【arXiv:2612.31564】(authors not provided)：SN 2025cfc 需要邻近表面的 CSM 壳层，模型给出 $K=2.5^{+0.2}_{-0.4}\\times10^{18}\\,\\mathrm{g\\,cm^{-1}}$、$R_{\\rm ext}\\simeq800R_\\odot$ 与 $M_{\\rm CSM}=0.315^{+0.025}_{-0.05}M_\\odot$。\n- 【arXiv:2612.31568】(authors not provided)：SN 2025bco 的 CSM 密度指数为 $s=0.08^{+0.09}_{-0.05}$，而 $s=2$ 风模型被 $\\Delta\\ln Z=-30.8$ 排斥；$M_{\\rm CSM}=2.62^{+0.07}_{-0.11}M_\\odot$，说明持续强相互作用可要求接近常密度的高质量环境。\n- 【arXiv:2612.31582】(authors not provided)：三颗 II-P 超新星的 He II 闪光持续 $2.94$--$7.45$ 天，对应 $R_{\\rm CSM}=3.2$--$6.3\\times10^{14}\\,\\mathrm{cm}$ 与 $\\dot M\\sim10^{-2}M_\\odot\\,\\mathrm{yr^{-1}}$，表明爆炸前数年存在短时增强失质量。\n- 【arXiv:2612.35683】(authors not provided)：Type Ibn 的 RD-only 拟合经常要求非物理的 $M_{\\rm Ni}>M_{\\rm ej}$，而 RD+CSM 可将速度降至 $5\\times10^3$--$2\\times10^4\\,\\mathrm{km\\,s^{-1}}$，并得到 $M_{\\rm CSM}\\lesssim0.5M_\\odot$。\n- 【arXiv:2612.38155】(authors not provided)：红超巨星的脉动稳定性更好地由 $M_{\\rm core}/M_{\\rm tot}\\sim0.4$ 和 $t_{\\rm KH}/t_{\\rm dyn}\\sim100$ 表征，低金属丰度模型整体稳定，预示高红移环境中的强前身星失质量和 IIn 事件可能更少。",
+      "significance": "这些工作共同说明 CSM 不是单一的 $r^{-2}$ 风，而可能是爆炸前数年形成的壳层、近常密度包层或短时高质量损失结构；光变峰和晚期尾部必须分阶段解释。"
     },
     {
-      "domain": "Cosmic-Ray Acceleration and Supernova-Remnant Shocks",
-      "key_question": "Is the maximum particle energy at non-relativistic shocks controlled by acceleration, scattering, or the growth time of self-generated magnetic turbulence?",
+      "domain": "Kilonova Heating and R-process Radiative Transfer",
+      "key_question": "晚期千新星光变的主要不确定度来自核衰变网络、热化效率还是扩散近似失效？",
       "representative_papers": [
-        "2612.29556",
-        "2612.34315",
-        "2612.37881"
+        "2612.29780"
       ],
-      "core_findings": "- 【arXiv:2612.29556】 (lead author not provided in source): Hybrid simulations show $t_{\\rm grow}>t_{\\rm acc}$ for $M_A\\simeq10$--$30$, making $E_{\\rm max}$ growth-limited; particle tracking gives $D_{\\rm eff}\\gtrsim D_{\\rm Bohm}$ and $\\eta\\lesssim2$.\n- 【arXiv:2612.34315】 (lead author not provided in source): SN 1006 polarization and RM data require a substantial random magnetic component, with $\\sigma_{\\parallel}/B_0\\simeq1.0$--$1.4$, challenging simple ordered barrel or polar-cap geometries.\n- 【arXiv:2612.37881】 (lead author not provided in source): HAWC data favor a pulsar TeV halo around B0611+22 with $D_0\\simeq10^{26.81}\\,\\mathrm{cm^2\\,s^{-1}}$ and $\\eta\\simeq0.17$, although hadronic contamination remains possible.",
-      "significance": "Magnetic-field amplification and transport cannot be reduced to a single Bohm parameter. The acceleration ceiling is set by a hierarchy of clocks, while spatially varying turbulence controls the transition from shock acceleration to extended TeV halos."
+      "core_findings": "- 【arXiv:2612.29780】(authors not provided)：6757 核素网络计算显示 $\\beta^-$ 衰变约主导至 $10\\,\\mathrm{d}$，其后 $\\alpha$ 衰变通常占优；$t>30\\,\\mathrm{d}$ 后不同衰变处方的加热率可相差约 $3$ 倍，最大约 $7$ 倍，部分光变比较在 $30$--$40\\,\\mathrm{d}$ 可相差近两个数量级。晚期 $t\\gg t_c$ 时 $L(t)\\propto\\dot\\varepsilon(t)$，因此核物理输入直接决定晚期光变斜率。",
+      "significance": "晚期千新星不是简单的 $t^{-1.3}$ 标准烛光；核素丰度集中在少数重核区间，使晚期光变成为核质量模型和 r-process 路径的敏感探针。"
     },
     {
-      "domain": "Magnetar Electrodynamics, Pulsars, and FRB Environments",
-      "key_question": "How do QED vacuum effects, pair loading, reconnection, and propagation through magnetized plasma regulate coherent radio and high-energy emission?",
+      "domain": "Magnetar Magnetospheres, FRBs and Pulsar High-energy Plasma",
+      "key_question": "磁层中的等离子体色散、QED 真空效应、磁重联和散射如何共同决定 FRB、Cherenkov 辐射及高能脉冲辐射的可观测特征？",
       "representative_papers": [
         "2612.29602",
         "2612.31554",
+        "2612.32251",
         "2612.33101",
-        "2612.35035",
-        "2612.32251"
+        "2612.35035"
       ],
-      "core_findings": "- 【arXiv:2612.29602】 (lead author not provided in source): Finite pair-plasma density changes the Cherenkov phase factor to $\\gamma_{\\rm ph}=n/\\sqrt{n^2-1}$ and can create a gap between plasma- and QED-dominated emission bands.\n- 【arXiv:2612.31554】 (lead author not provided in source): GRB prompt soft-X-ray suppression can be generated by time-dependent ionization rather than by a separate intrinsic spectral component.\n- 【arXiv:2612.31554】 (lead author not provided in source): The favored screen-plus-Compton model reproduces the pulse contrast with a weighted column of about $7.0\\times10^{24}\\,\\mathrm{cm^{-2}}$.\n- 【arXiv:2612.33101】 (lead author not provided in source): FAST detected $841.245942\\,\\mathrm{s}$ periodic radio pulses with brightness temperatures of $10^{23}$--$10^{26}\\,\\mathrm{K}$ and subpulse scales $\\Delta t\\sim0.12\\,\\mathrm{ms}$.\n- 【arXiv:2612.35035】 (lead author not provided in source): Finite-density QED corrections can enhance radiative axion decay through a coherent 1PR contribution by roughly $10^3$ relative to the dispersive tree rate in the quoted parameter range.\n- 【arXiv:2612.32251】 (lead author not provided in source): Scattering selection can remove $20\\%$ of detectable halo-crossing FRBs while removing up to $62.6\\%$ of the cold-gas DM column, mimicking a hot-CGM deficit.",
-      "significance": "Propagation and emission-region plasma physics can substantially reshape inferred source properties. In FRB and magnetar analyses, selection effects and mode-dependent radiative transfer must be modeled jointly with intrinsic emission."
+      "core_findings": "- 【arXiv:2612.29602】(authors not provided)：有限 pair-plasma 密度使 Cherenkov 相位洛伦兹因子为 $\\gamma_{\\rm ph}=n/\\sqrt{n^2-1}$，并可在等离子体主导与 QED 主导发射带之间打开频率间隙；$B=10^{10}\\,\\mathrm{G}$ 时 O/X 阈值约为 $72/95\\,\\mathrm{eV}$。\n- 【arXiv:2612.32251】(authors not provided)：前景冷云散射可移除约 $20.0\\%$ 的真实晕穿越 FRB，却移除约 $62.6\\%$ 的冷气体电子柱，使平滑热气体贡献从 $38.1$ 降至 $28.0\\,\\mathrm{pc\\,cm^{-3}}$，从而模拟出热晕缺失。\n- 【arXiv:2612.33101】(authors not provided)：J163430+445010 的 $841.245942\\,\\mathrm{s}$ 周期脉冲含 $0.12\\,\\mathrm{ms}$ 窄子脉冲，对应 $R\\lesssim3.6\\times10^6\\,\\mathrm{cm}$、$T_B\\sim10^{23}$--$10^{26}\\,\\mathrm{K}$，支持紧致磁层相干辐射。\n- 【arXiv:2612.35035】(authors not provided)：强磁场有限密度环境中的辐射轴子衰变由 1PR 干涉主导，相关速率比色散树图速率高约 $9.7\\times10^2$--$1.3\\times10^3$，且不同偏振通道在 $26$--$30\\,\\mathrm{km}$ 形成嵌套开启壳层。",
+      "significance": "磁层观测量不能只用真空辐射或均匀等离子体近似解释；密度、偏振模、QED 色散与传播选择效应会共同改变阈值和反演结果。"
     },
     {
-      "domain": "High-Energy Neutrinos and Hadronic Environments",
-      "key_question": "Do the observed TeV--PeV neutrinos arise primarily from diffuse Galactic CRs, compact AGN coronae, starbursts, or a mixture of unresolved source populations?",
+      "domain": "Cosmic-ray Acceleration, Supernova Remnants and TeV Halos",
+      "key_question": "超新星遗迹中决定最高粒子能量的是磁场放大、散射还是 DSA 加速？脉冲星注入的单一电子群能否同时产生偏移的 X 射线和 TeV 形态？",
       "representative_papers": [
-        "2612.39446",
-        "2612.39605",
-        "2612.36746",
-        "2612.35747",
-        "2612.36776"
+        "2612.29556",
+        "2612.32133",
+        "2612.37881",
+        "2612.34315"
       ],
-      "core_findings": "- 【arXiv:2612.39446】 (lead author not provided in source): Seyfert-corona models with $\\sigma_p=10^3$--$10^4$ remain compatible with IceCube source counts, whereas $\\sigma_p=10^6$ is excluded at more than $5\\sigma$.\n- 【arXiv:2612.39605】 (lead author not provided in source): A slow-diffusion Galactic model fits the IceCube normalization with a CR intensity about $3$ times local at $10$--$100\\,\\mathrm{TeV}$ and finds no evidence for an unresolved TeV source population.\n- 【arXiv:2612.36746】 (lead author not provided in source): Starburst nuclei and non-jetted AGN coronae can both be calorimetric, but $pp$ interactions dominate mainly below the sub-PeV range while $p\\gamma$ becomes important at higher energies.\n- 【arXiv:2612.35747】 (lead author not provided in source): The Galactic-plane neutrino intensity near $5\\,\\mathrm{TeV}$ is about five times higher in the inner Galaxy than in the outer plane, while homogeneous local-CR models underpredict the $>10\\,\\mathrm{TeV}$ diffuse flux by factors of $2$--$3$.\n- 【arXiv:2612.36776】 (lead author not provided in source): Compact dark-star proton-capture flashes would constrain the dark-star fraction to $f_{\\rm DS}\\lesssim3\\times10^{-5}$ near $m_\\chi\\simeq0.1\\,\\mathrm{GeV}$ for the quoted capture benchmark.",
-      "significance": "The neutrino data increasingly favor structured CR environments rather than a universal local-CR template. The remaining challenge is separating diffuse emission from source populations while controlling gamma-ray opacity and population-selection biases."
+      "core_findings": "- 【arXiv:2612.29556】(authors not provided)：二维 hybrid 模拟显示在 $M_A\\simeq10$--$30$ 时 $t_{\\rm grow}>t_{\\rm acc}$，$E_{\\rm max}$ 受 Bell 增长限制；粒子追踪给出 $D_{\\rm eff}\\gtrsim D_{\\rm Bohm}$ 且 $\\eta\\lesssim2$。\n- 【arXiv:2612.32133】(authors not provided)：单一连续注入电子群在磁场结构和定向 IC 核作用下产生显著的 X/TeV 形态分离，参考模型中峰值间距可达 $16.12\\,\\mathrm{pc}$，但质心间距仅 $2.10\\,\\mathrm{pc}$。\n- 【arXiv:2612.37881】(authors not provided)：HAWC 对 B0611+22 的 TeV 晕给出 $\\log_{10}(D_0/\\mathrm{cm^2\\,s^{-1}})=26.81^{+0.17}_{-0.18}$、注入效率 $\\eta=0.17\\pm0.05$，100 TeV 电子的扩散系数约为 $10^{28}\\,\\mathrm{cm^2\\,s^{-1}}$。\n- 【arXiv:2612.34315】(authors not provided)：SN 1006 的内部 RM 平均值为 $11.68\\,\\mathrm{rad\\,m^{-2}}$，两亮肢具有同号 RM，而偏振度仅 $10\\%$--$25\\%$，要求有序场叠加接近等强度的随机磁场分量。",
+      "significance": "本周结果把粒子最高能量、空间形态和偏振诊断连接起来：加速瓶颈可能发生在磁场增长阶段，而 TeV/X 射线偏移与低偏振度可由磁场非均匀性和视线积分自然产生。"
     },
     {
-      "domain": "Core-Collapse Supernovae, Neutrinos, and Gravitational Waves",
-      "key_question": "Can correlated GW, neutrino, and optical signatures identify proto-neutron-star collapse, constrain dense matter, and distinguish neutrino-driven from magnetorotational explosions?",
+      "domain": "Core-collapse Supernovae, Gravitational Waves and Neutrinos",
+      "key_question": "原恒星中子星结构、EOS、紧致度和黑洞形成时刻能否通过 GW、MeV 中微子与光学信号联合测量？",
       "representative_papers": [
         "2612.32351",
+        "2612.32422",
         "2612.33807",
         "2612.36234",
-        "2612.38160",
         "2612.35062"
       ],
-      "core_findings": "- 【arXiv:2612.32351】 (lead author not provided in source): Black-hole formation occurs $0.75$--$4.7\\,\\mathrm{s}$ after bounce and produces a GW ridge rising to $2.3$--$4.1\\,\\mathrm{kHz}$ together with abrupt neutrino termination.\n- 【arXiv:2612.33807】 (lead author not provided in source): Across single and binary-stripped progenitors, $\\xi_{2.5}$ correlates with PNS mass and neutrino counts, while high-compactness models can collapse to black holes.\n- 【arXiv:2612.36234】 (lead author not provided in source): A representative $D=3.8\\,\\mathrm{kpc}$ event with $\\rho=41.5$ constrains $m^\\star$ to $6\\%$ and $\\varepsilon_{\\rm sym}$ to $2.5\\%$.\n- 【arXiv:2612.38160】 (lead author not provided in source): Three-dimensional magnetized $40M_\\odot$ models amplify PNS fields to $10^{15}$--$10^{16}\\,\\mathrm{G}$ but remain neutrino-driven, with $E_{\\rm mag}/E_{\\rm turb}\\lesssim10^{-2}$ in the highest-resolution gain regions.\n- 【arXiv:2612.35062】 (lead author not provided in source): A ton-scale GAGG detector at $168\\,\\mathrm{pc}$ could reconstruct early $\\nu_e$ spectra and reach minimum correct-ordering fractions of $69.1\\%$, $92.2\\%$, and $98.7\\%$ for $1$, $5$, and $10$ tons.",
-      "significance": "The most diagnostic signatures are not isolated observables but correlated termination, frequency evolution, and spectral-hardness patterns. Dense-matter inference is promising, but waveform and neutrino-model systematics remain central limitations."
+      "core_findings": "- 【arXiv:2612.32351】(authors not provided)：黑洞形成前 GW 频率脊线从约 $100\\,\\mathrm{Hz}$ 升至 $2.3$--$4.1\\,\\mathrm{kHz}$，径向模可达 $1200$--$2860\\,\\mathrm{Hz}$，而中微子信号在黑洞形成时突然截断。\n- 【arXiv:2612.32422】(authors not provided)：DSNB 基准 $\\bar\\nu_e$ 通量为 $3.78\\,\\mathrm{cm^{-2}\\,s^{-1}}$；提高最大原恒星中子星质量会使 $\\tau_{\\rm eff}$ 增加约 $0.41$--$1.1\\,\\mathrm{MeV}$，因此主要改变光谱硬度。\n- 【arXiv:2612.33807】(authors not provided)：在单星与剥离双星模型中，$\\xi_{2.5}\\lesssim0.4$ 时 $M_{\\rm PNS}/M_\\odot\\approx1.12\\xi_{2.5}+1.53$；高紧致度 $65M_\\odot$ 模型在 $\\dot M\\sim2M_\\odot\\,\\mathrm{s^{-1}}$ 时塌缩成黑洞。\n- 【arXiv:2612.36234】(authors not provided)：快速旋转 CCSN GW 对有效质量 $m^\\star$ 与对称能 $\\varepsilon_{\\rm sym}$ 约束最强，代表事件可达到约 $6\\%$ 与 $2.5\\%$ 的误差。\n- 【arXiv:2612.35062】(authors not provided)：1 t GAGG 在 $168\\,\\mathrm{pc}$ 超新星的前 $100\\,\\mathrm{ms}$ 可记录 $48.1$--$65.5$ 个 Gd 吸收事件，1、5、10 t 的质量排序正确率下限分别为 $69.1\\%$、$92.2\\%$、$98.7\\%$。",
+      "significance": "多信使时间结构比单一总通量更有诊断力：GW 高频模态定位 PNS 临界稳定性，中微子截断测量黑洞形成时刻，光学平台和 $^{56}$Ni 尾部则追踪爆炸能量与抛射物。"
     },
     {
-      "domain": "Accretion Flows, X-Ray Binaries, and Jet Feedback",
-      "key_question": "How do accretion geometry, magnetic torque, reprocessing, and jet--ISM interaction map onto X-ray timing, spectra, polarization, and large-scale outflows?",
+      "domain": "Accretion Physics and X-ray Binary Variability",
+      "key_question": "X 射线双星中的长期时变、吸积扭矩、风再处理和盘—风耦合能否由统一的几何与输运模型解释？",
       "representative_papers": [
         "2612.30220",
-        "2612.36224",
-        "2612.36808",
+        "2612.30236",
         "2612.34095",
+        "2612.36808",
         "2612.39665"
       ],
-      "core_findings": "- 【arXiv:2612.30220】 (lead author not provided in source): AX J1910.7+0917 shows $P\\simeq3.68\\times10^4\\,\\mathrm{s}$ and a $9.5$-day outburst reaching $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$, consistent with quasi-spherical settling accretion.\n- 【arXiv:2612.36224】 (lead author not provided in source): The 1E 1740.7-2942 molecular outflow contains about $1.2\\times10^3M_\\odot$ and implies $Q_{\\rm jet}\\simeq(2.3$--$5.3)\\times10^{36}\\,\\mathrm{erg\\,s^{-1}}$.\n- 【arXiv:2612.36808】 (lead author not provided in source): During eclipses, HMXB continua fall by factors of $\\sim8$--$237$ while Fe fluorescence declines only by $2.5$--$4.3$, requiring extended reprocessing zones.\n- 【arXiv:2612.34095】 (lead author not provided in source): At high inclination, polarization can rise from $3.36\\%$ to $7.38\\%$ while the scattered fraction falls from $29.3\\%$ to $21.2\\%$, due to relativistic spectral hardening and Stokes-vector cancellation.\n- 【arXiv:2612.39665】 (lead author not provided in source): A Be/X-ray pulsar shows $\\dot\\nu\\propto L_X^{1.30\\pm0.07}$, significantly steeper than both standard $L_X^{6/7}$ torque scaling and a linear relation.",
-      "significance": "Energy-dependent polarization, eclipse spectroscopy, and long-baseline timing expose geometry-dependent transfer and torque physics that are hidden in time-averaged spectra. Jet feedback can be traced from compact accretion states to parsec-scale molecular structures."
+      "core_findings": "- 【arXiv:2612.30220】(authors not provided)：AX J1910.7+0917 的爆发持续至少 $9.5\\,\\mathrm{d}$，峰值 $L_X\\simeq10^{36}\\,\\mathrm{erg\\,s^{-1}}$，且自转周期约 $3.66\\times10^4\\,\\mathrm{s}$，支持准球形沉降吸积。\n- 【arXiv:2612.30236】(authors not provided)：LMC X-3 在特定阶段显示光学到X射线延迟 $12.96^{+1.90}_{-1.31}\\,\\mathrm{d}$，LMC X-4 的软X射线超轨道峰相对硬X射线延迟约 $0.8\\,\\mathrm{d}$，表明盘—风—再处理存在能量依赖时延。\n- 【arXiv:2612.34095】(authors not provided)：在 $i=75^\\circ$ 的风散射模型中，$f_{\\rm sc}$ 可从 $29.3\\%$ 降至 $21.2\\%$，同时偏振度从 $3.36\\%$ 升至 $7.38\\%$，解释了 4U 1630−47 的“散射分数下降而偏振上升”。\n- 【arXiv:2612.36808】(authors not provided)：日食期间 HMXB 连续谱被压低约 $8$--$237$ 倍，但 Fe 荧光线仅下降 $2.5$--$4.3$ 倍，证明线发射区显著延伸至伴星尺度之外。\n- 【arXiv:2612.39665】(authors not provided)：2S 1553-542 的扭矩标度为 $\\dot\\nu\\propto L_X^{1.30\\pm0.07}$，显著高于 $6/7$，且在 $L_X=(0.19$--$6.6)\\times10^{37}\\,\\mathrm{erg\\,s^{-1}}$ 内未见明确临界光度断点。",
+      "significance": "吸积双星的时变信号反映的是几何、遮挡和扭矩耦合的综合结果；单纯把光度变化等同于吸积率变化会系统性误判磁场和盘风结构。"
     },
     {
-      "domain": "Tidal Disruption Events and Massive-Black-Hole Demographics",
-      "key_question": "How reliably can TDE light curves and spectra diagnose circularization, disk-state transitions, black-hole spin, and the presence of SMBH binaries?",
+      "domain": "High-energy Neutrinos, AGN Coronae and Multi-messenger Association",
+      "key_question": "高能中微子主要来自喷流、AGN 日冕、星暴核还是弥散银河系背景？候选源的时间和空间重合是否足以支持因果关联？",
       "representative_papers": [
-        "2612.29943",
-        "2612.31160",
-        "2612.31109"
-      ],
-      "core_findings": "- 【arXiv:2612.29943】 (lead author not provided in source): The review links TDE demographics to $\\Gamma_{\\rm TDE}=\\mathrm{BHMF}\\times\\Gamma_{\\rm LC}\\times f_{\\rm TDE}$ and summarizes disk evolution from super-Eddington thick flows to thin disks and corona formation near $f_{\\rm Edd}\\sim0.01$.\n- 【arXiv:2612.31160】 (lead author not provided in source): AT2018fyk has an X-ray disk mass estimate $M_{\\rm BH}\\simeq(1.25$--$1.69)\\times10^5M_\\odot$, about $2.5$ dex below the host-based estimate, supporting but not proving a secondary-disruption SMBH-binary interpretation.\n- 【arXiv:2612.31109】 (lead author not provided in source): The study shows that low assumed HE-to-VHE cutoffs at $0.1$ or $1\\,\\mathrm{TeV}$ systematically underpredict observed VHE AGN fluxes, whereas EBL attenuation alone or $E_{\\rm cut}\\simeq10\\,\\mathrm{TeV}$ is compatible.",
-      "significance": "TDE inference remains dominated by coupled degeneracies among mass, spin, disk structure, reprocessing, and selection. The AT2018fyk case illustrates how an apparent mass discrepancy can become a binary-dynamics probe only after alternative accretion models are explicitly tested."
-    },
-    {
-      "domain": "Multi-Messenger Localization and Inference Methodology",
-      "key_question": "How much can improved localization, likelihood calibration, and machine-learning acceleration reduce false associations and computational biases in multi-messenger searches?",
-      "representative_papers": [
-        "2612.29942",
         "2612.30505",
-        "2612.32461",
-        "2612.34184"
+        "2612.34409",
+        "2612.36746",
+        "2612.39446",
+        "2612.39605"
       ],
-      "core_findings": "- 【arXiv:2612.29942】 (lead author not provided in source): Six-harmonic LISA inference reduces the E3 localization area at $6$ hours before merger from $315.9$ to $32.3\\,\\mathrm{deg}^2$ and the Rubin tiling burden from $29$ to $4$ fields.\n- 【arXiv:2612.30505】 (lead author not provided in source): For KM3NeT, Cash--Asimov discovery-flux estimates are systematically low relative to pseudo-experiments, with $F_{\\rm CA}/F_{\\rm PE}\\simeq0.85$--$0.94$.\n- 【arXiv:2612.32461】 (lead author not provided in source): PCA-based X-ray radiative-transfer emulators achieve sub-percent reconstruction in favorable regimes and speedups of up to about $200\\times$, but residual percent-level biases can over-narrow posteriors.\n- 【arXiv:2612.34184】 (lead author not provided in source): A high-speed CMOS solar-flare polarimeter reaches $70$ fps with less than $1\\%$ frame loss and projected $\\mathrm{MDP}_{99}<1\\%$ for an X1 flare at $10$--$12\\,\\mathrm{keV}$.",
-      "significance": "Better inference is not merely a technical convenience: localization and likelihood calibration directly determine whether a candidate becomes a physical association. Emulator validation must therefore include posterior recovery, not only pointwise spectral error."
+      "core_findings": "- 【arXiv:2612.30505】(authors not provided)：多探测器 Gammapy 框架显示 KM3NeT 的 Cash–Asimov 探测通量通常比伪实验估计低，$F_{\\rm CA}/F_{\\rm PE}\\simeq0.85$--$0.94$，说明确定性灵敏度估计可能偏乐观。\n- 【arXiv:2612.34409】(authors not provided)：1H 0323+342 的两个 IceCube 事件试验后 $p=0.114$，双事件随机概率约 $6.1\\%$，而中微子—伽马能量通量比可达 $55$，因此关联既未显著也面临能量学困难。\n- 【arXiv:2612.36746】(authors not provided)：综述指出星暴核可成为 $pp$ calorimeter，而非喷流 AGN 日冕可在亚 PeV 能段通过 $pp$ 主导中微子产生；NGC 1068 的“中微子亮而伽马暗”要求高伽马不透明区。\n- 【arXiv:2612.39446】(authors not provided)：Seyfert 日冕重联模型中，$\\sigma_p=10^5$ 接近 $5\\sigma$ 排斥，$\\sigma_p=10^6$ 超过 $5\\sigma$ 排斥；$\\sigma_p=10^4$ 可在约 $2\\sigma$ 内解释 NGC 1068。\n- 【arXiv:2612.39605】(authors not provided)：慢扩散银河盘模型需要 $10$--$100\\,\\mathrm{TeV}$ 的银河系平均 CR 通量约为本地值的 $3$ 倍，并可同时匹配内银河和全天 IceCube 中微子归一化。",
+      "significance": "中微子源识别的核心瓶颈不是单一谱形，而是源内伽马不透明度、种群混合、试验因子和银河系 CR 空间非均匀性共同造成的统计与物理退化。"
     }
   ],
   "thematic_highlights": [
     {
-      "theme_name": "Growth-Limited Particle Acceleration and Structured Magnetic Turbulence",
-      "summary": "The strongest cross-paper message is that particle acceleration is controlled by coupled timescales rather than by a single nominal Bohm limit. arXiv:2612.29556 identifies Bell-instability growth as the bottleneck for $M_A\\simeq10$--$30$, while arXiv:2612.34315 and arXiv:2612.37881 show that magnetic disorder and spatially varying diffusion determine polarization and TeV-halo morphology. The practical implication is that $E_{\\rm max}$, synchrotron polarization, and extended inverse-Compton emission must be modeled within a common magnetic-transport framework.",
+      "theme_name": "Magnetar Electrodynamics and High-Energy Emission",
+      "summary": "本周磁星相关工作的共同主题是“磁场能量如何转化为可见辐射”。回落磁星模型能够解释多数短 GRB 的延展 X 射线，但部分事件要求远超双中子星模拟的回落质量；在磁层尺度，有限 pair-plasma 密度改变 Cherenkov 阈值与发射带，而 FRB 传播中的散射选择效应可系统性偏置 DM 统计。由此可见，磁星中心引擎反演必须同时处理能量预算、磁层色散和传播选择效应。",
       "paper_ids": [
-        "2612.29556",
-        "2612.34315",
-        "2612.37881"
+        "2612.31965",
+        "2612.29602",
+        "2612.32251",
+        "2612.35035"
       ]
     },
     {
-      "theme_name": "CSM as a Fossil Record of Late-Stage Stellar Instability",
-      "summary": "The supernova papers collectively move beyond the assumption of a steady wind. SN 2025mqc, SN 2025cfc, and SN 2025bco require substantial and often non-wind-like CSM, while flash spectroscopy constrains compact shells ejected only a few years before explosion. The metallicity-dependent RSG stability calculations provide a possible progenitor-level explanation for why dense interaction should vary across cosmic environments.",
+      "theme_name": "Circumstellar Interaction as a Time-dependent Power Source",
+      "summary": "多颗 2025 年超新星显示，CSM 相互作用不仅能抬高峰值，还能改变光变扩散时间、谱线持续时间和晚期尾部。SN 2025mqc 的峰值由相互作用主导、晚期由 Ni 主导，SN 2025bco 则偏好近常密度 CSM，说明需要将 CSM 密度剖面、爆炸能量和放射性沉积放在同一因果链中拟合，而不能用单一 $r^{-2}$ 风模型替代所有前身星环境。",
       "paper_ids": [
         "2612.31534",
         "2612.31564",
         "2612.31568",
         "2612.31582",
-        "2612.38155"
+        "2612.35683"
       ]
     },
     {
-      "theme_name": "Opacity, Pair Loading, and Radiation Transfer in Compact Engines",
-      "summary": "Several works show that observed spectral diversity can arise after photons leave the emission zone. Time-dependent ionization explains the missing soft-X-ray pulse in GRB 250704B; finite-density QED changes Cherenkov and axion-decay channels; and scattering selection can bias FRB halo-DM samples. These results reinforce the need to treat plasma opacity and mode conversion as part of the causal chain from engine to detector.",
+      "theme_name": "Particle Acceleration and Non-thermal Radiation",
+      "summary": "超新星遗迹 hybrid 模拟把最高粒子能量的瓶颈定位为 Bell 磁场增长而非 DSA 运动学；TeV 晕模拟则表明单一电子群在非均匀磁场中可以产生显著的 X/TeV 空间偏移。该结果支持将磁场放大、输运和辐射权重共同纳入爆发源的非热辐射解释。",
       "paper_ids": [
-        "2612.31554",
-        "2612.29602",
-        "2612.35035",
-        "2612.32251"
+        "2612.29556",
+        "2612.32133",
+        "2612.37881",
+        "2612.34315"
       ]
     },
     {
-      "theme_name": "Neutrino Source Populations and the Galactic CR Gradient",
-      "summary": "The neutrino literature this week converges on a structured, non-local CR picture. Slow diffusion and radially varying source populations can raise the Galactic-average CR intensity above the local value, while Seyfert-corona models limit the allowed high-magnetization fraction of the AGN population. The remaining issue is whether the Galactic-plane excess is mostly diffuse, unresolved-source, or hybrid in origin.",
-      "paper_ids": [
-        "2612.39446",
-        "2612.39605",
-        "2612.35747",
-        "2612.36746"
-      ]
-    },
-    {
-      "theme_name": "Compact-Object Formation as a Correlated Multi-Messenger Event",
-      "summary": "Core-collapse calculations show that black-hole formation can imprint a linked sequence: a rising kilohertz GW ridge, softening of the radial PNS mode, abrupt neutrino termination, and a dark or weakly radioactive optical transient. In parallel, detector studies demonstrate that early $\\nu_e$ spectral reconstruction and GW waveform inference can constrain dense matter, provided model uncertainty and signal normalization are treated explicitly.",
+      "theme_name": "Multi-messenger Collapse Diagnostics",
+      "summary": "核心塌缩多信使研究正在从“是否爆炸”转向“何时形成黑洞、PNS 处于何种 EOS 状态”。GW 高频脊线和径向模提供 PNS 结构信息，中微子突然终止标记黑洞形成，光学平台与 $^{56}$Ni 尾部则约束爆炸和抛射物；三者联合比单独使用总中微子数更能打破前身星质量、EOS 和最大 PNS 质量的退化。",
       "paper_ids": [
         "2612.32351",
+        "2612.32422",
+        "2612.33807",
         "2612.36234",
-        "2612.35062",
-        "2612.38160"
+        "2612.35062"
+      ]
+    },
+    {
+      "theme_name": "Accretion Geometry, Winds and Polarization",
+      "summary": "X 射线双星结果显示，光度、谱硬度、再处理线和偏振并非简单的一一对应。高倾角下，直接盘辐射的多普勒硬化可使散射分数下降而净偏振升高；日食谱线只被部分削弱则显示 Fe 发射区远大于连续谱源；长期扭矩标度偏离 $L_X^{6/7}$ 进一步表明磁层—盘耦合可能随吸积状态改变。",
+      "paper_ids": [
+        "2612.30220",
+        "2612.30236",
+        "2612.34095",
+        "2612.36808",
+        "2612.39665"
       ]
     }
   ],
   "top_picks": [
     {
-      "arxiv_id": "2612.29556",
+      "arxiv_id": "2612.35015",
       "revision": 1,
-      "historical_edition": "announcement-2026-12-20",
-      "source_fingerprint": "340720b0502fc03db7aefc6323d632d6e42485f4735264b24cff50a9d64c349f",
-      "title": "Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?",
+      "historical_edition": "announcement-2026-12-21",
+      "source_fingerprint": "9132974fe8bcccea0cfc858ef50152c453f76d1d3c8a4f70ecf2663c08777339",
+      "title": "Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger",
       "priority": "must_read",
-      "recommendation_reason": "This paper directly identifies the competition between Bell-instability growth and DSA acceleration as the controlling dynamical bottleneck at supernova-remnant shocks.",
-      "core_insight": "For $M_A\\simeq10$--$30$, $t_{\\rm grow}>t_{\\rm acc}$ and $E_{\\rm max}$ is growth-limited, while particle tracking gives $D_{\\rm eff}\\gtrsim D_{\\rm Bohm}$ and $\\eta\\lesssim2$.",
-      "reading_guide": "Start with the comparison of $t_{\\rm grow}$ and $t_{\\rm acc}$, then examine how the finite-box saturation changes the extrapolation toward knee energies.",
+      "recommendation_reason": "该工作直接检验 BH–NS 并合后中微子冷却、磁通量积累、MAD 形成、外流和千新星之间的时间尺度竞争，是 R1 与 R6 的核心连接。",
+      "core_insight": "模拟显示 $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ 晚于冷却失效时间 $0.2$--$0.3\\,\\mathrm{s}$，且在模拟阶段未见稳健 BZ/Penrose 提取，意味着强喷流不能简单从“高磁场”假设推出。",
+      "reading_guide": "优先阅读磁通量参数 $\\phi$、中微子冷却效率、外流 $Y_e$ 分布以及能量提取判据四部分。",
       "authors": [
-        "Emily Simon",
-        "Damiano Caprioli",
-        "Colby Haggerty",
-        "Brian Reville",
-        "Luca Orusa",
-        "Benedikt Schroer"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.29602",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-20",
-      "source_fingerprint": "0443f15ea0a6611c5c24b60aaa0f3f1ccd3f8dfeb3bbf05074e5d70f667ff93a",
-      "title": "Effect of non-zero plasma density on the thresholds of Cherenkov radiation in the QED vacuum",
-      "priority": "must_read",
-      "recommendation_reason": "The work links QED vacuum dispersion to pair-plasma propagation and provides a concrete radiation-transfer mechanism for pulsar-magnetosphere emission.",
-      "core_insight": "Finite density gives $\\gamma_{\\rm ph}=n/\\sqrt{n^2-1}$, opens plasma--QED emission gaps, and predicts pulsar ordering $P_{\\rm syn}\\gg P_{\\rm Che}\\gg P_{\\rm curv}$ with roughly $27\\%$ linear polarization near the cutoff.",
-      "reading_guide": "Read the combined dielectric tensor and O/X-mode threshold derivations before assessing the pulsar and crossed-field applications.",
-      "authors": [
-        "Tales A. O. Gomes",
-        "Sergei V. Bulanov",
-        "Jaziel G. Coelho",
-        "Martin Jirka",
-        "Alexander J. Macleod",
-        "J. A. Rueda"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.29780",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-20",
-      "source_fingerprint": "27fa99a1cc7ea450321e9b51e2737948469ad7f0d546c740233d1df969e924b7",
-      "title": "Features of $α$ and $β$ decay heating rates and their role in the behavior of late-time kilonova curves",
-      "priority": "must_read",
-      "recommendation_reason": "The paper demonstrates that nuclear-decay prescriptions can dominate late-time kilonova uncertainties and therefore affect direct inference of ejecta composition.",
-      "core_insight": "Beyond $30$ days, different decay prescriptions can differ by factors of $3$--$7$, while the local heating slope can vary from $t^{-1}$ to nearly $t^{-4}$ and alpha decay generally dominates late.",
-      "reading_guide": "Focus first on the network comparison and then on the transition from diffusion-dominated luminosity to $L(t)\\propto\\dot\\varepsilon(t)$.",
-      "authors": [
-        "D. F. Hernandez Porras",
-        "N. G. Kelkar",
-        "D. F. Rojas-Gamboa",
-        "R. V. Lobato",
-        "M. Nowakowski",
-        "O. L. Caballero"
+        "Oliver Steppohn",
+        "Sebastiano Bernuzzi",
+        "Max Jacobi",
+        "Luis Felipe Longo Micchi",
+        "Maitraya K Bhattacharyya",
+        "Yi Qiu",
+        "Ruocheng Zhai",
+        "David Radice",
+        "Albino Perego"
       ],
       "own_direction": true
     },
@@ -250,9 +203,9 @@
       "source_fingerprint": "f234f9a7aecf21db5265caf8f3874731fdb7a99e97c72d0adb55f77b3f16798b",
       "title": "Probing magnetar central engines in short GRBs through fallback accretion and extended X-ray emission",
       "priority": "must_read",
-      "recommendation_reason": "The paper directly tests whether magnetar dipole power and fallback-driven propeller episodes can explain extended short-GRB emission and constrain BNS progenitors.",
-      "core_insight": "Most of nine events are broadly consistent with the model, but GRB 200219A requires $M_{\\rm fb}\\simeq2.19M_\\odot$, exposing a major tension with BNS merger simulations.",
-      "reading_guide": "Examine the accretion/propeller transition prescription and the mapping from fitted disk mass to BNS total mass and mass ratio.",
+      "recommendation_reason": "该工作系统比较磁星偶极辐射、回落吸积和 propeller 外流对短 GRB 延展 X 射线的贡献，并将拟合参数连接到双中子星质量比。",
+      "core_insight": "GRB 200219A 需要 $M_{\\rm fb}\\simeq2.19M_\\odot$，约为双中子星模拟值的 $60$--$80$ 倍，提示部分磁星拟合的回落质量可能反映模型退化而非真实物质供应。",
+      "reading_guide": "重点检查吸积—propeller 转换条件、$f_B$ 几何因子以及盘质量映射到 BNS 参数空间的退化。",
       "authors": [
         "Ankur Ghosh",
         "Pal Vivek Akhileshwar",
@@ -269,9 +222,9 @@
       "source_fingerprint": "4a6a27d0cb92b44fc2fb3911a49bad78e7eceb41edc2574805b64746ef179ba4",
       "title": "SN 2025mqc: A Rapidly Evolving Type Ic Supernova Powered by Circumstellar Interaction and Radioactive Decay",
       "priority": "must_read",
-      "recommendation_reason": "The study cleanly separates peak-time CSM power from later radioactive heating in a rapidly evolving hydrogen-poor supernova.",
-      "core_insight": "The preferred model has $M_{\\rm CSM}=0.7\\pm0.1M_\\odot$ and assigns about $91\\%$ of the peak luminosity to interaction, while $^{56}$Ni supplies $86\\pm3\\%$ at $+20$ days.",
-      "reading_guide": "Compare the evidence ratios of the three MOSFiT models and inspect how the density-slope degeneracy affects the inferred mass-loss history.",
+      "recommendation_reason": "该工作清楚分离了 CSM 相互作用与 Ni 放射性在不同时间段的供能比例，对 R3 的因果动力学链条具有直接示范意义。",
+      "core_insight": "模型给出 $M_{\\rm CSM}=0.7\\pm0.1M_\\odot$，相互作用在峰值贡献约 $91\\%$，而 $+20$ 天后放射性贡献达到 $86\\pm3\\%$。",
+      "reading_guide": "从 MOSFiT 模型证据比较开始，随后检查密度指数 $\\alpha$ 与峰值—尾部 Ni 质量不一致如何约束 CSM。",
       "authors": [
         "Qiang Xi",
         "Ning-Chen Sun",
@@ -320,9 +273,9 @@
       "source_fingerprint": "a246f31ed16cd1db97875e13b3421fd35dd1b4ebba7d825ab6cc7430102e45c6",
       "title": "SN 2025bco: A luminous, slowly evolving Type IIn supernova with long-lived hydrogen emission",
       "priority": "must_read",
-      "recommendation_reason": "The unusually large CSM mass and strong rejection of a steady wind make this a useful case for testing pre-SN eruption scenarios and interaction hydrodynamics.",
-      "core_insight": "The fit gives $M_{\\rm CSM}=2.62^{+0.07}_{-0.11}M_\\odot$ and $s=0.08^{+0.09}_{-0.05}$, while the steady-wind case is disfavored by $\\Delta\\ln Z=-30.8$.",
-      "reading_guide": "Read the density-profile comparison together with the late-time H$\\alpha$ width evolution, which exposes shortcomings in the current CMFGEN sequence.",
+      "recommendation_reason": "该工作用光变和长时标 H$\\alpha$ 演化区分常密度 CSM 与稳态风，对 IIn 超新星的密度结构反演具有强约束力。",
+      "core_insight": "SN 2025bco 偏好 $s=0.08^{+0.09}_{-0.05}$ 的近常密度 CSM，$s=2$ 风模型被 $\\Delta\\ln Z=-30.8$ 排斥，且 $M_{\\rm CSM}=2.62^{+0.07}_{-0.11}M_\\odot$。",
+      "reading_guide": "重点阅读 CSM 密度剖面对早期上升、晚期光变和 H$\\alpha$ 宽度演化的联合约束。",
       "authors": [
         "Zi-Yang Wang",
         "Ning-Chen Sun",
@@ -360,25 +313,42 @@
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.35015",
+      "arxiv_id": "2612.29780",
       "revision": 1,
-      "historical_edition": "announcement-2026-12-21",
-      "source_fingerprint": "9132974fe8bcccea0cfc858ef50152c453f76d1d3c8a4f70ecf2663c08777339",
-      "title": "Hyper-Accreting Neutrino-Cooled Disk in the Aftermath of a Black-hole Neutron-star Merger",
+      "historical_edition": "announcement-2026-12-20",
+      "source_fingerprint": "27fa99a1cc7ea450321e9b51e2737948469ad7f0d546c740233d1df969e924b7",
+      "title": "Features of $α$ and $β$ decay heating rates and their role in the behavior of late-time kilonova curves",
       "priority": "must_read",
-      "recommendation_reason": "The 3D GRMHD calculation connects disk cooling, magnetic-flux accumulation, outflow composition, and kilonova predictions in a single BH--NS merger model.",
-      "core_insight": "Although the disk reaches $L_\\nu\\simeq1.6\\times10^{53}\\,\\mathrm{erg\\,s^{-1}}$ and produces $0.03$--$0.04M_\\odot$ of neutron-rich ejecta, $t_{\\rm MAD}\\simeq1.5$--$80\\,\\mathrm{s}$ is too long for sustained neutrino-cooled MAD formation.",
-      "reading_guide": "Prioritize the comparison between magnetic-flux evolution and the neutrino-cooling failure time, then inspect the lanthanide-sensitive kilonova calculation.",
+      "recommendation_reason": "该工作指出晚期千新星光变对离散衰变链高度敏感，直接关系到 r-process 产物、热化和多信使事件的参数反演。",
+      "core_insight": "不同核衰变处方在 $t>30\\,\\mathrm{d}$ 后可使加热率相差约 $3$ 倍、最大约 $7$ 倍，局部斜率可从 $t^{-1}$ 变化至近似 $t^{-4}$。",
+      "reading_guide": "优先核对网络核素范围、$\\alpha/\\beta^-$ 主导阶段以及光学深度转变后 $L(t)\\simeq\\dot\\varepsilon(t)$ 的适用条件。",
       "authors": [
-        "Oliver Steppohn",
-        "Sebastiano Bernuzzi",
-        "Max Jacobi",
-        "Luis Felipe Longo Micchi",
-        "Maitraya K Bhattacharyya",
-        "Yi Qiu",
-        "Ruocheng Zhai",
-        "David Radice",
-        "Albino Perego"
+        "D. F. Hernandez Porras",
+        "N. G. Kelkar",
+        "D. F. Rojas-Gamboa",
+        "R. V. Lobato",
+        "M. Nowakowski",
+        "O. L. Caballero"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.29556",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-20",
+      "source_fingerprint": "340720b0502fc03db7aefc6323d632d6e42485f4735264b24cff50a9d64c349f",
+      "title": "Two Clocks at the Shock: What is the Bottleneck for Cosmic-Ray Acceleration at Supernova Remnants?",
+      "priority": "must_read",
+      "recommendation_reason": "该工作直接比较 Bell 磁场增长时钟和 DSA 加速时钟，能够帮助课题组判断超新星遗迹最高能粒子能量的真正瓶颈。",
+      "core_insight": "在 $M_A\\simeq10$--$30$ 时 $t_{\\rm grow}>t_{\\rm acc}$，因此 $E_{\\rm max}$ 为增长受限；粒子追踪给出 $D_{\\rm eff}\\gtrsim D_{\\rm Bohm}$ 且 $\\eta\\lesssim2$。",
+      "reading_guide": "重点检查 hybrid 模拟中的外推尺度、有限盒效应以及从 $E/E_{\\rm sh}\\sim150$ 到银河系 knee 能量的物理映射。",
+      "authors": [
+        "Emily Simon",
+        "Damiano Caprioli",
+        "Colby Haggerty",
+        "Brian Reville",
+        "Luca Orusa",
+        "Benedikt Schroer"
       ],
       "own_direction": true
     },
@@ -389,9 +359,9 @@
       "source_fingerprint": "bb086b25be66cc3fa2c3a3cd646325005bade54c05ef97a4caadecf8ed21bcbe",
       "title": "Gravitational Waves, Neutrinos and Light Curves of Black Hole Supernovae",
       "priority": "must_read",
-      "recommendation_reason": "This work provides a coherent observational template for proto-neutron-star collapse using three messengers and directly connects mode evolution to the maximum-mass turning point.",
-      "core_insight": "Black-hole formation occurs at $0.75$--$4.7\\,\\mathrm{s}$, the GW ridge reaches $2.3$--$4.1\\,mathrm{kHz}$, and high-mass models produce dark $287$--$366$ day plateaus with little or no $^{56}$Ni.",
-      "reading_guide": "Follow the chain from PNS mode softening to neutrino termination and then to the SNEC optical light curves.",
+      "recommendation_reason": "该工作把黑洞形成时刻、PNS 模态、IceCube 事件率和光学平台统一在一组核心塌缩模型中，是 R6 多信使主线的重要基础。",
+      "core_insight": "黑洞形成前 GW 频率脊线升至 $2.3$--$4.1\\,\\mathrm{kHz}$，径向模可达 $1200$--$2860\\,\\mathrm{Hz}$，而中微子信号在形成黑洞时突然终止。",
+      "reading_guide": "从 $\\sigma_0^2=0\\Leftrightarrow dM/d\\rho_c=0$ 的 PNS 稳定性判据开始，再阅读 GW—中微子—光变时间标记的联合可观测性。",
       "authors": [
         "Oliver Eggenberger Andersen",
         "Evan O'Connor",
@@ -401,51 +371,75 @@
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.39446",
+      "arxiv_id": "2612.32422",
       "revision": 1,
-      "historical_edition": "announcement-2026-12-23",
-      "source_fingerprint": "ae6e472c730136532097701adc7ef081288d41d17031a30e4107c6f75d35b549",
-      "title": "Neutrinos from magnetized Seyfert coronae: Probing magnetic reconnection with IceCube",
+      "historical_edition": "announcement-2026-12-21",
+      "source_fingerprint": "1bf4d283783c3766ea21aa4612089b2d0c4fa20953de5bda711c1e0528328373",
+      "title": "Interpreting the Diffuse Supernova Neutrino Background Signal: Flux and Spectral Hardness",
       "priority": "must_read",
-      "recommendation_reason": "The paper quantitatively tests whether reconnection-powered Seyfert coronae can explain NGC 1068 while remaining compatible with the absence of a population-wide IceCube excess.",
-      "core_insight": "Common populations with $\\sigma_p=10^3$--$10^4$ remain viable, whereas $\\sigma_p=10^6$ is excluded at more than $5\\sigma$; NGC 1068 can be reproduced with $\\sigma_p=10^4$, $s_p=4$, and $\\eta_p=0.3$.",
-      "reading_guide": "Read the population-mixture constraints before the NGC 1068 case study, because the individual-source fit is otherwise easy to overinterpret.",
+      "recommendation_reason": "该工作量化了 CCSN 率、PNS 最大质量和黑洞形成比例对 DSNB 归一化与硬度的不同影响，对未来 DSNB 反演十分关键。",
+      "core_insight": "基准 $13.3$--$35\\,\\mathrm{MeV}$ DSNB 通量为 $3.78\\,\\mathrm{cm^{-2}\\,s^{-1}}$，而提高 $M_{\\rm NS,b}^{\\rm lim}$ 会使 $\\tau_{\\rm eff}$ 增加 $0.41$--$1.1\\,\\mathrm{MeV}$，主要硬化谱形。",
+      "reading_guide": "优先阅读 CCSN 率改变归一化、PNS 最大质量改变谱形的对照，以及二者与二元演化不确定性的耦合。",
       "authors": [
-        "Jose Maria Sanchez Zaballa",
-        "Despina Karavola",
-        "Alessandra Azzollini",
-        "Damiano Fiorillo",
-        "Maria Petropoulou",
-        "Georgios Vasilopoulos",
-        "Annette Bremer",
-        "Sara Buson"
+        "Andrew Caruso",
+        "Shunsaku Horiuchi",
+        "Tomoya Kinugawa",
+        "Volodymyr Takhistov"
       ],
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.39605",
+      "arxiv_id": "2612.39665",
       "revision": 1,
       "historical_edition": "announcement-2026-12-23",
-      "source_fingerprint": "24d665718b088f1c1f502892f8d535f4c566571c12cbd37d06c203adc551fcea",
-      "title": "Diffuse Galactic gamma-ray and neutrino emission in a model with slow cosmic-ray diffusion in the Galactic disk",
+      "source_fingerprint": "020c4018e6a0424614cc87ae1b226d9242cf45b47faff695ec6f5d90631fbc11",
+      "title": "Bayesian phase-coherent timing of the Be/X-ray pulsar 2S 1553-542: a 16-yr orbital ephemeris and a spin-up rate scaling as $L^{1.3}$",
       "priority": "must_read",
-      "recommendation_reason": "The paper addresses the mismatch between local CR measurements and Galactic diffuse neutrinos by fitting a spatially structured CR population to gamma-ray and neutrino data simultaneously.",
-      "core_insight": "The best-fit Galactic CR intensity at $10$--$100\\,\\mathrm{TeV}$ is about $3$ times the local value, with a rigidity break near $\\mathcal{R}_p\\simeq0.13\\,\\mathrm{PV}$, and no additional unresolved TeV population is required.",
-      "reading_guide": "Inspect the radial source distributions and the separation of isolated-source and diffuse LHAASO components before evaluating the neutrino fit.",
+      "recommendation_reason": "该工作以长基线相干计时直接检验磁盘—磁层扭矩标度，对 R7 的吸积脉冲星物理具有高实用价值。",
+      "core_insight": "2S 1553-542 的扭矩满足 $\\dot\\nu\\propto L_X^{1.30\\pm0.07}$，显著高于标准 $L_X^{6/7}$ 预期，且 $31.36636\\,\\mathrm{d}$ 轨道周期在16年内稳定。",
+      "reading_guide": "重点阅读 Matérn-3/2 timing noise、轨道 Doppler 与本征 spin-up 的退化处理，以及光度代理量标定。",
       "authors": [
-        "Z. F. Zhu",
-        "S. Koldobskiy",
-        "M. Kachelrieß",
-        "A. Neronov",
-        "D. Semikoz"
+        "Subhadeep Dutta",
+        "Sabyasachi Pal"
+      ],
+      "own_direction": false
+    },
+    {
+      "arxiv_id": "2612.34095",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-21",
+      "source_fingerprint": "23fc97840347d48db8b5723a26ba4b12fde52e74ab1a6dde4ea900c8f22f36f1",
+      "title": "X-Ray Polarization Can Rise with Energy Even as the Scattered Fraction Falls",
+      "priority": "must_read",
+      "recommendation_reason": "该工作解决了 4U 1630−47 中散射分数与偏振能量依赖表面矛盾的问题，对高倾角吸积盘风几何解释具有直接意义。",
+      "core_insight": "在 $i=75^\\circ$ 的模型中，$f_{\\rm sc}$ 可从 $29.3\\%$ 降至 $21.2\\%$，但净偏振度从 $3.36\\%$ 升至 $7.38\\%$，源于直接盘辐射多普勒硬化与 Stokes 矢量消除变化。",
+      "reading_guide": "优先阅读直接光、散射光和散射光内部 Stokes 抵消的分解，而不要只比较总散射通量。",
+      "authors": [
+        "Zhenyu Zhang"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.35035",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-21",
+      "source_fingerprint": "693317e22cb78745263a8f065d563dc6aedc203c85fe57d0ca844322fea87d2f",
+      "title": "Radiative Axion Decay in Strongly Magnetized Neutron Stars at Finite Density and Temperature",
+      "priority": "must_read",
+      "recommendation_reason": "该工作把有限密度、Landau 量子化、QED 光子本征模和 1PR 干涉纳入磁星轴子衰变率，对强磁场新物理信号的辐射转移建模具有方法学价值。",
+      "core_insight": "有限密度下高 Landau 能级大幅抵消，但 LLL 残余仍使 1PR 衰变率比色散树图结果高约 $9.7\\times10^2$--$1.3\\times10^3$，且不同偏振通道在 $26$--$30\\,\\mathrm{km}$ 处依次开启。",
+      "reading_guide": "先阅读 1PI—1PR 相干叠加和规范不变性，再检查局部衰变率如何通过 WKB 逃逸和磁层吸收转化为观测信号。",
+      "authors": [
+        "Claudio Corianò",
+        "Leonardo Torcellini"
       ],
       "own_direction": true
     }
   ],
   "statistics": {
-    "total_analyzed": 339,
+    "total_analyzed": 340,
     "must_read_count": 93,
-    "worth_knowing_count": 11,
+    "worth_knowing_count": 12,
     "skip_count": 235
   },
   "papers": [
@@ -7585,6 +7579,24 @@
       "announcement_date": "2026-12-22",
       "historical_edition": "announcement-2026-12-22",
       "source_fingerprint": "0a47108841c49a2d99e539221912bbde1376c086586ee728bd2dffccf2c4da1e"
+    },
+    {
+      "arxiv_id": "2612.36949",
+      "revision": 1,
+      "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
+      "authors": [
+        "Jakub Vícha"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "The complete-$X_{\\max}$ distribution fits find a deeper Sibyll 2.3d shift of approximately $\\Delta X_{\\max}=10\\pm2_{\\rm stat}\\pm14_{\\rm syst}\\,\\mathrm{g\\,cm^{-2}}$, while the inferred cross-section extrapolation remains compatible with model predictions. Joint fits of $X_{\\max}$ and $S(1000)$ reduce the remaining hadronic-signal deficit to a required enhancement of approximately $15$--$25\\%$, with an improvement above $5\\sigma$. Above $40\\,\\mathrm{EeV}$, the measured small $X_{\\max}$ fluctuations constrain the absolute scale to around the EPOS-LHC-R prediction within approximately $25\\,\\mathrm{g\\,cm^{-2}}$ under the stated limiting scenarios. QGSJet II-04 and Sibyll 2.3d still require a muon enhancement of approximately $20$--$40\\%$. The proton-enriched tail is modeled with $\\frac{\\mathrm{d}N}{\\mathrm{d}X_{\\max}}\\propto\\exp(-X_{\\max}/\\Lambda_{\\eta})$.",
+      "problem": "The paper investigates how extrapolations of hadronic interaction properties, including cross section, elasticity, and multiplicity, propagate into the inferred UHECR mass composition through $X_{\\max}$ and the ground-level muon signal. The central observational conflict is the simultaneous description of fluorescence-detector longitudinal profiles and surface-detector ground signals, including the model-dependent $X_{\\max}$ scale and the simulated hadronic or muon deficit.",
+      "method": "The analysis uses Pierre Auger hybrid fluorescence-detector and surface-detector observables, simulated composition templates, complete $X_{\\max}$-distribution fits, and simultaneous two-dimensional fits of $X_{\\max}$ and $S(1000)$ in five zenith-angle intervals. The phenomenological modifications are $X_{\\max}\\longrightarrow X_{\\max}+\\Delta X_{\\max}$ and $S_{\\mathrm{had}}(\\theta)\\longrightarrow R_{\\mathrm{had}}(\\theta)S_{\\mathrm{had}}(\\theta)$. A Deep Neural Network applied to surface-detector time traces supplies high-energy $X_{\\max}$ moments, interpreted through $\\langle\\ln A\\rangle=\\frac{\\langle X_{\\max}\\rangle-\\langle X_{\\max}\\rangle_p}{f_E}$ and $\\sigma^2(\\ln A)=\\frac{\\sigma^2(X_{\\max})-\\sigma^2_{\\mathrm{sh}}(\\langle\\ln A\\rangle)}{b\\sigma_p^2+f_E^2}$.",
+      "reason": "The paper directly addresses ultra-high-energy cosmic-ray mass composition, a core topic in cosmic-ray composition, and provides quantitative constraints on the absolute $X_{\\max}$ scale and the residual muon deficit. Its joint treatment of longitudinal development and ground signals is directly useful for interpreting composition systematics.",
+      "url": "https://arxiv.org/abs/2612.36949v1",
+      "announcement_date": "2026-12-22",
+      "historical_edition": "announcement-2026-12-22",
+      "source_fingerprint": "e13bd4e176d2cb050170c5baefcc5faaee50759e4712df1fc185ffeda31ff457"
     },
     {
       "arxiv_id": "2612.37050",

@@ -13,9 +13,9 @@ import { safeParseJson } from "./pipeline-evidence-gate.mjs";
 import { cleanTitleZh } from "../src/domain/paper-translation.mjs";
 import {
   ABSTRACT_STAGE_PRIORITY_RULE_TEXT,
+  evaluateScreeningPolicy,
   formatCausalContextGuidance,
   formatDomainCriteriaBlock,
-  resolveOwnDirection,
 } from "../src/domain/academic-domain.mjs";
 
 export function buildTriagePrompt(entry, { causalContext = "" } = {}) {
@@ -38,6 +38,7 @@ ${entry.abstract}
 严格返回如下精简格式：
 {
   "priority": "skip",
+  "primary_question_kind": "non_goal_bsm_probe" 或 "off_domain",
   "own_direction": false,
   "reason": "1-2 concise sentences in English explaining why it is off-domain",
   "result": "unknown",
@@ -61,6 +62,7 @@ ${entry.abstract}
 严格返回如下结构化格式：
 {
   "priority": "worth_knowing",
+  "primary_question_kind": "astrophysical_core" 或 "peripheral_he",
   "must_read_candidate": true 或 false,
   "own_direction": true 或 false,
   "reason": "1-2 concise sentences in English explaining scientific value and relevance",
@@ -97,12 +99,18 @@ export function normalizeTriageOutput(parsed, entry = null) {
       ? cleanTitleZh(parsed.title_zh)
       : undefined;
 
-  if (parsed.priority === "skip") {
+  const policy = evaluateScreeningPolicy(parsed, {
+    entry,
+    stage: "abstract",
+  });
+
+  if (policy.priority === "skip") {
     const evidence = Array.isArray(parsed.evidence) ? parsed.evidence : [];
 
     return {
       priority: "skip",
       own_direction: false,
+      primary_question_kind: policy.primary_question_kind,
       ...(title_zh ? { title_zh } : {}),
       reason:
         typeof parsed.reason === "string" && parsed.reason.trim()
@@ -136,25 +144,13 @@ export function normalizeTriageOutput(parsed, entry = null) {
     };
   }
 
-  // Hard gate B: abstract-only triage can never finalize must_read. A must_read verdict (or an
-  // explicit candidate flag) is kept as an optional `must_read_candidate` marker on a Follow record;
-  // promotion happens only after a passing full-body read (see arxiv-ai-analyzer buildAnalysisRecord).
-  const mustReadCandidate = parsed.priority === "must_read" || parsed.must_read_candidate === true;
-  const priority = parsed.priority === "must_read" ? "worth_knowing" : parsed.priority;
-
-  // For worth_knowing, ensure defaults, own_direction fallback, and evidence normalization
-  const ownDirection = resolveOwnDirection(parsed, {
-    ...(entry || {}),
-    priority,
-    analysis: parsed,
-  });
-
   const { must_read_candidate: _ignored, ...rest } = parsed;
   return {
     ...rest,
-    priority,
-    ...(mustReadCandidate ? { must_read_candidate: true } : {}),
-    own_direction: ownDirection,
+    priority: policy.priority,
+    primary_question_kind: policy.primary_question_kind,
+    ...(policy.must_read_candidate ? { must_read_candidate: true } : {}),
+    own_direction: policy.own_direction,
     ...(title_zh ? { title_zh } : {}),
     result: typeof parsed.result === "string" ? parsed.result : "unknown",
     problem: typeof parsed.problem === "string" ? parsed.problem : "unknown",
@@ -245,6 +241,7 @@ ${paperBlocks}
   {
     "arxiv_id": "论文的精确 arXiv 编号，如 2609.12345",
     "priority": "worth_knowing" | "skip",
+    "primary_question_kind": "astrophysical_core" | "non_goal_bsm_probe" | "off_domain" | "peripheral_he",
     "must_read_candidate": true | false,
     "own_direction": true | false,
     "reason": "1-2 concise sentences in English explaining assessment rationale (or why off-domain if skip)",

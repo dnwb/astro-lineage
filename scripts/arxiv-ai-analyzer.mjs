@@ -374,9 +374,9 @@ export async function executeChatCompletion({
 import {
   ASTROPHYSICS_SYSTEM_PROMPT,
   OWN_DIRECTION_SCOPE_TEXT,
+  evaluateScreeningPolicy,
   formatCausalContextGuidance,
   formatDomainCriteriaBlock,
-  resolveOwnDirection,
 } from "../src/domain/academic-domain.mjs";
 import { cleanTitleZh } from "../src/domain/paper-translation.mjs";
 import {
@@ -408,6 +408,7 @@ function scientificFieldsPrompt({ abstract = false } = {}) {
   return `Strictly return JSON with the following fields:
 {
   "priority":"must_read|worth_knowing|skip",
+  "primary_question_kind":"astrophysical_core|non_goal_bsm_probe|off_domain|peripheral_he",
   "own_direction":true,
   "reason":"Classification rationale in English (1-2 sentences)",
   "result":"Core physical results and quantitative findings in English; include key physical quantities and standard LaTeX scaling formulas (e.g. $L_{\\rm iso}$, $t_{\\rm delay} \\propto \\nu^{-2}$), write unknown if unconfirmed",
@@ -1185,9 +1186,21 @@ export function buildAnalysisRecord(
   checked,
   { modelName, source, causalAnchor = null } = {}
 ) {
-  // Promotion to must_read is only allowed after a passing body-evidence gate; otherwise Follow.
+  // Promotion to must_read is only allowed after a passing body-evidence gate and allowed primary_question_kind.
   const mustReadGate = parsed.priority === "must_read" ? mustReadBodyGate(checked, source) : null;
-  const priority = mustReadGate && !mustReadGate.passed ? "worth_knowing" : parsed.priority;
+  const policy = evaluateScreeningPolicy(
+    {
+      ...parsed,
+      own_direction:
+        typeof parsed?.own_direction === "boolean" ? parsed.own_direction : checked?.own_direction,
+    },
+    {
+      entry,
+      stage: "body",
+      bodyGatePassed: !mustReadGate || mustReadGate.passed,
+    }
+  );
+  const priority = policy.priority;
   const revision = Number(entry.revision);
   const sourceVersion = `arXiv:${normalizeArxivId(entry.arxiv_id)}v${revision}`;
   let coverage;
@@ -1240,25 +1253,14 @@ export function buildAnalysisRecord(
         : {}),
     };
   }
-  const ownDirection = resolveOwnDirection(
-    {
-      priority,
-      own_direction:
-        typeof parsed?.own_direction === "boolean" ? parsed.own_direction : checked?.own_direction,
-    },
-    {
-      ...(entry || {}),
-      priority,
-      analysis: checked,
-    }
-  );
   return {
     arxiv_id: entry.arxiv_id,
     revision,
     status: "ready",
     source_fingerprint: sourceFingerprint(entry),
     priority,
-    own_direction: ownDirection,
+    primary_question_kind: policy.primary_question_kind,
+    own_direction: policy.own_direction,
     coverage,
     analysis: {
       origin: "ai",

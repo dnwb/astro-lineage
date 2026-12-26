@@ -7,9 +7,22 @@
  * that have no high-energy transient relevance.
  */
 
-import { DETERMINISTIC_SKIP_RULES, classifyOwnDirection } from "../src/domain/academic-domain.mjs";
+import {
+  DETERMINISTIC_SKIP_RULES,
+  classifyNonGoal,
+  classifyOwnDirection,
+} from "../src/domain/academic-domain.mjs";
 
 export function deterministicTriageFilter(entry) {
+  // Primary-question non-goals apply even for astro-ph.HE papers (title-only match).
+  const nonGoal = classifyNonGoal(entry);
+  if (nonGoal) {
+    return createDeterministicSkip(entry, nonGoal.reason, {
+      primary_question_kind: nonGoal.kind,
+      non_goal_rule_id: nonGoal.id,
+    });
+  }
+
   const cats = Array.isArray(entry?.categories) ? entry.categories : [];
   // Never deterministically filter out papers with high-energy astrophysics category or 本方向 relevance
   if (cats.includes("astro-ph.HE") || classifyOwnDirection(entry)) return null;
@@ -19,14 +32,16 @@ export function deterministicTriageFilter(entry) {
   for (const rule of DETERMINISTIC_SKIP_RULES) {
     const isPure = cats.length > 0 && cats.every((c) => c.startsWith(rule.categoryPrefix));
     if (isPure && rule.keywords.test(title)) {
-      return createDeterministicSkip(entry, rule.reason);
+      return createDeterministicSkip(entry, rule.reason, {
+        primary_question_kind: "off_domain",
+      });
     }
   }
 
   return null;
 }
 
-function createDeterministicSkip(entry, reason) {
+function createDeterministicSkip(entry, reason, extra = {}) {
   const rawAbstract = String(entry.abstract || "").trim();
   let quote = "";
   if (rawAbstract.length >= 15) {
@@ -43,6 +58,8 @@ function createDeterministicSkip(entry, reason) {
   return {
     priority: "skip",
     own_direction: false,
+    ...(extra.primary_question_kind ? { primary_question_kind: extra.primary_question_kind } : {}),
+    ...(extra.non_goal_rule_id ? { non_goal_rule_id: extra.non_goal_rule_id } : {}),
     reason,
     result: "unknown",
     problem: "unknown",

@@ -15,6 +15,12 @@ import {
   ABSTRACT_STAGE_PRIORITY_RULE_TEXT,
   formatCausalContextGuidance,
   classifyOwnDirection,
+  classifyNonGoal,
+  evaluateScreeningPolicy,
+  formatDomainCriteriaBlock,
+  NON_GOAL_RULES,
+  NON_GOALS_TEXT,
+  PRIMARY_QUESTION_KINDS,
   ASTROPHYSICS_SYSTEM_PROMPT,
   formatAnnouncementInBeijing,
   parseTransientEpoch,
@@ -743,5 +749,143 @@ test("academic-domain: classifyOwnDirection identifies 2611.33319 and 2611.33324
         "We compute thermal MeV neutrino emission and flavor oscillations during proto-neutron star cooling.",
     }),
     false
+  );
+});
+
+test("academic-domain: NON_GOAL_RULES and evaluateScreeningPolicy reject LIV/BSM probes while preserving core and FRB positives", () => {
+  assert.ok(PRIMARY_QUESTION_KINDS.includes("astrophysical_core"));
+  assert.ok(PRIMARY_QUESTION_KINDS.includes("non_goal_bsm_probe"));
+  assert.ok(NON_GOAL_RULES.length >= 1);
+  assert.ok(NON_GOALS_TEXT.includes("non_goal_bsm_probe"));
+  assert.ok(formatDomainCriteriaBlock().includes(NON_GOALS_TEXT));
+  assert.ok(ASTROPHYSICS_SYSTEM_PROMPT.includes(NON_GOALS_TEXT));
+
+  const driftedLivSamples = [
+    {
+      arxiv_id: "2612.38453",
+      title:
+        "Profile Likelihood Analysis of Lorentz Invariance Violation with the Carpet-3 300 TeV Photon for GRB 221009A",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "A recent Bayesian inference-based analysis showed that a candidate 300 TeV photon from GRB 221009A is consistent with subluminal linear Lorentz invariance violation (LIV).",
+    },
+    {
+      arxiv_id: "2612.39005",
+      title: "High-Energy Astrophysical Tests of Lorentz Symmetry",
+      categories: ["astro-ph.HE", "gr-qc", "hep-ph"],
+      abstract:
+        "High-energy cosmic messengers such as gamma rays, neutrinos, and cosmic rays offer avenues for testing quantum gravity and Lorentz invariance.",
+    },
+    {
+      arxiv_id: "2612.13063",
+      title:
+        "Lorentz invariance violation search with flaring active galactic nuclei observations of the first Large-Sized Telescope of CTAO",
+      categories: ["astro-ph.HE"],
+      abstract:
+        "We search for Lorentz invariance violation using VHE gamma-ray observations of flaring AGN.",
+    },
+    {
+      arxiv_id: "synthetic-alp",
+      title: "Constraining photon-ALP mixing with GRB 221009A TeV spectra",
+      categories: ["astro-ph.HE"],
+      abstract: "We constrain axion-like particles using LHAASO observations of GRB 221009A.",
+    },
+  ];
+
+  for (const sample of driftedLivSamples) {
+    const nonGoal = classifyNonGoal(sample);
+    assert.equal(nonGoal?.kind, "non_goal_bsm_probe", sample.arxiv_id);
+    assert.equal(classifyOwnDirection(sample), false, sample.arxiv_id);
+
+    // Even if an LLM mistakenly tries to promote it to must_read + own_direction: true
+    const bodyDecision = evaluateScreeningPolicy(
+      { priority: "must_read", own_direction: true, primary_question_kind: "astrophysical_core" },
+      { entry: sample, stage: "body", bodyGatePassed: true }
+    );
+    assert.equal(bodyDecision.priority, "skip", sample.arxiv_id);
+    assert.equal(bodyDecision.own_direction, false, sample.arxiv_id);
+    assert.equal(bodyDecision.primary_question_kind, "non_goal_bsm_probe", sample.arxiv_id);
+  }
+
+  // Positive: source-physics paper mentioning LIV only in passing in abstract must not be skipped
+  const passingMention = {
+    title: "Multi-wavelength afterglow modeling and internal shock lags in GRB 221009A",
+    categories: ["astro-ph.HE"],
+    abstract:
+      "We model synchrotron and SSC radiation in the relativistic jet afterglow and briefly compare intrinsic lags against Lorentz invariance violation bounds.",
+  };
+  assert.equal(classifyNonGoal(passingMention), null);
+  assert.equal(classifyOwnDirection(passingMention), true);
+  assert.deepEqual(
+    evaluateScreeningPolicy(
+      { priority: "must_read", own_direction: true, primary_question_kind: "astrophysical_core" },
+      { entry: passingMention, stage: "body", bodyGatePassed: true }
+    ),
+    {
+      priority: "must_read",
+      own_direction: true,
+      primary_question_kind: "astrophysical_core",
+      must_read_candidate: false,
+      non_goal_rule_id: null,
+    }
+  );
+
+  // Decision 1:A: generic HE transient core paper (own_direction: false) remains eligible for must_read
+  const genericFrb = {
+    title: "Dispersion measure and Faraday rotation of repeating FRB 20240114A",
+    categories: ["astro-ph.HE"],
+    abstract:
+      "We report 200 bursts from repeating FRB 20240114A with FAST, measuring its dispersion measure variations and rotation measure.",
+  };
+  assert.deepEqual(
+    evaluateScreeningPolicy(
+      { priority: "must_read", own_direction: false, primary_question_kind: "astrophysical_core" },
+      { entry: genericFrb, stage: "body", bodyGatePassed: true }
+    ),
+    {
+      priority: "must_read",
+      own_direction: false,
+      primary_question_kind: "astrophysical_core",
+      must_read_candidate: false,
+      non_goal_rule_id: null,
+    }
+  );
+
+  // Abstract stage caps must_read to worth_knowing with must_read_candidate: true
+  assert.deepEqual(
+    evaluateScreeningPolicy(
+      { priority: "must_read", own_direction: true, primary_question_kind: "astrophysical_core" },
+      { entry: passingMention, stage: "abstract" }
+    ),
+    {
+      priority: "worth_knowing",
+      own_direction: true,
+      primary_question_kind: "astrophysical_core",
+      must_read_candidate: true,
+      non_goal_rule_id: null,
+    }
+  );
+
+  // peripheral_he caps must_read to worth_knowing and forces own_direction: false
+  assert.deepEqual(
+    evaluateScreeningPolicy(
+      { priority: "must_read", own_direction: true, primary_question_kind: "peripheral_he" },
+      {
+        entry: {
+          title: "Pulsar timing array observing strategy",
+          categories: ["astro-ph.HE"],
+          abstract: "We optimize pulsar timing cadence.",
+        },
+        stage: "body",
+        bodyGatePassed: true,
+      }
+    ),
+    {
+      priority: "worth_knowing",
+      own_direction: false,
+      primary_question_kind: "peripheral_he",
+      must_read_candidate: false,
+      non_goal_rule_id: null,
+    }
   );
 });

@@ -198,9 +198,40 @@ export const MUST_READ_CRITERIA = Object.freeze([
   "对已有因果链条节点有实质性推进",
 ]);
 
+export const PRIMARY_QUESTION_KINDS = Object.freeze([
+  "astrophysical_core",
+  "non_goal_bsm_probe",
+  "off_domain",
+  "peripheral_he",
+]);
+
+/**
+ * Single registry of explicit non-goals (primary scientific questions we do not pursue,
+ * even when they use GRB, AGN, IceCube, or UHECR observations as probes).
+ */
+export const NON_GOAL_RULES = Object.freeze([
+  {
+    id: "bsm_fundamental_physics_probe",
+    kind: "non_goal_bsm_probe",
+    titlePattern:
+      /\b(?:lorentz\s+invariance\s+violation|lorentz[- ]invariance\s+violation|lorentz[- ]symmetry\s+(?:violation|tests?)|tests?\s+of\s+lorentz\s+(?:invariance|symmetry)|cpt\s+violation|quantum\s+gravity\s+(?:tests?|phenomenology)|photon[- ]alp\s+mixing|axion[- ]like\s+particles?|dark\s+matter\s+(?:decay|annihilation))\b/iu,
+    promptLabel:
+      "基础物理与新物理探针（LIV/洛伦兹对称性破缺、量子引力、CPT 破缺、ALP/轴子-光子混合、暗物质衰变/湮灭等），即使借用 GRB/AGN/IceCube/UHECR 作为观测载体",
+    reason:
+      "论文主科学问题是检验基础物理或新物理假设，高能瞬变/信使仅作为观测探针，不属于天体物理源、加速、传播介质或辐射机制方向。",
+  },
+]);
+
+export const NON_GOALS_TEXT = `负向边界（Non-goals，先判主科学问题再评效用）：
+在评估研究效用之前，必须先归类论文的主科学问题（primary_question_kind）：
+- astrophysical_core：解释或测量天体源、中心引擎、加速、传播介质、辐射机制或相关多信使对应体本身。
+- non_goal_bsm_probe：${NON_GOAL_RULES.map((rule) => rule.promptLabel).join("；")}。此类工作一律判 skip、own_direction: false，不得因载体词或统计约束严谨而放行。
+- off_domain：与高能瞬变及本方向无实质联系的常规天体物理或工程标定，一律判 skip、own_direction: false。
+- peripheral_he：属于 astro-ph.HE，但不在上述核心研究方向内，最高只评 worth_knowing，own_direction: false。`;
+
 export const MUST_READ_CRITERIA_TEXT = `Must Read 判定标准：
 1. 两道硬门槛（缺一不可）：
-   - 先属于核心研究方向（上述高能瞬变方向或本方向主题）；领域外工作一律 skip。
+   - 先属于核心研究方向（上述高能瞬变方向或本方向主题，且 primary_question_kind 为 astrophysical_core）；领域外或负向边界工作一律 skip。
    - 必须通过正文文本证据门槛：依据完整正文文本与可核验摘录判断，不得只依据摘要定为 must_read；摘要阶段最多把论文标为 Must Read 候选（priority 记为 worth_knowing，并设 must_read_candidate: true）。
 2. 通过两道硬门槛后，按研究效用判断：不以“是否突破”作为唯一标准。增量观测、理论限制、方法改进和能检验研究假设的结果都可能有用。
 3. 下列仅为研究效用的非正式示例，不是必须命中的清单，不得作为硬性 OR 门槛：
@@ -211,7 +242,7 @@ ${MUST_READ_CRITERIA.map((item) => `   - ${item}`).join("\n")}
 export const PRIORITY_DEFINITIONS_TEXT = `分级定义：
 - must_read：属于核心研究方向、通过正文证据门槛，且按研究效用值得作为 Must Read。
 - worth_knowing（Follow）：属于领域内、值得了解，但尚未同时满足两道硬门槛与研究效用标准、因而还不能定为 Must Read 的工作。
-- skip：与高能瞬变及本方向无实质联系。`;
+- skip：与高能瞬变及本方向无实质联系，或主科学问题命中负向边界（non_goal_bsm_probe / off_domain）。`;
 
 /**
  * Abstract/batch triage may only mark a Must Read candidate. The pipeline enforces this
@@ -231,6 +262,7 @@ export function formatDomainCriteriaBlock({ includeOwnDirectionRule = true } = {
     ? `\n同时判定是否属于「本方向」（own_direction: true|false）：仅当论文符合以下四个主题之一时设 own_direction 为 true（${OWN_DIRECTION_SCOPE_TEXT}）；skip/领域外论文必须设 own_direction 为 false。`
     : "";
   return `${CORE_DOMAIN_SCOPE_TEXT}
+${NON_GOALS_TEXT}
 ${MUST_READ_CRITERIA_TEXT}
 ${PRIORITY_DEFINITIONS_TEXT}${ownRule}`;
 }
@@ -253,6 +285,8 @@ export function formatCausalContextGuidance(causalContext, { includeAnchorContra
 }
 
 export const ASTROPHYSICS_SYSTEM_PROMPT = `你是高能瞬变天体物理研究组的论文筛选与研读助手。${CORE_DOMAIN_SCOPE_TEXT}
+
+${NON_GOALS_TEXT}
 
 按研究效用判断相关性：
 ${MUST_READ_CRITERIA_TEXT}
@@ -337,6 +371,25 @@ function matchesDeterministicOffDomainRule(entry) {
 }
 
 /**
+ * Title-level non-goal check derived from NON_GOAL_RULES.
+ * Checks only the title so astrophysical papers that mention LIV/BSM in passing
+ * inside a discussion section are not falsely filtered out.
+ *
+ * @param {object} item
+ * @returns {{ id: string, kind: string, reason: string } | null}
+ */
+export function classifyNonGoal(item) {
+  const title = String(item?.title || "").trim();
+  if (!title) return null;
+  for (const rule of NON_GOAL_RULES) {
+    if (rule.titlePattern.test(title)) {
+      return { id: rule.id, kind: rule.kind, reason: rule.reason };
+    }
+  }
+  return null;
+}
+
+/**
  * Deterministic classifier for the 「本方向」 badge.
  * Used in tests and as a fallback when a model omits `own_direction`.
  *
@@ -353,6 +406,7 @@ export function classifyOwnDirection(item) {
   if (!item || typeof item !== "object") return false;
   const priority = item.priority ?? item.analysis?.priority;
   if (priority === "skip") return false;
+  if (classifyNonGoal(item)) return false;
   if (matchesDeterministicOffDomainRule(item)) return false;
 
   const analysisBody = item.analysis?.analysis || item.analysis || {};
@@ -416,8 +470,104 @@ export function classifyOwnDirection(item) {
  */
 export function resolveOwnDirection(parsed, fallbackInput = null) {
   if (parsed?.priority === "skip") return false;
+  if (classifyNonGoal(fallbackInput || parsed)) return false;
   if (typeof parsed?.own_direction === "boolean") return parsed.own_direction;
   return classifyOwnDirection(fallbackInput || parsed);
+}
+
+/**
+ * Single pure admission gate for triage and body-reading verdicts.
+ * Enforces primary_question_kind boundaries before research-utility grading.
+ *
+ * @param {object} parsed
+ * @param {object} [options]
+ * @param {object|null} [options.entry=null]
+ * @param {"abstract"|"body"} [options.stage="body"]
+ * @param {boolean} [options.bodyGatePassed=false]
+ * @returns {{ priority: "must_read"|"worth_knowing"|"skip", own_direction: boolean, primary_question_kind: string, must_read_candidate: boolean, non_goal_rule_id: string|null }}
+ */
+export function evaluateScreeningPolicy(
+  parsed,
+  { entry = null, stage = "body", bodyGatePassed = false } = {}
+) {
+  const subject = entry || parsed;
+  const nonGoalMatch = classifyNonGoal(subject);
+  const rawKind =
+    typeof parsed?.primary_question_kind === "string" ? parsed.primary_question_kind.trim() : "";
+
+  let primary_question_kind;
+  if (nonGoalMatch) {
+    primary_question_kind = nonGoalMatch.kind;
+  } else if (PRIMARY_QUESTION_KINDS.includes(rawKind)) {
+    primary_question_kind = rawKind;
+  } else if (parsed?.priority === "skip") {
+    primary_question_kind = "off_domain";
+  } else {
+    primary_question_kind = "astrophysical_core";
+  }
+
+  if (primary_question_kind === "non_goal_bsm_probe" || primary_question_kind === "off_domain") {
+    return {
+      priority: "skip",
+      own_direction: false,
+      primary_question_kind,
+      must_read_candidate: false,
+      non_goal_rule_id: nonGoalMatch?.id || null,
+    };
+  }
+
+  if (primary_question_kind === "peripheral_he") {
+    return {
+      priority: parsed?.priority === "skip" ? "skip" : "worth_knowing",
+      own_direction: false,
+      primary_question_kind,
+      must_read_candidate: false,
+      non_goal_rule_id: null,
+    };
+  }
+
+  // astrophysical_core: preserve user decision 1:A (both own_direction true and false
+  // within HE_TRANSIENT_CORE_TEXT qualify for must_read once body evidence passes).
+  const rawPriority = parsed?.priority;
+  let priority = rawPriority;
+  let must_read_candidate = rawPriority === "must_read" || parsed?.must_read_candidate === true;
+
+  if (rawPriority === "skip") {
+    return {
+      priority: "skip",
+      own_direction: false,
+      primary_question_kind,
+      must_read_candidate: false,
+      non_goal_rule_id: null,
+    };
+  }
+
+  if (stage === "abstract" && rawPriority === "must_read") {
+    priority = "worth_knowing";
+  } else if (stage === "body" && rawPriority === "must_read" && !bodyGatePassed) {
+    priority = "worth_knowing";
+    must_read_candidate = true;
+  }
+
+  const own_direction = resolveOwnDirection(
+    {
+      ...parsed,
+      priority,
+    },
+    {
+      ...(entry || {}),
+      priority,
+      analysis: parsed,
+    }
+  );
+
+  return {
+    priority,
+    own_direction,
+    primary_question_kind,
+    must_read_candidate: stage === "abstract" ? must_read_candidate : false,
+    non_goal_rule_id: null,
+  };
 }
 
 import {

@@ -1,10 +1,16 @@
 ## Agent skills
 
 撰写或修改技术文档与项目流程说明时，必须按 `~/STE.md` 的「业务规则」节执行；物理与科学内容不适用该规则。
-工作区布局：`/home/long/astro-lineage` 为 bare 仓库；开发与测试在 `/home/long/astro-lineage-dev`（`develop`），生产预览服务（`astrolineage-web.service`, `:4321`）与定时任务在 `/home/long/astro-lineage-cron`（`master`）。
+工作区布局：`/home/long/astro-lineage` 为主开发与测试工作区（非 bare 仓库）；生产预览服务（`astrolineage-web.service`, `:4321`）与定时任务在 `/home/long/astro-lineage-cron`（`master`）。
 代码或数据合入 `master` 后，在 `/home/long/astro-lineage-cron` 执行 `git pull --ff-only origin master && npm run build && systemctl --user restart astrolineage-web.service` 使 `:4321` 生效。
 
-所有发布时间以北京时间（UTC+8）为准。差异检查优先使用 `git diff --stat`，排查 `src/data/` 时按具体文件路径或 `--stat` 限制范围。
+所有发布时间以北京时间（UTC+8）为准。差异检查优先使用 `git --no-optional-locks diff --stat` 并限定具体路径，避免扫描全量 `public/arxiv-figures/`；排查 `src/data/` 时按具体文件路径或 `--stat` 限制范围。
+
+### Automation & Checks
+
+- **PR fast gate** (`.github/workflows/verify.yml`): `npm run verify:fast`（含 `validate`、`check`、`build`、`test:fast`、`test:hygiene`；`test:fast` 覆盖 `academic-domain`、`arxiv-triage` 与 `daily-radar` 等核心离线测试）。
+- **Full offline suite** (`.github/workflows/verify-full.yml`, 每日北京时间 02:00): `npm run verify`。
+- **Screening rules SSOT**: 论文筛选的负向边界统一在 `src/domain/academic-domain.mjs` 的 `NON_GOAL_RULES` 维护，不在脚本或 prompt 里散落副本。
 
 ### Navigation & Standards
 

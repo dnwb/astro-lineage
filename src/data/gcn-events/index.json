@@ -973,7 +973,7 @@
       },
       "circular_count": 12,
       "last_updated_utc": "2026-12-14T15:58:03.912Z",
-      "status": "active",
+      "status": "archived",
       "has_photometry": false,
       "figure_path": null
     },
@@ -1002,9 +1002,90 @@
       },
       "circular_count": 10,
       "last_updated_utc": "2026-12-12T08:16:50.942Z",
-      "status": "active",
+      "status": "archived",
       "has_photometry": true,
       "figure_path": "/gcn-figures/grb-261201a.png"
+    },
+    "grb-261216b": {
+      "slug": "grb-261216b",
+      "primary_id": "GRB 261216B",
+      "aliases": [],
+      "event_type": "GRB",
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-12-16T10:56:25.000Z",
+        "circular_id": 46467
+      },
+      "best_redshift": null,
+      "circular_count": 21,
+      "last_updated_utc": "2026-12-20T08:01:24.794Z",
+      "status": "active",
+      "has_photometry": true,
+      "figure_path": "/gcn-figures/grb-261216b.png"
+    },
+    "grb-261211b": {
+      "slug": "grb-261211b",
+      "primary_id": "GRB 261211B",
+      "aliases": [],
+      "event_type": "GRB",
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-12-11T19:08:32.000Z",
+        "circular_id": 46436
+      },
+      "best_redshift": null,
+      "circular_count": 7,
+      "last_updated_utc": "2026-12-16T09:46:58.964Z",
+      "status": "archived",
+      "has_photometry": false,
+      "figure_path": null
+    },
+    "grb-261218d": {
+      "slug": "grb-261218d",
+      "primary_id": "GRB 261218D",
+      "aliases": [],
+      "event_type": "GRB",
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-12-18T15:09:34.000Z",
+        "circular_id": 46587
+      },
+      "best_redshift": null,
+      "circular_count": 19,
+      "last_updated_utc": "2026-12-24T15:16:06.891Z",
+      "status": "active",
+      "has_photometry": true,
+      "figure_path": null
+    },
+    "grb-261218c": {
+      "slug": "grb-261218c",
+      "primary_id": "GRB 261218C",
+      "aliases": [],
+      "event_type": "GRB",
+      "canonical_t0": null,
+      "best_redshift": null,
+      "circular_count": 3,
+      "last_updated_utc": "2026-12-18T13:34:40.278Z",
+      "status": "active",
+      "has_photometry": false,
+      "figure_path": null
+    },
+    "grb-261223a": {
+      "slug": "grb-261223a",
+      "primary_id": "GRB 261223A",
+      "aliases": [],
+      "event_type": "GRB",
+      "canonical_t0": {
+        "instrument": "Fermi/GBM",
+        "utc_iso": "2026-12-23T02:22:43.000Z",
+        "circular_id": 46563
+      },
+      "best_redshift": null,
+      "circular_count": 10,
+      "last_updated_utc": "2026-12-24T04:12:05.745Z",
+      "status": "active",
+      "has_photometry": false,
+      "figure_path": null
     }
   }
 }

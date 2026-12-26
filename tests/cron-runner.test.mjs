@@ -238,6 +238,34 @@ test("sync_git_data rebases and pushes when origin/master advances with non-conf
   assert.equal(localHead, remoteHead, "local HEAD should match origin/master after rebase+push");
 });
 
+test("sync_git_data ignores the retained wiki directory without publishing it", async (t) => {
+  const { dev, cron } = await setupBareAndTwoClones(t);
+
+  await writeFile(resolve(cron, ".gitignore"), ".cache/\n/wiki/\n", "utf8");
+  runGit(cron, ["add", ".gitignore"]);
+  runGit(cron, ["commit", "-m", "ignore retained wiki directory"]);
+  runGit(cron, ["push", "origin", "master"]);
+  runGit(dev, ["pull", "origin", "master"]);
+  await mkdir(resolve(cron, "wiki"), { recursive: true });
+  await writeFile(resolve(cron, "wiki", "session.md"), "Codex Wiki note\n", "utf8");
+  await writeFile(resolve(cron, "src/data", "edition.json"), '{"edition":"2026-12-20"}\n', "utf8");
+
+  const res = spawnSync("bash", ["scripts/cron-runner.sh", "sync-git"], {
+    cwd: cron,
+    encoding: "utf8",
+    env: cleanGitEnv({ CRON_GIT_PUSH: "true" }),
+  });
+
+  assert.equal(res.status, 0, `expected exit 0, got ${res.status}\n${res.stdout}\n${res.stderr}`);
+  assert.equal(await readFile(resolve(cron, "wiki", "session.md"), "utf8"), "Codex Wiki note\n");
+  assert.equal(runGit(cron, ["status", "--porcelain"]), "");
+  assert.equal(runGit(cron, ["log", "-1", "--format=%s"]), "chore(arxiv): sync recent editions & archives");
+
+  runGit(dev, ["pull", "origin", "master"]);
+  assert.equal(await readFile(resolve(dev, "src/data", "edition.json"), "utf8"), '{"edition":"2026-12-20"}\n');
+  assert.equal(existsSync(resolve(dev, "wiki", "session.md")), false);
+});
+
 async function setupConflictingDataChange(dev, cron) {
   await mkdir(resolve(dev, "src/data"), { recursive: true });
   await writeFile(resolve(dev, "src/data/shared.json"), '{"from":"remote"}\n', "utf8");

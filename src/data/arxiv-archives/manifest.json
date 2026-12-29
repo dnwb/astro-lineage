@@ -1,11 +1,75 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-25T18:53:58.619Z",
-  "total_weeks": 16,
-  "total_daily_editions": 77,
-  "latest_week_id": "2026-W52",
-  "latest_daily_date": "2026-12-24",
+  "updated_at": "2026-12-29T18:48:09.163Z",
+  "total_weeks": 17,
+  "total_daily_editions": 78,
+  "latest_week_id": "2026-W53",
+  "latest_daily_date": "2026-12-28",
   "weeks": [
+    {
+      "week_id": "2026-W53",
+      "title": "Weekly Scientific Lineage · 2026-W53",
+      "date_range": "2026-12-28 ~ 2027-01-03",
+      "has_weekly_summary": true,
+      "executive_summary": "Across the transient-relevant work this week, progenitor and engine conditions set the outflow, the outflow couples to its environment and dissipates energy, radiation transfer shapes the escaping spectrum and timing, and those observables are used to infer the engine and surrounding medium. The clearest direct advances concern GRB spectral lags, VHE afterglows, black-hole accretion flares, and multi-messenger follow-up. The supplied records do not include author names; arXiv identifiers are therefore used as traceable grammatical subjects rather than assigning unverified authors.\n- **GRB prompt timing and opacity**: arXiv:2612.42767 (author metadata not supplied) finds that evolving high-energy spectral slopes can produce negative lags, while its pair-opacity model is unlikely to account for negative lags in bright LLE-detected bursts; the reported lag changes from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as $L$ rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$.\n- **GRB VHE afterglows**: arXiv:2612.42470 (author metadata not supplied) reports marginal, pre-trial MAGIC excesses of $3.7\\sigma$ and $3.3\\sigma$ for GRB 190829A and GRB 201015A, respectively, and finds that the tested one-zone synchrotron-plus-SSC model underpredicts the putative VHE flux despite fitting lower-energy afterglow data.\n- **Accretion-powered flares and jet efficiency**: arXiv:2612.44336 (author metadata not supplied) links Sgr A* flare emission to expanding magnetic flux tubes but reports simulated orbital periods of about $2$–$9\\,\\mathrm{h}$, longer than the roughly $1\\,\\mathrm{h}$ timescale inferred from observations; arXiv:2612.42849 (author metadata not supplied) finds that radiative cooling can suppress MAD jet efficiency toward zero at high accretion rates through cancellation of magnetic bulk and tension flux contributions.\n- **GRB image identity**: arXiv:2612.45298 (author metadata not supplied) argues that GRB 251115A and GRB 251214B may be lensed images of one burst, with a $29.2348\\,\\mathrm{d}$ delay and a shared-pulse model favored over independent fits by $\\ln\\mathrm{BF}=+23.6\\pm0.4$ in the stated GBM and BAT analysis.\n- **Compact-object birth and counterpart prospects**: arXiv:2612.45066 (author metadata not supplied) reports a very small natal-kick posterior for PSR J0614+2229, with median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$ and a $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$; arXiv:2612.42903 (author metadata not supplied) shows that survival-and-detection normalization materially shifts inferred kick distributions; arXiv:2612.43031 (author metadata not supplied) forecasts $6.31$ ULTRASAT versus $9.64$ UVEX kilonova detections per year under its adopted assumptions.\n- **Coverage boundary**: No supplied paper directly develops magnetar/FRB emission or supernova–CSM interaction, shock breakout, or radiative diffusion; these areas therefore receive no forced recommendation this week. Several other retained works concern steady-source populations, detector response, or equilibrium disk imaging and are treated as adjacent context rather than transient-core results.",
+      "statistics": {
+        "total_analyzed": 55,
+        "must_read_count": 5,
+        "worth_knowing_count": 12,
+        "skip_count": 38
+      },
+      "top_picks_count": 8,
+      "days": [
+        {
+          "date": "2026-12-28",
+          "weekday": "Mon",
+          "week_id": "2026-W53",
+          "batch_id": "announcement-2026-12-28",
+          "total_papers": 55,
+          "analyzed_count": 55,
+          "must_read_count": 5,
+          "worth_knowing_count": 12,
+          "skip_count": 38,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"CosmoEBL: Self-Consistent Joint Modeling of Cosmological Distances, BL Lac SEDs, and EBL Absorption\" and 16 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.42633",
+              "priority": "must_read",
+              "title": "CosmoEBL: Self-Consistent Joint Modeling of Cosmological Distances, BL Lac SEDs, and EBL Absorption",
+              "reason": "This is an astrophysical-core study of BL Lac emission and EBL absorption, within the direction’s scope of astrophysical radiation mechanisms. Full-text results from a 332-object sample give a quantitative lower-effective-opacity preference and test whether intrinsic Syn+SSC parameter changes alone can remove the high-energy mismatch."
+            },
+            {
+              "arxiv_id": "2612.42767",
+              "priority": "must_read",
+              "title": "Negative spectral lags in gamma-ray bursts: spectral evolution versus pair opacity",
+              "reason": "This is an astrophysical-core study of mechanisms that shape prompt GRB spectral lags, within high-energy astrophysical radiation. The supplied section-located evidence supports a quantitative comparison of spectral evolution and pair opacity, with implications for interpreting negative lags."
+            },
+            {
+              "arxiv_id": "2612.44336",
+              "priority": "must_read",
+              "title": "Magnetic Flux Tubes in Black Hole Accretion Flows and Their Role in Powering Sgr A* Flares",
+              "reason": "This is a core astrophysical study of how magnetic flux tubes in the Sgr A* accretion flow form, evolve, and support nonthermal flare emission. Its full-text results provide quantitative constraints on flare powering and identify a substantial tension between simulated tube orbits and observed flare timescales."
+            },
+            {
+              "arxiv_id": "2612.45066",
+              "priority": "must_read",
+              "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
+              "reason": "This is an astrophysical-core study because it directly constrains a neutron star's natal-kick magnitude, a property of compact-object birth and supernova dynamics. Its unusually low 3D kick posterior makes it a valuable constraint on kick-generation scenarios, although it does not fall within the narrower topics covered by the own-direction badge."
+            },
+            {
+              "arxiv_id": "2612.45298",
+              "priority": "must_read",
+              "title": "A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift",
+              "reason": "The primary question is astrophysical: whether two gamma-ray bursts are repeated images of one event produced by strong gravitational lensing. The body evidence supports a quantitatively modeled lensing candidate; gravitational lensing itself does not match the narrower topics covered by the own-direction badge."
+            }
+          ],
+          "data_file": "daily/2026-12-28.json"
+        }
+      ],
+      "weekly_data_file": "weekly/2026-W53.json"
+    },
     {
       "week_id": "2026-W52",
       "title": "Weekly Scientific Lineage · 2026-W52",

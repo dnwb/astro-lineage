@@ -1,25 +1,66 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-30T02:13:23.657Z",
+  "updated_at": "2026-12-30T18:39:30.271Z",
   "total_weeks": 17,
-  "total_daily_editions": 79,
+  "total_daily_editions": 80,
   "latest_week_id": "2026-W53",
-  "latest_daily_date": "2026-12-28",
+  "latest_daily_date": "2026-12-29",
   "weeks": [
     {
       "week_id": "2026-W53",
       "title": "Weekly Scientific Lineage · 2026-W53",
       "date_range": "2026-12-28 ~ 2027-01-03",
       "has_weekly_summary": true,
-      "executive_summary": "Across this week's relevant studies, the physical chain runs from compact-object or accretion-flow conditions through particle acceleration and ejecta or jet propagation to radiative transfer and observable timing, spectra, and flux; the strongest coverage is in GRBs and accretion-powered flares, not in magnetar-driven explosions or CSM interaction. The supplied paper digests do not include author names, so citations identify each study by arXiv ID rather than assigning unverified authors.\n- **GRB prompt-emission lags**: arXiv:2612.42767 (author not supplied in the analyzed record) finds that evolving prompt spectra can generate negative wide-band lags, but the modeled lag weakens from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as luminosity rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$; its pair-opacity model is unlikely to explain negative lags in bright LLE bursts, leaving a delayed high-energy component as a plausible additional ingredient for larger lags.\n- **GRB lensing and time-domain identification**: arXiv:2612.45298 (author not supplied in the analyzed record) argues that GRB 251115A and GRB 251214B may be lensed images of one event, with a $29.2348\\,\\mathrm{d}$ inter-image delay and a shared-pulse model favored over independent bursts by $\\ln\\mathrm{BF}=+23.6\\pm0.4$; this is a strong model-comparison result, not yet proof of lensing.\n- **VHE GRB afterglows**: arXiv:2612.42470 (author not supplied in the analyzed record) reports marginal pre-trial MAGIC excesses of $3.7\\sigma$ above about $200\\,\\mathrm{GeV}$ for GRB 190829A and $3.3\\sigma$ above about $140\\,\\mathrm{GeV}$ for GRB 201015A; the tested one-zone synchrotron-plus-SSC model fits lower-energy afterglow data but underpredicts the putative VHE flux.\n- **Accretion-flow flares**: arXiv:2612.44336 (author not supplied in the analyzed record) finds that simulated Sgr A* magnetic flux tubes expand from about $10$ to $100\\,r_g^2$ while their field falls from roughly $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the model can sustain NIR emission for up to about $2$ hours, but simulated orbital periods of $2$–$9$ hours exceed the roughly $1$-hour observed timescale.\n- **Jet emission and gamma-ray propagation**: arXiv:2612.42633 (author not supplied in the analyzed record) finds negative fitted effective EBL corrections for $82.5\\%$ and $82.2\\%$ of high-redshift BL Lacs in its two setups; among objects with data above $10\\,\\mathrm{GeV}$, $306/328$ fit better with a free correction, indicating that the tested intrinsic Syn+SSC parameter changes alone do not remove the mismatch with the baseline opacity model.\n- **Compact-object birth and X-ray-state constraints**: arXiv:2612.45066 (author not supplied in the analyzed record) reports a PSR J0614+2229 natal-kick posterior median of $3.5\\,\\mathrm{km\\,s^{-1}}$ and $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$, while arXiv:2612.42276 (author not supplied in the analyzed record) finds substantial state-dependent changes in neutron-star LMXB corona and disk parameters and no statistically significant narrow QPO-like feature in its analyzed sample.\n- **Coverage and limits**: None of the supplied retained summaries provides a direct new result on magnetar-powered SLSNe or FBOTs, kilonovae, FRB environments, CSM-driven supernova shocks, or pulsar-wind binaries. These gaps are left explicit rather than filled with weakly related papers.",
+      "executive_summary": "Across the transient-focused set, the causal chain runs from progenitor and central-engine conditions through ejecta and jet dynamics, circum-source interaction, dissipation, and radiative transfer to observed timing and spectra and finally to physical inference; this week’s clearest developments concern GRB lag mechanisms, density-jump afterglows, and a luminous supernova candidate associated with a GRB. The supplied records do not include author names, so citations identify the papers by arXiv ID rather than infer first authors.\n- **Prompt GRB timing**: arXiv:2612.42767 (first author not supplied) finds that spectral hardening can produce negative wide-band lags, whereas single-component pair opacity is unlikely to explain such lags in bright LLE-detected bursts; a separate delayed high-energy component may be needed for larger lags.\n- **GRB afterglows and external density structure**: arXiv:2612.46074 (first author not supplied) models a wind-to-dense-medium transition encountered during coasting ejecta and predicts delayed optical brightening, longer-lived radio enhancement, and a flatter X-ray decline, with weak reverse-shock optical emission relative to radio.\n- **GRB–supernova connection**: arXiv:2612.46647 (first author not supplied) finds that the late JWST excess associated with GRB 241105A is consistent with a superluminous supernova with $M_V=-21.20\\pm0.05$ mag; the modeled afterglow contributes less than $5\\%$ of the transient flux in each NIRCam band at 47.4 days, favoring a massive-star origin while leaving the burst’s progenitor interpretation open to scrutiny.\n- **Neutron-star birth and neutrino recoil**: arXiv:2612.45992 (first author not supplied) derives a signed relation between spin–kick helicity and magnetic helicity in an idealized neutrino-transport model, while arXiv:2612.45066 (first author not supplied) reports a very small natal-kick posterior for PSR J0614+2229, with a median three-dimensional speed of $3.5\\,\\mathrm{km\\,s^{-1}}$.\n- **Accretion-flow flares**: arXiv:2612.44336 (first author not supplied) finds that simulated magnetic flux tubes can support Sgr A* near-infrared emission for at most about 2 hours, but their simulated orbital periods of about 2–9 hours exceed the roughly 1-hour timescale inferred observationally.\n- **Lensed GRB interpretation**: arXiv:2612.45298 (first author not supplied) argues that GRB 251115A and GRB 251214B may be lensed images of one event, reporting a $29.2348$-day image delay and a shared-pulse model preference of $\\ln\\mathrm{BF}=+23.6\\pm0.4$; this is a strong model comparison, not by itself independent confirmation of lensing.\n- **VHE GRB emission**: arXiv:2612.42470 (first author not supplied) reports marginal pre-trial MAGIC excesses for two low-isotropic-energy long GRBs, while its one-zone synchrotron-plus-SSC model underpredicts the putative VHE flux; the excesses therefore motivate follow-up rather than establish a secure VHE component.\n- **Radiation-transport methods**: arXiv:2612.46371 (first author not supplied) extends $P_N$ transport to dynamical spacetimes and introduces a pre-limiter designed to preserve the weak energy condition, providing a numerical-method result relevant to future relativistic transient calculations.\n- **Adjacent context, not a transient result**: arXiv:2612.42633 (first author not supplied) finds that 306 of 328 BL Lac SEDs with data above $10\\,\\mathrm{GeV}$ fit better when an effective EBL correction is free; this is relevant to interpreting jet spectra and gamma-ray attenuation, but it does not directly address an explosive transient.\n- **Scope and selection**: The weekly metadata reports 126 analyzed papers, 89 automatically screened non-transient or general-background papers, and 19 focus papers. The matrix emphasizes direct transient and engine relevance and labels adjacent jet, compact-object, and X-ray-binary results accordingly rather than treating them as explosive-transient detections.",
       "statistics": {
-        "total_analyzed": 80,
-        "must_read_count": 5,
-        "worth_knowing_count": 17,
-        "skip_count": 58
+        "total_analyzed": 126,
+        "must_read_count": 9,
+        "worth_knowing_count": 28,
+        "skip_count": 89
       },
-      "top_picks_count": 8,
+      "top_picks_count": 5,
       "days": [
+        {
+          "date": "2026-12-29",
+          "weekday": "Tue",
+          "week_id": "2026-W53",
+          "batch_id": "announcement-2026-12-29",
+          "total_papers": 46,
+          "analyzed_count": 46,
+          "must_read_count": 4,
+          "worth_knowing_count": 11,
+          "skip_count": 31,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Macroscopic handedness of neutron stars: From magnetic helicity to signed spin-kick correlations via neutrino transport\" and 14 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.45992",
+              "priority": "must_read",
+              "title": "Macroscopic handedness of neutron stars: From magnetic helicity to signed spin-kick correlations via neutrino transport",
+              "reason": "This is an astrophysical-core study of how parity-violating neutrino transport can encode internal magnetic helicity in neutron-star spin–kick correlations. Its helicity relation and proposed signed observable make it a useful theoretical mechanism for the study of neutron-star birth kicks."
+            },
+            {
+              "arxiv_id": "2612.46074",
+              "priority": "must_read",
+              "title": "Rebrightening in GRB afterglows from density jumps encountered by coasting ejecta",
+              "reason": "This is an astrophysical-core GRB afterglow study of a coasting relativistic shell encountering a density jump, not a probe of new fundamental physics. The full-text reading supports a substantive account of the shock dynamics and resulting multiband rebrightening, making it valuable for this research direction."
+            },
+            {
+              "arxiv_id": "2612.46371",
+              "priority": "must_read",
+              "title": "Radiation transport in dynamical spacetimes via spherical harmonics",
+              "reason": "This is a core radiation-transport method for dynamical spacetimes, relevant to angle-dependent transport in high-energy astrophysical settings. Its full-text results establish a new $P_N$ formulation and a weak-energy-condition-preserving limiter, with convergence tests that make the method a substantive tool advance."
+            },
+            {
+              "arxiv_id": "2612.46647",
+              "priority": "must_read",
+              "title": "JWST reveals a superluminous supernova associated with merger-candidate GRB 241105A at $z=2.681$",
+              "reason": "This is a core astrophysical study of GRB 241105A’s late-time emission and its supernova association, using afterglow modeling to distinguish the components. Its unusually luminous GRB-SN result and implications for the progenitor make it a high-value observation."
+            }
+          ],
+          "data_file": "daily/2026-12-29.json"
+        },
         {
           "date": "2026-12-28",
           "weekday": "Mon",

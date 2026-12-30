@@ -1,140 +1,121 @@
 {
   "schema_version": "astrolineage-weekly-summary-v1",
-  "generated_at": "2026-12-29T18:44:43.528Z",
+  "generated_at": "2026-12-30T02:10:38.777Z",
   "week_id": "2026-W53",
   "title": "Weekly Scientific Lineage · 2026-W53",
   "date_range": "2026-12-28 ~ 2027-01-03",
-  "executive_summary": "Across the transient-relevant work this week, progenitor and engine conditions set the outflow, the outflow couples to its environment and dissipates energy, radiation transfer shapes the escaping spectrum and timing, and those observables are used to infer the engine and surrounding medium. The clearest direct advances concern GRB spectral lags, VHE afterglows, black-hole accretion flares, and multi-messenger follow-up. The supplied records do not include author names; arXiv identifiers are therefore used as traceable grammatical subjects rather than assigning unverified authors.\n- **GRB prompt timing and opacity**: arXiv:2612.42767 (author metadata not supplied) finds that evolving high-energy spectral slopes can produce negative lags, while its pair-opacity model is unlikely to account for negative lags in bright LLE-detected bursts; the reported lag changes from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as $L$ rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$.\n- **GRB VHE afterglows**: arXiv:2612.42470 (author metadata not supplied) reports marginal, pre-trial MAGIC excesses of $3.7\\sigma$ and $3.3\\sigma$ for GRB 190829A and GRB 201015A, respectively, and finds that the tested one-zone synchrotron-plus-SSC model underpredicts the putative VHE flux despite fitting lower-energy afterglow data.\n- **Accretion-powered flares and jet efficiency**: arXiv:2612.44336 (author metadata not supplied) links Sgr A* flare emission to expanding magnetic flux tubes but reports simulated orbital periods of about $2$–$9\\,\\mathrm{h}$, longer than the roughly $1\\,\\mathrm{h}$ timescale inferred from observations; arXiv:2612.42849 (author metadata not supplied) finds that radiative cooling can suppress MAD jet efficiency toward zero at high accretion rates through cancellation of magnetic bulk and tension flux contributions.\n- **GRB image identity**: arXiv:2612.45298 (author metadata not supplied) argues that GRB 251115A and GRB 251214B may be lensed images of one burst, with a $29.2348\\,\\mathrm{d}$ delay and a shared-pulse model favored over independent fits by $\\ln\\mathrm{BF}=+23.6\\pm0.4$ in the stated GBM and BAT analysis.\n- **Compact-object birth and counterpart prospects**: arXiv:2612.45066 (author metadata not supplied) reports a very small natal-kick posterior for PSR J0614+2229, with median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$ and a $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$; arXiv:2612.42903 (author metadata not supplied) shows that survival-and-detection normalization materially shifts inferred kick distributions; arXiv:2612.43031 (author metadata not supplied) forecasts $6.31$ ULTRASAT versus $9.64$ UVEX kilonova detections per year under its adopted assumptions.\n- **Coverage boundary**: No supplied paper directly develops magnetar/FRB emission or supernova–CSM interaction, shock breakout, or radiative diffusion; these areas therefore receive no forced recommendation this week. Several other retained works concern steady-source populations, detector response, or equilibrium disk imaging and are treated as adjacent context rather than transient-core results.",
+  "executive_summary": "Across this week's relevant studies, the physical chain runs from compact-object or accretion-flow conditions through particle acceleration and ejecta or jet propagation to radiative transfer and observable timing, spectra, and flux; the strongest coverage is in GRBs and accretion-powered flares, not in magnetar-driven explosions or CSM interaction. The supplied paper digests do not include author names, so citations identify each study by arXiv ID rather than assigning unverified authors.\n- **GRB prompt-emission lags**: arXiv:2612.42767 (author not supplied in the analyzed record) finds that evolving prompt spectra can generate negative wide-band lags, but the modeled lag weakens from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as luminosity rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$; its pair-opacity model is unlikely to explain negative lags in bright LLE bursts, leaving a delayed high-energy component as a plausible additional ingredient for larger lags.\n- **GRB lensing and time-domain identification**: arXiv:2612.45298 (author not supplied in the analyzed record) argues that GRB 251115A and GRB 251214B may be lensed images of one event, with a $29.2348\\,\\mathrm{d}$ inter-image delay and a shared-pulse model favored over independent bursts by $\\ln\\mathrm{BF}=+23.6\\pm0.4$; this is a strong model-comparison result, not yet proof of lensing.\n- **VHE GRB afterglows**: arXiv:2612.42470 (author not supplied in the analyzed record) reports marginal pre-trial MAGIC excesses of $3.7\\sigma$ above about $200\\,\\mathrm{GeV}$ for GRB 190829A and $3.3\\sigma$ above about $140\\,\\mathrm{GeV}$ for GRB 201015A; the tested one-zone synchrotron-plus-SSC model fits lower-energy afterglow data but underpredicts the putative VHE flux.\n- **Accretion-flow flares**: arXiv:2612.44336 (author not supplied in the analyzed record) finds that simulated Sgr A* magnetic flux tubes expand from about $10$ to $100\\,r_g^2$ while their field falls from roughly $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the model can sustain NIR emission for up to about $2$ hours, but simulated orbital periods of $2$–$9$ hours exceed the roughly $1$-hour observed timescale.\n- **Jet emission and gamma-ray propagation**: arXiv:2612.42633 (author not supplied in the analyzed record) finds negative fitted effective EBL corrections for $82.5\\%$ and $82.2\\%$ of high-redshift BL Lacs in its two setups; among objects with data above $10\\,\\mathrm{GeV}$, $306/328$ fit better with a free correction, indicating that the tested intrinsic Syn+SSC parameter changes alone do not remove the mismatch with the baseline opacity model.\n- **Compact-object birth and X-ray-state constraints**: arXiv:2612.45066 (author not supplied in the analyzed record) reports a PSR J0614+2229 natal-kick posterior median of $3.5\\,\\mathrm{km\\,s^{-1}}$ and $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$, while arXiv:2612.42276 (author not supplied in the analyzed record) finds substantial state-dependent changes in neutron-star LMXB corona and disk parameters and no statistically significant narrow QPO-like feature in its analyzed sample.\n- **Coverage and limits**: None of the supplied retained summaries provides a direct new result on magnetar-powered SLSNe or FBOTs, kilonovae, FRB environments, CSM-driven supernova shocks, or pulsar-wind binaries. These gaps are left explicit rather than filled with weakly related papers.",
   "overview_matrix": [
     {
-      "domain": "GRB prompt spectral evolution and pair opacity",
-      "key_question": "Can negative GRB spectral lags be produced by evolution of a single prompt-emission component or by pair opacity, or do the largest lags require an additional delayed high-energy component?",
+      "domain": "GRB Prompt Emission: Spectral Lags and Pair Opacity",
+      "key_question": "Can negative GRB spectral lags be produced by evolution or pair opacity within one prompt-emission component, or do large high-energy leads require a separate delayed component?",
       "representative_papers": [
         "2612.42767"
       ],
-      "core_findings": "- 【arXiv:2612.42767】(author metadata not supplied): Evolving the high-energy spectral index produces negative wide-band lags, but the reported $\\tau_{14}$ weakens from $-0.144\\,\\mathrm{s}$ at $L=10^{52}\\,\\mathrm{erg\\,s^{-1}}$ to $-0.031\\,\\mathrm{s}$ at $L=10^{54}\\,\\mathrm{erg\\,s^{-1}}$.\n- 【arXiv:2612.42767】(author metadata not supplied): With $\\tau_{\\gamma\\gamma}\\propto L^{5/4}\\Gamma^{-7}$, the paper concludes that single-component pair opacity is unlikely to explain negative lags in bright LLE-detected bursts; larger negative lags may require a separate delayed high-energy component.",
-      "significance": "The results separate a plausible spectral-evolution origin for modest negative lags from an opacity explanation that becomes inadequate in bright bursts. The remaining diagnostic is whether a distinct high-energy component is required by the largest observed lags."
+      "core_findings": "- 【arXiv:2612.42767】(author not supplied in the analyzed record): Spectral hardening can yield negative wide-band lags, but the reported $\\tau_{14}$ changes from $-0.144\\,\\mathrm{s}$ at $L=10^{52}\\,\\mathrm{erg\\,s^{-1}}$ to $-0.031\\,\\mathrm{s}$ at $L=10^{54}\\,\\mathrm{erg\\,s^{-1}}$.\n- 【arXiv:2612.42767】(author not supplied in the analyzed record): With $\\tau_{\\gamma\\gamma}\\propto L^{5/4}\\Gamma^{-7}$, the study finds single-component pair opacity unlikely to explain negative lags in bright LLE-detected bursts; larger lags may require an independent delayed high-energy component.",
+      "significance": "The results distinguish spectral evolution from opacity as lag mechanisms and caution against treating negative lag as a unique opacity diagnostic. A separate high-energy emission component remains a testable possibility where observed lags exceed the modeled single-component range."
     },
     {
-      "domain": "GRB afterglow shocks and very-high-energy emission",
-      "key_question": "Can a standard one-zone synchrotron-plus-SSC afterglow reproduce candidate VHE emission from low-prompt-energy long GRBs, or does the mismatch indicate missing radiative or dynamical ingredients?",
-      "representative_papers": [
-        "2612.42470"
-      ],
-      "core_findings": "- 【arXiv:2612.42470】(author metadata not supplied): MAGIC reports pre-trial excesses above about $200\\,\\mathrm{GeV}$ at $3.7\\sigma$ for GRB 190829A and above about $140\\,\\mathrm{GeV}$ at $3.3\\sigma$ for GRB 201015A.\n- 【arXiv:2612.42470】(author metadata not supplied): For GRB 201015A, the tested one-zone synchrotron-plus-SSC model fits the X-ray, optical, and radio fluxes but significantly underpredicts the putative VHE flux; the reported excesses remain marginal and pre-trial.",
-      "significance": "If the VHE excesses are confirmed, fitting the lower-energy afterglow alone does not guarantee a correct high-energy extrapolation. The result motivates testing additional emission zones or altered shock and particle-acceleration assumptions without treating the current marginal excesses as secure detections."
-    },
-    {
-      "domain": "Gravitational lensing and GRB temporal identity",
-      "key_question": "Can a delayed, spectrally and temporally matching pair of GRBs be distinguished from two independent bursts, and what lens parameters follow if the events share one source?",
+      "domain": "GRB Lensing and Transient Identification",
+      "key_question": "Do temporally separated GRBs with matching pulse and spectral behavior represent independent explosions or multiple images of one lensed source?",
       "representative_papers": [
         "2612.45298"
       ],
-      "core_findings": "- 【arXiv:2612.45298】(author metadata not supplied): The proposed GRB 251115A/GRB 251214B image pair has an inter-image delay of $29.2348\\,\\mathrm{d}$ and flux ratio $F_A/F_B=3.14^{+0.26}_{-0.23}$.\n- 【arXiv:2612.45298】(author metadata not supplied): In the stated GBM and BAT count analysis, a shared-pulse lensed model is favored over independently fitted bursts by $\\ln\\mathrm{BF}=+23.6\\pm0.4$; the inferred lens model gives $\\theta_{\\rm E}=0.71\\pm0.09''$.",
-      "significance": "The proposed interpretation turns a repeated transient into a potential time-delay lens system, but it remains a candidate interpretation rather than a general demonstration that matching GRBs are lensed. Independent scrutiny of the temporal, spectral, and lens-model consistency is essential."
+      "core_findings": "- 【arXiv:2612.45298】(author not supplied in the analyzed record): The proposed lensed pairing of GRB 251115A and GRB 251214B has an inter-image delay of $29.2348\\,\\mathrm{d}$ and flux ratio $F_A/F_B=3.14^{+0.26}_{-0.23}$.\n- 【arXiv:2612.45298】(author not supplied in the analyzed record): A shared-pulse lensed model is preferred over independently fitted bursts by $\\ln\\mathrm{BF}=+23.6\\pm0.4$ for the stated GBM and BAT data; the interpretation remains a lensing hypothesis requiring independent confirmation.",
+      "significance": "If confirmed, a lensed GRB pair would preserve the intrinsic burst physics across images while adding a delayed, magnified copy, enabling a rare time-delay and lens-model measurement. The evidence is compelling within the specified model comparison but does not by itself eliminate all alternative explanations."
     },
     {
-      "domain": "Black-hole accretion flows, magnetic flares, and jet power",
-      "key_question": "How do magnetic structures and radiative cooling regulate flare duration, particle acceleration, and outward jet power in black-hole accretion flows?",
+      "domain": "GRB VHE Afterglows and Radiation Mechanisms",
+      "key_question": "Can standard one-zone synchrotron-plus-SSC afterglow physics explain the reported very-high-energy emission of low-prompt-energy long GRBs?",
       "representative_papers": [
-        "2612.44336",
-        "2612.42849"
+        "2612.42470"
       ],
-      "core_findings": "- 【arXiv:2612.44336】(author metadata not supplied): In Sgr A* simulations, reconnection-associated flux tubes expand from about $10\\,r_g^2$ to $100\\,r_g^2$ while their magnetic field declines from roughly $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the modeled orbital periods of $2$–$9\\,\\mathrm{h}$ exceed the roughly $1\\,\\mathrm{h}$ observed timescale.\n- 【arXiv:2612.42849】(author metadata not supplied): In the simulated MAD cases, prograde jet efficiency falls from about $100\\%$ at low accretion rates to about $40\\%$ near $10^{-6}\\dot{M}_{\\rm Edd}$ and approaches zero at the highest rates; the proposed cause is cancellation between magnetic bulk and tension contributions to radial electromagnetic energy flux.",
-      "significance": "The flux-tube results connect reconnection, declining magnetization, and unequal NIR/X-ray flare persistence, while exposing a timescale tension with observations. The MAD results show that a strong magnetic field does not by itself guarantee large outward electromagnetic power, and their interpretation is bounded by the simulations' omitted inverse-Compton cooling and radiation transport."
+      "core_findings": "- 【arXiv:2612.42470】(author not supplied in the analyzed record): MAGIC reports marginal pre-trial excesses above about $200\\,\\mathrm{GeV}$ at $3.7\\sigma$ for GRB 190829A and above about $140\\,\\mathrm{GeV}$ at $3.3\\sigma$ for GRB 201015A.\n- 【arXiv:2612.42470】(author not supplied in the analyzed record): For GRB 201015A, the modeled one-zone synchrotron-plus-SSC afterglow reproduces X-ray, optical, and radio fluxes but significantly underpredicts the putative VHE flux, leaving the emission mechanism or interpretation of the excess unresolved.",
+      "significance": "The mismatch identifies a concrete radiation-model tension, but the pre-trial significances make confirmation and trial-aware interpretation important before invoking additional components. If the VHE signal is robust, the joint spectrum constrains cooling, Klein–Nishina effects, and the assumptions connecting electron and magnetic-field energy fractions."
     },
     {
-      "domain": "VHE gamma-ray jet propagation and EBL context",
-      "key_question": "Do high-energy gamma-ray spectra and variability support changes to intrinsic jet emission, to the effective EBL opacity, or to both?",
+      "domain": "Accretion-Flow Flares and Nonthermal Particle Acceleration",
+      "key_question": "Can evolving magnetic structures in the Sgr A* accretion flow supply and accelerate the electrons needed for NIR and X-ray flares while matching observed flare durations and timescales?",
       "representative_papers": [
-        "2612.42633",
-        "2612.43039"
+        "2612.44336"
       ],
-      "core_findings": "- 【arXiv:2612.42633】(author metadata not supplied): In the adopted joint cosmology, Syn+SSC, and EBL framework, $\\delta_{\\rm comp}<0$ for $82.5\\%$ of the sample in S1 and $82.2\\%$ in S2; among $328$ objects with data above $10\\,\\mathrm{GeV}$, $306$ fit better when the effective EBL correction is free. This is a framework-conditional preference for lower effective opacity than the S21 baseline, not a model-independent measurement of the EBL.\n- 【arXiv:2612.43039】(author metadata not supplied): H.E.S.S. detects all four selected VHE candidates above $5\\sigma$; three show significant VHE variability, and J0847-236 has reported flux doubling and halving times of $10.4\\,\\mathrm{h}$ and $11.0\\,\\mathrm{h}$.",
-      "significance": "These papers provide adjacent high-energy-jet context rather than direct explosion physics: one quantifies opacity–intrinsic-spectrum degeneracy, while the other demonstrates candidate selection and rapid VHE variability. The EBL inference should remain conditional on the emission and cosmological model choices."
+      "core_findings": "- 【arXiv:2612.44336】(author not supplied in the analyzed record): Simulated flux tubes expand from areas of about $10$ to $100\\,r_g^2$ across the flare region as the magnetic field declines from roughly $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the mean magnetization falls from near unity to about $0.1$.\n- 【arXiv:2612.44336】(author not supplied in the analyzed record): The electron energies required for synchrotron emission are approximately $\\gamma\\sim10^3$ for NIR and $\\gamma\\sim10^5$ for X-rays; the modeled tube can power NIR emission for at most about $2$ hours, while its $2$–$9$ hour orbital periods are longer than the roughly $1$-hour observed timescale.",
+      "significance": "The proposed sequence connects reconnection-driven injection, outward expansion, declining magnetization, and the earlier termination of X-ray emission relative to NIR. The timescale discrepancy is a meaningful constraint on the model rather than a detail to be tuned away."
     },
     {
-      "domain": "Neutron-star natal kicks and compact-object formation",
-      "key_question": "How strongly do individual pulsar motions and population-level selection effects constrain natal-kick distributions and compact-object birth histories?",
+      "domain": "Relativistic Jets, BL Lac SEDs, and EBL Opacity",
+      "key_question": "Can intrinsic one-zone jet-parameter changes and luminosity-distance uncertainty explain high-energy BL Lac SED residuals, or do the data favor lower effective EBL opacity than the adopted baseline?",
       "representative_papers": [
-        "2612.45066",
-        "2612.42903"
+        "2612.42633"
       ],
-      "core_findings": "- 【arXiv:2612.45066】(author metadata not supplied): For PSR J0614+2229, the reported three-dimensional natal-kick posterior has median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$, with $v_{3D}<8.8\\,\\mathrm{km\\,s^{-1}}$ at $95\\%$ and $v_{3D}<14.5\\,\\mathrm{km\\,s^{-1}}$ at $99\\%$; the supplied record does not provide a full, section-located account of the posterior calculation.\n- 【arXiv:2612.42903】(author metadata not supplied): In its binary population inference, including survival-and-detection normalization shifts the reported kick median from about $340$ to $360\\,\\mathrm{km\\,s^{-1}}$; omitting that normalization instead shifts it to about $300\\,\\mathrm{km\\,s^{-1}}$.",
-      "significance": "The individual low-kick result is potentially informative about formation channels, while the population study demonstrates that selection normalization can be comparable in importance to the inferred shift itself. Interpretation should distinguish the individual posterior from population-wide kick-distribution claims."
+      "core_findings": "- 【arXiv:2612.42633】(author not supplied in the analyzed record): For $332$ high-redshift BL Lacs, the fitted effective EBL correction is negative for $82.5\\%$ of sources in S1 and $82.2\\%$ in S2, with median $\\delta_{\\rm comp}=-0.749$ and $-0.662$, respectively.\n- 【arXiv:2612.42633】(author not supplied in the analyzed record): Among $328$ sources with data above $10\\,\\mathrm{GeV}$, $306$ fit better when $\\delta_{\\rm comp}$ is free; within the adopted framework, changing the tested intrinsic Syn+SSC parameters alone does not remove the mismatch with the S21 opacity prediction.",
+      "significance": "The joint distance, emission, and attenuation fit exposes a degeneracy while showing that the tested intrinsic-parameter adjustments do not absorb the high-energy residuals. The result favors lower effective opacity within this framework, but should not be read as a model-independent revision of the EBL because intrinsic modeling and systematic uncertainties remain relevant."
     },
     {
-      "domain": "GW-triggered kilonova follow-up and observing strategy",
-      "key_question": "How much do localization, luminosity uncertainty, cadence, and instrument sensitivity change the expected yield of early UV kilonova searches?",
+      "domain": "Neutron-Star Birth Kicks and Explosion Outcomes",
+      "key_question": "How small can a neutron star's natal kick be, and what does an unusually low inferred velocity imply for its birth and supernova-evolution scenario?",
       "representative_papers": [
-        "2612.43031"
+        "2612.45066"
       ],
-      "core_findings": "- 【arXiv:2612.43031】(author metadata not supplied): Under an adopted kilonova luminosity model with $M_{\\rm AB}=-16\\,\\mathrm{mag}$ and $\\sigma_M=1.3\\,\\mathrm{mag}$, the O5 forecast gives $6.31$ ULTRASAT detections per year and $9.64$ UVEX detections per year, with the latter about $1.5$ times the former under the same simulated events and delay assumptions.",
-      "significance": "The forecast makes follow-up yield a joint consequence of instrument response, three-dimensional GW localization, source-luminosity uncertainty, and scheduling. Its rates are conditional on the adopted kilonova population and observing assumptions, not universal survey yields."
+      "core_findings": "- 【arXiv:2612.45066】(author not supplied in the analyzed record): For PSR J0614+2229, the reported three-dimensional natal-kick posterior has median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$, with upper limits of $8.8\\,\\mathrm{km\\,s^{-1}}$ at $95\\%$ and $14.5\\,\\mathrm{km\\,s^{-1}}$ at $99\\%$.\n- 【arXiv:2612.45066】(author not supplied in the analyzed record): The supplied analysis summary does not give a section-located account of the full kick-posterior calculation, so the numerical constraint can be reported but its methodological assumptions cannot be evaluated from the provided digest.",
+      "significance": "The reported posterior points to an exceptionally low natal kick and can inform birth-channel and explosion-asymmetry studies. The missing methodological detail in the supplied summary limits the strength of any further interpretation here."
     },
     {
-      "domain": "Neutron-star twins and tidal inference",
-      "key_question": "Can matching stellar radii and tidal deformabilities at selected masses rule out distinct stable branches that produce different binary tidal predictions at lower masses?",
+      "domain": "Neutron-Star LMXB Spectral States and Timing",
+      "key_question": "How do accretion state changes alter the balance of disk and Comptonized emission in neutron-star LMXBs, and do the spectra show a detectable narrow QPO-like component?",
+      "representative_papers": [
+        "2612.42276"
+      ],
+      "core_findings": "- 【arXiv:2612.42276】(author not supplied in the analyzed record): In Cyg X-2, along the HB toward the lower NB, the inferred optical depth rises from about $14$ to $20$, $kT_e$ falls from about $2.2$ to $1.3\\,\\mathrm{keV}$, and the effective inner-disk radius grows from about $130$ to $220\\,\\mathrm{km}$.\n- 【arXiv:2612.42276】(author not supplied in the analyzed record): In 4U 0614+091, $kT_e$ falls from about $100\\,\\mathrm{keV}$ in the island state to about $1.3\\,\\mathrm{keV}$ in the banana state; the study reports no statistically significant narrow QPO-like feature in its analyzed data.",
+      "significance": "The state-resolved fits provide observational constraints on how disk-corona structure changes with accretion regime, supporting the group's X-ray timing and spectral-analysis wing. The absence of a significant narrow feature is a dataset-specific null result, not evidence that such variability is absent in these systems generally."
+    },
+    {
+      "domain": "Compact-Star Tides and Gravitational-Wave Counterparts",
+      "key_question": "Can matching radii and tidal deformabilities at selected masses hide stable twin-star branches that produce distinct binary tidal predictions?",
       "representative_papers": [
         "2612.42454"
       ],
-      "core_findings": "- 【arXiv:2612.42454】(author metadata not supplied): The constructed sequences match radii and quadrupolar tides at $1.4$, $1.8$, and $1.9\\,M_\\odot$, yet one sequence contains twins near $1.21\\,M_\\odot$ separated by $691\\,\\mathrm{m}$; at the stated binary parameters, changing the lighter star's branch changes $\\widetilde{\\Lambda}$ from $401$ to $604$.",
-      "significance": "The modeled example shows that agreement at selected higher masses need not remove branch ambiguity at lower masses. The result matters for interpreting GW tidal constraints, although it does not itself identify an electromagnetic transient mechanism."
-    },
-    {
-      "domain": "Coverage gaps: magnetar/FRB and supernova–CSM physics",
-      "key_question": "Do this week's supplied papers directly constrain magnetar-powered transients, FRB environments, supernova ejecta–CSM interaction, or shock-breakout and radiative-diffusion physics?",
-      "representative_papers": [],
-      "core_findings": "No supplied paper directly addresses these questions. This is a coverage statement about the provided weekly set, not evidence against the physical mechanisms.",
-      "significance": "The absence of direct work in these areas prevents a substantive update to R1, R3, or R5 this week and avoids assigning unrelated steady-source or instrumentation papers to those themes."
+      "core_findings": "- 【arXiv:2612.42454】(author not supplied in the analyzed record): The constructed sequences match radii and quadrupolar tides at $1.4$, $1.8$, and $1.9\\,M_\\odot$, yet include a twin configuration near $1.21\\,M_\\odot$ with branches separated by $691\\,\\mathrm{m}$.\n- 【arXiv:2612.42454】(author not supplied in the analyzed record): At $\\mathcal{M}=1.186\\,M_\\odot$ and $q=0.78672$, changing the lighter star's branch gives $\\widetilde{\\Lambda}=401$ or $604$, with both values reported inside the stated low-spin $90\\%$ marginal tidal interval.",
+      "significance": "The result shows that agreement at selected stellar masses need not uniquely determine lower-mass branch structure or a binary tidal prediction. It is relevant to compact-object counterpart inference as an equation-of-state degeneracy, rather than a direct report of a new transient counterpart."
     }
   ],
   "thematic_highlights": [
     {
-      "theme_name": "GRB prompt timing as a probe of emission components and opacity",
-      "summary": "The prompt-lag analysis separates spectral evolution from pair-opacity effects: high-energy spectral hardening can generate negative lags, but the modeled effect weakens with luminosity, while the adopted opacity scaling makes a single-component explanation unlikely for bright LLE-detected bursts. The key physical discriminator is whether observed lag amplitudes exceed what one evolving prompt component can produce, thereby requiring an additional delayed high-energy component.",
+      "theme_name": "GRB Timing, Lensing, and High-Energy Emission",
+      "summary": "Three complementary GRB studies probe different links between emission and observation: arXiv:2612.42767 tests prompt spectral evolution and pair opacity as causes of negative lags; arXiv:2612.45298 evaluates whether a delayed GRB pair is consistent with gravitational lensing; and arXiv:2612.42470 tests whether standard one-zone afterglow radiation can account for marginal VHE excesses. Together they emphasize that timing, lensing, and spectral residuals are powerful diagnostics, but each inference remains conditional on its model comparison, statistical significance, or radiation assumptions.",
       "paper_ids": [
-        "2612.42767"
-      ]
-    },
-    {
-      "theme_name": "VHE GRB afterglows and limits of one-zone extrapolation",
-      "summary": "The MAGIC results are suggestive rather than secure because both quoted excesses are pre-trial and marginal. Nevertheless, the reported failure of a one-zone synchrotron-plus-SSC model to match the putative VHE flux while fitting lower-energy data identifies a concrete modeling tension between the afterglow's low-energy normalization and its high-energy radiative output.",
-      "paper_ids": [
+        "2612.42767",
+        "2612.45298",
         "2612.42470"
       ]
     },
     {
-      "theme_name": "Magnetic structures and radiative regulation of black-hole outflows",
-      "summary": "The Sgr A* flux-tube model links reconnection and outward expansion to electron injection, declining magnetization, and a shorter-lived X-ray component, but its simulated orbital timescales remain longer than the observed characteristic timescale. Separately, the MAD simulations attribute falling jet efficiency at increasing accretion rate to cancellation in electromagnetic energy-flux components, emphasizing that magnetic-field strength and escaping jet power are not interchangeable diagnostics.",
+      "theme_name": "Accretion Structures and Flare Timescales",
+      "summary": "The Sgr A* flux-tube study, arXiv:2612.44336, links reconnection and nonthermal electron supply to an expanding, weakening magnetic structure. Its predicted NIR duration is broadly flare-like, but the longer simulated orbital periods and the expected earlier loss of X-ray emission provide discriminating tests for acceleration and transport models.",
       "paper_ids": [
-        "2612.44336",
-        "2612.42849"
+        "2612.44336"
       ]
     },
     {
-      "theme_name": "Lensed bursts and transient identity",
-      "summary": "The proposed GRB pair illustrates how shared pulse structure and a long inter-event delay can be tested against independent-burst hypotheses using count data and lens models. The reported Bayes factor is substantial within the stated comparison, but the interpretation remains a candidate lensing claim whose robustness depends on the completeness of the pulse, spectral, and lens-model tests.",
+      "theme_name": "Opacity and Intrinsic Jet-Emission Degeneracies",
+      "summary": "The joint BL Lac analysis, arXiv:2612.42633, finds that freeing an effective EBL correction improves most high-energy SED fits in its sample even after varying cosmological-distance and Syn+SSC parameters. This supports an opacity mismatch within the chosen framework while leaving the broader inference subject to model and systematic uncertainties.",
       "paper_ids": [
-        "2612.45298"
+        "2612.42633"
       ]
     },
     {
-      "theme_name": "Compact-object birth, GW inference, and counterpart yield",
-      "summary": "The week's compact-object results span an individual very-low-kick posterior, a population method sensitive to binary survival and detectability normalization, and an instrument-specific UV kilonova forecast. Together they show that inference is shaped not only by the physical birth or emission process but also by selection functions, uncertain histories, and follow-up strategy; the neutron-star-twin calculation adds a separate caution that branch ambiguity can alter tidal inference even when selected higher-mass observables match.",
+      "theme_name": "Compact-Object Birth and Counterpart Inference",
+      "summary": "The low natal-kick posterior in arXiv:2612.45066 constrains a neutron-star birth outcome, while arXiv:2612.42454 shows that twin-star branches can alter binary tidal predictions despite matching selected stellar observables. These results inform progenitor and gravitational-wave-counterpart interpretation, but neither supplied summary constitutes a direct new magnetar, kilonova, or supernova-CSM transient detection.",
       "paper_ids": [
         "2612.45066",
-        "2612.42903",
-        "2612.43031",
         "2612.42454"
       ]
     },
     {
-      "theme_name": "EBL opacity and VHE blazar context",
-      "summary": "The joint BL Lac analysis finds that freeing an effective EBL correction improves many high-energy fits and generally favors lower effective opacity than its baseline within the adopted model, while the H.E.S.S. survey reports VHE detections and rapid variability in selected candidates. These findings are useful for interpreting gamma-ray propagation and jet spectra but are adjacent to, rather than direct evidence about, explosive-transient engines.",
+      "theme_name": "X-Ray Accretion-State Diagnostics",
+      "summary": "The XPoSat study, arXiv:2612.42276, provides state-dependent constraints on neutron-star LMXB disk and corona parameters, including large changes in inferred electron temperature and optical depth. It is useful observational support for accretion physics and timing work, while its QPO null result should be kept specific to the analyzed data.",
       "paper_ids": [
-        "2612.42633",
-        "2612.43039"
+        "2612.42276"
       ]
     }
   ],
@@ -146,39 +127,13 @@
       "source_fingerprint": "7bbb59d6d161d84eadd211c7fcc8308367d1b2e964d9ac840afb9de0c5196acc",
       "title": "Negative spectral lags in gamma-ray bursts: spectral evolution versus pair opacity",
       "priority": "must_read",
-      "recommendation_reason": "This paper directly tests competing prompt-emission mechanisms for negative GRB lags and identifies where spectral evolution and pair opacity cease to be sufficient explanations.",
-      "core_insight": "The modeled lag from spectral hardening weakens from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as luminosity rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$, while pair opacity is unlikely to explain negative lags in bright LLE-detected bursts.",
-      "reading_guide": "Start with the synthetic pulse construction and lag estimator, then compare the spectral-evolution and pair-opacity sections and check the luminosity dependence against the claimed need for a delayed component.",
+      "recommendation_reason": "This paper directly separates two proposed prompt-lag mechanisms and identifies where neither single-component explanation appears sufficient for bright LLE bursts.",
+      "core_insight": "The modeled negative lag weakens from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as luminosity increases from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$, while pair opacity is unlikely to explain the bright-burst cases.",
+      "reading_guide": "Start with the synthetic single-pulse lag construction, then compare the spectral-evolution and pair-opacity sections and inspect the assumptions behind the $R=2\\Gamma^2ct$ opacity estimate.",
       "authors": [
         "C. Maraventano",
         "R. Mochkovitch",
         "F. Daigne"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.44336",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-28",
-      "source_fingerprint": "7944d794851fe765cd79fd016ff869ff528d30f1f7b6c23d89c3fb6c48ac17d7",
-      "title": "Magnetic Flux Tubes in Black Hole Accretion Flows and Their Role in Powering Sgr A* Flares",
-      "priority": "must_read",
-      "recommendation_reason": "The work connects GRMHD magnetic structures to particle injection and flare evolution, while exposing a quantitative timescale mismatch that is directly testable against Sgr A* observations.",
-      "core_insight": "The modeled tubes expand and lose magnetization as they move outward, can power NIR emission for at most about $2\\,\\mathrm{h}$, and have simulated orbital periods of $2$–$9\\,\\mathrm{h}$ compared with an observed timescale of roughly $1\\,\\mathrm{h}$.",
-      "reading_guide": "Read the flux-tube identification and tracking method first, then the radial evolution of field and magnetization, and finally the electron-acceleration argument and orbital-timescale comparison.",
-      "authors": [
-        "Braden Seefeldt-Gail",
-        "Sebastiano Daniel von Fellenberg",
-        "Koushik Chatterjee",
-        "Evgeny A. Gorbunov",
-        "Bart Ripperda",
-        "Alexander Philippov",
-        "Gibwa Musoke",
-        "Sophia Sánchez-Maes",
-        "Sean Ressler",
-        "James R. Beattie",
-        "Subhrat Praharaj",
-        "Matthew Liska"
       ],
       "own_direction": true
     },
@@ -189,9 +144,9 @@
       "source_fingerprint": "83518cfed189b857b8103959b0001e22d3f430bc8bbe1c450fd33fdeb56d30a2",
       "title": "A Gravitationally Lensed Gamma-Ray Burst Pair Observed with Fermi and Swift",
       "priority": "must_read",
-      "recommendation_reason": "The proposed lensing interpretation offers a high-value test of transient identity and time-delay lensing using prompt-emission count data.",
-      "core_insight": "The shared-pulse model is favored over independent fits by $\\ln\\mathrm{BF}=+23.6\\pm0.4$ in the stated analysis and implies a $29.2348\\,\\mathrm{d}$ image delay, but remains a candidate lensing interpretation.",
-      "reading_guide": "Inspect the shared-pulse versus independent-pulse likelihood comparison first, then assess the count-band and time-bin choices before interpreting the inferred lens parameters.",
+      "recommendation_reason": "The proposed image pair offers a high-impact test of time-domain lensing because the shared-pulse model is strongly preferred in the stated count-data comparison.",
+      "core_insight": "The candidate images are separated by $29.2348\\,\\mathrm{d}$ and the lensed shared-pulse model has $\\ln\\mathrm{BF}=+23.6\\pm0.4$ relative to independently fitted bursts.",
+      "reading_guide": "Read the shared-pulse versus independent-pulse likelihood comparison first, then assess the inferred image delay, flux ratio, and lens-model magnifications.",
       "authors": [
         "Péter Veres",
         "Nissim Fraija",
@@ -209,15 +164,79 @@
       "own_direction": false
     },
     {
+      "arxiv_id": "2612.44336",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-28",
+      "source_fingerprint": "7944d794851fe765cd79fd016ff869ff528d30f1f7b6c23d89c3fb6c48ac17d7",
+      "title": "Magnetic Flux Tubes in Black Hole Accretion Flows and Their Role in Powering Sgr A* Flares",
+      "priority": "must_read",
+      "recommendation_reason": "The study connects simulated magnetic structures to particle acceleration and flare duration, while exposing a quantitative mismatch between simulated orbital and observed timescales.",
+      "core_insight": "Flux-tube expansion and magnetization decline can support NIR emission for up to about $2$ hours, but simulated $2$–$9$ hour orbital periods exceed the roughly $1$-hour observed timescale.",
+      "reading_guide": "Begin with the flux-tube identification and tracking method, then follow the radial evolution of field strength and magnetization before evaluating the electron-acceleration prescriptions.",
+      "authors": [
+        "Braden Seefeldt-Gail",
+        "Sebastiano Daniel von Fellenberg",
+        "Koushik Chatterjee",
+        "Evgeny A. Gorbunov",
+        "Bart Ripperda",
+        "Alexander Philippov",
+        "Gibwa Musoke",
+        "Sophia Sánchez-Maes",
+        "Sean Ressler",
+        "James R. Beattie",
+        "Subhrat Praharaj",
+        "Matthew Liska"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.42633",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-28",
+      "source_fingerprint": "b851eff1015a314baf47399ced2ed30ecbaaeb2d9fb9a5011ffc51c526aa3b9c",
+      "title": "CosmoEBL: Self-Consistent Joint Modeling of Cosmological Distances, BL Lac SEDs, and EBL Absorption",
+      "priority": "must_read",
+      "recommendation_reason": "The joint treatment of distance, intrinsic emission, and gamma-ray attenuation is valuable for distinguishing jet-model residuals from propagation effects.",
+      "core_insight": "A free effective EBL correction improves fits for $306/328$ BL Lacs with data above $10\\,\\mathrm{GeV}$, and most fitted corrections are negative relative to the stated baseline.",
+      "reading_guide": "Compare the fixed-parameter and varying-parameter cosmology setups, then examine how the $\\delta_{\\rm comp}$ test interacts with the Syn+SSC flux scalings and high-energy residuals.",
+      "authors": [
+        "Yunchuan Xiang",
+        "Hui Li",
+        "Hao Chen",
+        "Ningfeng Zhang"
+      ],
+      "own_direction": true
+    },
+    {
+      "arxiv_id": "2612.45066",
+      "revision": 1,
+      "historical_edition": "announcement-2026-12-28",
+      "source_fingerprint": "0225c342e95d4a206fa3fc3c81fc8d3d342d515bfa249017c31bb7da4ee2041e",
+      "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
+      "priority": "must_read",
+      "recommendation_reason": "An exceptionally low reported kick is relevant to neutron-star birth and explosion-asymmetry scenarios, although the supplied summary does not expose the full posterior methodology.",
+      "core_insight": "The reported three-dimensional kick posterior has median $3.5\\,\\mathrm{km\\,s^{-1}}$ and a $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$.",
+      "reading_guide": "Prioritize the full paper's kick-posterior construction, membership and astrometric assumptions, and sensitivity tests before drawing conclusions about the birth channel.",
+      "authors": [
+        "Geoffrey Mo",
+        "Adam T. Deller",
+        "Kareem El-Badry",
+        "Madeleine McKenzie",
+        "Anthony L. Piro",
+        "Cheyanne Shariat"
+      ],
+      "own_direction": false
+    },
+    {
       "arxiv_id": "2612.42470",
       "revision": 1,
       "historical_edition": "announcement-2026-12-28",
       "source_fingerprint": "aa9c7940a881f450f47bfe0926270031a04fffdee32d097e2b4b91b0322b5b42",
       "title": "MAGIC observations of GRB 190829A and GRB 201015A: Two long GRBs with low isotropic-equivalent prompt gamma-ray energies",
       "priority": "worth_knowing",
-      "recommendation_reason": "The paper identifies a useful VHE–afterglow modeling tension, while clearly requiring caution because the quoted MAGIC excesses are marginal and pre-trial.",
-      "core_insight": "The one-zone synchrotron-plus-SSC fit reproduces lower-energy afterglow data but significantly underpredicts the putative VHE flux for GRB 201015A.",
-      "reading_guide": "Evaluate the VHE significances and trial status before examining the multiwavelength fit, then focus on which model ingredients control the predicted SSC flux and Klein–Nishina suppression.",
+      "recommendation_reason": "The paper provides a useful VHE-afterglow model tension, but the reported excesses are marginal and pre-trial.",
+      "core_insight": "The one-zone synchrotron-plus-SSC model fits lower-energy afterglow fluxes but significantly underpredicts the putative VHE component.",
+      "reading_guide": "Check the Li–Ma significance and trial context before interpreting the VHE excess, then inspect the one-zone model's cooling and Klein–Nishina treatment.",
       "authors": [
         "K. Abe",
         "J. Abhir",
@@ -409,90 +428,632 @@
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.42849",
+      "arxiv_id": "2612.42276",
       "revision": 1,
-      "historical_edition": "announcement-2026-12-28",
-      "source_fingerprint": "b0e48edb9530d3f7571290ad0bc5e9864834b93f8145d5282489162a09a21729",
-      "title": "How Does Radiative Cooling Modify Jet Efficiency in Magnetically Arrested Disks?",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "eb5a5b45a3513d26886625182246da5462df0128425e8b0ac3b7687ed369d6f9",
+      "title": "X-ray Spectral Evolution of Neutron Star Low-mass X-ray Binaries: XSPECT/XPoSat view",
       "priority": "worth_knowing",
-      "recommendation_reason": "This simulation study provides a physically specific explanation for why stronger accretion and radiative cooling can reduce escaping jet power without eliminating the magnetic field.",
-      "core_insight": "In the prograde MAD runs, efficiency falls from about $100\\%$ at low accretion rates to about $40\\%$ near $10^{-6}\\dot{M}_{\\rm Edd}$ and approaches zero at the highest rates through cancellation of magnetic bulk and tension flux contributions.",
-      "reading_guide": "Start with the definition and measurement radius of $\\eta_{\\rm jet}$, then inspect the electromagnetic flux decomposition and the limitations from omitted inverse-Compton cooling and radiation transport.",
+      "recommendation_reason": "This multi-source X-ray study supplies state-dependent disk and corona constraints relevant to the group's observational support wing.",
+      "core_insight": "In Cyg X-2, the inferred optical depth rises from about $14$ to $20$ while $kT_e$ falls from about $2.2$ to $1.3\\,\\mathrm{keV}$ along the stated state sequence.",
+      "reading_guide": "Compare the compTT+diskbb and thcomp-convolved diskbb fits, then examine how the state grouping and radius correction affect the inferred corona and disk trends.",
       "authors": [
-        "Akshay Singh",
-        "Damien Begue",
-        "Asaf Pe'er"
+        "Vivek Kumar Agrawal",
+        "Rwitika Chatterjee",
+        "V. P. Shyam Prakash"
       ],
       "own_direction": true
     },
     {
-      "arxiv_id": "2612.42903",
+      "arxiv_id": "2612.42454",
       "revision": 1,
       "historical_edition": "announcement-2026-12-28",
-      "source_fingerprint": "1bae2e4ca0e9b1ad67fe2b176d1ef1949c6b89a1393f037e56d77e4125762a13",
-      "title": "Backward evolution: a method to infer natal kicks from isolated pulsars, double neutron stars and X-ray binaries",
+      "source_fingerprint": "c88c0837186d44307fa9043231c493280fc91dea63bf4c52fef28f7689482e6f",
+      "title": "Critical Scaling Laws for Neutron-Star Twins and Binary Tides",
       "priority": "worth_knowing",
-      "recommendation_reason": "The paper is valuable for progenitor inference because it quantifies how binary survival and detectability normalization alter the inferred kick scale.",
-      "core_insight": "Including survival-and-detection normalization moves the reported binary-informed kick median from about $340$ to $360\\,\\mathrm{km\\,s^{-1}}$, whereas omitting it shifts the estimate to about $300\\,\\mathrm{km\\,s^{-1}}$.",
-      "reading_guide": "Read the conditional population likelihood and the $\\epsilon_Y$ normalization before comparing kick medians, then examine the assumed binary evolutionary histories and progenitor priors.",
+      "recommendation_reason": "The paper demonstrates an equation-of-state degeneracy that can matter when interpreting compact-binary tidal measurements, even though it is not a direct transient observation.",
+      "core_insight": "At the stated binary parameters, changing the lighter star's branch changes $\\widetilde{\\Lambda}$ from $401$ to $604$ despite matching selected stellar observables at higher masses.",
+      "reading_guide": "Read the stability analysis and near-onset scaling derivation before assessing how the twin branches propagate into the binary tidal observable.",
       "authors": [
-        "R. O'Shaughnessy"
-      ],
-      "own_direction": false
-    },
-    {
-      "arxiv_id": "2612.43031",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-28",
-      "source_fingerprint": "70f229d2d727e02fa01314bfae568e692867cce826746764ae3d9512bb6c13f4",
-      "title": "Early UV follow-up of gravitational wave events with the Ultraviolet Transient Astronomy Satellite",
-      "priority": "worth_knowing",
-      "recommendation_reason": "This forecast directly informs GW-triggered kilonova follow-up planning and makes the dependence on localization, luminosity scatter, and scheduling assumptions explicit.",
-      "core_insight": "Under the adopted kilonova and observing assumptions, the forecast gives $6.31$ ULTRASAT and $9.64$ UVEX detections per year, with UVEX yielding about $1.5$ times as many.",
-      "reading_guide": "Begin with the luminosity prior and the three-dimensional localization-marginalized objective, then check the cadence, visibility, and signal-to-noise constraints behind the annual yield.",
-      "authors": [
-        "R. Weizmann Kiendrebeogo",
-        "Sydney C. Leggio",
-        "Athena R. Devashish",
-        "Felipe Fontinele Nunes",
-        "Sofia Bisero",
-        "Bernardo Cornejo Avila",
-        "Michael W. Coughlin",
-        "Ilja Jaroschewski",
-        "Filip Novotny",
-        "Fabian Schüssler",
-        "Leo P. Singer"
-      ],
-      "own_direction": true
-    },
-    {
-      "arxiv_id": "2612.45066",
-      "revision": 1,
-      "historical_edition": "announcement-2026-12-28",
-      "source_fingerprint": "0225c342e95d4a206fa3fc3c81fc8d3d342d515bfa249017c31bb7da4ee2041e",
-      "title": "The pulsar PSR J0614+2229 was born with a tiny natal kick",
-      "priority": "must_read",
-      "recommendation_reason": "The unusually small reported kick is potentially consequential for neutron-star birth scenarios, although the supplied analysis record does not document the full posterior calculation.",
-      "core_insight": "The reported posterior has median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$ and a $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$.",
-      "reading_guide": "Prioritize the full paper's kick-posterior construction, membership and motion uncertainties, and alternative birth-history assumptions before drawing conclusions about the progenitor channel.",
-      "authors": [
-        "Geoffrey Mo",
-        "Adam T. Deller",
-        "Kareem El-Badry",
-        "Madeleine McKenzie",
-        "Anthony L. Piro",
-        "Cheyanne Shariat"
+        "Hisham Anwer"
       ],
       "own_direction": false
     }
   ],
   "statistics": {
-    "total_analyzed": 55,
+    "total_analyzed": 80,
     "must_read_count": 5,
-    "worth_knowing_count": 12,
-    "skip_count": 38
+    "worth_knowing_count": 17,
+    "skip_count": 58
   },
   "papers": [
+    {
+      "arxiv_id": "2612.41510",
+      "revision": 1,
+      "title": "Modeling solar energetic neutral atoms in near-Earth space",
+      "authors": [
+        "Edin Husidic",
+        "Rami Vainio",
+        "Nicolas Wijsen",
+        "Alexandr Afanasiev",
+        "Christina Cohen",
+        "Mihir Desai",
+        "George C. Ho",
+        "Glenn M. Mason",
+        "Brent M. Randol"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "For the 2006 December 5 event, the simulations reproduce the timing and morphology of SAMPEX's low-altitude, near-equatorial proton enhancements and recover over 60% of the total observed counts. A separate dipole-field comparison yields about 52% of the SAMPEX counts, illustrating sensitivity to the field representation.",
+      "problem": "The study tests whether solar energetic neutral atoms propagating into Earth's upper atmosphere can ionize there and generate trapped protons that explain SAMPEX's transient low-altitude, near-equatorial enhancements.",
+      "method": "A numerical forward model follows ENA propagation, ionization, and the subsequent transport of generated protons, then compares the predicted signatures with SAMPEX observations. The supplied text gives the ENA arrival-time relation $t_{i,k}^{\\mathrm{arr}}=t_i^{\\mathrm{emit}}+1\\,\\mathrm{au}/v_k^{\\mathrm{ENA}}$, an input spectrum $dF/dE\\propto E^{-2.46}$ over 700 keV–5 MeV, and ionization sampling by cumulative optical depth $\\tau(s_k)=\\sum_j(\\nu_{\\mathrm{tot},j}\\Delta s_j/v_{\\mathrm{ENA}})$, with $\\nu_{\\mathrm{tot}}=\\sum_j\\sigma_jv_{\\mathrm{ENA}}n_j$. Proton transport is modeled with PARADISE.",
+      "reason": "The paper models the propagation and ionization of solar energetic neutral atoms and the resulting near-Earth proton enhancements, placing its primary question within the solar energetic-particle propagation scope. It is a useful, focused event study, but the simulations do not reproduce the absolute count rates and the supplied results do not establish a broader advance beyond this event.",
+      "url": "https://arxiv.org/abs/2612.41510v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "75ccb8425097312626c718b32bbea0bccf4fbd1ca47fe56736b92680d11f8e43"
+    },
+    {
+      "arxiv_id": "2612.41546",
+      "revision": 1,
+      "title": "Towards a Universal Photon-Hadron Discriminant for Surface Detector Arrays",
+      "authors": [
+        "Nataliia Borodai"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "The four-variable discriminant $T_{4}$, combining $S_{b}$, $P_{\\mathrm{tail}}^{\\alpha}$, $X_{\\max}$, and $N_{\\mathrm{stations}}$, is reported to reach $\\mathrm{AUC}=0.961$ at $E_{\\mathrm{sim}}=10^{17.5}\\,\\text{eV}$. The study simulated 42,000 photon/proton showers and reports approximately 30,000 reconstructed events.",
+      "problem": "The work addresses photon–hadron separation in surface-detector air-shower data, especially the loss of discrimination power of individual observables across different zenith-angle ranges.",
+      "method": "The study simulates air showers with CORSIKA 7.8050, using EPOS LHC-R and UrQMD 1.3cr for high- and low-energy hadronic interactions, and reconstructs them for a triangular water-Cherenkov array with 750 m spacing. Candidate observables are standardized and combined using logistic regression: $T_{k}=\\sum_{m=1}^{k} w_{m}x_{m}+b$; separation is evaluated with AUC.",
+      "reason": "This is an astrophysical-core UHE cosmic-ray photon-identification method and belongs to the stated direction. It is quantitatively promising, but its demonstrated scope is a simulated, detector-configuration case study at discrete energies, so the text does not establish enough broader empirical utility for Must Read.",
+      "url": "https://arxiv.org/abs/2612.41546v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "77c4b071e0d0f124a999f78520c8ea34cb3132fbcc798663a2ecf109a4e154f1"
+    },
+    {
+      "arxiv_id": "2612.41576",
+      "revision": 1,
+      "title": "Self-terminating Solar Flares",
+      "authors": [
+        "Brian R. Dennis",
+        "Hugh Hudson",
+        "Joel C. Allred",
+        "Andrew R. Inglis"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "The authors interpret the rise in acceleration-region density as capable of quenching electron acceleration. The inferred density reaches approximately $3$ times its initial value and later exceeds $10$ times its initial value.",
+      "problem": "The paper investigates whether hot, relatively dense plasma evaporating upward into the flare-loop acceleration region can suppress electron acceleration and help explain the termination of hard X-ray emission.",
+      "method": "The study reinterprets flare timing and reports a field-aligned, one-dimensional RADYN radiation-hydrodynamics calculation, which solves charge and population conservation together with radiation hydrodynamics.",
+      "reason": "This is a solar-flare electron-acceleration study that tests whether rising thermal-plasma density can shut off acceleration. It is worth knowing for its density-feedback interpretation, although the reported continued thermal energy release after nonthermal power ceases cautions against treating that interpretation as a complete account.",
+      "url": "https://arxiv.org/abs/2612.41576v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "8f75ff5df5487c19313864828f3ed617603da54e4ac60fdb4ad109b98063ba6c"
+    },
+    {
+      "arxiv_id": "2612.42057",
+      "revision": 1,
+      "title": "Residual modulation in AMS cosmic-ray fluxes across the Solar Cycle 24 magnetic-polarity reversal",
+      "authors": [
+        "Ting-Ting Ge",
+        "Jie Feng",
+        "Su-Jie Lin",
+        "Hai-Feng Zhou",
+        "Pak-Hin Thomas Tam"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "For AMS data over 2011–2022, the high-rigidity ($11.0$–$41.9\\,\\mathrm{GV}$) combined residuals are $P_{+}-1=(0.0066\\pm0.0046)$ ($1.4\\sigma$) and $P_{-}-1=(0.0110\\pm0.0041)$ ($2.7\\sigma$); both are statistically compatible with zero residual. The negative-channel significance depends on assumed cross-bin correlations and error treatment, and decreases when correlations are increased. The negative-channel residual also changes from $0.023\\pm0.005$ to $-0.008\\pm0.005$ in post-reversal windows. In the small-source-component approximation, the observable constrains $(P_i-1)\\simeq f_i^{\\rm src}(\\eta_{i,\\rm polar}-\\eta_{i,\\rm eq})$, leaving source fraction and differential transmission degenerate.",
+      "problem": "The study tests whether positron and antiproton fluxes retain a same-charge residual modulation across the Solar Cycle 24 magnetic-polarity reversal, beyond what is tracked by proton and electron reference fluxes. It also examines whether apparent phase differences can be attributed to polarity rather than time dependence or incomplete cancellation of target and reference modulation.",
+      "method": "The analysis uses AMS time-dependent fluxes and fits same-charge empirical baselines in each rigidity bin: $J_{e^+}^{\\rm base}=a_RJ_p+b_R$ and $J_{\\bar p}^{\\rm base}=c_RJ_{e^-}+d_R$. It forms measured-to-baseline ratios $Q_{+}$ and $Q_{-}$ and compares phase-averaged residual ratios $P_{+}$ and $P_{-}$ across the reversal. Sensitivity tests vary the phase boundary, baseline, permutation procedure, and inter-bin correlation assumptions. A GALPROP static local spatial-curvature diagnostic uses a sampling offset $\\Delta=\\lambda_{\\rm mfp}=3D_{xx}/v$; it is not a time-dependent heliospheric transport calculation.",
+      "reason": "This is a cosmic-ray propagation and solar-modulation study within the core direction. Its residuals are modest and sensitive to analysis choices, while the data cover only one polarity reversal, so the findings merit follow-up rather than a Must Read rating.",
+      "url": "https://arxiv.org/abs/2612.42057v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "90968b4bae9ee8016907a314a77d6e2e3d4e3c99049b24aac07fd1920e6ccfbb"
+    },
+    {
+      "arxiv_id": "2612.42276",
+      "revision": 1,
+      "title": "X-ray Spectral Evolution of Neutron Star Low-mass X-ray Binaries: XSPECT/XPoSat view",
+      "authors": [
+        "Vivek Kumar Agrawal",
+        "Rwitika Chatterjee",
+        "V. P. Shyam Prakash"
+      ],
+      "priority": "worth_knowing",
+      "own_direction": true,
+      "result": "Across six NS-LMXBs, the continuum is described by disk emission Comptonized in a thermal corona. In Cyg X-2, along the HB toward the lower NB, the inferred optical depth rises from about $14$ to $20$, $kT_e$ falls from about $2.2$ to $1.3\\,\\mathrm{keV}$, and the inferred effective inner-disk radius grows from about $130$ to $220\\,\\mathrm{km}$. In 4U 0614+091, $kT_e$ falls from about $100\\,\\mathrm{keV}$ in the island state to about $1.3\\,\\mathrm{keV}$ in the banana state. For the five atoll sources, $\\Gamma$ decreases as total flux increases, while Cyg X-2 trends oppositely; the Cyg X-2 bolometric luminosity is reported to reach $1.7L_{\\rm Edd}$ in the HA segment. The analysis uses the Compton parameter $y=4kT_e\\tau^2/(m_ec^2)$ and the radius correction $R_{\\rm eff}=f^2R_{\\rm DBB}$. No statistically significant narrow QPO-like feature was detected.",
+      "problem": "The study investigates how X-ray spectral properties of six neutron-star LMXBs vary across their hardness–intensity states, including the changing contributions of the disk and thermal corona and the state dependence of inferred corona and disk parameters.",
+      "method": "It analyzes XPoSat/XSPECT spectra over $0.8$–$15\\,\\mathrm{keV}$, groups observations by hardness–intensity state, and compares continuum fits using compTT+diskbb and thcomp convolved with diskbb; the latter is reported as the better description. The inferred Comptonization quantities include $y=4kT_e\\tau^2/(m_ec^2)$, and the disk radius is corrected as $R_{\\rm eff}=f^2R_{\\rm DBB}$. The reported luminosity relations are $L_{\\rm disk}=4\\pi R_{\\rm in}^{2}\\sigma T_{\\rm in}^{4}$ and $L_{\\rm bol}=(1-f)L_{\\rm disk}+fL_{\\rm disk}(1+y)$.",
+      "reason": "This is a core compact-object astrophysics study of accretion-state-dependent X-ray spectra and thermal Comptonization in neutron-star LMXBs. Its multi-source, state-resolved measurements are useful to follow, though the supplied evidence supports an incremental observational characterization rather than a case for Must Read.",
+      "url": "https://arxiv.org/abs/2612.42276v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "eb5a5b45a3513d26886625182246da5462df0128425e8b0ac3b7687ed369d6f9"
+    },
+    {
+      "arxiv_id": "2612.41471",
+      "revision": 1,
+      "title": "Sub-Arcsecond 2D Optical Imaging and Host-Deblended Light Curves of Quasars from Gaia DR4 1D Scans",
+      "authors": [
+        "Shunyuan Mao"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "The paper develops optical imaging and host-deblending for quasar astrometry and variability, not a core high-energy transient or related research question. Its quasar sample does not make the work a study of high-energy sources or their radiation mechanisms.",
+      "url": "https://arxiv.org/abs/2612.41471v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "00291747ea8b457a2a9b2757cdbb4dff55d6c2175a4180471bf75efe7327ead3"
+    },
+    {
+      "arxiv_id": "2612.41473",
+      "revision": 1,
+      "title": "Fast, accurate integration of coupled radiative transfer and chemistry",
+      "authors": [
+        "Padraic Odesse",
+        "James Wadsley"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This is a general computational radiative-transfer and chemistry method demonstrated on a hydrogen slab, with no application to the specified transient, source, or high-energy radiation problems. Its broad potential applicability alone does not establish a substantive connection to the core direction.",
+      "url": "https://arxiv.org/abs/2612.41473v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "eff009926e4bf9ec7e32b71b1cbd44f6b28d3f5b30075fd7f8471e60ebbd1a06"
+    },
+    {
+      "arxiv_id": "2612.41476",
+      "revision": 1,
+      "title": "OCEANS of feedback: the incidence and properties of ionized-gas outflows in Extreme Emission-Line galaxies at $z=4-9$",
+      "authors": [
+        "M. Llerena",
+        "L. Pentericci",
+        "R. C. Simons",
+        "K. Davis",
+        "A. Acharyya",
+        "R. Amorín",
+        "F. Arevalo-Gonzalez",
+        "A. Arroyo-Polonio",
+        "M. Brooks",
+        "A. Calabrò",
+        "D. Dottorini",
+        "A. Ferrara",
+        "D. Kocevski",
+        "R. A. Lucas",
+        "L. Napolitano",
+        "A. Starrs",
+        "R. Tripodi",
+        "S. Wang",
+        "X. Wang",
+        "S. Wuyts"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "The paper studies ionized-gas outflows and stellar feedback in high-redshift emission-line galaxies, a galaxy-evolution question outside the specified core topics. A possible faint-AGN contribution is not the paper's primary scientific question.",
+      "url": "https://arxiv.org/abs/2612.41476v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "6cdf4ccb89a004acf4d8114813505f0110c2ca27d4cad0ffedf4c4066e867349"
+    },
+    {
+      "arxiv_id": "2612.41481",
+      "revision": 1,
+      "title": "Oxygen Fractionation in Massive Young Stellar Objects as a Test for Protoplanetary Inheritance",
+      "authors": [
+        "Rachel L. Smith",
+        "Klaus M. Pontoppidan",
+        "A. C. A. Boogert",
+        "Curtis DeWitt"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "The main question is oxygen-isotope fractionation in massive young stellar objects and its implications for protoplanetary inheritance. It does not investigate high-energy transient physics, cosmic rays, high-energy neutrinos, or a closely related counterpart.",
+      "url": "https://arxiv.org/abs/2612.41481v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "6770638d8c587008ca94928bb97ba70c76b06471138eedd06218233319f80306"
+    },
+    {
+      "arxiv_id": "2612.41487",
+      "revision": 1,
+      "title": "RUBIES-EGS-9809 revisited: Radio, submillimetre and x-ray constraints on a dust-obscured quasar at z = 5.7",
+      "authors": [
+        "Subrata Ashe"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Whether the quasar's far-infrared emission indicates vigorous obscured star formation and weakens the case for quenching.",
+      "method": "Reanalysis of archival submillimetre, radio, infrared, X-ray, and JWST/NIRCam data.",
+      "reason": "The paper focuses on dust-obscured quasar properties, star formation, and quenching at high redshift, not on high-energy transient astrophysics or a specified core source process.",
+      "url": "https://arxiv.org/abs/2612.41487v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "df793e5928a2a21387e4b61d1ee0a796f9805f1814f084b7f21cb444ee5013fa"
+    },
+    {
+      "arxiv_id": "2612.41506",
+      "revision": 1,
+      "title": "The multiple phases of the build-up of the GC system of NGC 5128 out to $\\sim$32 $R_{\\rm e}$. Ages and metallicities from 12-band SED fitting",
+      "authors": [
+        "L. A. Gutiérrez-Soto",
+        "J. P. Caso",
+        "A. L. Chies-Santos",
+        "R. Salinas",
+        "A. Monachesi",
+        "P. Floriano",
+        "P. dos Santos-Lopes",
+        "M. T. Moura",
+        "P. R. T. Coelho",
+        "C. J. Bonatto",
+        "G. B. Oliveira Schwarz",
+        "E. Telles",
+        "L. F. Lomelí-Núñez",
+        "M. Grossi",
+        "N. M. Cardoso",
+        "P. K. Humire"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Deriving globular-cluster ages and metallicities to constrain the formation and assembly history of NGC 5128.",
+      "method": "Combines new seven-filter narrow-band photometry with published five-band DECam photometry and fits 12-band SEDs with CIGALE.",
+      "reason": "This study concerns globular-cluster ages, metallicities, and the assembly history of NGC 5128, with no substantial connection to the specified high-energy transient or core research topics.",
+      "url": "https://arxiv.org/abs/2612.41506v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "53872df5e92a94f7a70725fc31580fcdab351f908f4bb6c53dd1b5da53ef71c9"
+    },
+    {
+      "arxiv_id": "2612.41887",
+      "revision": 1,
+      "title": "Markarian galaxies in the Local Volume",
+      "authors": [
+        "Igor Karachentsev",
+        "Serafim S. Kaisin",
+        "Elena Kaisina"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This is a study of nearby dwarf galaxies and their star-formation and neutral-gas properties, with no substantive connection to high-energy transients or the specified core themes.",
+      "url": "https://arxiv.org/abs/2612.41887v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "4a814e46faff1c4d467f51840c3ba88b4dfe9c2f216526d4dce69651c4b49f85"
+    },
+    {
+      "arxiv_id": "2612.41957",
+      "revision": 1,
+      "title": "Atlas of confirmed Planetary Nebula from the Nancy Grace Roman Space Telescope Public Data",
+      "authors": [
+        "Andreas Ritter",
+        "Quentin A. Parker",
+        "Zhengjie Tian",
+        "Albert. A. Zijlstra",
+        "SeyedAbdolreza Sadjadi",
+        "Partha Sarathi Pal",
+        "Haoyang Yuan"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This work catalogs and morphologically classifies Galactic planetary nebulae, a late-stage stellar-evolution topic unrelated to the specified high-energy transient and core research themes.",
+      "url": "https://arxiv.org/abs/2612.41957v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "988a0e4c2874a1bc1bac4281aff9aa674baded07822e162c1ce0db003bc5f9ed"
+    },
+    {
+      "arxiv_id": "2612.42055",
+      "revision": 1,
+      "title": "Studies of the Chemical Composition and Kinematics of Massive Cores Showing Signs of Contraction",
+      "authors": [
+        "L. E. Pirogov",
+        "S. V. Salii",
+        "E. M. Dombek",
+        "I. I. Zinchenko",
+        "A. F. Punanova"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "The paper studies chemistry and contraction kinematics in massive star-forming cores; it does not address high-energy transient sources, their environments, or the specified core themes.",
+      "url": "https://arxiv.org/abs/2612.42055v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "3f3904046ab5c56e3c513a7e642eaf805416e5e44d885ee732b8b2ba1640464f"
+    },
+    {
+      "arxiv_id": "2612.42060",
+      "revision": 1,
+      "title": "Data-constrained magnetohydrodynamic simulation of magnetic flux rope eruption under solar wind background",
+      "authors": [
+        "Yihua Li",
+        "Yang Guo",
+        "Guoyin Chen",
+        "Jinhan Guo",
+        "Hao Wu",
+        "Li Feng",
+        "M. D. Ding",
+        "Rony Keppens"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "论文属于太阳与日球物理观测方向，与高能瞬变及本方向无实质联系。",
+      "url": "https://arxiv.org/abs/2612.42060v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "9c507e1095201785ffbe6299d4896bcf78680aa412a0e5d17811753766923e1b"
+    },
+    {
+      "arxiv_id": "2612.42067",
+      "revision": 1,
+      "title": "Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope",
+      "authors": [
+        "Rhythm Shimakawa",
+        "Jialai Wang",
+        "Ryo Albert Sutanto",
+        "Naoki Matsumoto",
+        "Kosuke Takahashi",
+        "Riku A. Sato",
+        "Kun-Bao Yang",
+        "Yongming Liang",
+        "Masafusa Onoue",
+        "Gareth C. Jones",
+        "Takahiro Morishita",
+        "Kohei Ichikawa",
+        "Akio K. Inoue"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This work presents a catalog and classifier for Roman Space Telescope Lyman- and Balmer-break galaxy candidates. It has no substantive connection to high-energy transients or the specified core topics.",
+      "url": "https://arxiv.org/abs/2612.42067v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "1eeb125fc31de17e7d42cc281e5ceabcc5fba9ed52a1cc9b3fde49abcbea4dfa"
+    },
+    {
+      "arxiv_id": "2612.42071",
+      "revision": 1,
+      "title": "Sgr S1: Evidence for the First Symbiotic Binary in the Sagittarius Dwarf Spheroidal Galaxy",
+      "authors": [
+        "Borja Anguiano",
+        "Ada Nebot Gomez-Moran",
+        "Yanbo Pan",
+        "Carles Badenes",
+        "Steven R. Majewski"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper investigates a symbiotic binary candidate in the Sagittarius dwarf spheroidal galaxy using stellar and orbital observations. It is ordinary stellar-system characterization, without a substantive connection to the specified high-energy transient or core topics.",
+      "url": "https://arxiv.org/abs/2612.42071v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "ad8570273b75e11adfdfe9362fb15b702bb8036b35ca16a419219e24488d52c8"
+    },
+    {
+      "arxiv_id": "2612.42087",
+      "revision": 1,
+      "title": "Methoxymethanol and ethylene glycol in NGC 6334I: disentangling conformer populations from structural-isomer chemistry",
+      "authors": [
+        "Chunguo Duan",
+        "Xuefang Xu",
+        "Shanghuo Li",
+        "Qian Gou",
+        "Laurent Pagani",
+        "Jun Kang",
+        "Jiaxin Du"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查摘要中核实方法说明。",
+      "reason": "This paper studies conformer populations and molecular chemistry in the NGC 6334I hot core. Its focus is not high-energy transient astrophysics or any of the specified core research topics.",
+      "url": "https://arxiv.org/abs/2612.42087v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "eef6ca7523acf31aea3f0b36b11109418a0624a159341149e79c051f6d0a0db7"
+    },
+    {
+      "arxiv_id": "2612.42151",
+      "revision": 1,
+      "title": "The CARMENES search for exoplanets around M dwarfs. Two planets orbiting the M dwarf TOI-2285 that probe the radius valley",
+      "authors": [
+        "M. Perger",
+        "A. Psaridi",
+        "S. Dreizler",
+        "G. Anglada-Escudé",
+        "J. C. Morales",
+        "I. Ribas",
+        "J. A. Caballero",
+        "C. Cifuentes",
+        "E. Herrero",
+        "E. Marfil",
+        "E. Nagel",
+        "E. Pallé",
+        "H. M. Tabernero",
+        "P. J. Amado",
+        "P. Chaturvedi",
+        "A. Guijarro Román",
+        "A. P. Hatzes",
+        "Th. Henning",
+        "R. Luque",
+        "U. Merino",
+        "D. Montes",
+        "F. Murgas",
+        "G. Nowak",
+        "A. Quirrenbach",
+        "A. Reiners",
+        "A. Schweitzer"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Constraining the masses and densities of two exoplanet candidates orbiting the M dwarf TOI-2285.",
+      "method": "High-resolution CARMENES spectroscopy, contemporaneous photometry, and radial-velocity analysis with a correlated-noise model.",
+      "reason": "This paper characterizes exoplanet masses, radii, and densities around an M dwarf, with no substantive connection to high-energy transient astrophysics or the listed core themes.",
+      "url": "https://arxiv.org/abs/2612.42151v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "062d4d7e49ef44ab64b67e3c324dce3a67a3dbd33df473565c1612dacdb2fbf6"
+    },
+    {
+      "arxiv_id": "2612.42155",
+      "revision": 1,
+      "title": "X-ray Spectropolarimetry of Black Hole Accretion Discs with Returning Radiation: Tests of the Kerr Hypothesis",
+      "authors": [
+        "Odil Yunusov",
+        "Honghui Liu",
+        "Cosimo Bambi",
+        "Temurbek Mirzayev",
+        "Askar Abdikamalov",
+        "Qing-Chang Zhao"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Testing Kerr-spacetime predictions against a deformed Johannsen metric using X-ray spectra and polarization.",
+      "method": "Extension of the ziji relativistic X-ray spectral model and fitting of IXPE Stokes spectra of GRS 1739-278.",
+      "reason": "Although it uses black-hole accretion-disc X-ray spectropolarimetry, its primary question is testing the Kerr hypothesis through spacetime-deformation parameters, a fundamental-physics probe excluded by the stated boundary.",
+      "url": "https://arxiv.org/abs/2612.42155v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "dfff26938ab39371f7b9dd7aac64847da7abdd0617df968007ef738002d6a46d"
+    },
+    {
+      "arxiv_id": "2612.42178",
+      "revision": 1,
+      "title": "Barium Stars in Gaia DR4",
+      "authors": [
+        "Xiuhui Chen",
+        "Dejian Liu",
+        "Xianjin Shen",
+        "Ying-jie Li",
+        "Zehao Lin",
+        "Jingjing Li"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Characterizing orbital inclinations, component masses, and binary properties of barium stars.",
+      "method": "Joint astrometric and radial-velocity fitting of Gaia DR4 multi-epoch measurements.",
+      "reason": "The work focuses on astrometric characterization and evolutionary pathways of barium-star binaries; it has no substantive connection to high-energy transients or the specified core themes.",
+      "url": "https://arxiv.org/abs/2612.42178v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "41ed14404a003d0d5fd3364146f1f2ded76f464e5dd7f02e0796536fb78f7f37"
+    },
+    {
+      "arxiv_id": "2612.42180",
+      "revision": 1,
+      "title": "Turbulent gas cloud cores in first star-forming minihalos from high-resolution cosmological zoom-in simulations",
+      "authors": [
+        "Kenji Eric Sadanari",
+        "Kazuyuki Sugimura"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Investigating turbulence development and its influence on primordial gas-cloud collapse and rotation.",
+      "method": "Cosmological zoom-in simulations of two minihalos, with varying numerical resolution.",
+      "reason": "This paper studies turbulence and collapse in primordial star-forming minihalos, rather than high-energy transient astrophysics or any of the specified core research themes.",
+      "url": "https://arxiv.org/abs/2612.42180v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "b076f85711b332994674aa0ed4ad919f5e93c4a33882c48fc38641e2de07fc82"
+    },
+    {
+      "arxiv_id": "2612.42208",
+      "revision": 1,
+      "title": "Probing Cosmic Parity Violation with Intrinsic Alignments of DESI DR1 Luminous Red Galaxies",
+      "authors": [
+        "Teppei Okumura",
+        "Toshiki Kurita",
+        "Misao Sasaki"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Testing cosmic parity violation using galaxy intrinsic-alignment shape correlations.",
+      "method": "Combines DESI DR1 spectroscopic redshifts and DESI Legacy Imaging Surveys DR9 projected orientations to measure parity-odd correlations and fit a primordial trispectrum amplitude.",
+      "reason": "The primary question is whether galaxy intrinsic alignments reveal cosmic parity violation, including a constraint on a parity-odd primordial trispectrum. This is a fundamental-physics probe, not a study of the astrophysical sources or processes in scope.",
+      "url": "https://arxiv.org/abs/2612.42208v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "f8512091a341cbdb6068c29ca18ec6d3d3f6585b5e663f3606d6d4f9716c7b7a"
+    },
+    {
+      "arxiv_id": "2612.42221",
+      "revision": 1,
+      "title": "The Fate of Rapidly Rotating Protostars during Kelvin-Helmholtz Contraction",
+      "authors": [
+        "Kenji Eric Sadanari",
+        "Hajime Susa"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "Investigates whether a rapidly rotating contracting protostar can undergo fission to form a close or contact binary.",
+      "method": "Three-dimensional hydrodynamic simulations of a contracting, rotating star-like object with radiative energy loss.",
+      "reason": "This study concerns the formation of close protostellar binaries during Kelvin–Helmholtz contraction. It has no substantive connection to high-energy transients or the specified core research themes.",
+      "url": "https://arxiv.org/abs/2612.42221v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "4fe352c13150e07ee32b9263d5c7f63428200a0beb37c47a272e7947dc459dfc"
+    },
+    {
+      "arxiv_id": "2612.42304",
+      "revision": 1,
+      "title": "Charge Compensation and Radial Stability in Relativistic Stars under Nuclear Pressure Constraints",
+      "authors": [
+        "Mohamed I. Nouh",
+        "Abaker A. Hassaballa",
+        "Youssef M. Nouh"
+      ],
+      "priority": "skip",
+      "own_direction": false,
+      "result": "未能从已检查材料中核实论文结果。",
+      "problem": "未能从已检查材料中核实论文问题陈述。",
+      "method": "未能从已检查正文中核实方法说明。",
+      "reason": "This is a relativistic-star structure and nuclear-EOS study, not a substantive investigation of the specified high-energy transient or related core directions. The paper describes its sequences as quantifying an inverse-problem ambiguity rather than establishing a charge-retention mechanism.",
+      "url": "https://arxiv.org/abs/2612.42304v1",
+      "announcement_date": "2026-12-27",
+      "historical_edition": "announcement-2026-12-27",
+      "source_fingerprint": "cb3ed950e53f0b7dc82ad9ec9204f5730d80a9f2ffc1edafd391bf10c4354606"
+    },
     {
       "arxiv_id": "2612.42633",
       "revision": 1,

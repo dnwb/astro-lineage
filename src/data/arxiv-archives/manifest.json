@@ -1,8 +1,8 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-29T18:48:09.163Z",
+  "updated_at": "2026-12-30T02:13:23.657Z",
   "total_weeks": 17,
-  "total_daily_editions": 78,
+  "total_daily_editions": 79,
   "latest_week_id": "2026-W53",
   "latest_daily_date": "2026-12-28",
   "weeks": [
@@ -11,12 +11,12 @@
       "title": "Weekly Scientific Lineage · 2026-W53",
       "date_range": "2026-12-28 ~ 2027-01-03",
       "has_weekly_summary": true,
-      "executive_summary": "Across the transient-relevant work this week, progenitor and engine conditions set the outflow, the outflow couples to its environment and dissipates energy, radiation transfer shapes the escaping spectrum and timing, and those observables are used to infer the engine and surrounding medium. The clearest direct advances concern GRB spectral lags, VHE afterglows, black-hole accretion flares, and multi-messenger follow-up. The supplied records do not include author names; arXiv identifiers are therefore used as traceable grammatical subjects rather than assigning unverified authors.\n- **GRB prompt timing and opacity**: arXiv:2612.42767 (author metadata not supplied) finds that evolving high-energy spectral slopes can produce negative lags, while its pair-opacity model is unlikely to account for negative lags in bright LLE-detected bursts; the reported lag changes from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as $L$ rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$.\n- **GRB VHE afterglows**: arXiv:2612.42470 (author metadata not supplied) reports marginal, pre-trial MAGIC excesses of $3.7\\sigma$ and $3.3\\sigma$ for GRB 190829A and GRB 201015A, respectively, and finds that the tested one-zone synchrotron-plus-SSC model underpredicts the putative VHE flux despite fitting lower-energy afterglow data.\n- **Accretion-powered flares and jet efficiency**: arXiv:2612.44336 (author metadata not supplied) links Sgr A* flare emission to expanding magnetic flux tubes but reports simulated orbital periods of about $2$–$9\\,\\mathrm{h}$, longer than the roughly $1\\,\\mathrm{h}$ timescale inferred from observations; arXiv:2612.42849 (author metadata not supplied) finds that radiative cooling can suppress MAD jet efficiency toward zero at high accretion rates through cancellation of magnetic bulk and tension flux contributions.\n- **GRB image identity**: arXiv:2612.45298 (author metadata not supplied) argues that GRB 251115A and GRB 251214B may be lensed images of one burst, with a $29.2348\\,\\mathrm{d}$ delay and a shared-pulse model favored over independent fits by $\\ln\\mathrm{BF}=+23.6\\pm0.4$ in the stated GBM and BAT analysis.\n- **Compact-object birth and counterpart prospects**: arXiv:2612.45066 (author metadata not supplied) reports a very small natal-kick posterior for PSR J0614+2229, with median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$ and a $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$; arXiv:2612.42903 (author metadata not supplied) shows that survival-and-detection normalization materially shifts inferred kick distributions; arXiv:2612.43031 (author metadata not supplied) forecasts $6.31$ ULTRASAT versus $9.64$ UVEX kilonova detections per year under its adopted assumptions.\n- **Coverage boundary**: No supplied paper directly develops magnetar/FRB emission or supernova–CSM interaction, shock breakout, or radiative diffusion; these areas therefore receive no forced recommendation this week. Several other retained works concern steady-source populations, detector response, or equilibrium disk imaging and are treated as adjacent context rather than transient-core results.",
+      "executive_summary": "Across this week's relevant studies, the physical chain runs from compact-object or accretion-flow conditions through particle acceleration and ejecta or jet propagation to radiative transfer and observable timing, spectra, and flux; the strongest coverage is in GRBs and accretion-powered flares, not in magnetar-driven explosions or CSM interaction. The supplied paper digests do not include author names, so citations identify each study by arXiv ID rather than assigning unverified authors.\n- **GRB prompt-emission lags**: arXiv:2612.42767 (author not supplied in the analyzed record) finds that evolving prompt spectra can generate negative wide-band lags, but the modeled lag weakens from $-0.144\\,\\mathrm{s}$ to $-0.031\\,\\mathrm{s}$ as luminosity rises from $10^{52}$ to $10^{54}\\,\\mathrm{erg\\,s^{-1}}$; its pair-opacity model is unlikely to explain negative lags in bright LLE bursts, leaving a delayed high-energy component as a plausible additional ingredient for larger lags.\n- **GRB lensing and time-domain identification**: arXiv:2612.45298 (author not supplied in the analyzed record) argues that GRB 251115A and GRB 251214B may be lensed images of one event, with a $29.2348\\,\\mathrm{d}$ inter-image delay and a shared-pulse model favored over independent bursts by $\\ln\\mathrm{BF}=+23.6\\pm0.4$; this is a strong model-comparison result, not yet proof of lensing.\n- **VHE GRB afterglows**: arXiv:2612.42470 (author not supplied in the analyzed record) reports marginal pre-trial MAGIC excesses of $3.7\\sigma$ above about $200\\,\\mathrm{GeV}$ for GRB 190829A and $3.3\\sigma$ above about $140\\,\\mathrm{GeV}$ for GRB 201015A; the tested one-zone synchrotron-plus-SSC model fits lower-energy afterglow data but underpredicts the putative VHE flux.\n- **Accretion-flow flares**: arXiv:2612.44336 (author not supplied in the analyzed record) finds that simulated Sgr A* magnetic flux tubes expand from about $10$ to $100\\,r_g^2$ while their field falls from roughly $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the model can sustain NIR emission for up to about $2$ hours, but simulated orbital periods of $2$–$9$ hours exceed the roughly $1$-hour observed timescale.\n- **Jet emission and gamma-ray propagation**: arXiv:2612.42633 (author not supplied in the analyzed record) finds negative fitted effective EBL corrections for $82.5\\%$ and $82.2\\%$ of high-redshift BL Lacs in its two setups; among objects with data above $10\\,\\mathrm{GeV}$, $306/328$ fit better with a free correction, indicating that the tested intrinsic Syn+SSC parameter changes alone do not remove the mismatch with the baseline opacity model.\n- **Compact-object birth and X-ray-state constraints**: arXiv:2612.45066 (author not supplied in the analyzed record) reports a PSR J0614+2229 natal-kick posterior median of $3.5\\,\\mathrm{km\\,s^{-1}}$ and $95\\%$ upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$, while arXiv:2612.42276 (author not supplied in the analyzed record) finds substantial state-dependent changes in neutron-star LMXB corona and disk parameters and no statistically significant narrow QPO-like feature in its analyzed sample.\n- **Coverage and limits**: None of the supplied retained summaries provides a direct new result on magnetar-powered SLSNe or FBOTs, kilonovae, FRB environments, CSM-driven supernova shocks, or pulsar-wind binaries. These gaps are left explicit rather than filled with weakly related papers.",
       "statistics": {
-        "total_analyzed": 55,
+        "total_analyzed": 80,
         "must_read_count": 5,
-        "worth_knowing_count": 12,
-        "skip_count": 38
+        "worth_knowing_count": 17,
+        "skip_count": 58
       },
       "top_picks_count": 8,
       "days": [
@@ -66,6 +66,22 @@
             }
           ],
           "data_file": "daily/2026-12-28.json"
+        },
+        {
+          "date": "2026-12-27",
+          "weekday": "Sun",
+          "week_id": "2026-W53",
+          "batch_id": "announcement-2026-12-27",
+          "total_papers": 25,
+          "analyzed_count": 25,
+          "must_read_count": 0,
+          "worth_knowing_count": 5,
+          "skip_count": 20,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"Modeling solar energetic neutral atoms in near-Earth space\" and 4 other key developments.",
+          "highlights": [],
+          "data_file": "daily/2026-12-27.json"
         }
       ],
       "weekly_data_file": "weekly/2026-W53.json"

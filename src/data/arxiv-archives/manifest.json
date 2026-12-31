@@ -1,25 +1,78 @@
 {
   "schema_version": "astrolineage-arxiv-archive-manifest-v1",
-  "updated_at": "2026-12-30T18:39:30.271Z",
+  "updated_at": "2026-12-31T18:44:02.821Z",
   "total_weeks": 17,
-  "total_daily_editions": 80,
+  "total_daily_editions": 81,
   "latest_week_id": "2026-W53",
-  "latest_daily_date": "2026-12-29",
+  "latest_daily_date": "2026-12-30",
   "weeks": [
     {
       "week_id": "2026-W53",
       "title": "Weekly Scientific Lineage · 2026-W53",
       "date_range": "2026-12-28 ~ 2027-01-03",
       "has_weekly_summary": true,
-      "executive_summary": "Across the transient-focused set, the causal chain runs from progenitor and central-engine conditions through ejecta and jet dynamics, circum-source interaction, dissipation, and radiative transfer to observed timing and spectra and finally to physical inference; this week’s clearest developments concern GRB lag mechanisms, density-jump afterglows, and a luminous supernova candidate associated with a GRB. The supplied records do not include author names, so citations identify the papers by arXiv ID rather than infer first authors.\n- **Prompt GRB timing**: arXiv:2612.42767 (first author not supplied) finds that spectral hardening can produce negative wide-band lags, whereas single-component pair opacity is unlikely to explain such lags in bright LLE-detected bursts; a separate delayed high-energy component may be needed for larger lags.\n- **GRB afterglows and external density structure**: arXiv:2612.46074 (first author not supplied) models a wind-to-dense-medium transition encountered during coasting ejecta and predicts delayed optical brightening, longer-lived radio enhancement, and a flatter X-ray decline, with weak reverse-shock optical emission relative to radio.\n- **GRB–supernova connection**: arXiv:2612.46647 (first author not supplied) finds that the late JWST excess associated with GRB 241105A is consistent with a superluminous supernova with $M_V=-21.20\\pm0.05$ mag; the modeled afterglow contributes less than $5\\%$ of the transient flux in each NIRCam band at 47.4 days, favoring a massive-star origin while leaving the burst’s progenitor interpretation open to scrutiny.\n- **Neutron-star birth and neutrino recoil**: arXiv:2612.45992 (first author not supplied) derives a signed relation between spin–kick helicity and magnetic helicity in an idealized neutrino-transport model, while arXiv:2612.45066 (first author not supplied) reports a very small natal-kick posterior for PSR J0614+2229, with a median three-dimensional speed of $3.5\\,\\mathrm{km\\,s^{-1}}$.\n- **Accretion-flow flares**: arXiv:2612.44336 (first author not supplied) finds that simulated magnetic flux tubes can support Sgr A* near-infrared emission for at most about 2 hours, but their simulated orbital periods of about 2–9 hours exceed the roughly 1-hour timescale inferred observationally.\n- **Lensed GRB interpretation**: arXiv:2612.45298 (first author not supplied) argues that GRB 251115A and GRB 251214B may be lensed images of one event, reporting a $29.2348$-day image delay and a shared-pulse model preference of $\\ln\\mathrm{BF}=+23.6\\pm0.4$; this is a strong model comparison, not by itself independent confirmation of lensing.\n- **VHE GRB emission**: arXiv:2612.42470 (first author not supplied) reports marginal pre-trial MAGIC excesses for two low-isotropic-energy long GRBs, while its one-zone synchrotron-plus-SSC model underpredicts the putative VHE flux; the excesses therefore motivate follow-up rather than establish a secure VHE component.\n- **Radiation-transport methods**: arXiv:2612.46371 (first author not supplied) extends $P_N$ transport to dynamical spacetimes and introduces a pre-limiter designed to preserve the weak energy condition, providing a numerical-method result relevant to future relativistic transient calculations.\n- **Adjacent context, not a transient result**: arXiv:2612.42633 (first author not supplied) finds that 306 of 328 BL Lac SEDs with data above $10\\,\\mathrm{GeV}$ fit better when an effective EBL correction is free; this is relevant to interpreting jet spectra and gamma-ray attenuation, but it does not directly address an explosive transient.\n- **Scope and selection**: The weekly metadata reports 126 analyzed papers, 89 automatically screened non-transient or general-background papers, and 19 focus papers. The matrix emphasizes direct transient and engine relevance and labels adjacent jet, compact-object, and X-ray-binary results accordingly rather than treating them as explosive-transient detections.",
+      "executive_summary": "This week’s relevant work traces the explosive-transient chain from progenitor and remnant magnetic structure through central-engine activity, ejecta and jet dynamics, interaction with the surrounding medium, particle acceleration and radiation transfer, to multiwavelength and multimessenger inference. The supplied metadata does not include author names, so the summaries identify papers by arXiv ID rather than inventing first-author attributions.\n- **GRB prompt emission and temporal structure**: arXiv:2612.42767 argues that evolving high-energy spectral indices can produce negative wide-band lags, with $\\tau_{14}$ changing from $-0.144\\,\\mathrm{s}$ at $L=10^{52}\\,\\mathrm{erg\\,s^{-1}}$ to $-0.031\\,\\mathrm{s}$ at $L=10^{54}\\,\\mathrm{erg\\,s^{-1}}$; its pair-opacity model makes opacity an unlikely explanation for negative lags in bright LLE-detected bursts. arXiv:2612.45298 proposes that GRB 251115A and GRB 251214B are candidate lensed images separated by $29.2348\\,\\mathrm{d}$ and reports $\\ln\\mathrm{BF}=+23.6\\pm0.4$ for the shared-pulse model over the stated count data.\n- **GRB afterglows and external-medium structure**: arXiv:2612.46074 finds that a wind-to-dense-medium transition encountered during coasting can launch transmitted and reflected shocks, yielding delayed optical brightening, longer-lived radio enhancement, and a flatter X-ray decline; its local estimate gives an optical reverse-to-forward shock flux ratio of about $1.2\\times10^{-3}$. arXiv:2612.42470 reports pre-trial VHE excesses of $3.7\\sigma$ and $3.3\\sigma$ for GRB 190829A and GRB 201015A, respectively, while a one-zone synchrotron-plus-SSC model reproduces lower-energy fluxes but underpredicts the putative VHE signal.\n- **Supernovae and merger-remnant engines**: arXiv:2612.46647 finds a JWST-inferred supernova peak of $M_V=-21.20\\pm0.05$ associated with GRB 241105A at $z=2.681$; the fitted afterglow contributes less than $5\\%$ of the transient flux in each NIRCam band at 47.4 days, favoring a massive-star interpretation despite the burst’s merger-like prompt morphology. arXiv:2612.47263 finds that a strong-poloidal merger-remnant field produces a magnetically dominated funnel at about $50$–$130\\,\\mathrm{ms}$, whereas the Kazantsev-field run reaches comparable conditions only at roughly $\\gtrsim150\\,\\mathrm{ms}$ and has about an order-of-magnitude lower early Poynting luminosity.\n- **Neutron-star kicks and neutrino transport**: arXiv:2612.45066 reports a natal-kick posterior for PSR J0614+2229 with median $v_{3D}=3.5\\,\\mathrm{km\\,s^{-1}}$ and a 95\\% upper limit of $8.8\\,\\mathrm{km\\,s^{-1}}$. arXiv:2612.45992 derives a helicity-sensitive spin–kick correlation in an idealized neutrino-transport model and shows that finite optical depth changes the signal into a transport-weighted magnetic-helicity probe.\n- **Accretion-powered flares and radiation modeling**: arXiv:2612.44336 finds that simulated Sgr A* magnetic flux tubes expand from roughly $10\\,r_g^2$ to $100\\,r_g^2$ while their fields fall from about $60$–$100\\,\\mathrm{G}$ to about $20\\,\\mathrm{G}$ by $15r_g$; the resulting orbital times of $2$–$9$ hours remain longer than the roughly 1-hour observed timescale. arXiv:2612.48934 reports that brisk-light ray tracing with $p=0.6$ substantially improves polarized-image and lensing-echo agreement with slow light at a lower per-frame cost.\n- **AGN high-energy and multimessenger emission**: arXiv:2612.49088 finds that population-level Eddington-ratio distributions affect predicted neutrino backgrounds more strongly above about $100\\,\\mathrm{TeV}$ than at $10$–$100\\,\\mathrm{TeV}$; its modeled MeV gamma-ray background remains about a factor of 2 below observation. arXiv:2612.42633 finds that $82.5\\%$ of its high-redshift BL Lac sample in S1 favors a negative effective EBL correction, while $306/328$ sources with data above $10\\,\\mathrm{GeV}$ fit better when that correction is free.\n- **X-ray-binary observational support**: arXiv:2612.42276 finds substantial state-dependent changes in neutron-star LMXB continua, including a Cyg X-2 optical-depth increase from about 14 to 20 along the HB toward the lower NB, and reports no statistically significant narrow QPO-like feature.",
       "statistics": {
-        "total_analyzed": 126,
-        "must_read_count": 9,
-        "worth_knowing_count": 28,
-        "skip_count": 89
+        "total_analyzed": 184,
+        "must_read_count": 15,
+        "worth_knowing_count": 45,
+        "skip_count": 124
       },
-      "top_picks_count": 5,
+      "top_picks_count": 7,
       "days": [
+        {
+          "date": "2026-12-30",
+          "weekday": "Wed",
+          "week_id": "2026-W53",
+          "batch_id": "announcement-2026-12-30",
+          "total_papers": 58,
+          "analyzed_count": 58,
+          "must_read_count": 6,
+          "worth_knowing_count": 17,
+          "skip_count": 35,
+          "pending_count": 0,
+          "brief_status": "ready",
+          "brief_intro": "Featured reading: \"The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers\" and 22 other key developments.",
+          "highlights": [
+            {
+              "arxiv_id": "2612.47263",
+              "priority": "must_read",
+              "title": "The long-term impact of large-amplitude initial magnetic fields in binary neutron star mergers",
+              "reason": "This is astrophysical-core binary-neutron-star remnant and jet-launching physics. The full-text results show that the initial magnetic-field setup materially changes the time at which jet-favorable funnel conditions appear, making the result useful for interpreting merger simulations."
+            },
+            {
+              "arxiv_id": "2612.47418",
+              "priority": "must_read",
+              "title": "Early 3He arrival in a gradual solar energetic particle event linked to distinct impulsive origins and magnetic connectivity",
+              "reason": "This is an astrophysical-core study of solar energetic particle timing and composition, directly relevant to particle acceleration and transport. Its event-level timing and spectral results provide useful constraints on an unusual early-\\(^{3}\\mathrm{He}\\) arrival and heavy-ion behavior."
+            },
+            {
+              "arxiv_id": "2612.47442",
+              "priority": "must_read",
+              "title": "The nearest black hole in interstellar gas of measured density",
+              "reason": "This paper investigates the gas supply, accretion, and emission of an isolated stellar-mass black hole, rather than using it as a probe of new physics. Its measured environmental inputs, multiscale flow calculations, and quantitative radio-detection predictions make it useful for accretion-flow and compact-object studies."
+            },
+            {
+              "arxiv_id": "2612.48271",
+              "priority": "must_read",
+              "title": "Kadane's algorithm for fast boxcar pulse detection",
+              "reason": "This is a practical FRB pulse-search method paper, directly relevant to finding transient astrophysical signals. Its benchmark reports substantial runtime savings while retaining strong sensitivity, making the methodological advance useful to FRB searches."
+            },
+            {
+              "arxiv_id": "2612.48934",
+              "priority": "must_read",
+              "title": "Polarized Black Hole Movies with Tunable Temporal Accuracy",
+              "reason": "This is an astrophysical-core method paper on polarized radiative transfer and time-dependent black-hole imaging. Its full-body comparisons show a useful tunable accuracy–cost trade-off, including results close to slow light at roughly half its computational cost."
+            },
+            {
+              "arxiv_id": "2612.49088",
+              "priority": "must_read",
+              "title": "Impacts of the Eddington Ratio Distribution on High-Energy Neutrino and Gamma-Ray Emission from Coronae of Active Galactic Nuclei",
+              "reason": "This is a core AGN-corona high-energy-neutrino and multimessenger study. Its full-body results quantify how the Eddington-ratio population affects the diffuse signal differently across energy bands, making it useful for assessing the AGN-corona contribution."
+            }
+          ],
+          "data_file": "daily/2026-12-30.json"
+        },
         {
           "date": "2026-12-29",
           "weekday": "Tue",

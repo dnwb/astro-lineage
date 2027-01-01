@@ -67,6 +67,10 @@ if (typeof process.loadEnvFile === "function" && existsSync(".env")) {
   } catch {}
 }
 
+function matchShortDate(trimmed) {
+  return trimmed.match(/^(\d{1,2})[-/.](\d{1,2})$/u) || trimmed.match(/^(\d{1,2})月(\d{1,2})日?$/u);
+}
+
 /**
  * 规整用户输入的日期字符串为 YYYY-MM-DD
  * 支持格式：
@@ -97,8 +101,7 @@ export function normalizeDateInput(
   }
 
   // 3. MM-DD, MM/DD, MM.DD, MM月DD日
-  const matchShort =
-    trimmed.match(/^(\d{1,2})[-/.](\d{1,2})$/u) || trimmed.match(/^(\d{1,2})月(\d{1,2})日?$/u);
+  const matchShort = matchShortDate(trimmed);
   if (matchShort) {
     const m = matchShort[1].padStart(2, "0");
     const d = matchShort[2].padStart(2, "0");
@@ -106,6 +109,19 @@ export function normalizeDateInput(
   }
 
   return null;
+}
+
+/**
+ * 解析每日导读查询：省略年份时优先当前北京时间年份，
+ * 若当年没有该归档，回退到最近的同月同日归档（dates 已降序）。
+ * 显式年份始终精确匹配，不跨年回退。
+ */
+export function resolveDailyArchiveDate(rawDate, dates, defaultYear) {
+  const normalizedDate = normalizeDateInput(rawDate, defaultYear);
+  if (!normalizedDate || dates.includes(normalizedDate) || !matchShortDate(rawDate.trim())) {
+    return normalizedDate;
+  }
+  return dates.find((date) => date.slice(5) === normalizedDate.slice(5)) || normalizedDate;
 }
 
 /**
@@ -523,12 +539,12 @@ export async function executeBotCommand(cmd, options = {}) {
 
     case "day": {
       const rawDateArg = cmd.arg;
-      const normalizedDate = normalizeDateInput(rawDateArg);
+      const dates = await getAvailableDailyDates();
+      const normalizedDate = resolveDailyArchiveDate(rawDateArg, dates);
       if (!normalizedDate) {
         return `⚠️ 日期格式未能识别：“${rawDateArg}”。\n\n请使用标准格式，例如：\n• \`\\day 2026-10-05\`\n• \`\\day 10-05\`\n\n发送 \`\\list_day\` 可查看所有可用日期列表。`;
       }
       try {
-        const dates = await getAvailableDailyDates();
         if (!dates.includes(normalizedDate)) {
           const recentSamples = dates.slice(0, 5).join(", ");
           return `ℹ️ 未找到 **${normalizedDate}** 的导读归档（可能为 arXiv 官方周末/休刊日）。\n\n📌 最近可用日期：${recentSamples}\n发送 \`\\list_day\` 查看完整日期列表。`;

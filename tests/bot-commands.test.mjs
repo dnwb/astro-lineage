@@ -5,6 +5,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import { createTemporaryWorkspace } from "./helpers/temporary-workspace.mjs";
 import {
   normalizeDateInput,
+  resolveDailyArchiveDate,
   matchBotCommand,
   executeBotCommand,
   handleBotCommand,
@@ -27,6 +28,22 @@ test("normalizeDateInput parses various date formats cleanly", () => {
   assert.equal(normalizeDateInput("invalid"), null);
   assert.equal(normalizeDateInput(""), null);
   assert.equal(normalizeDateInput(null), null);
+});
+
+test("resolveDailyArchiveDate falls back across years only for yearless input", () => {
+  const dates = ["2027-01-02", "2026-12-30", "2026-01-02", "2025-12-30"];
+  for (const alias of ["12-30", "12/30", "12.30", "12月30日", " 12月30 "]) {
+    assert.equal(resolveDailyArchiveDate(alias, dates, 2027), "2026-12-30");
+  }
+  assert.equal(resolveDailyArchiveDate("01-02", dates, 2027), "2027-01-02");
+  assert.equal(resolveDailyArchiveDate("2026-12-30", dates, 2027), "2026-12-30");
+  assert.equal(resolveDailyArchiveDate("2025-12-30", dates, 2027), "2025-12-30");
+  for (const explicit of ["2027-12-30", "2027/12/30", "2027.12.30", "20271230"]) {
+    assert.equal(resolveDailyArchiveDate(explicit, dates, 2027), "2027-12-30");
+  }
+  assert.equal(resolveDailyArchiveDate("12-31", dates, 2027), "2027-12-31");
+  assert.equal(resolveDailyArchiveDate("12-30", [], 2027), "2027-12-30");
+  assert.equal(resolveDailyArchiveDate("invalid", dates, 2027), null);
 });
 
 test("matchBotCommand correctly classifies all regular commands with \\ and / and Chinese aliases", () => {

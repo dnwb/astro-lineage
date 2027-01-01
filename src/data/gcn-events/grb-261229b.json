@@ -5,21 +5,78 @@
   "event_type": "GRB",
   "canonical_t0": {
     "instrument": "SVOM/ECLAIRs",
-    "utc_iso": "2026-12-30T23:44:57.000Z",
-    "circular_id": 46625
+    "utc_iso": "2026-12-29T21:01:07.000Z",
+    "circular_id": 46622
   },
   "best_redshift": null,
   "has_redshift_conflict": false,
   "redshifts": [],
-  "photometry_points": [],
-  "xray_points": [],
+  "photometry_points": [
+    {
+      "circular_id": 46629,
+      "dt_hours": 1.42,
+      "band": "z",
+      "mag": 20.6,
+      "mag_err": 0.3,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "system_source": "reported",
+      "telescope": "LCO",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46624,
+      "dt_hours": 1.42,
+      "band": "r",
+      "mag": 21.38,
+      "mag_err": 0.12,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "AB",
+      "system_source": "inferred: Pan-STARRS DR1",
+      "telescope": "LCO",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    },
+    {
+      "circular_id": 46625,
+      "dt_hours": 3.4,
+      "band": "J",
+      "mag": 20.13,
+      "mag_err": 0.05,
+      "is_upper_limit": false,
+      "limit_sigma": null,
+      "system": "Vega",
+      "system_source": "reported",
+      "telescope": "TNG",
+      "discrepancy_note": null,
+      "time_approximate": false,
+      "version_conflict": false
+    }
+  ],
+  "xray_points": [
+    {
+      "circular_id": 46639,
+      "dt_hours": 16.06,
+      "band": "0.5-10 keV",
+      "flux_erg_cm2_s": 3.99e-13,
+      "flux_err": 5.73e-14,
+      "is_upper_limit": false,
+      "instrument": "EP-FXT",
+      "time_approximate": true
+    }
+  ],
   "radio_points": [],
   "multi_messenger": [],
   "feature_zoom": {
     "enabled": false
   },
-  "circular_count": 4,
-  "last_circular_id": 46625,
-  "last_updated_utc": "2026-12-30T02:04:06.103Z",
+  "circular_count": 9,
+  "last_circular_id": 46639,
+  "last_updated_utc": "2026-12-31T16:23:07.918Z",
   "status": "active"
 }

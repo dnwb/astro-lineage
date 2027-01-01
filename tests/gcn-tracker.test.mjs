@@ -90,7 +90,8 @@ test("Slice 1: unifyEventAliases separates candidate extraction from same-event 
 });
 
 test("Slice 1: GCN 32748 regression - historical comparison GRB 130427A is NOT an alias of GRB 221009A", () => {
-  const subject = "GRB 221009A: a 397.7 GeV photon observed by Fermi-LAT at 0.4 day after the GBM trigger";
+  const subject =
+    "GRB 221009A: a 397.7 GeV photon observed by Fermi-LAT at 0.4 day after the GBM trigger";
   const body = `Zi-Qing Xia, Yun Wang, Qiang Yuan and Yi-Zhong Fan (Purple Mountain Observatory) report:
 
 We have analyzed the long-term (MET: 687014224, 687139205) Fermi-LAT gamma-ray observations above 100 MeV of GRB 221009A, a burst characterized by its huge power, a low redshift as well as the highest energy photons (Kennea et al. GCN #32635, Veres et al. GCN #32636, Lesage et al. GCN #32642, Bissaldi et al. GCN #32637, Svinkin et al. GCN #32641, Huang et al. GCN #32677).
@@ -944,4 +945,110 @@ Date  UT     R     err
   assert.equal(ptsDateUt[0].mag, 21.65);
   assert.equal(ptsDateUt[0].mag_err, 0.28);
   assert.ok(ptsDateUt[0].dt_hours > 1000);
+});
+
+// Exact relevant excerpts from GCN 46622, 46624, 46625 v2 and 46629.
+test("NOD-54: GRB 261229B discovery epoch is not a follow-up start or analysis window", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const circulars = JSON.parse(
+    await readFile(new URL("./fixtures/gcn-261229b.json", import.meta.url), "utf8")
+  );
+  for (const circular of circulars.slice(1)) {
+    assert.equal((await extractDataFromCircular(circular)).trigger_candidate, null);
+  }
+  const ledger = synthesizeEventLedger("grb-261229b", circulars, {
+    targetPrimaryId: "GRB 261229B",
+  });
+  assert.deepEqual(ledger.canonical_t0, {
+    instrument: "SVOM/ECLAIRs",
+    utc_iso: "2026-12-29T21:01:07.000Z",
+    circular_id: 46622,
+  });
+});
+
+test("NOD-54: distinct r/z and native Vega J use reported photometric midpoints", async () => {
+  const { readFile } = await import("node:fs/promises");
+  const circulars = JSON.parse(
+    await readFile(new URL("./fixtures/gcn-261229b.json", import.meta.url), "utf8")
+  );
+  const pts = circulars.flatMap((c) =>
+    extractDeterministicPhotometry(c, { canonicalT0Iso: "2026-12-29T21:01:07.000Z" })
+  );
+  const selected = pts.map(
+    ({ circular_id, band, dt_hours, mag, mag_err, system, system_source }) => ({
+      circular_id,
+      band,
+      dt_hours,
+      mag,
+      mag_err,
+      system,
+      system_source,
+    })
+  );
+  assert.deepEqual(selected, [
+    {
+      circular_id: 46624,
+      band: "r",
+      dt_hours: 1.42,
+      mag: 21.38,
+      mag_err: 0.12,
+      system: "AB",
+      system_source: "inferred: Pan-STARRS DR1",
+    },
+    {
+      circular_id: 46625,
+      band: "J",
+      dt_hours: 3.4,
+      mag: 20.13,
+      mag_err: 0.05,
+      system: "Vega",
+      system_source: "reported",
+    },
+    {
+      circular_id: 46629,
+      band: "z",
+      dt_hours: 1.42,
+      mag: 20.6,
+      mag_err: 0.3,
+      system: "AB",
+      system_source: "reported",
+    },
+  ]);
+});
+
+test("NOD-54: later real discovery is retained and referenced instruments cannot hijack it", async () => {
+  const data = await extractDataFromCircular({
+    circularId: 1,
+    subject: "GRB 261229B: SVOM detection",
+    body: "At 2026-12-29T21:00:00 UT we were monitoring the field.\nAt 2026-12-29T21:01:07 UTC (T0), SVOM/ECLAIRs triggered and located GRB 261229B. Fermi/GBM followed up.",
+  });
+  assert.equal(data.trigger_candidate.utc_iso, "2026-12-29T21:01:07.000Z");
+  assert.equal(data.trigger_candidate.instrument, "SVOM/ECLAIRs");
+});
+
+test("NOD-54: minute units and unknown systems are represented without guessing or duplication", () => {
+  const points = extractDeterministicPhotometry({
+    circularId: 2,
+    subject: "Optical followup",
+    body: "r = 18.21 +/- 0.10 (mid-time 90 minutes after the trigger)\nJ = 20.13 +/- 0.05 (Vega), at a mid-time of 3.4 hours after the trigger.",
+  });
+  assert.equal(points.length, 2);
+  assert.equal(points[0].dt_hours, 1.5);
+  assert.equal(points[0].system, null);
+  assert.equal(points[0].system_source, "unspecified");
+  assert.equal(points[1].dt_hours, 3.4);
+  assert.equal(points[1].system, "Vega");
+});
+
+test("NOD-54: EP-FXT follow-up from GCN 46639 uses reported 16.06h start, never a default 47min", async () => {
+  const circular = {
+    circularId: 46639,
+    subject: "GRB 261229B: EP-FXT observations",
+    body: "Our observation began at 13:04:30 UTC on 2026-12-30, about 16.06 hours after the trigger, with an exposure of 2956 s per module.\nLocalization error radius = 10 arcsec 0.5-10 keV\nFlux = 3.99e-13 erg/cm^ 2/s\nFlux error = 5.73e-14 erg/cm^2/s (1 sigma)",
+  };
+  const data = await extractDataFromCircular(circular);
+  assert.equal(data.xray_points[0].dt_hours, 16.06);
+  assert.equal(data.xray_points[0].time_approximate, true);
+  const missingTime = { ...circular, body: circular.body.split("\n").slice(1).join("\n") };
+  assert.deepEqual((await extractDataFromCircular(missingTime)).xray_points, []);
 });

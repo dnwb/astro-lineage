@@ -144,14 +144,22 @@ function extractDeterministicTriggerT0(circular) {
     }
   }
 
-  // 2. "At [YYYY-MM-DD] HH:MM:SS UT [on DD Month YYYY]" or "At HH:MM:SS UT"
-  const atMatch = text.match(
-    /(?:^|\W)At\s+(?:(\d{4}-\d{2}-\d{2})\s+)?(\d{1,2}:\d{2}:\d{2}(?:\.\d+)?)\s*UTC?(?:\s*\([^)]*\))?(?:\s*on\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4}|\d{4}-\d{2}-\d{2}))?/i
+  // 2. A discovery statement beginning with "At ... UT" (including ISO dates).
+  // Do not promote embedded follow-up starts, e.g. "observations started on DATE at TIME".
+  const atMatches = text.matchAll(
+    /(?:^|[.!?]\s+|\n)\s*At\s+(?:(\d{4}-\d{2}-\d{2})[T\s]+)?(\d{1,2}:\d{2}:\d{2}(?:\.\d+)?)\s*UTC?(?:\s*(\([^)]*\)))?(?:\s*on\s*(\d{1,2}\s+[A-Za-z]+\s+\d{4}|\d{4}-\d{2}-\d{2}))?/gi
   );
-  if (atMatch) {
+  for (const atMatch of atMatches) {
     const isoDate = atMatch[1];
     const timeStr = atMatch[2];
-    const writtenDate = atMatch[3];
+    const role = atMatch[3] || "";
+    const writtenDate = atMatch[4];
+    // Only an explicit T0 marker or a trigger assertion in this clause is authoritative.
+    const clause = text.slice(atMatch.index + atMatch[0].length).split(/[.!?\n]/, 1)[0];
+    if (!/\bT0\b/i.test(role) && !/\btriggered\b|\bdetected\s+and\s+located\b/i.test(clause)) {
+      continue;
+    }
+    const triggerContext = clause || circular.subject || "";
     let dateStr = isoDate || writtenDate;
     if (!dateStr && circular.createdOn) {
       dateStr = new Date(circular.createdOn).toISOString().split("T")[0];
@@ -160,15 +168,20 @@ function extractDeterministicTriggerT0(circular) {
       const parsed = new Date(`${dateStr} ${timeStr} UTC`);
       if (!Number.isNaN(parsed.getTime())) {
         let inst = "Trigger";
-        if (/Fermi\s+(?:Gamma-ray\s+Burst\s+Monitor|GBM)|\bFermi\/GBM\b|\bGBM\b/i.test(text))
+        if (
+          /Fermi\s+(?:Gamma-ray\s+Burst\s+Monitor|GBM)|\bFermi\/GBM\b|\bGBM\b/i.test(triggerContext)
+        )
           inst = "Fermi/GBM";
-        else if (/Swift\s+(?:Burst\s+Alert\s+Telescope|BAT)|\bSwift\/BAT\b|\bBAT\b/i.test(text))
+        else if (
+          /Swift\s+(?:Burst\s+Alert\s+Telescope|BAT)|\bSwift\/BAT\b|\bBAT\b/i.test(triggerContext)
+        )
           inst = "Swift/BAT";
-        else if (/\bHETE(?:-2)?\b/i.test(text)) inst = "HETE-2";
-        else if (/SVOM\s+(?:ECLAIRs)|\bSVOM\/ECLAIRs\b/i.test(text)) inst = "SVOM/ECLAIRs";
-        else if (/\bEP\b|Einstein\s*Probe|\bWXT\b/i.test(text)) inst = "EP/WXT";
-        else if (/Konus(?:-Wind)?/i.test(text)) inst = "Konus-Wind";
-        else if (/GECAM/i.test(text)) inst = "GECAM";
+        else if (/\bHETE(?:-2)?\b/i.test(triggerContext)) inst = "HETE-2";
+        else if (/SVOM\s+(?:ECLAIRs)|\bSVOM\/ECLAIRs\b/i.test(triggerContext))
+          inst = "SVOM/ECLAIRs";
+        else if (/\bEP\b|Einstein\s*Probe|\bWXT\b/i.test(triggerContext)) inst = "EP/WXT";
+        else if (/Konus(?:-Wind)?/i.test(triggerContext)) inst = "Konus-Wind";
+        else if (/GECAM/i.test(triggerContext)) inst = "GECAM";
 
         if (inst !== "Trigger") {
           return {
@@ -183,7 +196,7 @@ function extractDeterministicTriggerT0(circular) {
 
   // 3. SVOM / other trigger starting at
   const svomMatch = text.match(
-    /(?:SVOM(?:\/ECLAIRs)?|ECLAIRs).*?trigger.*?starting\s*at\s*(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})/i
+    /(?:SVOM(?:\/ECLAIRs)?|ECLAIRs)[^.!?\n]*?\btrigger(?:\s+time)?\s+starting\s*at\s*(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2})/i
   );
   if (svomMatch) {
     const parsed = new Date(`${svomMatch[1]}Z`);
@@ -397,20 +410,47 @@ export function extractDeterministicPhotometry(
     }
   }
 
-  // 2. Key-value line matches (e.g. r = 17.25 +/- 0.02 AB (mid-time 2.17 hr after the trigger))
+  // 2. Key-value photometry with its own reported midpoint (not exposure start).
+  // A separate calibration parenthesis may precede the midpoint clause.
   const kvRegex =
-    /([ugrizJHKL]|r'|i'|g'|z'|Hs|VT_B|VT_R)\s*[:=]\s*(\d+\.\d+)\s*(?:\+\/-\s*|±\s*)(\d+\.\d+)?\s*(?:AB|Vega|mag)?\s*(?:\([^)]*mid-time\s*(\d+(?:\.\d+)?)\s*hr[^)]*\)|at\s*a\s*mid\s*time\s*of\s*(\d+(?:\.\d+)?)\s*(?:min|hr))/gi;
+    /(?<![\w])(?<band>r'|i'|g'|z'|VT_B|VT_R|Hs|[ugrizJHKL])\s*[:=]\s*(?<mag>\d+\.\d+)\s*(?:\+\/-\s*|±\s*)(?<err>\d+\.\d+)?\s*(?<system>AB|Vega)?\s*(?:mag\b)?\s*(?:\((?<calibration>[^)\n]*?)\)\s*[,;]?\s*)?(?:\([^)]*?mid[-\s]+time\s*(?:of\s*)?(?<parentTime>\d+(?:\.\d+)?)\s*(?<parentUnit>h(?:r|rs|ours?)?|min(?:utes?)?)\b[^)]*\)|at\s+a\s+mid[-\s]+time\s+of\s*(?<inlineTime>\d+(?:\.\d+)?)\s*(?<inlineUnit>h(?:r|rs|ours?)?|min(?:utes?)?)\b)/gi;
+  const explicitMidpointSpans = [];
   for (const match of body.matchAll(kvRegex)) {
-    const band = match[1];
-    const mag = parseFloat(match[2]);
-    const mag_err = match[3] ? parseFloat(match[3]) : null;
-    let dt_hours = null;
-    if (match[4]) dt_hours = parseFloat(match[4]);
-    else if (match[5]) {
-      const num = parseFloat(match[5]);
-      dt_hours = match[0].includes("min") ? Math.round((num / 60) * 1000) / 1000 : num;
-    }
-    if (!Number.isNaN(mag) && dt_hours != null) {
+    const {
+      band,
+      mag: rawMag,
+      err,
+      system: rawSystem,
+      calibration,
+      parentTime,
+      parentUnit,
+      inlineTime,
+      inlineUnit,
+    } = match.groups;
+    const mag = parseFloat(rawMag);
+    const mag_err = err ? parseFloat(err) : null;
+    const time = parseFloat(parentTime ?? inlineTime);
+    const unit = parentUnit ?? inlineUnit;
+    const dt_hours = /^min/i.test(unit) ? Math.round((time / 60) * 1000) / 1000 : time;
+    const explicitSystem = rawSystem || calibration?.match(/\b(AB|Vega)\b/i)?.[1];
+    const panStarrs =
+      !explicitSystem &&
+      /^(?:[grizy])'?$/i.test(band) &&
+      /calibrat[^.\n]*Pan[- ]STARRS\s+DR1/i.test(body);
+    const system = explicitSystem
+      ? /^vega$/i.test(explicitSystem)
+        ? "Vega"
+        : "AB"
+      : panStarrs
+        ? "AB"
+        : null;
+    const system_source = explicitSystem
+      ? "reported"
+      : panStarrs
+        ? "inferred: Pan-STARRS DR1"
+        : "unspecified";
+    if (Number.isFinite(mag) && Number.isFinite(dt_hours)) {
+      explicitMidpointSpans.push([match.index, match.index + match[0].length]);
       points.push({
         circular_id: circular.circularId,
         dt_hours,
@@ -419,7 +459,8 @@ export function extractDeterministicPhotometry(
         mag_err,
         is_upper_limit: false,
         limit_sigma: null,
-        system: "AB",
+        system,
+        system_source,
         telescope,
         discrepancy_note: isSuperseded ? "version conflict" : null,
         time_approximate: false,
@@ -488,6 +529,9 @@ export function extractDeterministicPhotometry(
       /([ugrizJHKL]|r'|g'|i'|z'|R|V|B|I)\s*[:=]\s*(\d+\.\d+)\s*(?:\+\/-\s*|±\s*|\+\/=\s*)(\d+\.\d+)/gi
     );
     for (const km of kvMatches) {
+      // An explicit per-point midpoint takes precedence over a document-wide approximate time.
+      if (explicitMidpointSpans.some(([start, end]) => km.index >= start && km.index < end))
+        continue;
       const b = km[1].replace("'", "").trim();
       const mVal = parseFloat(km[2]);
       const eVal = parseFloat(km[3]);
@@ -1083,9 +1127,14 @@ function extractDeterministicXray(circular) {
   if (fxtMatch) {
     const flux = parseFloat(fxtMatch[1]);
     const ferr = parseFloat(fxtMatch[2]);
-    let dt_hours = 0.783;
-    const minMatch = body.match(/about\s*(\d+)\s*minutes\s*after/i);
-    if (minMatch) dt_hours = Math.round((parseFloat(minMatch[1]) / 60) * 1000) / 1000;
+    // The reported elapsed time belongs to this observation, not a fixed historical exposure.
+    const elapsed = body.match(
+      /\b(?:about|approximately)\s*(\d+(?:\.\d+)?)\s*(minutes?|hours?|hr|h)\s*after\s*(?:the\s*)?(?:burst|trigger|GRB)/i
+    );
+    if (!elapsed) return points;
+    const dt_hours = /^min/i.test(elapsed[2])
+      ? Math.round((parseFloat(elapsed[1]) / 60) * 1000) / 1000
+      : parseFloat(elapsed[1]);
 
     points.push({
       circular_id: circular.circularId,
@@ -1095,6 +1144,7 @@ function extractDeterministicXray(circular) {
       flux_err: ferr,
       is_upper_limit: false,
       instrument: "EP-FXT",
+      time_approximate: true,
     });
   }
 
